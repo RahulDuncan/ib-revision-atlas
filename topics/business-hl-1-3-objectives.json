@@ -1,0 +1,105 @@
+{
+  "id": "business-hl-1-3-objectives",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-1-intro",
+  "order": 3,
+  "syllabusCode": "1.3",
+  "title": "Business Objectives",
+  "sourceFile": "extracted/business-hl__unit-1__unit-1-3-business-objectives.txt",
+  "summary": "Unit 1.3 explores how organizations set direction through vision and mission statements, common business objectives (growth, profit, protecting shareholder value, ethical objectives), the hierarchy of strategic and tactical objectives, Corporate Social Responsibility (CSR), and SWOT analysis as a strategic planning tool.",
+  "sections": [
+    {
+      "heading": "Vision vs. Mission Statements (AO2)",
+      "bullets": [
+        "**Vision statement ('Some day')**: An inspiring, aspirational declaration of what an organization ultimately strives to become in the distant future. It embeds core values and acts as a 'north star' for stakeholders.",
+        "**Mission statement ('Every day')**: A succinct, motivating statement of an organization's core purpose (why it exists), identity (who it is), and operational focus (what it does).",
+        "**Value & critique**: Although mission/vision effects are hard to quantify directly, they align employee decision-making and brand positioning—unless they become vague 'corporate fluff' disconnected from actual operations."
+      ]
+    },
+    {
+      "heading": "Common Business Objectives & Conflicts (AO3)",
+      "bullets": [
+        "**Growth**: Increasing the size of operations, revenue, or market share to capture economies of scale and market power.",
+        "**Profit (financial surplus)**: Earning a positive difference between sales revenue and total costs per time period to reward owners and fund reinvestment.",
+        "**Protecting shareholder value**: Safeguarding and increasing the wealth of a limited company's owners (share price appreciation and dividends). Milton Friedman (1970) argued a firm's sole social responsibility is to maximize profits within the law.",
+        "**Ethical objectives**: Moral principles guiding business decisions (e.g., fair wages, carbon reduction, sustainable sourcing). Pursuing ethics can clash with short-term profit maximization, though it builds long-term brand loyalty and talent retention.",
+        "**Why objectives change over time**: Internal factors (change in leadership, financial crisis, business growth stage) and external factors (recessions, new competitors, shifting consumer ethics, regulation) force firms to shift from survival to growth or CSR."
+      ]
+    },
+    {
+      "heading": "Strategic vs. Tactical Objectives & CSR (AO3)",
+      "bullets": [
+        "**Strategic objectives**: Long-term, organization-wide goals set by senior leadership (e.g., global market leadership, carbon neutrality by 2030). Strategies are the overarching plans to achieve them.",
+        "**Tactical objectives**: Short-term, specific, measurable targets for individual functional departments (e.g., quarterly sales quotas, reducing defect rates by 3%). As Jim Collins noted: *Vision → Strategy → Tactics*.",
+        "**Corporate Social Responsibility (CSR)**: A firm's conscientious consideration of ethical and environmental obligations to stakeholders, communities, and society.",
+        "**Limitations of CSR**: High upfront compliance costs, potential conflict with dividend-focused shareholders, and risk of **greenwashing** (superficial CSR claims without genuine operational change)."
+      ]
+    },
+    {
+      "heading": "SWOT Analysis (BMT)",
+      "bullets": [
+        "**Purpose**: A strategic analysis tool assessing **internal factors** (Strengths and Weaknesses) alongside the **external business environment** (Opportunities and Threats).",
+        "**Applications**: Supports competitor analysis, growth strategy selection, risk assessment, and strategic planning.",
+        "**Limitations**: Static snapshot in a fast-changing market, subjective classification of factors, and does not automatically prioritize which issue to address first without further quantitative analysis."
+      ],
+      "table": {
+        "headers": ["Factor Type", "Helpful to Achieving Objectives", "Harmful to Achieving Objectives"],
+        "rows": [
+          ["Internal (Controllable)", "Strengths (USP, brand loyalty, motivated staff, patents)", "Weaknesses (poor liquidity, high staff turnover, narrow product range)"],
+          ["External (Uncontrollable)", "Opportunities (market growth, new tech, favourable demographics)", "Threats (recession, new entrants, inflation, pressure groups)"]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Vision Statement",
+      "definition": "An aspirational declaration of what an organization ultimately wants to achieve or become in the long-term future ('some day')."
+    },
+    {
+      "term": "Mission Statement",
+      "definition": "A concise statement of an organization's core purpose, identity, and daily operational focus ('every day')."
+    },
+    {
+      "term": "Corporate Social Responsibility (CSR)",
+      "definition": "A business's conscientious consideration of ethical, social, and environmental impacts on stakeholders and society beyond minimum legal requirements."
+    },
+    {
+      "term": "Strategic vs. Tactical Objectives",
+      "definition": "Strategic objectives are long-term, whole-organization goals set by senior management, whereas tactical objectives are short-term, functional targets with specific timelines."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "From Vision to Tactics: Strategic Alignment",
+      "caption": "How an organization translates its aspirational vision into daily departmental actions.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"260\" fill=\"#f8fafc\" rx=\"10\"/><polygon points=\"280,25 460,235 100,235\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"1.5\"/><polygon points=\"280,25 325,78 235,78\" fill=\"#0284c7\"/><text x=\"280\" y=\"65\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">VISION</text><polygon points=\"235,78 325,78 370,130 190,130\" fill=\"#0d9488\"/><text x=\"280\" y=\"110\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">MISSION (Core Purpose)</text><polygon points=\"190,130 370,130 415,182 145,182\" fill=\"#d97706\"/><text x=\"280\" y=\"162\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">STRATEGIC OBJECTIVES (Long-Term)</text><polygon points=\"145,182 415,182 460,235 100,235\" fill=\"#4f46e5\"/><text x=\"280\" y=\"214\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">TACTICAL OBJECTIVES (Short-Term / Functional)</text><text x=\"475\" y=\"60\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Some day (Aspirational)</text><text x=\"475\" y=\"110\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Every day (Why we exist)</text><text x=\"475\" y=\"162\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">3–5+ years (Whole firm)</text><text x=\"475\" y=\"214\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Days–1 year (Departments)</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Ethical Objectives & Anti-Consumption Marketing",
+      "meta": "Patagonia · 2011–2022",
+      "context": "Guided by its mission to 'save our home planet', Patagonia ran its 'Don't Buy This Jacket' campaign urging repair and reuse, and in 2022 transferred ownership to a climate trust.",
+      "impact": "Enhanced brand loyalty, attracted values-driven talent, and demonstrated that strong ethical objectives can coexist with commercial resilience."
+    },
+    {
+      "title": "Balancing Growth, Debt & Nation-Building",
+      "meta": "San Miguel Corporation · 2023",
+      "context": "Under Ramon Ang, the Philippine conglomerate expanded aggressively from food and beverage into airports, tollways, and energy infrastructure, framing its mission around national economic growth.",
+      "impact": "Created jobs and industrial capacity, but exposed the firm to high debt-servicing risks in volatile interest-rate environments and succession-planning challenges."
+    },
+    {
+      "title": "Ethics Continuum in Fast-Food Marketing",
+      "meta": "McDonald's · 2023",
+      "context": "McDonald's mission emphasizes quick-service quality and 'making every customer smile', yet its Happy Meal marketing to children has faced scrutiny from health pressure groups.",
+      "impact": "Prompted menu adaptations (fruit/milk options) to protect brand reputation while defending core revenue and shareholder value."
+    }
+  ],
+  "examTips": [
+    "In **distinguish** questions between vision and mission statements (4 marks), clearly contrast **time horizon** (distant future vs. present day) and **purpose** (aspiration vs. operational identity).",
+    "When evaluating **CSR** or **ethical objectives**, weigh short-term cost increases against long-term brand equity, regulatory risk reduction, and staff motivation.",
+    "In **SWOT** questions, never place an external factor (like inflation or competitor entry) under Weaknesses, or an internal factor (like high staff turnover) under Threats."
+  ]
+}

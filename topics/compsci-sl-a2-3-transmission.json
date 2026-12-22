@@ -1,0 +1,124 @@
+{
+  "id": "compsci-sl-a2-3-transmission",
+  "subject": "compsci-sl",
+  "unitId": "compsci-sl-unit-a2-networks",
+  "order": 3,
+  "syllabusCode": "A2.3",
+  "title": "Data Transmission",
+  "sourceFile": "extracted/compsci-sl__a2__a-2-data-transmission-a2-3.txt",
+  "summary": "Topic A2.3 examines how data moves across networks: IPv4 vs. IPv6 addressing, static vs. dynamic IPs, NAT and ARP translation, physical transmission media (fibre-optic, twisted-pair copper, wireless), the mechanics of packet switching (segmentation, headers, independent routing, reassembly), and static vs. dynamic routing algorithms.",
+  "sections": [
+    {
+      "heading": "A2.3.1 IP Addressing, NAT, and ARP",
+      "bullets": [
+        "**IPv4**: 32-bit (4-byte) address written as four decimal octets `0–255` (e.g., `192.168.0.1`), supporting $2^{32} \\approx 4.3\\times 10^9$ addresses—now exhausted.",
+        "**IPv6**: 128-bit (16-byte) address written as eight 4-hex-digit groups (e.g., `2001:0db8:85a3:0000:0000:8a2e:0370:7334`), supporting $2^{128} \\approx 3.4\\times 10^{38}$ addresses.",
+        "**Static vs. Dynamic IP**: **Static IPs** are permanently assigned (essential for servers so clients can always locate them); **Dynamic IPs** are leased temporarily by a **DHCP** server to efficiently reuse limited pools.",
+        "**NAT (Network Address Translation)**: Translates private internal IPv4 addresses (e.g., `192.168.1.x`) to a router's single public IPv4 address using a NAT table, mitigating IPv4 exhaustion and hiding internal devices.",
+        "**ARP (Address Resolution Protocol)**: Resolves a local IP address to its physical **MAC address** (`Who has 192.168.1.10?`) and caches the mapping (`192.168.1.10 -> 00:1A:2B:3C:4D:5E`) in an **ARP table** for Ethernet/Wi-Fi delivery."
+      ]
+    },
+    {
+      "heading": "A2.3.2 Comparison of Transmission Media",
+      "bullets": [
+        "**Fibre-Optic Cabling**: Transmits pulses of light through glass/plastic fibres. Offers Tbps bandwidth, immunity to electromagnetic interference (EMI), low attenuation (undersea repeaters every ~50–100 km), and high physical security, but is expensive, fragile if bent, and requires specialized splicing.",
+        "**Twisted-Pair Cabling (UTP/STP)**: Insulated copper wire pairs twisted to reduce EMI and **crosstalk** (Cat5e, Cat6, Cat6A with RJ-45 connectors). Cheap, flexible, and easy to install, but limited to ~100 m per segment, susceptible to EMI (especially UTP), and easier to tap.",
+        "**Wireless Transmission**: Modulates data onto electromagnetic waves (Wi-Fi, Bluetooth, 4G/5G, NFC, satellite). Eliminates cabling and enables mobility, but shares bandwidth across users, suffers interference/obstructions, has ~90 m line-of-sight range, and is easier to intercept without strong encryption."
+      ],
+      "table": {
+        "headers": ["Medium", "Signal Type", "Max Segment / Range", "Key Strengths", "Key Limitations"],
+        "rows": [
+          ["Fibre-Optic", "Pulses of light", "50–100 km before repeaters", "Tbps speed, EMI-immune, hard to tap", "High cost, fragile, specialized install"],
+          ["Twisted-Pair (Cat6/6A)", "Electrical pulses", "~100 m per segment", "Low cost, flexible, easy RJ-45 install", "EMI/crosstalk, 100 m limit, lower security"],
+          ["Wireless (Wi-Fi)", "EM radio waves (2.4/5 GHz)", "~90 m clear line-of-sight", "Zero cabling, high mobility", "Shared bandwidth, interference, interception risk"]
+        ]
+      }
+    },
+    {
+      "heading": "A2.3.3 Packet Switching Process",
+      "bullets": [
+        "**Packet Switching** breaks large files/messages into small chunks (~1500 bytes each) sent independently across shared network links and reassembled at the destination—far more scalable and efficient than **circuit switching** (which reserves an entire dedicated channel for a session).",
+        "**1. Segmentation**: Application data is split into numbered packets.",
+        "**2. Packet Header**: Each packet carries **source IP**, **destination IP**, **sequence number** (for reordering), and a **checksum** (for error detection).",
+        "**3. Independent Routing**: Routers inspect destination IPs and forward packets along the best available hop (packets from the same file may take different paths); local switches use MAC addresses.",
+        "**4. Reassembly**: The receiver verifies checksums, reorders packets by sequence number, and requests retransmission of any missing or corrupted packets."
+      ],
+      "codeBlocks": [
+        {
+          "label": "Simplified Packet Structure & Reassembly Logic",
+          "language": "text",
+          "code": "Packet = {\n  header: { src_ip: \"192.168.1.5\", dst_ip: \"93.184.216.34\", seq: 2, checksum: 0x4A2F },\n  payload: \"...chunk 2 of 1500 bytes...\"\n}\n// At destination: verify_checksum(packet) -> buffer[seq] = payload -> join(buffer[1..N])"
+        }
+      ]
+    },
+    {
+      "heading": "A2.3.4 Static Routing vs. Dynamic Routing (HL)",
+      "bullets": [
+        "**Static Routing**: Network administrators manually enter fixed routes into each router's table. Predictable and consumes zero extra CPU or bandwidth for route discovery, but cannot adapt automatically to link failures and is unscalable for large networks.",
+        "**Dynamic Routing**: Routers automatically exchange topology and link-load updates using routing protocols (**RIP, OSPF, BGP**) to compute optimal paths at runtime. Scales to large networks and automatically reroutes around failed links, at the cost of extra CPU and bandwidth overhead."
+      ],
+      "table": {
+        "headers": ["Criterion", "Static Routing", "Dynamic Routing"],
+        "rows": [
+          ["Configuration", "Manual by administrator", "Automatic via protocols (RIP, OSPF, BGP)"],
+          ["Fault Tolerance", "Does not adapt to broken links automatically", "Automatically recalculates alternate paths"],
+          ["Overhead", "Zero routing-protocol CPU/bandwidth use", "Consumes CPU & bandwidth for route updates"],
+          ["Best Suited For", "Small, stable networks", "Large, complex, or rapidly changing networks"]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Network Address Translation (NAT)",
+      "definition": "A router process that maps multiple private internal IPv4 addresses to a single public IPv4 address (and vice versa), conserving public IPv4 space and hiding internal hosts."
+    },
+    {
+      "term": "Address Resolution Protocol (ARP)",
+      "definition": "A local network protocol that maps an IPv4 address to its corresponding hardware MAC address and caches it in an ARP table."
+    },
+    {
+      "term": "Packet Switching",
+      "definition": "A transmission method that divides data into independently routed packets containing headers (IPs, sequence number, checksum) and reassembles them at the destination."
+    },
+    {
+      "term": "IPv4 vs. IPv6 Address Capacity",
+      "definition": "IPv4 uses 32-bit addresses while IPv6 uses 128-bit hexadecimal addresses to eliminate address exhaustion.",
+      "formula": "$$\\text{IPv4} = 2^{32} \\approx 4.3\\times 10^9, \\qquad \\text{IPv6} = 2^{128} \\approx 3.4\\times 10^{38}$$"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Packet Switching: Segmentation, Multi-Path Routing, and Reassembly",
+      "caption": "Packets P1, P2, and P3 travel independently across different router hops and are reordered by sequence number at the destination.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Packet Switching Across Routers</text><rect x=\"22\" y=\"105\" width=\"96\" height=\"95\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.8\" rx=\"6\"/><text x=\"70\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Sender</text><rect x=\"34\" y=\"138\" width=\"72\" height=\"16\" fill=\"#ffffff\" stroke=\"#3b82f6\" rx=\"3\"/><text x=\"70\" y=\"150\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\" fill=\"#0f172a\">P1 (Seq 1)</text><rect x=\"34\" y=\"158\" width=\"72\" height=\"16\" fill=\"#ffffff\" stroke=\"#3b82f6\" rx=\"3\"/><text x=\"70\" y=\"170\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\" fill=\"#0f172a\">P2 (Seq 2)</text><rect x=\"34\" y=\"178\" width=\"72\" height=\"16\" fill=\"#ffffff\" stroke=\"#3b82f6\" rx=\"3\"/><text x=\"70\" y=\"190\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"9\" fill=\"#0f172a\">P3 (Seq 3)</text><circle cx=\"210\" cy=\"75\" r=\"22\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"210\" y=\"79\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">R1</text><circle cx=\"210\" cy=\"225\" r=\"22\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"210\" y=\"229\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">R2</text><circle cx=\"350\" cy=\"75\" r=\"22\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"350\" y=\"79\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">R3</text><circle cx=\"350\" cy=\"225\" r=\"22\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"350\" y=\"229\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">R4</text><line x1=\"118\" y1=\"130\" x2=\"188\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"118\" y1=\"175\" x2=\"188\" y2=\"218\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"232\" y1=\"75\" x2=\"328\" y2=\"75\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"225\" y1=\"92\" x2=\"335\" y2=\"208\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/><line x1=\"232\" y1=\"225\" x2=\"328\" y2=\"225\" stroke=\"#059669\" stroke-width=\"2\"/><line x1=\"372\" y1=\"82\" x2=\"442\" y2=\"130\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"372\" y1=\"218\" x2=\"442\" y2=\"175\" stroke=\"#059669\" stroke-width=\"2\"/><text x=\"280\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#1d4ed8\">P1</text><text x=\"292\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#dc2626\">P2 (rerouted)</text><text x=\"280\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#047857\">P3</text><rect x=\"442\" y=\"105\" width=\"96\" height=\"95\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.8\" rx=\"6\"/><text x=\"490\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Receiver</text><text x=\"490\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#166534\">1. Verify checksum</text><text x=\"490\" y=\"164\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#166534\">2. Reorder P1,P2,P3</text><text x=\"490\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#166534\">3. Reassemble file</text><text x=\"280\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#475569\">Packets arrive out-of-order via dynamic paths and are reassembled using sequence numbers.</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Transoceanic Undersea Fibre-Optic Cables",
+      "meta": "Global Internet Backbone | Physical Media",
+      "context": "Most intercontinental internet traffic travels as light pulses through hair-thin glass fibres under the ocean, boosted by underwater repeaters every ~50–100 km.",
+      "impact": "Delivers terabit-scale bandwidth with minimal signal loss and complete immunity to electromagnetic interference."
+    },
+    {
+      "title": "Home Router NAT Sharing a Single Public IPv4 Address",
+      "meta": "IPv4 Conservation | Residential LAN",
+      "context": "Dozens of laptops, phones, and smart TVs on a home LAN receive private `192.168.1.x` addresses and share one public ISP IPv4 address via the router's NAT table.",
+      "impact": "Extended the usable life of IPv4 for decades while hiding internal LAN addresses from the public internet."
+    },
+    {
+      "title": "2.4 GHz Wi-Fi vs. Microwave Oven Power Levels",
+      "meta": "Wireless Physics | Signal Safety & Interference",
+      "context": "Both Wi-Fi routers and microwave ovens operate at 2.4 GHz, but Wi-Fi radiates milliwatts while microwave ovens emit 800–1000 W.",
+      "impact": "Explains why Wi-Fi is safe for human exposure yet susceptible to interference from nearby 2.4 GHz appliances."
+    }
+  ],
+  "examTips": [
+    "Be ready to state the exact bit lengths and formats of **IPv4** (32-bit, 4 decimal octets) and **IPv6** (128-bit, 8 hex groups) and explain why IPv6 was introduced.",
+    "Explain **packet switching** in four clear steps: **segmentation**, **header creation** (src/dst IP, sequence number, checksum), **independent routing**, and **reassembly/retransmission**.",
+    "Distinguish **NAT** (private-to-public IP translation at the network boundary) from **ARP** (resolving a local IP to a **MAC address** inside a LAN).",
+    "When comparing **static vs. dynamic routing**, always balance **adaptability/scalability** against **CPU/bandwidth overhead**."
+  ]
+}

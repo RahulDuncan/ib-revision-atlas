@@ -1,0 +1,296 @@
+{
+  "unitId": "spanish-ab-sl-unit-3-rutina-oral",
+  "subject": "spanish-ab-sl",
+  "unitId_unused": false,
+  "title": "Unit 3: Rutina Diaria y Evaluación Oral — Reading, Writing & Oral Practice",
+  "description": "12 IB Spanish Ab Initio SL exam-style questions covering 3.1–3.3 across Writing (5), Reading (5), and Speaking (2), plus interactive grammar & reading drills.",
+  "questions": [
+    {
+      "number": 1,
+      "paper": "Writing",
+      "marks": 12,
+      "commandTerm": "Write",
+      "topicsCovered": [
+        "3.1 La Rutina Diaria y los Verbos Reflexivos"
+      ],
+      "prompt": "**Paper 1 — Productive Skills (Section A, 80–110 words)**\n\nWrite a **blog entry (*entrada de blog*)** comparing your weekday routine with your weekend routine.\n- Describe at least 4 reflexive actions with exact times (*a las seis y media*, *a la una y cuarto*) on school days.\n- Explain two household chores you have to do (*tengo que...*).\n- Contrast your weekday routine with what you and your family do on Sundays (*los domingos nos relajamos...*).\n\n*Audience*: Fellow students · *Purpose*: To share daily habits · *Text Type*: Blog entry",
+      "markscheme": [
+        "**Criterion A (Language, 6 marks)**: Accurate reflexive pronouns (*me / nos*), stem-changers (*me despierto, me visto, me acuesto*), and boot-verb accuracy (*nos acostamos* without stem change).",
+        "**Criterion B (Message, 4 marks)**: 4+ reflexive actions with times, 2 chores (*tener que + inf.*), and weekday vs. Sunday contrast.",
+        "**Criterion C (Conceptual Understanding, 2 marks)**: Blog title, sequencing connectors (*primero, luego, después, sin embargo*), engaging sign-off."
+      ],
+      "modelAnswer": "**Mi rutina: ¿lunes o domingo?**\n\n¡Hola a todos! Entre semana mi rutina es muy rápida. Los lunes siempre me despierto a las seis menos cuarto y me ducho enseguida. Después, me visto y desayuno a las seis y media. Por la tarde hago mis deberes y tengo que lavar los platos y sacar la basura antes de cenar. Normalmente me acuesto a las diez y media.\n\nSin embargo, los domingos son totalmente diferentes. Por la mañana me levanto a las diez, y por la tarde mi familia y yo nos relajamos en el jardín o paseamos al perro en el parque. ¡Prefiero los domingos!\n\n¿A qué hora te levantas tú los lunes?"
+    },
+    {
+      "number": 2,
+      "paper": "Writing",
+      "marks": 12,
+      "commandTerm": "Write",
+      "topicsCovered": [
+        "3.1 La Rutina Diaria y los Verbos Reflexivos",
+        "3.2 Descripción de la Imagen y Presente Continuo"
+      ],
+      "prompt": "**Paper 1 — Productive Skills (Section A, 80–110 words)**\n\nWrite an **email (*correo electrónico*)** to a friend describing a busy Saturday morning at home right now.\n- Explain what you and three family members are doing **at this moment** using **estar + gerundio**.\n- Mention what chores still need to be done later.\n- Invite your friend to relax together in the afternoon.\n\n*Audience*: A close friend · *Purpose*: To describe current actions and make plans · *Text Type*: Informal email",
+      "markscheme": [
+        "**Criterion A (Language, 6 marks)**: Accurate present continuous (*estoy escribiendo, está cocinando, están limpiando*), reflexive verbs, and connectors (*mientras, después, porque*).",
+        "**Criterion B (Message, 4 marks)**: You + 3 family members in present continuous, chores mentioned, afternoon invitation.",
+        "**Criterion C (Conceptual Understanding, 2 marks)**: Informal email format (*Asunto, ¡Hola...!*, closing *Un abrazo*)."
+      ],
+      "modelAnswer": "**Asunto:** ¡Qué mañana tan ocupada!\n\n¡Hola, Lucas!\n\n¿Qué tal estás? Te escribo rápidamente porque hoy sábado todos estamos muy ocupados en casa. Ahora mismo estoy escribiendo este correo en mi dormitorio mientras mi padre está preparando el desayuno en la cocina. Mi madre está lavando la ropa en la lavandería y mi hermana menor está paseando al perro en el parque.\n\nDespués, yo tengo que poner la mesa y sacar la basura, pero por la tarde quiero descansar. ¿Te gustaría venir a mi casa a las cuatro para relajarnos en el salón?\n\nUn abrazo,\nRahul"
+    },
+    {
+      "number": 3,
+      "paper": "Writing",
+      "marks": 12,
+      "commandTerm": "Write",
+      "topicsCovered": [
+        "3.1 La Rutina Diaria y los Verbos Reflexivos",
+        "3.3 Evaluación Oral (IO) y Comprensión Auditiva"
+      ],
+      "prompt": "**Paper 1 — Productive Skills (Section B, 100–130 words)**\n\nYour school website is publishing tips for healthy student habits. Write a short **article (*artículo*)** titled *Cómo tener una rutina diaria equilibrada*.\n- Recommend healthy morning and evening habits (sleep, breakfast, exercise, homework).\n- Use *hay que* / *tener que* / *es importante* + infinitive and frequency adverbs (*siempre, a menudo, nunca*).\n- Give a personal example of how you balance schoolwork and relaxation.\n\n*Audience*: IB students · *Purpose*: To advise and inform · *Text Type*: Article",
+      "markscheme": [
+        "**Criterion A (Language, 6 marks)**: Accurate reflexive infinitives after *hay que / es importante* (*acostarse, relajarse, levantarse*), frequency adverbs, and connectors.",
+        "**Criterion B (Message, 4 marks)**: Morning + evening advice, obligation structures, and personal routine example.",
+        "**Criterion C (Conceptual Understanding, 2 marks)**: Article conventions (title, clear paragraphs, encouraging conclusion)."
+      ],
+      "modelAnswer": "**Cómo tener una rutina diaria equilibrada**\n\nPara los estudiantes de Bachillerato Internacional, una buena rutina diaria es esencial. Primero, es importante acostarse temprano entre semana para dormir ocho horas y no levantarse cansado.\n\nPor la mañana, hay que despertarse con tiempo para ducharse y tomar un desayuno sano; nunca debemos salir sin desayunar. Por la tarde, después de estudiar, siempre tenemos que relajarnos un poco. Por ejemplo, yo hago mis deberes de cuatro a seis, pero a las seis y media paseo al perro o escucho música en mi habitación. Así estoy menos estresado y más feliz.\n\n¡Organiza tu tiempo y cuida tu salud!"
+    },
+    {
+      "number": 4,
+      "paper": "Reading",
+      "marks": 6,
+      "commandTerm": "Identify",
+      "topicsCovered": [
+        "3.1 La Rutina Diaria y los Verbos Reflexivos"
+      ],
+      "stimulus": "*Que yo sepa, Diego y Renata se despiertan a las seis y media de la mañana y se duchan en el cuarto de baño. Renata se maquilla a las siete y cuarto mientras Diego se afeita. Después, Renata pone la mesa y prepara el desayuno. Por la tarde, Diego y Renata se relajan en el salón a las cinco y media y después cenan en el comedor a las ocho menos cuarto. Diego tiene que lavar los platos y sacar la basura y Renata suele pasear al perro en el parque. Por la noche se acuestan a las once y diez.*",
+      "prompt": "Answer in English:\n(a) At what time do Diego and Renata wake up? [1 mark]\n(b) What is Diego doing while Renata puts on makeup? [1 mark]\n(c) At what time do they have dinner? [1 mark]\n(d) What are Diego's two chores? [2 marks]\n(e) What does Renata usually do after dinner? [1 mark]",
+      "markscheme": [
+        "[1] 6:30 AM (*seis y media de la mañana*).",
+        "[1] He shaves (*se afeita*).",
+        "[1] 7:45 PM (*a las ocho menos cuarto*).",
+        "[2] Wash the dishes (*lavar los platos*) and take out the trash (*sacar la basura*).",
+        "[1] Walk the dog in the park (*pasear al perro en el parque*)."
+      ],
+      "modelAnswer": "(a) 6:30 AM.\n(b) He shaves.\n(c) 7:45 PM.\n(d) Washing the dishes and taking out the trash.\n(e) She usually walks the dog in the park."
+    },
+    {
+      "number": 5,
+      "paper": "Reading",
+      "marks": 6,
+      "commandTerm": "Justify",
+      "topicsCovered": [
+        "3.1 La Rutina Diaria y los Verbos Reflexivos",
+        "3.2 Descripción de la Imagen y Presente Continuo"
+      ],
+      "stimulus": "*Los sábados son mis días favoritos. Normalmente me despierto a las nueve, pero hoy estoy descansando en la cama hasta las diez porque ayer estudié mucho. Ahora mi madre está leyendo el periódico en la terraza y mi padre está preparando el desayuno. Nunca hacemos deberes los sábados por la mañana.*",
+      "prompt": "Decide if each statement is **Verdadero (V)** or **Falso (F)** and justify with exact Spanish words:\n(a) Hoy el narrador se despertó a las nueve como siempre. [2 marks]\n(b) El padre está leyendo el periódico en la terraza. [2 marks]\n(c) La familia estudia los sábados por la mañana. [2 marks]",
+      "markscheme": [
+        "[2] (a) **Falso** — *\"hoy estoy descansando en la cama hasta las diez.\"*",
+        "[2] (b) **Falso** — *\"mi madre está leyendo el periódico en la terraza\"* (father is making breakfast).",
+        "[2] (c) **Falso** — *\"Nunca hacemos deberes los sábados por la mañana.\"* (1 for Falso, 1 for exact quote)."
+      ],
+      "modelAnswer": "(a) **Falso** — *\"hoy estoy descansando en la cama hasta las diez.\"*\n(b) **Falso** — *\"mi madre está leyendo el periódico en la terraza.\"*\n(c) **Falso** — *\"Nunca hacemos deberes los sábados por la mañana.\"*"
+    },
+    {
+      "number": 6,
+      "paper": "Reading",
+      "marks": 5,
+      "commandTerm": "Match",
+      "topicsCovered": [
+        "3.1 La Rutina Diaria y los Verbos Reflexivos"
+      ],
+      "stimulus": "*A las siete menos cuarto suena el despertador. Me levanto, me visto rápidamente y salgo de casa a las siete y veinte. Por la noche, siempre me pongo el pijama y me duermo a las diez y media.*",
+      "prompt": "Match each Spanish expression with its exact English meaning:\n1. *a las siete menos cuarto*  2. *me visto*  3. *salgo de casa*  4. *siempre*  5. *me duermo*\n\nOptions: **A)** I fall asleep  **B)** at 6:45  **C)** I leave the house  **D)** I get dressed  **E)** always",
+      "markscheme": [
+        "[1] 1 → B (6:45)",
+        "[1] 2 → D (I get dressed)",
+        "[1] 3 → C (I leave the house)",
+        "[1] 4 → E (always)",
+        "[1] 5 → A (I fall asleep)"
+      ],
+      "modelAnswer": "1 → **B**\n2 → **D**\n3 → **C**\n4 → **E**\n5 → **A**"
+    },
+    {
+      "number": 7,
+      "paper": "Speaking",
+      "marks": 10,
+      "commandTerm": "Present",
+      "topicsCovered": [
+        "3.2 Descripción de la Imagen y Presente Continuo",
+        "3.3 Evaluación Oral (IO) y Comprensión Auditiva"
+      ],
+      "stimulus": "Visual stimulus: A father and his teenage son in a bright kitchen at 7:15 AM. The father is pouring coffee while the son is packing his school backpack and eating toast.",
+      "prompt": "**Individual Oral (IO) — Part 1 (60–90 seconds)**\n\nPresent the image using the 4-step structure (*Tema → Personas y descripción física → Acciones con estar + gerundio → Contexto cultural*).",
+      "markscheme": [
+        "**Criterion A (Language, 4 marks)**: Accurate *estar + gerundio* (*está sirviendo café, está comiendo, está preparando la mochila*), *ser/tener*, and connectors.",
+        "**Criterion B1 (Visual Stimulus, 3 marks)**: Links to *Experiencias / Rutina diaria*, describes people in foreground (*en el primer plano veo...*), estimates ages (*yo diría que...*).",
+        "**Criterion C (Cultural Link, 3 marks)**: Uses *Que yo sepa...* to comment on morning family routines in a Spanish-speaking country."
+      ],
+      "modelAnswer": "*En esta presentación hablaré sobre el área temática de las experiencias ya que la imagen está relacionada al tema de la rutina diaria. En el primer plano veo a un hombre y a un chico, digamos que se llaman Carlos y Mateo. Yo diría que Carlos tiene cuarenta y cinco años y Mateo tiene dieciséis años. Se ve que los dos tienen el pelo negro y corto. Pienso que son españoles y viven en Madrid. En este momento están en la cocina por la mañana: Carlos está sirviendo café mientras Mateo está comiendo una tostada y preparando su mochila para ir al instituto. Que yo sepa, desayunar juntos antes del colegio es muy común en España.*"
+    },
+    {
+      "number": 8,
+      "paper": "Speaking",
+      "marks": 8,
+      "commandTerm": "Discuss",
+      "topicsCovered": [
+        "3.1 La Rutina Diaria y los Verbos Reflexivos",
+        "3.3 Evaluación Oral (IO) y Comprensión Auditiva"
+      ],
+      "prompt": "**Individual Oral (IO) — Part 2 Follow-Up Discussion**\n\nAnswer all three teacher questions in complete Spanish sentences:\n(a) *¿A qué hora te levantas los lunes y por qué?*\n(b) *¿Cómo es tu rutina diaria los domingos?*\n(c) *¿Cómo es la rutina diaria de tus padres entre semana?*",
+      "markscheme": [
+        "[3] (a) Accurate reflexive verb + time + reason (*Me levanto a las... porque tengo que...*).",
+        "[3] (b) Sunday routine with frequency adverbs and relaxing/family activities.",
+        "[2] (c) Accurate 3rd-person plural reflexives (*se despiertan, se duchan, se acuestan*)."
+      ],
+      "modelAnswer": "**(a)** *Los lunes me levanto a las seis menos cuarto porque mi colegio empieza temprano y tengo que prepararme.*\n**(b)** *Los domingos normalmente me despierto a las diez, desayuno con mi familia y por la tarde nos relajamos en casa o salimos a pasear.*\n**(c)** *Entre semana mis padres se despiertan a las cinco y media, se duchan, toman café y van al trabajo. Por la noche cenamos juntos y se acuestan a las diez y media.*"
+    },
+    {
+      "number": 9,
+      "paper": "Reading",
+      "marks": 6,
+      "commandTerm": "Identify",
+      "topicsCovered": [
+        "3.1 La Rutina Diaria y los Verbos Reflexivos",
+        "3.3 Evaluación Oral (IO)"
+      ],
+      "stimulus": "*Durante la semana escolar, Paula se despierta a las seis y cuarto, pero se queda cinco minutos más en la cama antes de levantarse. Luego se ducha, se viste con su uniforme y desayuna tostadas con zumo de naranja. Sale de casa a las siete y media para coger el autobús. Los sábados es completamente diferente: se acuesta tarde los viernes y no se despierta hasta las diez y media.*",
+      "prompt": "Answer in English based on Paula's routine:\n(a) What time does Paula wake up on school days, and what does she do right before getting up? [2 marks]\n(b) What does she wear and eat before leaving home? [2 marks]\n(c) How does her Saturday morning differ from weekdays? [2 marks]",
+      "markscheme": [
+        "[2] Wakes up at 6:15 (*seis y cuarto*); stays in bed 5 more minutes before getting up.",
+        "[2] Wears her school uniform (*uniforme*); eats toast with orange juice (*tostadas con zumo de naranja*).",
+        "[2] She goes to bed late on Fridays and does not wake up until 10:30 (*diez y media*)."
+      ],
+      "modelAnswer": "(a) She wakes up at 6:15 a.m. and stays in bed for five more minutes before getting up.\n(b) She wears her uniform and has toast with orange juice.\n(c) On Saturdays she doesn't wake up until 10:30 a.m. because she goes to bed late on Fridays."
+    },
+    {
+      "number": 10,
+      "paper": "Reading",
+      "marks": 5,
+      "commandTerm": "Correct",
+      "topicsCovered": [
+        "3.2 Descripción de la Imagen y Presente Continuo",
+        "3.1 La Rutina Diaria y los Verbos Reflexivos"
+      ],
+      "stimulus": "*En la fotografía veo a una familia en la cocina por la mañana. El padre está ___ (preparando / preparando se) el desayuno mientras la madre está ___ (leyendo / leiendo) el periódico. Los dos niños ___ (se sientan / se sienta) a la mesa y ___ (están bebiendo / están bebendo) leche. Todos ___ (parecen / parece) muy contentos.*",
+      "prompt": "Choose the correct form in each pair from the passage:\n1. *preparando / preparando se* [1]\n2. *leyendo / leiendo* [1]\n3. *se sientan / se sienta* [1]\n4. *están bebiendo / están bebendo* [1]\n5. *parecen / parece* [1]",
+      "markscheme": [
+        "[1] *preparando* (non-reflexive *preparar*).",
+        "[1] *leyendo* (irregular *-yendo* gerund for *leer*).",
+        "[1] *se sientan* (3rd-person plural *los dos niños*).",
+        "[1] *están bebiendo* (*-er* gerund ends in *-iendo*).",
+        "[1] *parecen* (3rd-person plural *todos*)."
+      ],
+      "modelAnswer": "1. **preparando**\n2. **leyendo**\n3. **se sientan**\n4. **están bebiendo**\n5. **parecen**"
+    },
+    {
+      "number": 11,
+      "paper": "Writing",
+      "marks": 12,
+      "commandTerm": "Write",
+      "topicsCovered": [
+        "3.1 La Rutina Diaria y los Verbos Reflexivos"
+      ],
+      "prompt": "**Paper 1 — Productive Skills (Section A, 70–100 words)**\n\nYour Spanish teacher asked the class to post on the class **blog (*entrada de blog*)** about how they balance schoolwork and rest.\n- Describe your typical weekday morning routine using at least 4 reflexive verbs and clock times.\n- Explain what you do in the afternoon and evening to relax.\n- Contrast your weekday routine with your Sunday routine.\n\n*Audience*: Classmates and Spanish teacher · *Purpose*: To describe daily habits · *Text Type*: Blog entry",
+      "markscheme": [
+        "**Criterion A (Language, 6 marks)**: Accurate reflexive pronouns (*me despierto, me levanto, me ducho, me visto, me acuesto*), stem-changing verbs (*e→ie, o→ue*), time expressions (*a las...*), connectors (*primero, luego, sin embargo*).",
+        "**Criterion B (Message, 4 marks)**: 4+ reflexive verbs + times, afternoon/evening relaxation, weekday vs. Sunday contrast.",
+        "**Criterion C (Conceptual Understanding, 2 marks)**: Engaging blog title, friendly tone, concluding question."
+      ],
+      "modelAnswer": "**Mi rutina: entre semana vs. el domingo**\n\n¡Hola, clase! Entre semana mi rutina es bastante ocupada. Normalmente me despierto a las seis y cuarto y me levanto en seguida. Primero me ducho, me visto y desayuno con mi familia. Después voy al colegio.\n\nPor la tarde hago mis deberes, pero a las siete me relajo escuchando música o hablando con mis amigos. Me acuesto a las diez y media.\n\nSin embargo, los domingos son muy tranquilos porque me despierto a las diez y paseo al perro en el parque. ¿Y vosotros? ¿A qué hora os acostáis los domingos?"
+    },
+    {
+      "number": 12,
+      "paper": "Writing",
+      "marks": 12,
+      "commandTerm": "Write",
+      "topicsCovered": [
+        "3.2 Descripción de la Imagen y Presente Continuo",
+        "3.1 La Rutina Diaria y los Verbos Reflexivos"
+      ],
+      "prompt": "**Paper 1 — Productive Skills (Section B, 100–130 words)**\n\nWrite a **letter or email (*correo electrónico*)** to your exchange partner describing a typical weekend day at home with your family.\n- Describe what different family members are doing right now using the **present continuous** (*estar + gerundio*) at least 3 times.\n- Mention your parents' weekday routine using 3rd-person plural reflexive verbs.\n- Ask two questions about your partner's daily routine.\n\n*Audience*: Your Spanish exchange partner · *Purpose*: To describe family routines · *Text Type*: Informal email",
+      "markscheme": [
+        "**Criterion A (Language, 6 marks)**: Accurate present continuous (*está cocinando, estamos viendo, están jugando*), 3rd-person plural reflexives (*se despiertan, se duchan, se acuestan*), connectors.",
+        "**Criterion B (Message, 4 marks)**: 3+ present continuous actions, parents' weekday routine, two questions.",
+        "**Criterion C (Conceptual Understanding, 2 marks)**: Informal email conventions (*Asunto, ¡Hola!, Un abrazo*)."
+      ],
+      "modelAnswer": "**Asunto:** Un sábado tranquilo en casa\n\n¡Hola, Carlos!\n\n¿Qué tal estás? Te escribo desde el salón. Ahora mismo es sábado por la mañana y toda mi familia está en casa. Mi madre está preparando café en la cocina, mi padre está leyendo las noticias en la terraza y mi hermana menor está jugando con nuestro perro en el jardín.\n\nLos sábados descansamos mucho, pero entre semana mis padres tienen una rutina muy estricta: se despiertan a las cinco y media, se duchan rápidamente y salen para trabajar antes de las siete. Por la noche cenamos juntos y se acuestan temprano.\n\n¿Cómo es tu rutina los fines de semana? ¿A qué hora te levantas normalmente?\n\nUn abrazo,\nRahul"
+    }
+  ],
+  "interactivePractices": [
+    {
+      "id": "u3-p1",
+      "type": "fill",
+      "category": "Grammar · Reflexive Verbs",
+      "prompt": "Entre semana, yo ___ ___ (despertarse) a las seis y media.",
+      "answer": [
+        "me despierto"
+      ],
+      "hint": "*Despertarse* is an *e → ie* stem-changing reflexive verb.",
+      "explanation": "1st person singular of *despertarse* is **me despierto** (*e → ie*)."
+    },
+    {
+      "id": "u3-p2",
+      "type": "fill",
+      "category": "Grammar · 3rd-Person Plural Reflexives",
+      "prompt": "Mis padres ___ ___ (acostarse) a las diez de la noche.",
+      "answer": [
+        "se acuestan"
+      ],
+      "hint": "*Acostarse* is an *o → ue* stem-changing verb; 3rd person plural.",
+      "explanation": "3rd person plural of *acostarse* is **se acuestan** (*o → ue*)."
+    },
+    {
+      "id": "u3-p3",
+      "type": "fill",
+      "category": "Grammar · Present Continuous",
+      "prompt": "En la foto, la chica ___ ___ (estar + leer) un libro en el sofá.",
+      "answer": [
+        "está leyendo"
+      ],
+      "hint": "*Leer* has an irregular gerund with *-y-*.",
+      "explanation": "*Estar + gerundio* for *leer* is **está leyendo** (double vowel *ee* changes *i* to *y*)."
+    },
+    {
+      "id": "u3-p4",
+      "type": "mcq",
+      "category": "Speaking · Photo Description (IO)",
+      "prompt": "Which phrase is best for speculating about a photo in IB IO Part 1?",
+      "options": [
+        "Yo estoy seguro cien por cien que son hermanos.",
+        "Yo diría que están celebrando una fiesta familiar.",
+        "Me despierto a las siete todos los días.",
+        "El paraguas está encima de la mesa."
+      ],
+      "correctIndex": 1,
+      "explanation": "**Yo diría que...** (*I would say that...*) is an ideal IB IO speculative structure for interpreting a photo."
+    },
+    {
+      "id": "u3-p5",
+      "type": "fill",
+      "category": "Vocabulary · Time Expressions",
+      "prompt": "Translate 'at 7:45 a.m.': a las ocho ___ ___ de la mañana.",
+      "answer": [
+        "menos cuarto"
+      ],
+      "hint": "15 minutes before 8:00.",
+      "explanation": "7:45 in Spanish is *las ocho **menos cuarto***."
+    },
+    {
+      "id": "u3-p6",
+      "type": "mcq",
+      "category": "Reading · Comprehension",
+      "stimulus": "*El salón es muy ruidoso, así que prefiero estudiar en mi dormitorio, aunque es pequeño.*",
+      "prompt": "Why does the speaker prefer studying in the bedroom?",
+      "options": [
+        "Because the bedroom is very large.",
+        "Because the living room is noisy.",
+        "Because the bedroom has a big TV.",
+        "Because they never study at home."
+      ],
+      "correctIndex": 1,
+      "explanation": "*El salón es muy ruidoso, así que prefiero estudiar en mi dormitorio* = the living room is very noisy, so I prefer studying in my bedroom."
+    }
+  ]
+}

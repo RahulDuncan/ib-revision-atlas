@@ -1,0 +1,181 @@
+{
+  "id": "spanish-ab-sl-3-1-rutina-diaria",
+  "subject": "spanish-ab-sl",
+  "unitId": "spanish-ab-sl-unit-3-rutina-oral",
+  "order": 1,
+  "syllabusCode": "3.1",
+  "title": "La Rutina Diaria y los Verbos Reflexivos",
+  "sourceFile": "gdoc:13TAyigWni51z4qQ5ozaaiX6lhKyQoVDf12l2-UZgu2s",
+  "summary": "Topic 3.1 covers daily routine vocabulary, **reflexive verbs** (including stem-changing verbs like *despertarse*, *vestirse*, *acostarse*, *dormirse*), telling time (**a la una / a las...**), adverbs of frequency, household chores, and sequencing connectors (**primero, luego, después, mientras, finalmente**).",
+  "sections": [
+    {
+      "heading": "Core Reflexive Verbs & Stem-Changers",
+      "bullets": [
+        "**Reflexive pronoun placement**: Place *me / te / se / nos / os / se* **before** a conjugated verb (*Me despierto a las seis*) or **attached** to an infinitive (*Tengo que ducharme* / *Antes de acostarme*). Never drop the pronoun.",
+        "**Stem-changing reflexive verbs (boot verbs)**: Stem changes occur in *yo, tú, él/ella, ellos/ellas*, **NOT** in *nosotros* or *vosotros*: *me despierto* vs. *nos despertamos*."
+      ],
+      "table": {
+        "headers": [
+          "Infinitive",
+          "Stem Change",
+          "English",
+          "1st Person (*yo*) / 3rd Pl. (*ellos*)"
+        ],
+        "rows": [
+          [
+            "*despertarse*",
+            "e → ie",
+            "to wake up",
+            "*me despierto / se despiertan*"
+          ],
+          [
+            "*levantarse*",
+            "regular",
+            "to get up",
+            "*me levanto / se levantan*"
+          ],
+          [
+            "*ducharse / bañarse*",
+            "regular",
+            "to shower / to bathe",
+            "*me ducho / me baño*"
+          ],
+          [
+            "*lavarse / afeitarse*",
+            "regular",
+            "to wash oneself / to shave",
+            "*me lavo / me afeito*"
+          ],
+          [
+            "*peinarse / maquillarse*",
+            "regular",
+            "to brush hair / put on makeup",
+            "*me peino / me maquillo*"
+          ],
+          [
+            "*arreglarse*",
+            "regular",
+            "to get ready",
+            "*me arreglo*"
+          ],
+          [
+            "*vestirse*",
+            "e → i",
+            "to get dressed",
+            "*me visto / se visten*"
+          ],
+          [
+            "*relajarse*",
+            "regular",
+            "to relax",
+            "*me relajo / nos relajamos*"
+          ],
+          [
+            "*acostarse*",
+            "o → ue",
+            "to go to bed",
+            "*me acuesto / se acuestan*"
+          ],
+          [
+            "*dormirse*",
+            "o → ue",
+            "to fall asleep",
+            "*me duermo / se duermen*"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Telling Time, Days, Frequency & Household Chores",
+      "bullets": [
+        "**Time with 'at'**: Use **a la una** (1:00) and **a las [2–12]** (*a las siete menos cuarto* = 6:45, *a las once y media* = 11:30, *a la una y cuarto* = 1:15, *a las ocho menos veinte* = 7:40, *a las once y diez* = 11:10).",
+        "**Days & time of day**: *los lunes* (on Mondays), *los fines de semana* (at the weekend), *entre semana* (on weekdays), *por la mañana / por la tarde / por la noche*.",
+        "**Frequency adverbs**: *siempre* (always), *normalmente* (normally), *a menudo* (often), *a veces* (sometimes), *nunca* (never).",
+        "**Household chores (las tareas domésticas)**: *poner la mesa* (set the table), *preparar el desayuno* (make breakfast), *lavar los platos* (wash the dishes), *sacar la basura* (take out the trash), *pasear al perro* (walk the dog)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Verbo reflexivo",
+      "definition": "A verb whose action reflects back on the subject, marked by *-se* on the infinitive (*levantarse*) and paired with *me / te / se / nos / os / se*."
+    },
+    {
+      "term": "Verbo con cambio de raíz (Boot verb)",
+      "definition": "A verb whose stem vowel changes (*e→ie*, *o→ue*, *e→i*) in all forms except *nosotros* and *vosotros*."
+    },
+    {
+      "term": "Y cuarto / Y media / Menos cuarto",
+      "definition": "Spanish clock phrases: *y cuarto* (:15, quarter past), *y media* (:30, half past), *menos cuarto* (:45, quarter to the next hour)."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Daily Routine Timeline & Reflexive Boot-Verb Map",
+      "caption": "Chronological flow from waking up to going to bed, highlighting stem changes and time expressions.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"240\" rx=\"10\" fill=\"#faf8f5\"/><rect x=\"16\" y=\"14\" width=\"568\" height=\"34\" rx=\"6\" fill=\"#a64b3c\"/><text x=\"300\" y=\"36\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">La Rutina Diaria: Timeline &amp; Stem-Changers</text><line x1=\"40\" y1=\"104\" x2=\"560\" y2=\"104\" stroke=\"#a64b3c\" stroke-width=\"2.5\"/><circle cx=\"75\" cy=\"104\" r=\"7\" fill=\"#a64b3c\"/><text x=\"75\" y=\"85\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e1e1e\" text-anchor=\"middle\">6:45 AM</text><text x=\"75\" y=\"128\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\" text-anchor=\"middle\">me despierto</text><text x=\"75\" y=\"142\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#5c5853\" text-anchor=\"middle\">(e→ie)</text><circle cx=\"190\" cy=\"104\" r=\"7\" fill=\"#a64b3c\"/><text x=\"190\" y=\"85\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e1e1e\" text-anchor=\"middle\">7:00 AM</text><text x=\"190\" y=\"128\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\" text-anchor=\"middle\">me ducho y</text><text x=\"190\" y=\"142\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\" text-anchor=\"middle\">me visto (e→i)</text><circle cx=\"310\" cy=\"104\" r=\"7\" fill=\"#2f4a6b\"/><text x=\"310\" y=\"85\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e1e1e\" text-anchor=\"middle\">Por la tarde</text><text x=\"310\" y=\"128\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\" text-anchor=\"middle\">nos relajamos</text><text x=\"310\" y=\"142\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#5c5853\" text-anchor=\"middle\">(no stem change)</text><circle cx=\"425\" cy=\"104\" r=\"7\" fill=\"#2f4a6b\"/><text x=\"425\" y=\"85\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e1e1e\" text-anchor=\"middle\">7:45 PM</text><text x=\"425\" y=\"128\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\" text-anchor=\"middle\">lavo los platos</text><text x=\"425\" y=\"142\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#5c5853\" text-anchor=\"middle\">saco la basura</text><circle cx=\"530\" cy=\"104\" r=\"7\" fill=\"#a64b3c\"/><text x=\"530\" y=\"85\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e1e1e\" text-anchor=\"middle\">11:10 PM</text><text x=\"530\" y=\"128\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\" text-anchor=\"middle\">me acuesto y</text><text x=\"530\" y=\"142\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\" text-anchor=\"middle\">me duermo (o→ue)</text><rect x=\"24\" y=\"166\" width=\"552\" height=\"56\" rx=\"6\" fill=\"#f3f0eb\" stroke=\"#d3ccc1\"/><text x=\"38\" y=\"188\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#a64b3c\">Boot-Verb Golden Rule:</text><text x=\"38\" y=\"208\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\">Stem changes apply to yo, tú, él/ella, ellos/ellas — NEVER nosotros/vosotros (e.g. me acuesto vs. nos acostamos).</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Coordinating Two Routines with 'Mientras' & Chores",
+      "meta": "Doc: La Rutina Diaria Presentación de Práctica",
+      "context": "*Renata se despierta a las siete y se ducha mientras Diego se afeita. Después, Renata pone la mesa y prepara el desayuno. Diego tiene que lavar los platos y sacar la basura y Renata suele pasear al perro en el parque.*",
+      "impact": "Shows simultaneous actions with **mientras** (while), sequencing with **después**, obligation with **tener que + infinitive**, and habit with **soler + infinitive** (*suele pasear*)."
+    }
+  ],
+  "examTips": [
+    "**Writing**: Vary your sentence starters with time markers (*por la mañana, los lunes, después, luego, finalmente*) and include both *yo* and *nosotros* forms to prove you know the boot-verb rule.",
+    "**Reading**: Watch out for *menos cuarto* (e.g., *a las siete menos cuarto* = 6:45, NOT 7:45!).",
+    "**Speaking**: Compare your weekday routine (*entre semana*) with your Sunday/weekend routine (*los domingos / los fines de semana*) to add natural contrast.",
+    "**Listening**: Speakers often state a general routine first and then give an exception (*normalmente me levanto a las seis, pero los domingos...*)."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "skill": "Writing",
+      "source": "Rutina Diaria MnM Worksheet",
+      "marks": 4,
+      "commandTerm": "Translate",
+      "prompt": "Translate into Spanish:\n(a) On Mondays my parents often wake up (*despertarse*) at a quarter to seven. [2 marks]\n(b) On Sundays, in the afternoon my family and I always relax (*relajarse*) in the garden. [2 marks]",
+      "workedSolution": "(a) *Los lunes mis padres a menudo se despiertan a las siete menos cuarto.*\n(b) *Los domingos, por la tarde mi familia y yo siempre nos relajamos en el jardín.*",
+      "markscheme": [
+        "[2] 1 for *Los lunes mis padres a menudo se despiertan*, 1 for *a las siete menos cuarto*.",
+        "[2] 1 for *Los domingos, por la tarde mi familia y yo siempre nos relajamos*, 1 for *en el jardín*."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "skill": "Writing",
+      "source": "Rutina Diaria MnM Worksheet",
+      "marks": 6,
+      "commandTerm": "Translate",
+      "prompt": "Translate into Spanish:\n(a) At the weekend my sister normally goes to bed (*acostarse*) at a quarter past one. [2 marks]\n(b) In the morning my Mum always gets dressed (*vestirse*) in the bedroom at twenty to eight. [2 marks]\n(c) On Fridays, my brothers sometimes fall asleep (*dormirse*) in the lounge at half past eleven. [2 marks]",
+      "workedSolution": "(a) *El fin de semana mi hermana normalmente se acuesta a la una y cuarto.*\n(b) *Por la mañana mi madre siempre se viste en el dormitorio a las ocho menos veinte.*\n(c) *Los viernes, mis hermanos a veces se duermen en el salón a las once y media.*",
+      "markscheme": [
+        "[2] *se acuesta a la una y cuarto* (uses *a la una*, singular!).",
+        "[2] *se viste* (e→i) + *a las ocho menos veinte*.",
+        "[2] *se duermen* (o→ue) + *a las once y media*."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "skill": "Reading",
+      "source": "IB Reading Practice (Rutinas Contrastadas)",
+      "marks": 5,
+      "commandTerm": "Justify",
+      "stimulus": "*Entre semana, Diego se despierta a las seis y media de la mañana, se ducha rápidamente y desayuna cereales antes de salir para el instituto. Sin embargo, los fines de semana nunca se levanta antes de las diez porque le gusta descansar. Por la tarde, Diego y su hermana hacen los deberes y luego pasean al perro por el parque.*",
+      "prompt": "Decide whether each statement is **Verdadero (V)** or **Falso (F)** and justify with an exact quote from the text:\n1. Diego siempre se levanta a las seis y media, incluso los domingos. [2]\n2. Diego se ducha antes de desayunar entre semana. [2]\n3. Por la tarde, Diego pasea al perro solo. [1]",
+      "workedSolution": "1. **Falso** — *\"los fines de semana nunca se levanta antes de las diez\"*\n2. **Verdadero** — *\"se ducha rápidamente y desayuna cereales\"*\n3. **Falso** — *\"Diego y su hermana... pasean al perro\"*",
+      "markscheme": [
+        "[2] Falso + exact quote (*los fines de semana nunca se levanta antes de las diez*).",
+        "[2] Verdadero + exact quote (*se ducha rápidamente y desayuna cereales*).",
+        "[1] Falso + exact quote (*Diego y su hermana... pasean al perro*)."
+      ]
+    }
+  ]
+}

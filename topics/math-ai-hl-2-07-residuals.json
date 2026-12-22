@@ -1,0 +1,125 @@
+{
+  "id": "math-ai-hl-2-07-residuals",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-2-statistics",
+  "order": 7,
+  "syllabusCode": "2.07",
+  "title": "Residuals and Least Squares Regression",
+  "sourceFile": "gslides:1J781VEPVGEeezWHJKjfTvAViKV3oi4Ef7gJI-u4xLVQ",
+  "summary": "A residual measures the vertical discrepancy between an observed data value and the value predicted by a regression model, e_i = y_i - f(x_i). Least squares regression determines the line of 'y on x' by minimizing the sum of squared residuals (SS_res), and inspecting residual plots helps evaluate whether a linear model is appropriate or if a non-linear model yields a better fit.",
+  "sections": [
+    {
+      "heading": "1. Residuals and Sum of Squared Residuals (SS_res)",
+      "bullets": [
+        "**Residual ($e_i$)**: For an observed data point $(x_i, y_i)$ and a model $f(x)$, the vertical residual is $e_i = y_i - f(x_i) = \\text{Observed} - \\text{Predicted}$.",
+        "**Sign of a Residual**: A **positive residual** ($e_i > 0$) means the observed point lies **above** the curve (model underpredicts); a **negative residual** ($e_i < 0$) means the observed point lies **below** the curve (model overpredicts).",
+        "**Zero-Sum Property**: For a least squares linear regression line $\\hat{y} = ax + b$, the sum of all vertical residuals is always zero: $\\sum_{i=1}^{n} e_i = 0$.",
+        "**Sum of Squared Residuals ($SS_{\\text{res}}$)**: Squaring residuals prevents positive and negative errors from cancelling and penalizes large errors more heavily: $SS_{\\text{res}} = \\sum_{i=1}^{n} (y_i - f(x_i))^2$."
+      ]
+    },
+    {
+      "heading": "2. Least Squares Regression & Residual Plots",
+      "bullets": [
+        "**Least Squares Regression Line ('y on x')**: The unique line $\\hat{y} = ax + b$ that **minimizes** $SS_{\\text{res}}$ using vertical ($y$) distances.",
+        "**Direction Matters ('y on x' vs. 'x on y')**: Because vertical residuals minimize errors in $y$, the regression line of **$y$ on $x$** is used **only** for predicting $y$ from a given $x$—do not algebraically rearrange it to predict $x$ from $y$ (which requires the regression of $x$ on $y$).",
+        "**Comparing Competing Models**: When choosing between two models (e.g., linear vs. logarithmic or exponential), the model with the **smaller $SS_{\\text{res}}$** provides the closer overall fit to the observed data.",
+        "**Residual Plot Diagnostics**: Plotting $e_i$ against $x_i$ reveals model adequacy. **Random scatter** around $e = 0$ with roughly constant vertical spread confirms a linear model is appropriate; a **systematic curve** (e.g., U-shape or inverted U-shape) indicates a non-linear model is needed."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Residual",
+      "definition": "The vertical difference between an observed y-value and the model's predicted value f(x_i) at x_i.",
+      "formula": "e_i = y_i - f(x_i)"
+    },
+    {
+      "term": "Sum of Squared Residuals (SS_res)",
+      "definition": "The sum of the squares of all vertical residuals, minimized by the least squares regression line of y on x.",
+      "formula": "SS_{\\text{res}} = \\sum_{i=1}^{n} (y_i - f(x_i))^2"
+    },
+    {
+      "term": "Least Squares Regression Line (y on x)",
+      "definition": "The linear model ŷ = ax + b that minimizes SS_res; valid for predicting y from given x-values only."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Vertical Residuals & Residual Plot Diagnostics",
+      "caption": "Left: Observed points with vertical residuals e_i = y_i - ŷ_i minimized by least squares. Right: Random residual scatter (good linear fit) vs. curved pattern (non-linear fit needed).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"140\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Vertical Residuals (y_i - ŷ_i)</text><line x1=\"45\" y1=\"250\" x2=\"260\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"45\" y1=\"45\" x2=\"45\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"60\" y1=\"225\" x2=\"245\" y2=\"70\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"185\" x2=\"80\" y2=\"208\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"3,2\"/><circle cx=\"80\" cy=\"185\" r=\"4\" fill=\"#0f172a\"/><line x1=\"115\" y1=\"200\" x2=\"115\" y2=\"179\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"3,2\"/><circle cx=\"115\" cy=\"200\" r=\"4\" fill=\"#0f172a\"/><line x1=\"150\" y1=\"122\" x2=\"150\" y2=\"150\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"3,2\"/><circle cx=\"150\" cy=\"122\" r=\"4\" fill=\"#0f172a\"/><line x1=\"185\" y1=\"145\" x2=\"185\" y2=\"120\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"3,2\"/><circle cx=\"185\" cy=\"145\" r=\"4\" fill=\"#0f172a\"/><line x1=\"220\" y1=\"76\" x2=\"220\" y2=\"91\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"3,2\"/><circle cx=\"220\" cy=\"76\" r=\"4\" fill=\"#0f172a\"/><text x=\"155\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">x</text><text x=\"162\" y=\"138\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">e_i &gt; 0</text><text x=\"190\" y=\"142\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">e_i &lt; 0</text><line x1=\"280\" y1=\"25\" x2=\"280\" y2=\"295\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><text x=\"420\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Residual Plots: Linear vs. Non-Linear</text><line x1=\"310\" y1=\"105\" x2=\"530\" y2=\"105\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"310\" y1=\"50\" x2=\"310\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"335\" cy=\"88\" r=\"3.5\" fill=\"#16a34a\"/><circle cx=\"370\" cy=\"122\" r=\"3.5\" fill=\"#16a34a\"/><circle cx=\"405\" cy=\"92\" r=\"3.5\" fill=\"#16a34a\"/><circle cx=\"440\" cy=\"118\" r=\"3.5\" fill=\"#16a34a\"/><circle cx=\"475\" cy=\"85\" r=\"3.5\" fill=\"#16a34a\"/><circle cx=\"510\" cy=\"120\" r=\"3.5\" fill=\"#16a34a\"/><text x=\"420\" y=\"165\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#166534\">Random Scatter → Linear Model Appropriate</text><line x1=\"310\" y1=\"235\" x2=\"530\" y2=\"235\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"310\" y1=\"185\" x2=\"310\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><circle cx=\"335\" cy=\"262\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"370\" cy=\"225\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"405\" cy=\"202\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"440\" cy=\"204\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"475\" cy=\"228\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"510\" cy=\"265\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"420\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#dc2626\">Curved Pattern → Non-Linear Model Needed</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: Computing SS_res Quickly Using Lists",
+      "meta": "GDC Workflow · TI-84+ / TI-Nspire",
+      "context": "To compute $SS_{\\text{res}} = \\sum (y_i - f(x_i))^2$ for a candidate model $f(x)$ without rounding errors.",
+      "impact": "Enter $x_i$ in `L1` and $y_i$ in `L2`. Highlight `L3` header and define `L3 = (L2 - f(L1))^2` (or after `LinReg(ax+b)`, TI-84+ automatically stores residuals in `RESID` under `2nd` → `STAT`). Then run `sum(L3)` via `2nd` → `STAT` → `MATH` → `5:sum(` to get $SS_{\\text{res}}$ immediately."
+    },
+    {
+      "title": "Why 'y on x' Cannot Be Inverted to Predict x from y",
+      "meta": "Conceptual Template · Regression Direction",
+      "context": "A student finds $\\hat{y} = 2.1x + 4.5$ ($r = 0.82$) and is asked to predict $x$ when $y = 20$.",
+      "impact": "Only if $r = \\pm 1$ do the $y$-on-$x$ and $x$-on-$y$ lines coincide. Because $y$-on-$x$ minimizes vertical errors in $y$, predicting $x$ from $y$ requires fitting a **new regression of $x$ on $y$** (putting $y$ in `L1` and $x$ in `L2`) to minimize horizontal errors."
+    }
+  ],
+  "examTips": [
+    "Always compute residual = **Observed $-$ Predicted** ($y_i - \\hat{y}_i$), NOT Predicted $-$ Observed. A positive residual means the actual data point is *above* the regression curve.",
+    "When comparing two competing models using $SS_{\\text{res}}$, clearly show each individual residual $e_i$, square them, sum them, and state: *'Since $SS_{\\text{res, B}} < SS_{\\text{res, A}}$, Model B is chosen.'*",
+    "In Paper 3 investigations, if $r$ is high (e.g., $0.96$) yet the residual plot shows a clear U-shape, state that a **non-linear model** (such as quadratic, exponential, or logarithmic) is more appropriate despite the high $r$."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "2.07 Slide 9 (Residual Set Comparison)",
+      "marks": 3,
+      "commandTerm": "Calculate / State",
+      "stimulus": "Two linear regression models are fitted to two data sets of $4$ points each. Data Set 1 has residuals $\\{0.2, -0.3, 0.2, -0.1\\}$, and Data Set 2 has residuals $\\{1.1, -1.4, 0.9, -0.6\\}$.",
+      "prompt": "(a) Calculate $SS_{\\text{res}}$ for Data Set 1 and Data Set 2. [2]\n(b) The two correlation coefficients are $0.952$ and $0.782$. State which $r$-value belongs to Data Set 1. [1]",
+      "workedSolution": "**(a)**\n$$SS_{\\text{res, 1}} = (0.2)^2 + (-0.3)^2 + (0.2)^2 + (-0.1)^2 = 0.04 + 0.09 + 0.04 + 0.01 = 0.18$$\n$$SS_{\\text{res, 2}} = (1.1)^2 + (-1.4)^2 + (0.9)^2 + (-0.6)^2 = 1.21 + 1.96 + 0.81 + 0.36 = 4.34$$\n\n**(b)** Since Data Set 1 has a much smaller $SS_{\\text{res}}$, its points lie closer to the regression line, so **$r = 0.952$** belongs to Data Set 1.",
+      "markscheme": [
+        "(A1) $SS_{\\text{res, 1}} = 0.18$.",
+        "(A1) $SS_{\\text{res, 2}} = 4.34$.",
+        "(A1) $r = 0.952$ belongs to Data Set 1."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "IB AI HL Style (Residual Interpretation)",
+      "marks": 4,
+      "commandTerm": "Find / Explain",
+      "stimulus": "A least squares regression line modelling monthly electricity cost $C$ (USD) from average daily temperature $T$ ($^\\circ\\text{C}$) is $\\hat{C} = 3.2T + 45$.",
+      "prompt": "(a) On a month with $T = 25^\\circ\\text{C}$, the actual electricity cost was $\\$118$. Find the residual for this observation and interpret its sign. [2]\n(b) Explain why this regression equation should not be used to estimate the temperature $T$ when the electricity cost is $\\$150$. [2]",
+      "workedSolution": "**(a)** Predicted cost: $\\hat{C}(25) = 3.2(25) + 45 = 125$.\n$$\\text{Residual} = C_{\\text{obs}} - \\hat{C} = 118 - 125 = -7\\text{ USD}$$\nThe negative residual means the actual electricity cost was $\\$7$ **lower** than predicted by the model (the model overestimated the cost).\n\n**(b)** $\\hat{C} = 3.2T + 45$ is the regression line of **$C$ on $T$**, obtained by minimizing vertical residuals in $C$. It is valid for predicting $C$ from $T$ only; predicting $T$ from $C$ requires fitting a separate regression line of $T$ on $C$.",
+      "markscheme": [
+        "(M1) Compute $\\hat{C} = 125$ and subtract $118 - 125$.",
+        "(A1) Residual $= -7$ (actual cost is $\\$7$ below prediction).",
+        "(R1) Line is the regression of $C$ on $T$ (minimizing vertical $C$-residuals).",
+        "(R1) Cannot be rearranged to predict $T$ from $C$; requires regression of $T$ on $C$."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "Unit 2 Assessment (Q7)",
+      "marks": 7,
+      "commandTerm": "Determine",
+      "stimulus": "A forestry team models the height $h$ (in metres) of a young tree $t$ years after planting using two competing models:\n- **Model A**: $h = 0.75t + 1.4$\n- **Model B**: $h = 3.2\\ln(t) + 0.6$\n\nMeasurements of one tree are recorded:\n\n| Measurement | Time $t$ (years) | Height $h$ (metres) |\n|---|---|---|\n| 1 | 2 | 2.8 |\n| 2 | 5 | 5.6 |\n| 3 | 8 | 7.3 |\n\nThe team will choose the model with the smallest value for the sum of squared residuals ($SS_{\\text{res}}$).",
+      "prompt": "Determine which model the team chose, showing all residuals and calculations.",
+      "workedSolution": "**Model A** ($h_A = 0.75t + 1.4$):\n- At $t = 2$: $\\hat{h}_A = 0.75(2) + 1.4 = 2.90$, residual $e_1 = 2.8 - 2.90 = -0.10$\n- At $t = 5$: $\\hat{h}_A = 0.75(5) + 1.4 = 5.15$, residual $e_2 = 5.6 - 5.15 = 0.45$\n- At $t = 8$: $\\hat{h}_A = 0.75(8) + 1.4 = 7.40$, residual $e_3 = 7.3 - 7.40 = -0.10$\n$$SS_{\\text{res, A}} = (-0.10)^2 + (0.45)^2 + (-0.10)^2 = 0.01 + 0.2025 + 0.01 = 0.2225 \\approx 0.223$$\n\n**Model B** ($h_B = 3.2\\ln(t) + 0.6$):\n- At $t = 2$: $\\hat{h}_B = 3.2\\ln(2) + 0.6 \\approx 2.8181$, residual $e_1 = 2.8 - 2.8181 = -0.0181$\n- At $t = 5$: $\\hat{h}_B = 3.2\\ln(5) + 0.6 \\approx 5.7502$, residual $e_2 = 5.6 - 5.7502 = -0.1502$\n- At $t = 8$: $\\hat{h}_B = 3.2\\ln(8) + 0.6 \\approx 7.2542$, residual $e_3 = 7.3 - 7.2542 = 0.0458$\n$$SS_{\\text{res, B}} = (-0.0181)^2 + (-0.1502)^2 + (0.0458)^2 \\approx 0.00033 + 0.02256 + 0.00210 = 0.0250$$\n\nSince $SS_{\\text{res, B}} \\approx 0.0250 < 0.2225 = SS_{\\text{res, A}}$, the team chose **Model B**.",
+      "markscheme": [
+        "(M1) Compute predicted values for Model A ($2.90, 5.15, 7.40$).",
+        "(A1) Model A residuals ($-0.10, 0.45, -0.10$) and $SS_{\\text{res, A}} = 0.2225$.",
+        "(M1) Compute predicted values for Model B ($2.818, 5.750, 7.254$).",
+        "(A1) Model B residuals ($-0.0181, -0.1502, 0.0458$).",
+        "(M1) Square and sum Model B residuals.",
+        "(A1) $SS_{\\text{res, B}} \\approx 0.0250$.",
+        "(R1) Conclude Model B because $0.0250 < 0.2225$."
+      ]
+    }
+  ]
+}

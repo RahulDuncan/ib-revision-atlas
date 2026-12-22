@@ -1,0 +1,129 @@
+{
+  "id": "math-ai-hl-1-08-annuities-amortization",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-1-sequences",
+  "order": 7,
+  "syllabusCode": "1.08",
+  "title": "Financial Math: Annuities and Amortization",
+  "sourceFile": "gslides:1ndC6-FomoLCsJn13nc-1cjKNDWzIx39yCTnR1QLCPGg",
+  "summary": "Topic 1.08 covers annuities (regular investments or retirement withdrawals) and amortization (loan/mortgage repayments). It connects the TVM Solver workflow to the underlying geometric series derivations, explains how each loan payment splits into interest and principal reduction, and analyzes multi-stage loan refinancing and savings plans.",
+  "sections": [
+    {
+      "heading": "Annuities vs. Amortization",
+      "bullets": [
+        "**Annuity**: A sequence of equal payments made or received at regular intervals over a fixed period (e.g., annual birthday deposits into a savings fund, or monthly retirement withdrawals from a lump sum).",
+        "**Amortization**: The process of repaying a loan (such as a mortgage or car loan) through regular periodic payments over a fixed term.",
+        "**Anatomy of an amortization payment**: Each repayment covers (1) **interest** charged on the remaining unpaid balance, plus (2) **principal** that reduces the balance. Early payments are mostly interest; later payments are mostly principal.",
+        "**Total interest paid on a loan**: $\\text{Total Interest} = (N \\times |PMT|) - PV$."
+      ],
+      "table": {
+        "headers": ["Scenario", "$PV$ Sign", "$PMT$ Sign", "$FV$ Sign", "Notes"],
+        "rows": [
+          ["Loan Amortization", "$+$ (received from bank)", "$-$ (paid to bank)", "$0$ (paid off)", "$P/Y$ = payments/yr"],
+          ["Annuity Savings Plan", "$-PV_0$ (initial deposit)", "$-$ (regular deposits)", "$+$ (final payout)", "Watch `END` vs `BEGIN`"],
+          ["Annuity Payout (Retirement)", "$-$ (lump sum invested)", "$+$ (regular income)", "$0$ (or remaining)", "Decreasing balance"]
+        ]
+      }
+    },
+    {
+      "heading": "Connecting TVM to Geometric Series (HL Show-That Questions)",
+      "bullets": [
+        "**Savings annuity as a geometric series**: If $P$ is deposited at the start of each year at rate $r$, after $n$ years the deposits have grown to $P(1+r)^n + P(1+r)^{n-1} + \\dots + P(1+r)$, a geometric series with first term $u_1 = P(1+r)$ and ratio $1+r$.",
+        "**Loan balance recurrence**: If a loan of $L$ is charged monthly rate $i$ with payment $M$ at the end of each month, after $n$ months the remaining balance is $B_n = L(1+i)^n - M\\frac{(1+i)^n - 1}{i}$.",
+        "**Mid-loan refinancing**: To analyze a loan change after $k$ years, first find the outstanding balance $FV_k$ after $k \\cdot P/Y$ payments, then start a **new** TVM calculation with $PV = +FV_k$ (for a loan) and the new $I\\%$ and $PMT$."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Amortization",
+      "definition": "Repaying a borrowed principal over time via regular installments, where each payment covers accrued interest and reduces the remaining principal.",
+      "formula": "\\text{Total Interest Paid} = (N \\times |PMT|) - PV"
+    },
+    {
+      "term": "Annuity",
+      "definition": "A series of equal periodic payments or deposits earning compound interest over a fixed time horizon."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Amortization Schedule: Interest vs. Principal Share Over Time",
+      "caption": "For a $1,000,000, 10-year mortgage at 6% p.a. compounded monthly (PMT = $11,102.05), early payments go mostly toward interest while later payments rapidly pay down principal.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><line x1=\"70\" y1=\"265\" x2=\"510\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"265\" x2=\"70\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"75\" x2=\"495\" y2=\"75\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><text x=\"495\" y=\"67\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#475569\" text-anchor=\"end\">Constant Monthly Payment: $11,102.05</text><path d=\"M 85 180 Q 260 175 485 264\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><path d=\"M 85 160 Q 260 155 485 76\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.6\"/><circle cx=\"142\" cy=\"170\" r=\"4.5\" fill=\"#16a34a\"/><text x=\"162\" y=\"196\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#15803d\">Crossover (~month 17)</text><text x=\"85\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">Yr 0</text><text x=\"185\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">Yr 2.5</text><text x=\"285\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">Yr 5</text><text x=\"385\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">Yr 7.5</text><text x=\"485\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">Yr 10</text><text x=\"60\" y=\"79\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">$11.1k</text><text x=\"60\" y=\"180\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">$5.5k</text><text x=\"60\" y=\"268\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">$0</text><rect x=\"90\" y=\"30\" width=\"215\" height=\"52\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" rx=\"6\"/><line x1=\"102\" y1=\"47\" x2=\"124\" y2=\"47\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><text x=\"132\" y=\"51\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Principal Paid per Month</text><line x1=\"102\" y1=\"68\" x2=\"124\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"132\" y=\"72\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Interest Paid per Month</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Monthly Mortgage Repayment (Amortization)",
+      "meta": "Topic 1.08 · Slide 13",
+      "context": "A man borrows $\\text{USD } 1\\,000\\,000$ for a house to repay over $10$ years ($120$ monthly installments at the end of each month) at $6\\%$ p.a. compounded monthly.",
+      "impact": "In TVM Solver: $N = 120, I\\% = 6, PV = +1\\,000\\,000, FV = 0, P/Y = 12, C/Y = 12$, `END`. Solving for $PMT$ gives $-11\\,102.05$, so each monthly installment is $\\text{USD } 11\\,102.05$."
+    },
+    {
+      "title": "Birthday Annuity Savings Plan",
+      "meta": "Topic 1.08 · Slide 11",
+      "context": "When Sofia was born, her grandparents invested $€1000$ at $4\\%$ compound interest per year, and added $€1000$ on every birthday up to and including her $18^{\\text{th}}$ birthday.",
+      "impact": "The initial $€1000$ at birth ($t=0$) plus $18$ birthday deposits gives $N = 18, I\\% = 4, PV = -1000, PMT = -1000, P/Y = 1, C/Y = 1$, `END`. Solving for $FV$ gives $€27\\,671.23$."
+    }
+  ],
+  "examTips": [
+    "Check whether an initial deposit is separate from the recurring $PMT$ or is the first of the recurring deposits—draw a quick $t = 0, 1, 2, \\dots, n$ timeline to count deposits accurately.",
+    "For IB 'Show that' annuity questions (like Sofia or Ishaan), you **must** write out the geometric series expansion; TVM Solver alone earns $0$ marks when the question says 'do not use the financial app'.",
+    "When comparing two loan repayment options, compare **both** the time to pay off ($N$) and the **total amount repaid** ($N \\times |PMT|$)."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "Unit 1 Assessment (2023) Q2",
+      "marks": 5,
+      "commandTerm": "Calculate",
+      "prompt": "Billy decides to purchase a new van from a dealership for $\\text{USD } 18\\,000$. She pays a $15\\%$ deposit upfront, and the dealership finances the remainder with a $4$-year loan at $12\\%$ p.a. compounded quarterly, with repayments made at the end of each quarter.\n(a) Calculate the loan amount Billy receives. [1 mark]\n(b) Find:\n  (i) the quarterly repayment.\n  (ii) the total amount paid for the van (including the deposit). [4 marks]",
+      "workedSolution": "**(a)** After a $15\\%$ deposit ($0.15 \\times 18\\,000 = 2700$), the loan amount is:\n$$18\\,000 \\times 0.85 = \\text{USD } 15\\,300$$\n\n**(b)(i)** Using TVM Solver with $N = 4 \\times 4 = 16$, $I\\% = 12$, $PV = 15\\,300$, $FV = 0$, $P/Y = 4$, $C/Y = 4$, `END`:\n$$PMT = -1218.046\\dots \\implies \\text{USD } 1218.05\\text{ per quarter}$$\n\n**(b)(ii)** Total amount paid $= \\text{deposit} + 16 \\times \\text{repayment}$:\n$$2700 + 16(1218.046\\dots) = 2700 + 19\\,488.74 = \\text{USD } 22\\,188.74$$",
+      "markscheme": [
+        "(A1) Loan amount $= \\text{USD } 15\\,300$.",
+        "(M1) TVM Solver setup with $N = 16, I\\% = 12, PV = 15300, FV = 0, P/Y = 4, C/Y = 4$.",
+        "(A1) Quarterly payment $= \\text{USD } 1218.05$ ($1218$ to 3 s.f.).",
+        "(M1) Adding deposit $2700$ to $16 \\times 1218.046\\dots$.",
+        "(A1) Total paid $= \\text{USD } 22\\,188.74$ (or $\\text{USD } 22\\,200$ to 3 s.f.)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "Unit 1 Assessment (2023) Q7",
+      "marks": 7,
+      "commandTerm": "Determine",
+      "prompt": "Jia has an outstanding balance of $\\text{USD } 35\\,839.75$ on a loan accumulating interest at $9.96\\%$ p.a. compounded monthly. She has been making repayments of $\\text{USD } 720$ at the end of every month for $2$ years.\n(a) Calculate the initial loan amount. [2 marks]\n(b) After $2$ years, Jia wants to increase her monthly payments to $\\text{USD } 980$. The bank agrees on the condition that the interest rate increases to $10.1\\%$ p.a. compounded monthly. Determine whether Jia should accept the bank's offer and justify your answer. [5 marks]",
+      "workedSolution": "**(a)** Using TVM Solver for the first $2$ years ($N = 24$, $I\\% = 9.96$, $PMT = -720$, $FV = -35\\,839.75$, $P/Y = 12$, $C/Y = 12$):\nSolving for $PV$ gives $PV = +45\\,000.00$, so the initial loan was **$\\text{USD } 45\\,000$**.\n\n**(b)** Compare the remaining cost under both options starting from $PV = +35\\,839.75$, $FV = 0$, $P/Y = 12$, $C/Y = 12$:\n- **Current terms** ($I\\% = 9.96, PMT = -720$): $N = 64.482$ months. Remaining total paid $= 64.482 \\times 720 \\approx \\text{USD } 46\\,427$.\n- **New offer** ($I\\% = 10.1, PMT = -980$): $N = 43.894$ months. Remaining total paid $= 43.894 \\times 980 \\approx \\text{USD } 43\\,016$.\n\n**Conclusion**: Even though the interest rate rises slightly to $10.1\\%$, Jia should **accept** the offer (provided she can afford $\\text{USD } 980$/month) because she pays off the loan about $20.6$ months sooner and saves roughly $\\text{USD } 3\\,411$ in total interest.",
+      "markscheme": [
+        "(M1) TVM setup with $N = 24, I\\% = 9.96, PMT = -720, FV = -35839.75, P/Y = C/Y = 12$.",
+        "(A1) Initial loan $= \\text{USD } 45\\,000$.",
+        "(M1) Finding remaining $N$ under current terms ($N \\approx 64.48$ months).",
+        "(M1) Finding remaining $N$ under new offer ($N \\approx 43.89$ months).",
+        "(A1) Total remaining payments: $\\text{USD } 46\\,427$ (current) vs. $\\text{USD } 43\\,016$ (new).",
+        "(R2) Valid recommendation to accept (saves $\\approx \\text{USD } 3\\,411$ and $20.6$ months) with cash-flow caveat."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "Unit 1 Assessment (2023) Q8",
+      "marks": 8,
+      "commandTerm": "Show that",
+      "prompt": "Ishaan opens a savings account with $\\text{USD } 600$. Compound interest is paid annually at a rate of $1.2\\%$. At the start of each new year, Ishaan pays another $\\text{USD } 600$ into his account.\n(a) Without using the financial app, show that at the end of two years Ishaan has $\\text{USD } 1221.69$ in the account. [2 marks]\n(b) Show that at the end of year $n$, the amount in Ishaan's account is $600(1.012 + 1.012^2 + 1.012^3 + \\dots + 1.012^n)$. [2 marks]\n(c) Hence show that the total amount after $n$ years is $50\\,600(1.012^n - 1)$. [2 marks]\n(d) Find the year in which the amount in Ishaan's account first exceeds $\\text{USD } 10\\,000$. [2 marks]",
+      "workedSolution": "**(a)** End of year 1: $600(1.012) = 607.20$.\nStart of year 2: $607.20 + 600 = 1207.20$.\nEnd of year 2: $1207.20(1.012) = 1221.6864 \\approx \\text{USD } 1221.69$.\n\n**(b)** The $1^{\\text{st}}$ deposit earns interest for $n$ years ($600 \\cdot 1.012^n$), the $2^{\\text{nd}}$ for $n-1$ years ($600 \\cdot 1.012^{n-1}$), $\\dots$, and the $n^{\\text{th}}$ deposit at the start of year $n$ earns interest for $1$ year ($600 \\cdot 1.012$).\nSumming all deposits at the end of year $n$:\n$$A_n = 600(1.012 + 1.012^2 + 1.012^3 + \\dots + 1.012^n)$$\n\n**(c)** Inside the brackets is a geometric series with $u_1 = 1.012$, $r = 1.012$, and $n$ terms:\n$$A_n = 600 \\cdot \\frac{1.012(1.012^n - 1)}{1.012 - 1} = \\frac{607.2}{0.012}(1.012^n - 1) = 50\\,600(1.012^n - 1)$$\n\n**(d)** Solve $50\\,600(1.012^n - 1) > 10\\,000$:\n$$1.012^n - 1 > \\frac{10\\,000}{50\\,600} = 0.197628\\dots \\implies 1.012^n > 1.197628\\dots$$\n$$n > \\frac{\\ln(1.197628\\dots)}{\\ln(1.012)} \\approx 15.12$$\nThus the account first exceeds $\\text{USD } 10\\,000$ at the end of **year $16$**.",
+      "markscheme": [
+        "(M1) Computing end of year 1 ($607.20$) and adding $600$ before multiplying by $1.012$.",
+        "(A1) Reaching $1221.6864$ which rounds to $1221.69$ (AG).",
+        "(M1) Tracking powers of $1.012$ for each deposit.",
+        "(A1) Obtaining $600(1.012 + 1.012^2 + \\dots + 1.012^n)$ (AG).",
+        "(M1) Applying geometric series formula with $u_1 = 1.012, r = 1.012$.",
+        "(A1) Simplifying $\\frac{607.2}{0.012} = 50\\,600$ to obtain $50\\,600(1.012^n - 1)$ (AG).",
+        "(M1) Solving $50\\,600(1.012^n - 1) > 10\\,000$ to get $n \\approx 15.12$.",
+        "(A1) Year $16$."
+      ]
+    }
+  ]
+}

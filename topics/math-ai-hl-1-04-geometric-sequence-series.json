@@ -1,0 +1,140 @@
+{
+  "id": "math-ai-hl-1-04-geometric-sequence-series",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-1-sequences",
+  "order": 3,
+  "syllabusCode": "1.04",
+  "title": "Geometric Sequence and Series",
+  "sourceFile": "gslides:1KpEM1kQhSBlmTabzSoAj8M653BkNp8vstXusTCA_ZaY",
+  "summary": "Topic 1.04 introduces geometric sequences, where consecutive terms are related by a constant multiplicative common ratio $r$. It develops the general term $u_n = u_1 r^{n-1}$, proves the finite geometric series sum formula $S_n = \\frac{u_1(r^n - 1)}{r - 1}$, and uses GDC graphing and numeric solvers to compare exponential growth against linear/arithmetic growth.",
+  "sections": [
+    {
+      "heading": "Geometric Sequences & Common Ratio",
+      "bullets": [
+        "**Geometric sequence**: A sequence in which each term after the first is obtained by multiplying the previous term by a non-zero constant **common ratio** $r$, so $r = \\frac{u_{n+1}}{u_n}$ for all $n \\ge 1$.",
+        "**General ($n$-th) term formula**: $u_n = u_1 r^{n-1}$. Because the variable $n$ is in the exponent, geometric sequences model discrete exponential growth ($r > 1$) or decay ($0 < r < 1$).",
+        "**Alternating signs & multiple solutions**: If $r < 0$, terms alternate in sign. When given non-adjacent terms separated by an even number of steps (e.g., $u_5 = 3$ and $u_7 = 0.75$), $r^2 = \\frac{0.75}{3} = 0.25$ yields **two** possible ratios: $r = 0.5$ or $r = -0.5$.",
+        "**Three consecutive terms**: If $a, b, c$ are consecutive terms of a geometric sequence, then $\\frac{b}{a} = \\frac{c}{b}$, or equivalently $b^2 = ac$ (the geometric mean property)."
+      ],
+      "table": {
+        "headers": ["Case of $r$", "Sequence Behavior", "Example ($u_1 = 2$)"],
+        "rows": [
+          ["$r > 1$", "Exponential growth (unbounded)", "$2, 6, 18, 54, \\dots$ ($r = 3$)"],
+          ["$0 < r < 1$", "Exponential decay toward $0$", "$2, 1, 0.5, 0.25, \\dots$ ($r = 0.5$)"],
+          ["$-1 < r < 0$", "Oscillating decay toward $0$", "$2, -1, 0.5, -0.25, \\dots$ ($r = -0.5$)"],
+          ["$r < -1$", "Oscillating divergence", "$2, -6, 18, -54, \\dots$ ($r = -3$)"]
+        ]
+      }
+    },
+    {
+      "heading": "Finite Geometric Series & Proof of S_n",
+      "bullets": [
+        "**Derivation of $S_n$**: Write $S_n = u_1 + u_1 r + u_1 r^2 + \\dots + u_1 r^{n-1}$ and multiply both sides by $r$: $rS_n = u_1 r + u_1 r^2 + \\dots + u_1 r^n$. Subtracting the two equations cancels all middle terms, leaving $(r - 1)S_n = u_1(r^n - 1)$.",
+        "**Formula booklet forms**: $S_n = \\frac{u_1(r^n - 1)}{r - 1} = \\frac{u_1(1 - r^n)}{1 - r}$ for $r \\neq 1$. Use the first form when $r > 1$ and the second when $r < 1$ to keep numerator and denominator positive.",
+        "**Solving for $n$**: Equations like $S_n > K$ can be solved algebraically using logarithms ($r^n > \\dots \\implies n > \\frac{\\ln(\\dots)}{\\ln r}$) or via GDC Graphing/Numeric Solver."
+      ]
+    },
+    {
+      "heading": "GDC Strategies: Comparing Arithmetic & Geometric Series",
+      "bullets": [
+        "**Graphing intersection**: To find when an arithmetic series sum $S_n^{(A)}$ exceeds a geometric series sum $S_n^{(G)}$, enter $Y_1 = \\frac{x}{2}(2u_1 + (x-1)d)$ and $Y_2 = \\frac{v_1(1 - r^x)}{1 - r}$, then use `2nd CALC -> 5: intersect` (TI-84+) or `Analyze Graph -> Intersection` (TI-Nspire).",
+        "**Solving for $r$**: Given $u_1$, $n$, and $S_n$ (e.g., $u_1 = 10, n = 5, S_5 = 800$), $10\\frac{r^5 - 1}{r - 1} = 800$ is a degree-4 polynomial in $r$—solve directly with GDC Numeric Solver or Graphing ($Y_1 = 10(X^5 - 1)/(X - 1)$, $Y_2 = 800$, remembering $X \\neq 1$)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Geometric Sequence",
+      "definition": "A sequence in which each term after the first is found by multiplying the preceding term by a constant non-zero common ratio $r$.",
+      "formula": "u_n = u_1 r^{n-1}"
+    },
+    {
+      "term": "Common Ratio",
+      "definition": "The constant multiplicative factor $r$ between any two consecutive terms of a geometric sequence.",
+      "formula": "r = \\frac{u_{n+1}}{u_n}"
+    },
+    {
+      "term": "Finite Geometric Series Sum",
+      "definition": "The sum of the first $n$ terms of a geometric sequence with $r \\neq 1$.",
+      "formula": "S_n = \\frac{u_1(r^n - 1)}{r - 1} = \\frac{u_1(1 - r^n)}{1 - r}, \\quad r \\neq 1"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Arithmetic vs. Geometric Series Partial Sums",
+      "caption": "Comparing S_n(arith) with u_1 = -4, d = 1 against S_n(geom) with u_1 = 8, r = 0.5; the arithmetic sum overtakes the geometric sum at n = 12.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><line x1=\"65\" y1=\"250\" x2=\"515\" y2=\"250\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"285\" x2=\"65\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"515,246 525,250 515,254\" fill=\"#0f172a\"/><polygon points=\"61,25 65,15 69,25\" fill=\"#0f172a\"/><line x1=\"65\" y1=\"190\" x2=\"505\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"65\" y1=\"130\" x2=\"505\" y2=\"130\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"65\" y1=\"70\" x2=\"505\" y2=\"70\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M 90 194 Q 160 155 240 144 T 490 142\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.5\"/><path d=\"M 90 278 Q 220 295 310 228 T 470 50\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><line x1=\"378\" y1=\"143\" x2=\"378\" y2=\"250\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><circle cx=\"378\" cy=\"143\" r=\"5.5\" fill=\"#16a34a\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"378\" y=\"268\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#15803d\" text-anchor=\"middle\">n ≈ 11.73 → n = 12</text><text x=\"530\" y=\"254\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">n</text><text x=\"36\" y=\"22\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Sₙ</text><text x=\"55\" y=\"194\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">10</text><text x=\"55\" y=\"134\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">20</text><text x=\"55\" y=\"74\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">30</text><text x=\"55\" y=\"254\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">0</text><rect x=\"90\" y=\"30\" width=\"245\" height=\"52\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" rx=\"6\"/><line x1=\"102\" y1=\"47\" x2=\"124\" y2=\"47\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><text x=\"132\" y=\"51\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Arithmetic Sₙ (u₁ = -4, d = 1)</text><line x1=\"102\" y1=\"68\" x2=\"124\" y2=\"68\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"132\" y=\"72\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Geometric Sₙ (u₁ = 8, r = 0.5)</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Two Possible Ratios from Even-Spaced Terms",
+      "meta": "Topic 1.04 · Slide 7",
+      "context": "A geometric sequence has $u_5 = 3$ and $u_7 = 0.75$. Find $u_1$, $r$, and $u_{10}$.",
+      "impact": "Since $r^2 = \\frac{u_7}{u_5} = \\frac{0.75}{3} = 0.25$, we get $r = \\pm 0.5$. If $r = 0.5$, $u_1 = \\frac{3}{0.5^4} = 48$ and $u_{10} = 48(0.5)^9 = \\frac{3}{32} = 0.09375$. If $r = -0.5$, $u_1 = 48$ and $u_{10} = -0.09375$."
+    },
+    {
+      "title": "Comparing Arithmetic and Geometric Sums on GDC",
+      "meta": "Topic 1.04 · Slide 9",
+      "context": "An arithmetic sequence has $u_1 = -4, d = 1$. A geometric sequence has $u_1 = 8, r = 0.5$. Find after how many terms the arithmetic sum exceeds the geometric sum.",
+      "impact": "Graph $Y_1 = \\frac{x}{2}(-8 + (x-1))$ and $Y_2 = \\frac{8(1 - 0.5^x)}{1 - 0.5} = 16(1 - 0.5^x)$. The intersection occurs at $x \\approx 11.73$. Checking integers: at $n = 11$, $S_{11}^{(A)} = 11 < S_{11}^{(G)} \\approx 15.992$; at $n = 12$, $S_{12}^{(A)} = 18 > S_{12}^{(G)} \\approx 15.996$. Thus $S_n^{(A)}$ first exceeds $S_n^{(G)}$ at $n = 12$ terms."
+    }
+  ],
+  "examTips": [
+    "Whenever $r^2 = k$ arises (from terms separated by an even number of steps), always check whether both $+\\sqrt{k}$ and $-\\sqrt{k}$ are valid unless the problem states all terms are positive.",
+    "Remember that $r \\neq 1$ is required for the geometric sum formula; if $r = 1$, every term equals $u_1$ so $S_n = n u_1$.",
+    "When finding $r$ from $S_n$ with $n \\ge 3$, do not expand by hand—use GDC Numeric Solver or Graphing intersection."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "Topic 1.04 You Try",
+      "marks": 4,
+      "commandTerm": "Find",
+      "prompt": "Find the possible value(s) of $x$ if $2, x, 50$ are three consecutive terms of a geometric sequence.",
+      "workedSolution": "Since consecutive terms share a constant ratio:\n$$\\frac{x}{2} = \\frac{50}{x} \\implies x^2 = 100 \\implies x = \\pm 10$$\nBoth $x = 10$ ($r = 5$) and $x = -10$ ($r = -5$) form valid geometric sequences.",
+      "markscheme": [
+        "(M1) Equating ratios $\\frac{x}{2} = \\frac{50}{x}$ or writing $x^2 = 2 \\times 50$.",
+        "(A1) $x^2 = 100$.",
+        "(A2) $x = 10$ and $x = -10$ (award A1 if only $10$ is given)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "Unit 1 Assessment (2023) Q1",
+      "marks": 6,
+      "commandTerm": "Find",
+      "prompt": "The second term, $u_2$, of a geometric sequence is $44$ and the third term, $u_3$, is $55$.\n(a) Find the common ratio, $r$, of the sequence. [1 mark]\n(b) Find the first term of the sequence, $u_1$. [2 marks]\n(c) Find the smallest integer $n$ such that $S_n > 10\\,000$. [3 marks]",
+      "workedSolution": "**(a)**\n$$r = \\frac{u_3}{u_2} = \\frac{55}{44} = \\frac{5}{4} = 1.25$$\n\n**(b)** Using $u_2 = u_1 r$:\n$$44 = u_1 (1.25) \\implies u_1 = \\frac{44}{1.25} = 35.2$$\n\n**(c)** Using $S_n = \\frac{u_1(r^n - 1)}{r - 1} > 10\\,000$:\n$$\\frac{35.2(1.25^n - 1)}{1.25 - 1} > 10\\,000 \\implies 140.8(1.25^n - 1) > 10\\,000$$\n$$1.25^n - 1 > 71.0227\\dots \\implies 1.25^n > 72.0227\\dots$$\nTaking logarithms (or using GDC Table/Graph):\n$$n > \\frac{\\ln(72.0227\\dots)}{\\ln(1.25)} \\approx 19.167$$\nSince $n \\in \\mathbb{Z}^+$, the smallest such $n$ is $n = 20$.",
+      "markscheme": [
+        "(A1) $r = 1.25$ (or $\\frac{5}{4}$).",
+        "(M1) Setting up $u_1(1.25) = 44$.",
+        "(A1) $u_1 = 35.2$.",
+        "(M1) Setting up $\\frac{35.2(1.25^n - 1)}{0.25} > 10\\,000$.",
+        "(M1) Solving $1.25^n = 72.0227\\dots$ via logs or GDC ($n \\approx 19.17$).",
+        "(A1) $n = 20$."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "Unit 1 Assessment (2023) Q4 (Adapted)",
+      "marks": 6,
+      "commandTerm": "Calculate",
+      "stimulus": "Darren is cycling in a $22.5\\text{ km}$ race at a velodrome where one lap is $450\\text{ m}$ ($50$ laps total). He finishes the race in exactly $42\\text{ minutes}$ ($2520\\text{ seconds}$). Due to fatigue, each of Darren's laps takes him $1\\%$ longer to complete than the previous lap.",
+      "prompt": "(a) Write down the common ratio $r$ of Darren's lap times. [1 mark]\n(b) Calculate the time, in seconds, it took Darren to complete his first lap. [3 marks]\n(c) Calculate the time, in seconds, it took Darren to complete his final lap. [2 marks]",
+      "workedSolution": "**(a)** Each lap increases by $1\\%$, so:\n$$r = 1 + 0.01 = 1.01$$\n\n**(b)** The total time for $50$ laps is $S_{50} = 2520\\text{ seconds}$:\n$$\\frac{u_1(1.01^{50} - 1)}{1.01 - 1} = 2520$$\n$$u_1 \\frac{1.6446318 - 1}{0.01} = 2520 \\implies 64.46318\\,u_1 = 2520$$\n$$u_1 = \\frac{2520}{64.46318} \\approx 39.092\\text{ s} \\approx 39.1\\text{ s}$$\n\n**(c)** The $50^{\\text{th}}$ lap time is:\n$$u_{50} = u_1 r^{49} = 39.09207 \\times 1.01^{49} \\approx 63.66\\text{ s} \\approx 63.7\\text{ s}$$",
+      "markscheme": [
+        "(A1) $r = 1.01$.",
+        "(M1) Equating $S_{50} = 2520$ with $n = 50$ and $r = 1.01$.",
+        "(M1) Correct algebraic rearrangement for $u_1$.",
+        "(A1) $u_1 = 39.1\\text{ s}$ ($39.092\\dots$).",
+        "(M1) Substituting into $u_{50} = u_1(1.01)^{49}$.",
+        "(A1) $u_{50} = 63.7\\text{ s}$ ($63.66\\dots$)."
+      ]
+    }
+  ]
+}

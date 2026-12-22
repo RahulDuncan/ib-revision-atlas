@@ -1,0 +1,129 @@
+{
+  "id": "econ-hl-2-7-gov-intervention",
+  "subject": "econ-hl",
+  "unitId": "econ-hl-unit-2-micro",
+  "order": 3,
+  "syllabusCode": "2.7",
+  "title": "Government Intervention in Markets",
+  "sourceFile": "extracted/econ-hl__micro__government-intervention-2-7.txt",
+  "summary": "Governments intervene in competitive markets via indirect taxes, subsidies, price ceilings (maximum prices), and price floors (minimum prices) to raise revenue, support households or producers, promote equity, and influence consumption of merit or demerit goods. Each intervention alters equilibrium prices, quantities, and stakeholder welfare, creating deadweight welfare losses (DWL) when applied to otherwise efficient markets, with tax and subsidy burdens split according to the relative price elasticities of demand and supply.",
+  "sections": [
+    {
+      "heading": "1. Indirect Taxes: Specific vs. Ad Valorem & Tax Incidence",
+      "bullets": [
+        "**Indirect Tax**: A tax imposed on expenditure (e.g., excise taxes, GST, VAT). Because it raises firms' marginal cost of production, the supply curve shifts **leftward/upward** by the vertical amount of the tax.",
+        "**Specific vs. Ad Valorem Tax**: A **specific tax** is a fixed dollar amount per unit (e.g., $2/gallon), shifting $S$ upward in a **parallel** fashion. An **ad valorem tax** is a percentage of the selling price (e.g., 12% VAT), causing $S$ to **pivot/diverge** upward as price rises.",
+        "**Market & Welfare Effects**: Output falls from $Q_e$ to $Q_t$. Consumers pay a higher price $P_c$, while producers receive a lower net price $P_p = P_c - t$. Government tax revenue equals $(P_c - P_p) \\times Q_t$. Both consumer surplus and producer surplus shrink, creating a **deadweight loss (DWL)** triangle representing lost community surplus from underproduction ($Q_t < Q_e$).",
+        "**[HL] Tax Incidence & Elasticity**: The tax burden is shared according to relative elasticities: (1) If $PED < PES$ (demand is more inelastic than supply), **consumers** bear the larger share of the tax burden; (2) If $PED > PES$ (demand is more elastic than supply), **producers** bear the larger share."
+      ],
+      "table": {
+        "headers": ["Stakeholder / Metric", "Formula (Specific Tax $t = P_c - P_p$)", "Impact"],
+        "rows": [
+          ["**Government Tax Revenue**", "$(P_c - P_p) \\times Q_t$", "Increases fiscal revenue"],
+          ["**Consumer Tax Burden**", "$(P_c - P_e) \\times Q_t$", "Larger when $PED$ is low (inelastic)"],
+          ["**Producer Tax Burden**", "$(P_e - P_p) \\times Q_t$", "Larger when $PES$ is low or $PED$ is high"],
+          ["**Firm Revenue (After Tax)**", "$P_p \\times Q_t$", "Falls due to lower net price and lower quantity"],
+          ["**Deadweight Loss (DWL)**", "$\\frac{1}{2} \\times t \\times (Q_e - Q_t)$", "Allocative inefficiency from underproduction"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Subsidies & Welfare Analysis",
+      "bullets": [
+        "**Subsidy**: A per-unit payment by the government to producers to lower production costs, reduce consumer prices, guarantee supply of necessities, or boost domestic competitiveness.",
+        "**Diagrammatic Effect**: A specific subsidy of $s$ per unit shifts the supply curve **rightward/downward** by the vertical distance $s$ (from $S_1$ to $S_2 = S_1 - s$).",
+        "**Market & Stakeholder Effects**: Equilibrium quantity rises from $Q_e$ to $Q_s$. Consumers pay a lower price $P_c$, while producers receive a higher effective price $P_p = P_c + s$. Producer revenue rises to $P_p \\times Q_s$.",
+        "**Government Cost & Deadweight Loss**: Total government expenditure is $(P_p - P_c) \\times Q_s$, representing a significant **opportunity cost** (foregone spending on healthcare/education or higher taxes). Although $CS$ and $PS$ both expand, the government cost exceeds the combined gain in $CS + PS$, creating a **deadweight welfare loss** of $\\frac{1}{2} \\times s \\times (Q_s - Q_e)$ due to **overallocation** of resources and higher marginal production costs ($MSC > MSB$)."
+      ]
+    },
+    {
+      "heading": "3. Maximum Prices (Price Ceilings)",
+      "bullets": [
+        "**Definition**: A legally imposed **maximum price ($P_{\\text{max}}$)** set **below** the free-market equilibrium price ($P_e$) to keep necessities or merit goods (e.g., staple food, rent) affordable for low-income households.",
+        "**Market Consequence (Shortage)**: At $P_{\\text{max}} < P_e$, quantity demanded ($Q_d$) exceeds quantity supplied ($Q_s$), creating persistent **excess demand (shortage)** of $Q_d - Q_s$.",
+        "**Unintended Consequences**: Long queues/waitlists, non-price rationing, emergence of illegal **parallel (black) markets** charging above $P_{\\text{max}}$, reduced product quality, and **deadweight loss** from underproduction at $Q_s < Q_e$.",
+        "**Government Remedies for Shortages**: To eliminate the shortage while keeping $P_{\\text{max}}$, governments can (1) subsidize producers to shift $S$ right, (2) directly provide the good via state-owned enterprises, or (3) release previously stored buffer stocks (for non-perishable goods)."
+      ]
+    },
+    {
+      "heading": "4. Minimum Prices (Price Floors)",
+      "bullets": [
+        "**Definition**: A legally imposed **minimum price ($P_{\\text{min}}$)** set **above** the equilibrium price ($P_e$) to protect producer incomes (e.g., agricultural price supports), ensure living wages (**minimum wage** in labor markets), or discourage consumption of demerit goods (e.g., minimum alcohol pricing).",
+        "**Market Consequence (Surplus)**: At $P_{\\text{min}} > P_e$, quantity supplied ($Q_s$) exceeds quantity demanded ($Q_d$), creating persistent **excess supply (surplus)** of $Q_s - Q_d$.",
+        "**Unintended Consequences**: Inefficient overproduction, deadweight welfare loss, informal undercutting of the floor price, and (in labor markets) potential unemployment if $Q_s$ of labor exceeds $Q_d$ of labor.",
+        "**Government Remedies for Surpluses**: Governments can (1) purchase and store the surplus (costly for perishable goods), (2) impose production **quotas**, (3) stimulate demand via advertising, or (4) export/dump the surplus abroad (which harms foreign farmers)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Indirect Tax",
+      "definition": "A tax imposed on expenditure (such as excise duties, VAT, or GST) that increases firms' production costs and shifts the supply curve leftward."
+    },
+    {
+      "term": "Tax Incidence",
+      "definition": "The division of the economic burden of an indirect tax between consumers and producers, determined by the relative price elasticities of demand and supply."
+    },
+    {
+      "term": "Subsidy",
+      "definition": "A financial grant paid by the government to producers per unit of output to lower production costs, reduce consumer prices, and expand output."
+    },
+    {
+      "term": "Price Ceiling (Maximum Price)",
+      "definition": "A legally established maximum price set below the market equilibrium price, resulting in excess demand (a shortage)."
+    },
+    {
+      "term": "Price Floor (Minimum Price)",
+      "definition": "A legally established minimum price set above the market equilibrium price, resulting in excess supply (a surplus)."
+    },
+    {
+      "term": "Deadweight Loss (DWL)",
+      "definition": "The net loss of community surplus (consumer plus producer surplus) resulting from market intervention or market failure that causes underproduction or overproduction relative to the allocatively efficient output."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Specific Indirect Tax: Incidence, Revenue & Deadweight Loss",
+      "caption": "A specific tax t = Pc - Pp shifts S1 to S2. Consumers pay (Pc - Pe) × Qt, producers pay (Pe - Pp) × Qt, and the gray triangle shows deadweight welfare loss.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Specific Indirect Tax: Incidence &amp; Deadweight Loss</text><rect x=\"80\" y=\"128\" width=\"135\" height=\"37\" fill=\"#bfdbfe\" opacity=\"0.85\"/><rect x=\"80\" y=\"165\" width=\"135\" height=\"37\" fill=\"#bbf7d0\" opacity=\"0.85\"/><polygon points=\"215,128 280,165 215,202\" fill=\"#94a3b8\" opacity=\"0.75\"/><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"280\" x2=\"500\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"80,40 76,50 84,50\" fill=\"#0f172a\"/><polygon points=\"506,280 496,276 496,284\" fill=\"#0f172a\"/><text x=\"68\" y=\"294\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"35\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,160)\" text-anchor=\"middle\">Price ($)</text><text x=\"290\" y=\"306\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Quantity</text><line x1=\"80\" y1=\"60\" x2=\"440\" y2=\"249\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"270\" x2=\"440\" y2=\"81\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"196\" x2=\"365\" y2=\"46\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"165\" x2=\"280\" y2=\"165\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"280\" y1=\"165\" x2=\"280\" y2=\"280\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"215\" y1=\"128\" x2=\"215\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><text x=\"52\" y=\"132\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">Pc</text><text x=\"52\" y=\"169\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Pe</text><text x=\"52\" y=\"205\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">Pp</text><text x=\"215\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Qt</text><text x=\"280\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Qe</text><text x=\"147\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e3a8a\">Consumer Burden</text><text x=\"147\" y=\"188\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#14532d\">Producer Burden</text><text x=\"236\" y=\"169\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\">DWL</text><text x=\"446\" y=\"253\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">D</text><text x=\"446\" y=\"85\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#16a34a\">S1</text><text x=\"372\" y=\"50\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">S2 = S1 + t</text></svg>"
+    },
+    {
+      "title": "Per-Unit Subsidy: Government Cost & Welfare Loss",
+      "caption": "A per-unit subsidy s = Pp - Pc shifts S1 to S2, expanding output from Qe to Qs. The shaded triangle represents DWL because government cost exceeds CS + PS gains.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Per-Unit Subsidy: Government Cost &amp; Deadweight Loss</text><rect x=\"80\" y=\"128\" width=\"265\" height=\"74\" fill=\"#fef3c7\" opacity=\"0.75\"/><polygon points=\"280,165 345,128 345,202\" fill=\"#fca5a5\" opacity=\"0.85\"/><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"280\" x2=\"500\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"80,40 76,50 84,50\" fill=\"#0f172a\"/><polygon points=\"506,280 496,276 496,284\" fill=\"#0f172a\"/><text x=\"68\" y=\"294\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"35\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,160)\" text-anchor=\"middle\">Price ($)</text><text x=\"290\" y=\"306\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Quantity</text><line x1=\"80\" y1=\"60\" x2=\"440\" y2=\"249\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"270\" x2=\"440\" y2=\"81\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><line x1=\"190\" y1=\"280\" x2=\"475\" y2=\"130\" stroke=\"#0d9488\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"165\" x2=\"280\" y2=\"165\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"280\" y1=\"165\" x2=\"280\" y2=\"280\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"345\" y1=\"128\" x2=\"345\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"80\" y1=\"128\" x2=\"345\" y2=\"128\" stroke=\"#b45309\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"80\" y1=\"202\" x2=\"345\" y2=\"202\" stroke=\"#b45309\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><text x=\"52\" y=\"132\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#b45309\">Pp</text><text x=\"52\" y=\"169\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Pe</text><text x=\"52\" y=\"206\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0d9488\">Pc</text><text x=\"280\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Qe</text><text x=\"345\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Qs</text><text x=\"175\" y=\"154\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#92400e\">Gov. Subsidy Cost = (Pp - Pc) × Qs</text><text x=\"324\" y=\"169\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#991b1b\">DWL</text><text x=\"446\" y=\"253\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">D</text><text x=\"446\" y=\"85\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#16a34a\">S1</text><text x=\"475\" y=\"122\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0d9488\">S2 = S1 - s</text></svg>"
+    },
+    {
+      "title": "Price Ceiling (Shortage) vs. Price Floor (Surplus)",
+      "caption": "A binding price ceiling (Pmax < Pe) creates excess demand (Qd - Qs), whereas a binding price floor (Pmin > Pe) creates excess supply (Qs - Qd); both generate deadweight loss.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"142\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Price Ceiling (Pmax &lt; Pe)</text><polygon points=\"110,165 152,195 152,135\" fill=\"#cbd5e1\" opacity=\"0.8\"/><line x1=\"45\" y1=\"45\" x2=\"45\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"45\" y1=\"275\" x2=\"260\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"70\" x2=\"240\" y2=\"255\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"60\" y1=\"255\" x2=\"240\" y2=\"70\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"45\" y1=\"195\" x2=\"245\" y2=\"195\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"118\" y1=\"195\" x2=\"118\" y2=\"275\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"182\" y1=\"195\" x2=\"182\" y2=\"275\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"15\" y=\"199\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">Pmax</text><text x=\"22\" y=\"166\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Pe</text><text x=\"118\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Qs</text><text x=\"182\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Qd</text><text x=\"150\" y=\"308\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">Shortage = Qd - Qs</text><text x=\"244\" y=\"255\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">D</text><text x=\"244\" y=\"75\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#16a34a\">S</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"305\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"420\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Price Floor (Pmin &gt; Pe)</text><line x1=\"320\" y1=\"45\" x2=\"320\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"275\" x2=\"535\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"335\" y1=\"70\" x2=\"515\" y2=\"255\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"335\" y1=\"255\" x2=\"515\" y2=\"70\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"320\" y1=\"130\" x2=\"520\" y2=\"130\" stroke=\"#7c3aed\" stroke-width=\"2.2\"/><line x1=\"393\" y1=\"130\" x2=\"393\" y2=\"275\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"457\" y1=\"130\" x2=\"457\" y2=\"275\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"288\" y=\"134\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#7c3aed\">Pmin</text><text x=\"298\" y=\"166\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Pe</text><text x=\"393\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Qd</text><text x=\"457\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Qs</text><text x=\"425\" y=\"308\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#7c3aed\">Surplus = Qs - Qd</text><text x=\"519\" y=\"255\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">D</text><text x=\"519\" y=\"75\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#16a34a\">S</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Philippines Suggested Retail Price (SRP) Cap on Red Onions",
+      "meta": "Philippines · 2022–2023",
+      "context": "After red onion prices spiked above PHP 600/kg due to supply bottlenecks, the Department of Agriculture imposed a temporary price ceiling (SRP) of PHP 250/kg.",
+      "impact": "Quantity demanded exceeded quantity supplied at the capped price, causing acute retail shortages and parallel markets until import arrivals shifted supply rightward."
+    },
+    {
+      "title": "Scotland's Minimum Unit Pricing (MUP) on Alcohol",
+      "meta": "United Kingdom (Scotland) · 2018–2024",
+      "context": "Scotland introduced a legal price floor of £0.50 per unit of alcohol (raised to £0.65 in September 2024) to curb consumption of high-strength, low-cost alcohol.",
+      "impact": "Consumption of cheap cider and spirits fell significantly among heavy drinkers, demonstrating how a price floor can reduce demerit good consumption—though it also transfers extra revenue to retailers."
+    },
+    {
+      "title": "Germany's 'Deutschlandticket' Public Transit Subsidy",
+      "meta": "Germany · 2023–2024",
+      "context": "The German federal and state governments subsidized local and regional public transport via a €49/month nationwide pass, lowering consumer out-of-pocket costs.",
+      "impact": "Ridership rose substantially, increasing consumer surplus and encouraging modal shift away from cars, though requiring €3 billion annually in government fiscal outlays."
+    }
+  ],
+  "examTips": [
+    "In indirect tax diagrams, **never** draw $P_c = P_e + t$ unless demand is perfectly inelastic ($PED = 0$) or supply is perfectly elastic ($PES = \\infty$). Both consumers and producers share the tax burden.",
+    "Always emphasize **opportunity cost** when evaluating subsidies and government purchases of price-floor surpluses—fiscal funds spent here cannot be used for healthcare, education, or debt reduction.",
+    "For price ceilings and floors, clearly state that a **price ceiling must be set below $P_e$** and a **price floor must be set above $P_e$** to be binding and cause a shortage or surplus."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "compsci-sl-a4-3-approaches",
+  "subject": "compsci-sl",
+  "unitId": "compsci-sl-unit-a4-ml",
+  "order": 3,
+  "syllabusCode": "A4.3",
+  "title": "Machine Learning Approaches",
+  "sourceFile": "Comp Sci /Unit 4 - Machine Learning /A.4 Machine Learning Approaches.txt",
+  "summary": "Topic A4.3 explores the core algorithms across all machine learning paradigms: supervised linear regression and classification ($k$-NN, decision trees) with confusion-matrix evaluation and hyperparameter tuning; unsupervised clustering ($k$-means, spectral, hierarchical, DBSCAN) and association rule learning (support, confidence, lift); reinforcement learning (agent, policy, exploration vs. exploitation, Q-learning); genetic algorithms; artificial neural networks (ANNs, loss functions, gradient descent, backpropagation); convolutional neural networks (CNNs); and model selection.",
+  "sections": [
+    {
+      "heading": "A4.3.1 Linear Regression (Continuous Outcomes)",
+      "bullets": [
+        "**Core Purpose**: Predicts a continuous numerical dependent variable $y$ from one or more independent predictor variables $x$ by fitting a line (or hyperplane) of best fit to historical data.",
+        "**Least Squares Regression**: Finds parameters $m$ (slope) and $b$ (intercept) in $\\hat{y} = mx + b$ by minimizing the sum of squared vertical residuals between actual values $y_i$ and predicted values $\\hat{y}_i$.",
+        "**Regression Accuracy Metrics**: **$R^2$ (Coefficient of Determination)** measures the proportion of variance explained ($0$ = poor fit, $1$ = perfect fit); **Adjusted $R^2$** penalizes adding unhelpful predictors; **Mean Squared Error (MSE)** averages squared errors (penalizing large outliers heavily); **Mean Absolute Error (MAE)** averages $|y_i - \\hat{y}_i|$; **MAPE** expresses error as a percentage."
+      ]
+    },
+    {
+      "heading": "A4.3.2 Classification Techniques & Confusion Matrices",
+      "bullets": [
+        "**Discrete Category Prediction**: Maps inputs to predefined classes—either **binary** (spam vs. not spam, disease vs. no disease, good vs. poor credit) or **multiclass** (object recognition, movie genre).",
+        "**$k$-Nearest Neighbours ($k$-NN)**: Classifies an unseen point by finding the $k$ closest labeled points in feature space and taking a majority vote. For binary classification, choose an **odd $k$** to prevent tie votes.",
+        "**Decision Trees**: Construct a flowchart-like hierarchy of attribute split conditions leading to leaf class predictions; highly interpretable without feature scaling.",
+        "**Confusion Matrix**: A $2\\times 2$ (or $N\\times N$) table comparing **Actual** rows against **Predicted** columns, where the top-left to bottom-right diagonal holds correct predictions (**True Positives TP** and **True Negatives TN**), and off-diagonals hold **False Positives FP** and **False Negatives FN**.",
+        "**Evaluation Metrics**: **Accuracy** measures overall correctness, **Precision** measures reliability of positive predictions (crucial when false positives are costly, e.g., spam filters), **Recall** measures coverage of actual positives (crucial when false negatives are dangerous, e.g., cancer screening), and **$F_1$-Score** is their harmonic mean."
+      ],
+      "table": {
+        "headers": ["Metric", "Formula", "When to Prioritize"],
+        "rows": [
+          ["Accuracy", "$(TP + TN) / (TP + TN + FP + FN)$", "Balanced classes where FP and FN carry equal cost"],
+          ["Precision", "$TP / (TP + FP)$", "High cost of False Positives (e.g., flagging legitimate email as spam)"],
+          ["Recall (Sensitivity)", "$TP / (TP + FN)$", "High cost of False Negatives (e.g., missing a malignant diagnosis)"],
+          ["$F_1$-Score", "$2 \\cdot \\frac{\\text{Precision} \\cdot \\text{Recall}}{\\text{Precision} + \\text{Recall}}$", "Imbalanced datasets where both FP and FN matter"]
+        ]
+      }
+    },
+    {
+      "heading": "A4.3.3 Hyperparameter Tuning, Overfitting & Underfitting",
+      "bullets": [
+        "**Parameters vs. Hyperparameters**: **Parameters** (e.g., regression weights, neural network biases) are learned automatically during training. **Hyperparameters** (e.g., $k$ in $k$-NN, learning rate, tree max depth, number of clusters) are set *before* training and control how the model learns.",
+        "**Train / Validation / Test Split & $k$-Fold Cross-Validation**: Tuning hyperparameters on the test set causes data leakage; instead, use a dedicated **validation set** or **$k$-fold cross-validation** (splitting training data into $k$ folds, training on $k-1$, validating on $1$, and averaging scores). Grid search and random search automate hyperparameter exploration.",
+        "**Underfitting vs. Overfitting**: **Underfitting** ('lazy answer', high bias) occurs when a model is too simple to capture underlying patterns, failing on both training and test data. **Overfitting** ('memorizing every detail', high variance) occurs when a model fits training noise too closely, achieving high training accuracy but poor generalization to unseen test data."
+      ]
+    },
+    {
+      "heading": "A4.3.4–A4.3.5 Unsupervised Learning: Clustering & Association Rules",
+      "bullets": [
+        "**Clustering Overview**: Groups unlabeled data based on feature similarity or proximity.",
+        "**$k$-Means Clustering**: Partitions data into $k$ clusters by iteratively assigning points to the nearest centroid and recomputing centroids until convergence (e.g., grouping 200 student scores into grade boundaries A–F).",
+        "**Spectral, Hierarchical & DBSCAN Clustering**: **Spectral clustering** handles non-linearly separable clusters (e.g., social-network communities). **Hierarchical clustering** builds a **dendrogram** tree without requiring $k$ upfront, though it is computationally expensive on large datasets. **DBSCAN** groups dense regions by distance threshold and minimum points, naturally isolating sparse anomalies (e.g., fraudulent financial transactions).",
+        "**Association Rule Learning**: Discovers co-occurrence rules $A \\Rightarrow B$ in large transactional datasets (market basket analysis) using **Support** (frequency of itemset), **Confidence** (conditional probability $P(B|A)$), and **Lift** ($\\text{Lift} > 1$ indicates positive association beyond random chance; $= 1$ means independence; $< 1$ indicates negative association)."
+      ],
+      "table": {
+        "headers": ["Clustering Algorithm", "Requires $k$ Upfront?", "Shape / Strength", "Limitation"],
+        "rows": [
+          ["$k$-Means", "Yes", "Fast, scalable; great for spherical clusters", "Sensitive to outliers & initial centroids"],
+          ["Hierarchical", "No (dendrogram)", "Reveals multi-level taxonomy (e.g., genealogy)", "High $O(n^2)$–$O(n^3)$ compute cost"],
+          ["DBSCAN", "No (uses $\\varepsilon$, minPts)", "Finds arbitrary shapes & flags noise/fraud outliers", "Struggles with varying cluster densities"],
+          ["Spectral", "Yes", "Excels on non-linear/graph community structures", "Memory-intensive similarity matrix"]
+        ]
+      }
+    },
+    {
+      "heading": "A4.3.6–A4.3.7 Reinforcement Learning & Genetic Algorithms",
+      "bullets": [
+        "**Reinforcement Learning (RL)**: An **agent** interacts with an **environment** by observing a **state**, taking an **action**, receiving a positive or negative **reward**, and updating its **policy** (state-to-action strategy).",
+        "**Exploration vs. Exploitation & Q-Learning**: **Exploration** tries new actions to discover better rewards; **exploitation** follows the current best learned policy. Early training favors exploration, gradually shifting toward exploitation as the **learning rate** / exploration ratio decays. **Q-learning** maintains a 2D state–action lookup table storing expected cumulative rewards for each $(s, a)$ pair.",
+        "**Genetic Algorithms (GAs)**: Optimization heuristics inspired by natural selection over a **population** of candidate **chromosomes** (solutions encoded as **genotypes** of genes, evaluated as **phenotypes**).",
+        "**GA Phases**: (1) **Initial Population**; (2) **Fitness Function** scoring each chromosome (e.g., $f(x,y) = 5x - 10y$); (3) **Selection** (Random, Tournament, or Roulette Wheel proportional to fitness); (4) **Crossover** (combining parent genes) and low-probability **Mutation** (random gene flips for diversity); (5) **Termination / Convergence** when generations stabilize."
+      ]
+    },
+    {
+      "heading": "A4.3.8–A4.3.10 Artificial Neural Networks (ANNs), CNNs & Model Selection",
+      "bullets": [
+        "**Artificial Neural Networks (ANNs)**: Modeled on biological neurons—inputs $x_i$ are multiplied by weights $w_i$, summed with a bias, and passed through a non-linear **activation function** (e.g., ReLU, Sigmoid, Softmax). Stacking **dense (fully connected)** hidden layers creates a **Deep Neural Network** capable of modeling complex non-linear patterns.",
+        "**Loss Functions & Optimization**: **Empirical loss** averages prediction error across the training dataset—using **Mean Squared Error (MSE)** for regression and **Cross-Entropy Loss** for probability-based classification. **Gradient Descent** iteratively adjusts weights opposite the loss gradient, with **Backpropagation** computing per-weight gradients via the chain rule from output back to input layers.",
+        "**Convolutional Neural Networks (CNNs)**: Designed for grid-like data (RGB pixel matrices, satellite imagery, spectrograms) where dense ANNs explode in parameter count (a $100\\times 100$ image = $10{,}000$ inputs per neuron). CNNs learn spatial hierarchies automatically via: **Input Layer** $\\rightarrow$ **Convolutional Layers** (learnable **kernels/filters** sliding to produce **feature maps** for edges, textures, shapes) $\\rightarrow$ **ReLU Activation** $\\rightarrow$ **Pooling Layers** (max/average pooling shrinking $4\\times 4$ to $2\\times 2$ to cut parameters and overfitting) $\\rightarrow$ **Flattening + Dense Layers** $\\rightarrow$ **Softmax Output**.",
+        "**Model Selection & Comparison (A4.3.10)**: No single algorithm dominates all tasks. Model selection weighs data type (tabular vs. image/sequence), dataset size, interpretability requirements (Decision Trees vs. black-box ANNs), training/inference hardware budget, and domain error costs (Precision vs. Recall vs. MSE)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Mean Squared Error (MSE)",
+      "definition": "Average of the squared differences between actual values and predicted values, used as a regression loss and evaluation metric.",
+      "formula": "\\text{MSE} = \\frac{1}{n}\\sum_{i=1}^{n}(y_i - \\hat{y}_i)^2"
+    },
+    {
+      "term": "Association Rule Metrics (Support, Confidence, Lift)",
+      "definition": "Support is the transaction share containing an itemset; Confidence is the conditional likelihood of B given A; Lift $> 1$ indicates positive co-occurrence above random independence.",
+      "formula": "\\text{Lift}(A \\Rightarrow B) = \\frac{\\text{Confidence}(A \\Rightarrow B)}{\\text{Support}(B)} = \\frac{P(A \\cap B)}{P(A)\\,P(B)}"
+    },
+    {
+      "term": "Hyperparameter",
+      "definition": "A configuration value set prior to training (such as $k$ in $k$-NN, learning rate, or network depth) that governs how an algorithm learns its internal parameters."
+    },
+    {
+      "term": "Backpropagation & Gradient Descent",
+      "definition": "Backpropagation computes the gradient of the loss function with respect to each network weight via the chain rule; gradient descent updates weights in the direction that minimizes loss."
+    },
+    {
+      "term": "Convolution & Pooling (CNN)",
+      "definition": "Convolution slides learnable kernel filters across an input grid to extract spatial feature maps; pooling downsamples feature maps (e.g., max pooling) to reduce parameters and overfitting."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Overfitting vs. Underfitting & Confusion Matrix Structure",
+      "caption": "Left: Model complexity vs. error showing underfitting (high bias) and overfitting (high variance). Right: Binary confusion matrix mapping TP, FP, FN, and TN.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"280\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"155\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Bias–Variance Trade-Off</text><line x1=\"36\" y1=\"220\" x2=\"280\" y2=\"220\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"36\" y1=\"220\" x2=\"36\" y2=\"45\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"158\" y=\"242\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#475569\">Model Complexity →</text><text x=\"22\" y=\"135\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#475569\" transform=\"rotate(-90 22 135)\">Error →</text><path d=\"M 45 75 Q 140 165 270 195\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><path d=\"M 45 65 Q 150 225 270 70\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"156\" y1=\"48\" x2=\"156\" y2=\"220\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><text x=\"82\" y=\"208\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#92400e\">Underfitting</text><text x=\"156\" y=\"262\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#166534\">Optimal Fit</text><text x=\"236\" y=\"208\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#991b1b\">Overfitting</text><text x=\"248\" y=\"182\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#2563eb\">Train</text><text x=\"248\" y=\"68\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#dc2626\">Test</text><rect x=\"320\" y=\"40\" width=\"260\" height=\"210\" fill=\"#ffffff\" stroke=\"#cbd5e1\" rx=\"6\"/><text x=\"450\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">2×2 Confusion Matrix</text><text x=\"420\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#334155\">Pred: +</text><text x=\"515\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#334155\">Pred: −</text><text x=\"348\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#334155\">Act: +</text><text x=\"348\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#334155\">Act: −</text><rect x=\"378\" y=\"100\" width=\"86\" height=\"56\" fill=\"#dcfce7\" stroke=\"#16a34a\" rx=\"4\"/><text x=\"421\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">TP</text><text x=\"421\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#166534\">Correct +</text><rect x=\"472\" y=\"100\" width=\"86\" height=\"56\" fill=\"#fee2e2\" stroke=\"#dc2626\" rx=\"4\"/><text x=\"515\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#991b1b\">FN</text><text x=\"515\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#991b1b\">Missed +</text><rect x=\"378\" y=\"164\" width=\"86\" height=\"56\" fill=\"#fef3c7\" stroke=\"#d97706\" rx=\"4\"/><text x=\"421\" y=\"190\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400e\">FP</text><text x=\"421\" y=\"206\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#92400e\">False Alarm</text><rect x=\"472\" y=\"164\" width=\"86\" height=\"56\" fill=\"#dcfce7\" stroke=\"#16a34a\" rx=\"4\"/><text x=\"515\" y=\"190\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">TN</text><text x=\"515\" y=\"206\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#166534\">Correct −</text></svg>"
+    },
+    {
+      "title": "Reinforcement Learning Loop & CNN Spatial Pipeline",
+      "caption": "Top: RL agent–environment state/action/reward feedback loop. Bottom: CNN feature extraction flow from raw pixel grids to Softmax classification.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"260\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Reinforcement Learning Loop &amp; CNN Architecture</text><rect x=\"60\" y=\"42\" width=\"150\" height=\"54\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"135\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">RL Agent (Policy)</text><text x=\"135\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">Explore vs. Exploit / Q-Table</text><rect x=\"390\" y=\"42\" width=\"150\" height=\"54\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"465\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400e\">Environment</text><text x=\"465\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">Updates State &amp; Reward</text><line x1=\"210\" y1=\"56\" x2=\"384\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"382,52 390,56 382,60\" fill=\"#0f172a\"/><text x=\"300\" y=\"49\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#1e40af\">Action (a_t)</text><line x1=\"390\" y1=\"82\" x2=\"216\" y2=\"82\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"218,78 210,82 218,86\" fill=\"#0f172a\"/><text x=\"300\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#92400e\">State (s_{t+1}) + Reward (r_t)</text><line x1=\"24\" y1=\"126\" x2=\"576\" y2=\"126\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"300\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Convolutional Neural Network (CNN) Flow</text><rect x=\"24\" y=\"166\" width=\"92\" height=\"64\" fill=\"#e2e8f0\" stroke=\"#475569\" rx=\"5\"/><text x=\"70\" y=\"194\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\">Input RGB</text><text x=\"70\" y=\"212\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#334155\">Pixel Matrices</text><line x1=\"116\" y1=\"198\" x2=\"134\" y2=\"198\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"166\" width=\"104\" height=\"64\" fill=\"#dbeafe\" stroke=\"#2563eb\" rx=\"5\"/><text x=\"186\" y=\"194\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e40af\">Conv + ReLU</text><text x=\"186\" y=\"212\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#334155\">Kernels → Maps</text><line x1=\"238\" y1=\"198\" x2=\"256\" y2=\"198\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"256\" y=\"166\" width=\"96\" height=\"64\" fill=\"#dcfce7\" stroke=\"#16a34a\" rx=\"5\"/><text x=\"304\" y=\"194\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#166534\">Pooling</text><text x=\"304\" y=\"212\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#334155\">Max/Avg Downsample</text><line x1=\"352\" y1=\"198\" x2=\"370\" y2=\"198\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"370\" y=\"166\" width=\"98\" height=\"64\" fill=\"#fef3c7\" stroke=\"#d97706\" rx=\"5\"/><text x=\"419\" y=\"194\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#92400e\">Dense Layers</text><text x=\"419\" y=\"212\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#334155\">Flatten &amp; Reason</text><line x1=\"468\" y1=\"198\" x2=\"486\" y2=\"198\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"486\" y=\"166\" width=\"90\" height=\"64\" fill=\"#f3e8ff\" stroke=\"#7c3aed\" rx=\"5\"/><text x=\"531\" y=\"194\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#5b21b6\">Softmax</text><text x=\"531\" y=\"212\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#334155\">Class Probabilities</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "$k$-Means Grade Boundary Discovery",
+      "meta": "Unsupervised Learning | Education Analytics",
+      "context": "A school clusters 200 unlabeled student exam scores using $k$-means ($k = 6$) to establish natural grade bands without arbitrary cutoffs.",
+      "impact": "The centroids converge to distinct score intervals (A: 83.48–100, B: 72.74–83.48, C: 64.45–72.74, D: 56.30–64.45, E: 47.09–56.30, F: 0–47.09) reflecting cohort performance clusters."
+    },
+    {
+      "title": "Market Basket Association Rules (Phone & Screen Guard)",
+      "meta": "Unsupervised Learning | Retail Analytics",
+      "context": "An electronics retailer evaluates the rule `{Mobile Phone} => {Screen Guard}` across 10,000 checkout baskets to optimize bundle placement.",
+      "impact": "When Lift > 1, buying a phone raises the probability of buying a screen guard above random independence, justifying checkout cross-selling; Lift = 1 implies pure chance."
+    }
+  ],
+  "examTips": [
+    "In **$k$-NN**, always explain why **$k$ should be odd** for binary classification (to avoid tie votes) and why feature scaling is mandatory (to prevent large-scale features from dominating Euclidean distance).",
+    "When evaluating classifiers, don't rely solely on **Accuracy**—explain **Precision** vs. **Recall** in context (e.g., high Recall for cancer screening where False Negatives are fatal; high Precision for spam filters).",
+    "For **CNNs vs. dense ANNs**, cite parameter efficiency and spatial hierarchy: a $100\\times 100$ image has $10{,}000$ inputs, which causes massive weight counts in dense ANNs, whereas CNN **kernels** share weights locally and **pooling** reduces dimensions."
+  ]
+}

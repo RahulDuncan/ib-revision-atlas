@@ -1,0 +1,128 @@
+{
+  "id": "math-ai-hl-1-05-geometric-infinite-series",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-1-sequences",
+  "order": 4,
+  "syllabusCode": "1.05",
+  "title": "Geometric Series: Infinite & Mixed Practice",
+  "sourceFile": "gslides:1wlTUh1OhR-p8rfrF47nIuPL4PFhLHNo-lX5HwXueFsA",
+  "summary": "Topic 1.05 examines the convergence of infinite geometric series, showing why $S_\\infty = \\frac{u_1}{1 - r}$ exists if and only if $|r| < 1$ (i.e., $-1 < r < 1$). It applies infinite sums to recurring decimals, bouncing-ball/fractal geometry problems, and algebraic convergence intervals for parameterized series.",
+  "sections": [
+    {
+      "heading": "Convergence Condition & Derivation of S_∞",
+      "bullets": [
+        "**Intuition as $n \\to \\infty$**: In the finite sum formula $S_n = \\frac{u_1(1 - r^n)}{1 - r}$, the long-run behavior depends entirely on $r^n$.",
+        "**Convergence ($|r| < 1$, i.e., $-1 < r < 1$)**: When $|r| < 1$, multiplying by $r$ shrinks the magnitude of each term, so $\\lim_{n \\to \\infty} r^n = 0$. Thus $S_n$ approaches a finite limit: $S_\\infty = \\frac{u_1}{1 - r}$.",
+        "**Divergence ($|r| \\ge 1$)**: If $r > 1$, $r^n \\to \\infty$ and the sum grows without bound. If $r = 1$, $S_n = n u_1 \\to \\pm\\infty$ (for $u_1 \\neq 0$). If $r \\le -1$, partial sums oscillate without settling to a limit.",
+        "**Domain of convergence for variable $r$**: When $r = f(x)$ depends on a variable $x$, solve the compound inequality $-1 < f(x) < 1$ to find all values of $x$ for which the infinite series converges."
+      ],
+      "table": {
+        "headers": ["Value of $r$", "$\\lim_{n \\to \\infty} r^n$", "Series Behavior", "Sum $S_\\infty$"],
+        "rows": [
+          ["$-1 < r < 1$ ($|r| < 1$)", "$0$", "Converges to finite limit", "$S_\\infty = \\frac{u_1}{1 - r}$"],
+          ["$r = 1$", "$1$", "Diverges ($S_n = n u_1$)", "Does not exist"],
+          ["$r = -1$", "Oscillates $\\pm 1$", "Diverges ($S_n$ alternates $u_1, 0$)", "Does not exist"],
+          ["$|r| > 1$", "Unbounded", "Diverges", "Does not exist"]
+        ]
+      }
+    },
+    {
+      "heading": "Applications: Recurring Decimals, Bouncing Balls & Mixed Problems",
+      "bullets": [
+        "**Recurring decimals**: Any repeating decimal can be written as an infinite geometric series. For example, $0.\\overline{36} = 0.36 + 0.0036 + 0.000036 + \\dots$ has $u_1 = 0.36$ and $r = 0.01$, so $S_\\infty = \\frac{0.36}{1 - 0.01} = \\frac{36}{99} = \\frac{4}{11}$.",
+        "**Bouncing ball / rebound models**: A ball dropped from height $H$ that rebounds to fraction $k$ of its previous height travels $H$ down on the first drop, then $2kH + 2k^2H + \\dots$ on all subsequent up-and-down bounces. Total distance $= H + \\frac{2kH}{1 - k}$.",
+        "**Arithmetic vs. Geometric mixed problems**: IB exam questions often combine an arithmetic progression and a geometric progression sharing $u_1$ and $u_2$ (or $u_1, u_2, u_3$); express all conditions in terms of $u_1, d, r$ and solve simultaneously."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Sum to Infinity (Geometric Series)",
+      "definition": "The limiting sum of an infinite geometric series when the common ratio satisfies $|r| < 1$.",
+      "formula": "S_\\infty = \\frac{u_1}{1 - r}, \\quad |r| < 1"
+    },
+    {
+      "term": "Interval of Convergence",
+      "definition": "The set of parameter values $x$ for which a parameterized geometric series $\\sum u_1 [r(x)]^{n-1}$ converges, found by solving $|r(x)| < 1$.",
+      "formula": "-1 < r(x) < 1"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Convergent vs. Divergent Geometric Partial Sums",
+      "caption": "Partial sums S_n for a convergent series (u_1 = 4, r = 0.5 → S_∞ = 8) approaching its horizontal asymptote, contrasted with a divergent series (u_1 = 1, r = 1.25).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><line x1=\"65\" y1=\"270\" x2=\"515\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"65\" y1=\"270\" x2=\"65\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"515,266 525,270 515,274\" fill=\"#0f172a\"/><polygon points=\"61,25 65,15 69,25\" fill=\"#0f172a\"/><line x1=\"65\" y1=\"130\" x2=\"505\" y2=\"130\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-dasharray=\"6,4\"/><text x=\"498\" y=\"122\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#15803d\" text-anchor=\"end\">Asymptote S_∞ = u₁ / (1 - r) = 8</text><path d=\"M 95 200 Q 170 142 290 133 T 495 130.5\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.6\"/><circle cx=\"95\" cy=\"200\" r=\"4.5\" fill=\"#0284c7\"/><circle cx=\"145\" cy=\"165\" r=\"4.5\" fill=\"#0284c7\"/><circle cx=\"195\" cy=\"147.5\" r=\"4.5\" fill=\"#0284c7\"/><circle cx=\"245\" cy=\"138.8\" r=\"4.5\" fill=\"#0284c7\"/><circle cx=\"295\" cy=\"134.4\" r=\"4.5\" fill=\"#0284c7\"/><circle cx=\"345\" cy=\"132.2\" r=\"4.5\" fill=\"#0284c7\"/><circle cx=\"395\" cy=\"131.1\" r=\"4.5\" fill=\"#0284c7\"/><circle cx=\"445\" cy=\"130.5\" r=\"4.5\" fill=\"#0284c7\"/><path d=\"M 95 252 Q 210 230 295 168 T 395 36\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-dasharray=\"5,3\"/><text x=\"530\" y=\"274\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">n</text><text x=\"35\" y=\"22\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Sₙ</text><text x=\"55\" y=\"134\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#15803d\" text-anchor=\"end\">8</text><text x=\"55\" y=\"204\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"end\">4</text><text x=\"55\" y=\"274\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"end\">0</text><rect x=\"85\" y=\"30\" width=\"245\" height=\"52\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" rx=\"6\"/><line x1=\"97\" y1=\"47\" x2=\"120\" y2=\"47\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><text x=\"128\" y=\"51\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Convergent: r = 0.5 (|r| &lt; 1)</text><line x1=\"97\" y1=\"68\" x2=\"120\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-dasharray=\"4,3\"/><text x=\"128\" y=\"72\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Divergent: r = 1.25 (|r| &gt; 1)</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Finding the Convergence Interval of a Parameterized Series",
+      "meta": "Unit 1 Assessment (2023) Q5",
+      "context": "Consider $\\sum_{n=0}^{\\infty} \\frac{(x+1)^n}{3^n}$. We want the first four terms and the values of $x$ for which the series converges.",
+      "impact": "The first four terms ($n = 0, 1, 2, 3$) are $1 + \\frac{x+1}{3} + \\frac{(x+1)^2}{9} + \\frac{(x+1)^3}{27}$. The common ratio is $r = \\frac{x+1}{3}$, so convergence requires $\\left|\\frac{x+1}{3}\\right| < 1 \\implies -3 < x + 1 < 3 \\implies -4 < x < 2$."
+    },
+    {
+      "title": "Total Vertical Distance of a Bouncing Ball",
+      "meta": "Classic IB Modeling Template",
+      "context": "A ball is dropped from $12\\text{ m}$ and rebounds to $75\\%$ of its previous height on each bounce.",
+      "impact": "First drop $= 12\\text{ m}$. Subsequent up-and-down bounces form $2(9) + 2(6.75) + \\dots$, an infinite geometric series with $u_1 = 18$ and $r = 0.75$. Total distance $= 12 + \\frac{18}{1 - 0.75} = 12 + 72 = 84\\text{ m}$."
+    }
+  ],
+  "examTips": [
+    "Whenever a question mentions 'sum to infinity' or 'converges', immediately write down the condition $|r| < 1$ (strictly less than $1$; $r = \\pm 1$ does NOT converge!).",
+    "If you get two algebraic values for $r$ or a parameter $p$, test which one satisfies $|r| < 1$ before computing $S_\\infty$.",
+    "In bouncing-ball problems, draw a vertical path diagram so you remember to count both the upward and downward travel on every rebound after the initial drop."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "Topic 1.05 You Try",
+      "marks": 4,
+      "commandTerm": "Find",
+      "prompt": "Find the sum to infinity of the geometric series $12 - 4 + \\frac{4}{3} - \\frac{4}{9} + \\dots$",
+      "workedSolution": "Identify the first term $u_1 = 12$ and common ratio:\n$$r = \\frac{-4}{12} = -\\frac{1}{3}$$\nSince $|r| = \\frac{1}{3} < 1$, the series converges:\n$$S_\\infty = \\frac{u_1}{1 - r} = \\frac{12}{1 - \\left(-\\frac{1}{3}\\right)} = \\frac{12}{\\frac{4}{3}} = 9$$",
+      "markscheme": [
+        "(M1) Finding $r = -\\frac{1}{3}$.",
+        "(R1) Noting $|r| < 1$ (valid convergence).",
+        "(M1) Substituting $u_1 = 12$ and $r = -\\frac{1}{3}$ into $S_\\infty = \\frac{u_1}{1 - r}$.",
+        "(A1) $S_\\infty = 9$."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "Unit 1 Assessment (2023) Q5",
+      "marks": 5,
+      "commandTerm": "Find",
+      "prompt": "(a) Write down the first four terms of the series $\\sum_{n=0}^{\\infty} \\frac{(x+1)^n}{3^n}$. [2 marks]\n(b) Find the values of $x$ for which this series converges. [3 marks]",
+      "workedSolution": "**(a)** Substituting $n = 0, 1, 2, 3$:\n$$1 + \\frac{x+1}{3} + \\frac{(x+1)^2}{9} + \\frac{(x+1)^3}{27}$$\n\n**(b)** This is a geometric series with common ratio $r = \\frac{x+1}{3}$.\nFor convergence, $|r| < 1$:\n$$-1 < \\frac{x+1}{3} < 1$$\nMultiply through by $3$:\n$$-3 < x + 1 < 3 \\implies -4 < x < 2$$",
+      "markscheme": [
+        "(A2) All four terms correct: $1 + \\frac{x+1}{3} + \\frac{(x+1)^2}{9} + \\frac{(x+1)^3}{27}$ (award A1 for 3 correct).",
+        "(M1) Identifying $r = \\frac{x+1}{3}$ and setting $|r| < 1$.",
+        "(M1) Writing $-1 < \\frac{x+1}{3} < 1$.",
+        "(A1) $-4 < x < 2$."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "Unit 1 Assessment (2023) Q6",
+      "marks": 8,
+      "commandTerm": "Show that",
+      "prompt": "Three consecutive terms of a geometric sequence are $2p + 3$, $3$, and $p - 2$, where $p \\in \\mathbb{Z}$.\n(a) Show that $p$ satisfies the equation $2p^2 - p - 15 = 0$. [3 marks]\n(b) Given that the sequence has a sum to infinity, find the value of:\n  (i) $p$\n  (ii) the common ratio $r$. [3 marks]\n(c) Find the sum to infinity of the sequence starting from $2p + 3$. [2 marks]",
+      "workedSolution": "**(a)** Equating the common ratios between consecutive terms:\n$$\\frac{3}{2p + 3} = \\frac{p - 2}{3}$$\nCross-multiplying:\n$$(2p + 3)(p - 2) = 9 \\implies 2p^2 - 4p + 3p - 6 = 9 \\implies 2p^2 - p - 15 = 0$$\n\n**(b)** Factoring $2p^2 - p - 15 = 0$:\n$$(2p + 5)(p - 3) = 0 \\implies p = 3 \\quad \\text{or} \\quad p = -\\frac{5}{2}$$\nSince $p \\in \\mathbb{Z}$, $p = 3$ (also, $p = -\\frac{5}{2}$ would give $r = -\\frac{3}{2}$, which diverges).\nFor $p = 3$, the terms are $2(3)+3 = 9$, $3$, and $3-2 = 1$, so:\n$$r = \\frac{3}{9} = \\frac{1}{3}$$\n\n**(c)** Since $|r| = \\frac{1}{3} < 1$ and $u_1 = 9$:\n$$S_\\infty = \\frac{9}{1 - \\frac{1}{3}} = \\frac{9}{\\frac{2}{3}} = \\frac{27}{2} = 13.5$$",
+      "markscheme": [
+        "(M1) Setting $\\frac{3}{2p+3} = \\frac{p-2}{3}$.",
+        "(M1) Expanding $(2p+3)(p-2) = 9$ to $2p^2 - p - 6 = 9$.",
+        "(A1) Reaching $2p^2 - p - 15 = 0$ (AG).",
+        "(M1) Solving $(2p+5)(p-3) = 0$.",
+        "(A1) $p = 3$ (rejecting $-2.5$ since $p \\in \\mathbb{Z}$).",
+        "(A1) $r = \\frac{1}{3}$.",
+        "(M1) Substituting $u_1 = 9$ and $r = \\frac{1}{3}$ into $S_\\infty$.",
+        "(A1) $S_\\infty = 13.5$ (or $\\frac{27}{2}$)."
+      ]
+    }
+  ]
+}

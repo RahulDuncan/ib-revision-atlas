@@ -1,0 +1,114 @@
+{
+  "id": "business-hl-1-5-growth-evolution",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-1-intro",
+  "order": 5,
+  "syllabusCode": "1.5",
+  "title": "Growth and Evolution",
+  "sourceFile": "extracted/business-hl__unit-1__unit-1-5-growth-and-evolution.txt",
+  "summary": "Unit 1.5 analyzes how and why businesses grow or choose to remain small. It covers internal and external economies and diseconomies of scale, organic (internal) versus inorganic (external) growth methods (M&As, takeovers, joint ventures, strategic alliances, franchising), vertical and horizontal integration, and the Ansoff Matrix for strategic growth.",
+  "sections": [
+    {
+      "heading": "Economies and Diseconomies of Scale (AO2)",
+      "bullets": [
+        "**Economies of scale**: Cost-saving benefits enjoyed by a firm as it increases the scale of its operations, causing **average cost (AC)** per unit to fall ($AC = \\frac{TC}{Q}$).",
+        "**Internal economies of scale** (within the firm): **Financial** (lower interest rates), **Marketing** (spreading ad spend over more units), **Managerial** (hiring specialists), **Technical** (automated machinery), **Purchasing** (bulk-buying discounts), **Risk-bearing** (diversification), and **Specialization**.",
+        "**External economies of scale** (within the industry): Technological progress, improved transport networks, pools of skilled labour, and regional specialization (e.g., Silicon Valley).",
+        "**Diseconomies of scale**: Occur when a firm grows beyond its optimal efficiency point, causing AC to rise due to **internal** factors (lack of control/coordination, poorer working relationships, bureaucracy, complacency) or **external** factors (higher rents, wage inflation, traffic congestion)."
+      ]
+    },
+    {
+      "heading": "Measuring Size & Reasons to Grow vs. Stay Small (AO3)",
+      "bullets": [
+        "**Measuring business size**: Sales turnover, market share, gross/net profit, number of customers, number of employees, retail outlets, and market capitalization (no single universal definition of small/medium/large).",
+        "**Reasons to grow**: Capture economies of scale, gain market power/share, access wider sources of finance, attract top talent, build brand recognition, and spread risk.",
+        "**Reasons to stay small**: Maintain owner privacy and control, greater autonomy and agility, personalized customer service (individuality), and lower overhead/maintenance costs."
+      ]
+    },
+    {
+      "heading": "Internal vs. External Growth & Integration (AO2 / AO3)",
+      "bullets": [
+        "**Internal (organic) growth**: Expanding using a firm's own resources (reinvesting retained profits, increasing sales revenue, opening new outlets). Slower and lower risk, preserving corporate culture.",
+        "**External (inorganic) growth**: Expanding rapidly with partner organizations via **Mergers & Acquisitions (M&As)**, **Takeovers** (hostile or friendly purchase of controlling shares), **Joint Ventures** (two+ firms create a new legal entity), **Strategic Alliances** (collaborative agreement without forming a new legal entity), and **Franchising** (licensing a proven business model for fees/royalties).",
+        "**Types of integration**: **Horizontal** (same industry and stage of production), **Forward vertical** (closer to the customer, e.g., manufacturer acquiring a retailer), **Backward vertical** (earlier stage, e.g., acquiring a supplier), and **Conglomerate** (unrelated industries)."
+      ],
+      "table": {
+        "headers": ["External Growth Method", "Key Feature", "Primary Advantage", "Primary Risk"],
+        "rows": [
+          ["Merger / Acquisition", "Two firms combine (friendly) or one buys another", "Immediate market share & synergies", "Culture clash & redundancies"],
+          ["Takeover", "Acquiring >50% of target's voting shares (can be hostile)", "Fast entry & elimination of a rival", "High acquisition premium & resistance"],
+          ["Joint Venture", "New separate legal entity created by 2+ firms", "Shared risk, capital & local market access", "Profit sharing & partner disagreements"],
+          ["Strategic Alliance", "Contractual partnership; firms stay independent", "Flexible collaboration without equity dilution", "Lower commitment; IP leakage risk"],
+          ["Franchising", "Franchisor licenses brand/system to franchisees", "Rapid low-capital expansion via royalties", "Reputational damage from poor franchisees"]
+        ]
+      }
+    },
+    {
+      "heading": "Ansoff Matrix (BMT 2) (AO3)",
+      "bullets": [
+        "**Market Penetration** (Existing Product, Existing Market): Lowest risk; grow via loyalty cards, competitive pricing, or promotions.",
+        "**Product Development** (New Product, Existing Market): Moderate risk; innovate new models or flavours for current customers.",
+        "**Market Development** (Existing Product, New Market): Moderate risk; enter new geographic regions or demographic segments.",
+        "**Diversification** (New Product, New Market): Highest risk; launch unfamiliar products in unfamiliar markets (related or unrelated)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Average Cost (AC)",
+      "definition": "Total production cost divided by total output quantity; falls under economies of scale and rises under diseconomies of scale.",
+      "formula": "\\text{Average Cost (AC)} = \\frac{\\text{Total Costs (TC)}}{\\text{Output (Q)}}"
+    },
+    {
+      "term": "Economies of Scale",
+      "definition": "The reduction in average unit costs achieved by a business as it increases the scale of its operations."
+    },
+    {
+      "term": "Joint Venture vs. Strategic Alliance",
+      "definition": "A joint venture creates a new, separate legal entity owned by two or more parent firms, whereas a strategic alliance is a collaborative agreement between independent firms without forming a new entity."
+    },
+    {
+      "term": "Ansoff Matrix",
+      "definition": "A strategic planning tool that maps four growth strategies—market penetration, product development, market development, and diversification—according to product and market novelty."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Long-Run Average Cost Curve: Economies & Diseconomies of Scale",
+      "caption": "Average cost falls as output expands up to the minimum efficient scale (MES), then rises if diseconomies of scale set in.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"260\" fill=\"#f8fafc\" rx=\"10\"/><line x1=\"70\" y1=\"30\" x2=\"70\" y2=\"215\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"70\" y1=\"215\" x2=\"520\" y2=\"215\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"35\" y=\"125\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,125)\" text-anchor=\"middle\">Average Cost (AC)</text><text x=\"295\" y=\"242\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Output / Scale of Production (Q)</text><path d=\"M 95 60 Q 260 225 480 65\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"3\"/><line x1=\"278\" y1=\"145\" x2=\"278\" y2=\"215\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><circle cx=\"278\" cy=\"145\" r=\"5\" fill=\"#0f172a\"/><text x=\"278\" y=\"230\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Optimal Output (MES)</text><text x=\"170\" y=\"85\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#16a34a\" text-anchor=\"middle\">Economies of Scale</text><text x=\"170\" y=\"100\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">(AC falls as Q rises)</text><text x=\"405\" y=\"85\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\" text-anchor=\"middle\">Diseconomies of Scale</text><text x=\"405\" y=\"100\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">(AC rises as Q rises)</text></svg>"
+    },
+    {
+      "title": "The Ansoff Matrix Framework",
+      "caption": "Four strategic growth options classified by existing vs. new products and markets, with ascending risk levels.",
+      "type": "html",
+      "content": "<table style=\"width:100%;border-collapse:collapse;font-family:sans-serif;font-size:13px;\"><thead><tr style=\"background:#0f172a;color:#ffffff;\"><th style=\"padding:10px;border:1px solid #cbd5e1;\"></th><th style=\"padding:10px;border:1px solid #cbd5e1;\">Existing Products</th><th style=\"padding:10px;border:1px solid #cbd5e1;\">New Products</th></tr></thead><tbody><tr><th style=\"padding:10px;background:#e2e8f0;color:#0f172a;border:1px solid #cbd5e1;\">Existing Markets</th><td style=\"padding:10px;background:#dcfce7;color:#0f172a;border:1px solid #cbd5e1;\"><strong>Market Penetration</strong><br/>Lowest risk — grow market share via promotions, pricing, loyalty.</td><td style=\"padding:10px;background:#fef9c3;color:#0f172a;border:1px solid #cbd5e1;\"><strong>Product Development</strong><br/>Medium risk — launch new/updated products to current customers.</td></tr><tr><th style=\"padding:10px;background:#e2e8f0;color:#0f172a;border:1px solid #cbd5e1;\">New Markets</th><td style=\"padding:10px;background:#fef9c3;color:#0f172a;border:1px solid #cbd5e1;\"><strong>Market Development</strong><br/>Medium risk — sell existing products in new regions or segments.</td><td style=\"padding:10px;background:#fee2e2;color:#0f172a;border:1px solid #cbd5e1;\"><strong>Diversification</strong><br/>Highest risk — new products in unfamiliar markets.</td></tr></tbody></table>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Proposed Horizontal Merger for EV Scale",
+      "meta": "Honda & Nissan · 2024",
+      "context": "Facing intense competition from BYD and Tesla, Honda and Nissan entered merger talks in late 2024 to pool R&D, battery procurement, and software platforms.",
+      "impact": "Illustrates how horizontal integration targets technical, purchasing, and financial economies of scale—though governance and brand-identity clashes remain major risks."
+    },
+    {
+      "title": "Franchising & Ansoff Growth",
+      "meta": "McDonald's · 2023",
+      "context": "Over 90% of McDonald's global restaurants are franchised, while the company uses Market Penetration (app loyalty deals) and Product Development (regional menu items) alongside Market Development.",
+      "impact": "Enables rapid international expansion with lower capital expenditure while transferring local operating risk to franchisees."
+    },
+    {
+      "title": "Scale & Diseconomies in Aviation",
+      "meta": "Boeing · 2019–2024",
+      "context": "Following rapid global expansion and outsourcing of complex supply chains, Boeing experienced severe coordination, quality-control, and bureaucratic failures.",
+      "impact": "Demonstrates internal diseconomies of scale where excessive complexity and communication breakdowns erode safety, reputation, and profitability."
+    }
+  ],
+  "examTips": [
+    "In 10-mark **Evaluate** questions on merger options (e.g., horizontal vs. vertical integration), use the **PEEELS** structure (Point, Explain, Evidence, Evaluate short/long-term & missing info, Link, Stakeholders).",
+    "Never confuse **internal economies of scale** (controlled by one firm's size) with **external economies of scale** (industry-wide benefits like regional infrastructure or skilled labour pools).",
+    "When applying the **Ansoff Matrix**, explicitly state *both* the product status (existing/new) and market status (existing/new) and justify the level of financial risk."
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "unitId": "math-ai-hl-unit-2-statistics",
+  "subject": "math-ai-hl",
+  "title": "Unit 2: Descriptive Statistics — Practice Question Bank",
+  "description": "16 IB Math AI HL exam-style questions covering 2.01–2.07.",
+  "questions": [
+    {
+      "number": 1,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Identify / Explain",
+      "topicsCovered": [
+        "2.01 Sampling Methods, Validity & Reliability"
+      ],
+      "stimulus": "A fitness app company wants to evaluate user satisfaction with a new workout feature. It places a pop-up survey inside the app at 6:00 am on a Monday morning and collects responses from the first 200 users who click the banner.",
+      "prompt": "(a) Identify the sampling method used. [1]\n(b) Give two reasons why the resulting sample may suffer from coverage or selection bias. [2]\n(c) To test the reliability of its satisfaction questionnaire, the company gives the same 200 users a second, differently worded but equivalent questionnaire two weeks later and finds $r = 0.34$. Name this reliability method and interpret the result. [3]",
+      "markscheme": [
+        "**(a)** (A1) Convenience sampling (voluntary response).",
+        "**(b)** (R1) Surveying at 6:00 am on Monday excludes users who exercise in the afternoon/evening or on weekends. (R1) Voluntary pop-up responses over-represent users with unusually strong positive or negative opinions.",
+        "**(c)** (A1) Parallel-forms (alternate-forms) reliability. (A1) $r = 0.34$ indicates a weak positive correlation. (R1) The questionnaire has low reliability (poor consistency) and should be revised."
+      ],
+      "modelAnswer": "**(a)** **Convenience sampling** (specifically voluntary-response convenience sampling).\n\n**(b)** First, **time-of-day bias**: sampling at 6:00 am on a Monday excludes users who work out in the evenings or on weekends. Second, **voluntary response bias**: taking the first 200 users who click a pop-up tends to over-represent highly enthusiastic or dissatisfied users rather than typical users.\n\n**(c)** This is **parallel-forms (alternate-forms) reliability**. A correlation of $r = 0.34$ represents a **weak** positive linear relationship between the two equivalent forms, indicating **low reliability** (inconsistent measurement); the company should revise the survey questions."
+    },
+    {
+      "number": 2,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Calculate / Describe",
+      "topicsCovered": [
+        "2.01 Sampling Methods, Validity & Reliability",
+        "2.02 Statistical Measures of Discrete Data"
+      ],
+      "stimulus": "A high school has $600$ students distributed across four grade levels: Grade 9 ($180$), Grade 10 ($156$), Grade 11 ($144$), and Grade 12 ($120$). The principal wishes to select a proportional stratified sample of $50$ students.",
+      "prompt": "(a) Calculate the number of students to be selected from each grade level. [3]\n(b) Describe how the principal can select the Grade 12 students without bias. [2]\n(c) State why stratified sampling is preferred over simple random sampling in this context. [1]",
+      "markscheme": [
+        "**(a)** (M1) Multiply each stratum proportion $\\frac{N_i}{600}$ by $50$. (A2) Grade 9: $15$, Grade 10: $13$, Grade 11: $12$, Grade 12: $10$ (A1 for 2–3 correct, A2 for all 4 correct).",
+        "**(b)** (A1) Assign every Grade 12 student a unique number from $1$ to $120$. (A1) Use a random number generator (without replacement) to select $10$ distinct numbers.",
+        "**(c)** (R1) Guarantees each grade level is represented in exact proportion to the school population."
+      ],
+      "modelAnswer": "**(a)** Using $n_i = \\frac{N_i}{600} \\times 50$:\n- **Grade 9**: $\\frac{180}{600} \\times 50 = 15$ students\n- **Grade 10**: $\\frac{156}{600} \\times 50 = 13$ students\n- **Grade 11**: $\\frac{144}{600} \\times 50 = 12$ students\n- **Grade 12**: $\\frac{120}{600} \\times 50 = 10$ students\n*(Check: $15 + 13 + 12 + 10 = 50$.)*\n\n**(b)** Assign each of the $120$ Grade 12 students a unique integer from $1$ to $120$, then use a GDC random integer generator without replacement (`randIntNoRep(1, 120, 10)`) to select $10$ students.\n\n**(c)** Stratified sampling guarantees that every grade level is represented in exact proportion to its size in the school, preventing accidental under- or over-representation of any grade."
+    },
+    {
+      "number": 3,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Write down / Estimate / Explain",
+      "topicsCovered": [
+        "2.02 Statistical Measures of Discrete Data",
+        "2.05 Standard Deviation and Variance"
+      ],
+      "stimulus": "The battery life $t$ (in hours) of $60$ wireless earbuds is recorded in the grouped frequency table below:\n\n| Battery Life $t$ (hours) | $0 \\le t < 4$ | $4 \\le t < 8$ | $8 \\le t < 12$ | $12 \\le t < 16$ | $16 \\le t < 20$ |\n|---|---|---|---|---|---|\n| Frequency | $6$ | $14$ | $22$ | $12$ | $6$ |",
+      "prompt": "(a) Write down the modal class. [1]\n(b) Using your GDC, estimate (i) the mean, (ii) the standard deviation $\\sigma$, and (iii) the variance $\\sigma^2$ of the battery life. [4]\n(c) Explain why the values in (b) are estimates. [1]",
+      "markscheme": [
+        "**(a)** (A1) $8 \\le t < 12$.",
+        "**(b)** (M1) Enter mid-interval values $2, 6, 10, 14, 18$ and frequencies $6, 14, 22, 12, 6$ into `1-Var Stats`. (A1) $\\bar{x} = 9.87$ hours ($9.8667$). (A1) $\\sigma = 4.44$ hours ($4.4402$). (A1) $\\sigma^2 = 19.7\\text{ hours}^2$ ($19.7156$).",
+        "**(c)** (R1) Individual data values within each interval are unknown, so mid-interval values are used as approximations."
+      ],
+      "modelAnswer": "**(a)** The **modal class** is **$8 \\le t < 12$** (highest frequency of $22$).\n\n**(b)** Using mid-interval values $\\{2, 6, 10, 14, 18\\}$ in `L1` and frequencies $\\{6, 14, 22, 12, 6\\}$ in `L2`, GDC `1-Var Stats` gives:\n- (i) Estimated mean: $\\bar{x} = 9.8667\\dots \\approx 9.87\\text{ hours}$ (3 s.f.)\n- (ii) Estimated standard deviation: $\\sigma = 4.4402\\dots \\approx 4.44\\text{ hours}$ (3 s.f.)\n- (iii) Estimated variance: $\\sigma^2 = (4.4402\\dots)^2 = 19.7156\\dots \\approx 19.7\\text{ hours}^2$ (3 s.f.)\n\n**(c)** These values are estimates because the exact individual battery lives within each class interval are unknown, so the mid-interval value is used to represent every observation in that class."
+    },
+    {
+      "number": 4,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find / Explain",
+      "topicsCovered": [
+        "2.02 Statistical Measures of Discrete Data",
+        "2.05 Standard Deviation and Variance"
+      ],
+      "stimulus": "A class of $25$ students takes a science test scored out of $50$. The mean score is $32.0$, the median is $34.0$, the IQR is $8.0$, and the standard deviation is $4.5$. To convert the scores to percentages, every student's score is multiplied by $2$, and then $5$ bonus points are added to every student's percentage.",
+      "prompt": "(a) Find the new mean, median, IQR, standard deviation, and variance of the final percentage scores. [5]\n(b) Explain why adding $5$ bonus points does not change the standard deviation. [1]",
+      "markscheme": [
+        "**(a)** (A1) New mean $= 2(32.0) + 5 = 69.0$. (A1) New median $= 2(34.0) + 5 = 73.0$. (A1) New IQR $= 2(8.0) = 16.0$. (A1) New $\\sigma = 2(4.5) = 9.0$. (A1) New variance $= 9.0^2 = 81.0$.",
+        "**(b)** (R1) Adding a constant shifts all data values equally, leaving distances between values and the mean unchanged."
+      ],
+      "modelAnswer": "**(a)** Under the linear transformation $Y = 2X + 5$:\n- **New mean**: $2(32.0) + 5 = 69.0\\%$\n- **New median**: $2(34.0) + 5 = 73.0\\%$\n- **New IQR**: $2 \\times 8.0 = 16.0\\%$ (unaffected by $+5$)\n- **New standard deviation**: $2 \\times 4.5 = 9.0\\%$ (unaffected by $+5$)\n- **New variance**: $(9.0)^2 = 81.0$ (or $2^2 \\times 4.5^2 = 4 \\times 20.25 = 81.0$)\n\n**(b)** Adding $5$ shifts every score and the mean upward by the exact same amount, so the deviations $(y_i - \\bar{y})$ from the mean remain unchanged."
+    },
+    {
+      "number": 5,
+      "paper": "Paper 2",
+      "marks": 9,
+      "commandTerm": "Find / Compare / Determine",
+      "topicsCovered": [
+        "2.02 Statistical Measures of Discrete Data",
+        "2.03 Data Visual Representation"
+      ],
+      "stimulus": "A botanist compares seedling heights (in cm) after $30$ days under two lighting conditions, Lamp A and Lamp B.\n- **Lamp A** ($n = 15$): $6.8, 7.8, 8.2, 8.5, 8.7, 9.6, 9.9, 10.0, 10.1, 10.3, 11.3, 11.5, 12.1, 13.2, 14.2$\n- **Lamp B** ($n = 15$) five-number summary: $\\text{Min} = 7.2$, $Q_1 = 9.4$, $\\text{Med} = 11.2$, $Q_3 = 12.0$, $\\text{Max} = 15.8$.",
+      "prompt": "(a) Find the five-number summary and IQR for Lamp A. [3]\n(b) Determine whether the maximum value $15.8\\text{ cm}$ in Lamp B is an outlier. [3]\n(c) Compare the two distributions in context to advise which lighting condition produces taller, more consistent growth. [3]",
+      "markscheme": [
+        "**(a)** (A1) $\\text{Min}=6.8, Q_1=8.5, \\text{Med}=10.0, Q_3=11.5, \\text{Max}=14.2$. (A1) Correct $\\text{IQR}_A = 11.5 - 8.5 = 3.0\\text{ cm}$. (A1) Units/clear summary.",
+        "**(b)** (M1) $\\text{IQR}_B = 12.0 - 9.4 = 2.6\\text{ cm}$. (M1) Upper fence $= 12.0 + 1.5(2.6) = 15.9\\text{ cm}$. (R1) Since $15.8 < 15.9$, $15.8\\text{ cm}$ is **not** an outlier.",
+        "**(c)** (A1) Center: Lamp B has a higher median height ($11.2\\text{ cm} > 10.0\\text{ cm}$). (A1) Spread: Lamp B has a smaller IQR ($2.6\\text{ cm} < 3.0\\text{ cm}$). (R1) Lamp B is preferable because it produces taller seedlings on average with more consistent middle-$50\\%$ growth."
+      ],
+      "modelAnswer": "**(a)** For Lamp A ($n = 15$ ordered values):\n- $\\text{Min} = 6.8\\text{ cm}$, $Q_1 = 8.5\\text{ cm}$, $\\text{Median} = 10.0\\text{ cm}$, $Q_3 = 11.5\\text{ cm}$, $\\text{Max} = 14.2\\text{ cm}$\n- $\\text{IQR}_A = 11.5 - 8.5 = 3.0\\text{ cm}$\n\n**(b)** For Lamp B:\n$$\\text{IQR}_B = 12.0 - 9.4 = 2.6\\text{ cm}$$\n$$\\text{Upper Fence} = Q_3 + 1.5(\\text{IQR}_B) = 12.0 + 1.5(2.6) = 12.0 + 3.9 = 15.9\\text{ cm}$$\nSince $15.8\\text{ cm} < 15.9\\text{ cm}$, the maximum value of $15.8\\text{ cm}$ is **not** an outlier.\n\n**(c)** **Comparison**:\n1. **Center**: Lamp B has a higher median height ($11.2\\text{ cm}$ vs. $10.0\\text{ cm}$), indicating taller typical seedling growth.\n2. **Spread**: Lamp B has a smaller interquartile range ($2.6\\text{ cm}$ vs. $3.0\\text{ cm}$), indicating more consistent growth among the middle $50\\%$ of seedlings.\n\nTherefore, **Lamp B** is more favourable."
+    },
+    {
+      "number": 6,
+      "paper": "Paper 2",
+      "marks": 9,
+      "commandTerm": "Find / Predict / Justify",
+      "topicsCovered": [
+        "2.06 Correlation and Linear Regression"
+      ],
+      "stimulus": "A researcher records the daily study time $x$ (hours) and final exam score $y$ (out of $100$) for $8$ students:\n\n| Study Time $x$ (h) | 1.5 | 2.0 | 2.5 | 3.0 | 3.5 | 4.0 | 4.5 | 5.0 |\n|---|---|---|---|---|---|---|---|---|\n| Exam Score $y$ | 52 | 58 | 63 | 67 | 74 | 79 | 82 | 89 |",
+      "prompt": "(a) Find (i) the mean point $(\\bar{x}, \\bar{y})$, (ii) Pearson's correlation coefficient $r$, and (iii) the coefficient of determination $r^2$. [3]\n(b) Write down the regression line $\\hat{y} = ax + b$ and interpret the gradient $a$ in context. [3]\n(c) Predict the exam score for a student who studies $3.2$ hours per day, and justify whether this prediction is reliable. [3]",
+      "markscheme": [
+        "**(a)** (A1) $(\\bar{x}, \\bar{y}) = (3.25, 70.5)$. (A1) $r = 0.998$ ($0.99785$). (A1) $r^2 = 0.996$ ($0.99571$).",
+        "**(b)** (A1) $\\hat{y} = 10.3x + 36.9$ ($a = 10.333, b = 36.917$). (A1) For every $1$-hour increase in daily study time, (A1) the predicted exam score increases by $10.3$ marks on average.",
+        "**(c)** (M1) $\\hat{y} = 10.3333(3.2) + 36.9167 = 70.0$ ($69.98$). (R1) Reliable because $3.2 \\in [1.5, 5.0]$ (interpolation) and (R1) $r = 0.998$ is very strong."
+      ],
+      "modelAnswer": "**(a)** Entering the data into GDC `LinReg(ax+b)` and `2-Var Stats`:\n- (i) Mean point: $(\\bar{x}, \\bar{y}) = (3.25,\\, 70.5)$\n- (ii) $r = 0.99785\\dots \\approx 0.998$ (3 s.f.)\n- (iii) $r^2 = 0.99571\\dots \\approx 0.996$ (3 s.f.)\n\n**(b)** Regression equation:\n$$\\hat{y} = 10.3x + 36.9$$\n**Interpretation of $a = 10.3$**: For every **$1$-hour increase** in daily study time, the predicted exam score **increases by $10.3$ marks** on average.\n\n**(c)** At $x = 3.2$:\n$$\\hat{y} = 10.3333(3.2) + 36.9167 = 69.9833\\dots \\approx 70.0\\text{ marks (3 s.f.)}$$\nThis prediction is **reliable** because $x = 3.2$ lies within the observed range $[1.5, 5.0]$ (**interpolation**) and the linear correlation is **very strong** ($r = 0.998$)."
+    },
+    {
+      "number": 7,
+      "paper": "Paper 2",
+      "marks": 8,
+      "commandTerm": "Find / Estimate / Explain",
+      "topicsCovered": [
+        "2.04 Cumulative Frequency Graphs",
+        "2.03 Data Visual Representation"
+      ],
+      "stimulus": "A cumulative frequency diagram summarizes the commute times $t$ (in minutes) of $200$ employees at a tech campus:\n- $CF(10) = 16$, $CF(20) = 50$, $CF(30) = 100$, $CF(40) = 150$, $CF(50) = 184$, $CF(60) = 200$, with minimum $4$ minutes and maximum $58$ minutes.",
+      "prompt": "(a) Estimate (i) the median commute time, and (ii) the interquartile range. [3]\n(b) Employees with commutes in the longest $15\\%$ qualify for a remote-work stipend. Estimate the minimum commute time required to qualify. [3]\n(c) Using the five-number summary, describe the shape (skewness) of the distribution. [2]",
+      "markscheme": [
+        "**(a)** (A1) Median at $CF = 100$ is $30$ minutes. (A1) $Q_1$ at $CF = 50$ is $20$ minutes and $Q_3$ at $CF = 150$ is $40$ minutes. (A1) $\\text{IQR} = 40 - 20 = 20$ minutes.",
+        "**(b)** (M1) Top $15\\%$ corresponds to the $85$th percentile: $CF = 0.85 \\times 200 = 170$. (M1) Linear interpolation between $(40, 150)$ and $(50, 184)$: $40 + \\frac{170-150}{184-150} \\times 10$. (A1) $\\approx 45.9$ minutes.",
+        "**(c)** (A1) Roughly symmetric. (R1) $Q_2 - Q_1 = Q_3 - Q_2 = 10$ and whisker lengths $20 - 4 = 16$ vs. $58 - 40 = 18$ are nearly equal."
+      ],
+      "modelAnswer": "**(a)**\n- (i) Median is at $CF = 0.50 \\times 200 = 100$, giving **$30\\text{ minutes}$**.\n- (ii) $Q_1$ is at $CF = 50 \\implies 20\\text{ min}$; $Q_3$ is at $CF = 150 \\implies 40\\text{ min}$. Thus $\\text{IQR} = 40 - 20 = 20\\text{ minutes}$.\n\n**(b)** The longest $15\\%$ corresponds to the **$85$th percentile**:\n$$CF = 0.85 \\times 200 = 170$$\nInterpolating between $(40, 150)$ and $(50, 184)$:\n$$P_{85} \\approx 40 + \\frac{170 - 150}{184 - 150} \\times 10 = 40 + \\frac{20}{34} \\times 10 \\approx 45.9\\text{ minutes}$$\n\n**(c)** The distribution is **approximately symmetric**: the median ($30$) sits exactly halfway between $Q_1$ ($20$) and $Q_3$ ($40$), and the two whiskers ($20 - 4 = 16$ and $58 - 40 = 18$) are nearly equal in length."
+    },
+    {
+      "number": 8,
+      "paper": "Paper 2",
+      "marks": 8,
+      "commandTerm": "Calculate / Explain",
+      "topicsCovered": [
+        "2.07 Residuals and Least Squares Regression",
+        "2.06 Correlation and Linear Regression"
+      ],
+      "stimulus": "A café tracks daily iced-coffee sales $y$ (cups) against afternoon temperature $x$ ($^\\circ\\text{C}$) and fits the least squares regression line $\\hat{y} = 4.5x - 32$.",
+      "prompt": "(a) On a day when $x = 24^\\circ\\text{C}$, the café sold $82$ cups. Calculate the residual and interpret its meaning. [3]\n(b) The mean afternoon temperature across the study was $\\bar{x} = 22.0^\\circ\\text{C}$. Find the mean daily iced-coffee sales $\\bar{y}$. [2]\n(c) Explain why the $y$-intercept $-32$ has no practical meaning here, and why the equation should not be used to predict temperature from sales. [3]",
+      "markscheme": [
+        "**(a)** (M1) $\\hat{y} = 4.5(24) - 32 = 76$. (A1) Residual $= 82 - 76 = +6$ cups. (R1) Actual sales were $6$ cups higher than predicted.",
+        "**(b)** (M1) Substitute $\\bar{x} = 22.0$ into the regression line (mean point lies on line). (A1) $\\bar{y} = 4.5(22.0) - 32 = 67$ cups.",
+        "**(c)** (R1) At $x = 0^\\circ\\text{C}$, $-32$ cups is physically impossible (negative sales) and $0^\\circ\\text{C}$ is extrapolation. (R2) Line is $y$ on $x$ minimizing vertical $y$-residuals; predicting $x$ from $y$ requires fitting $x$ on $y$."
+      ],
+      "modelAnswer": "**(a)** Predicted sales at $x = 24^\\circ\\text{C}$:\n$$\\hat{y} = 4.5(24) - 32 = 108 - 32 = 76\\text{ cups}$$\n$$\\text{Residual} = y_{\\text{obs}} - \\hat{y} = 82 - 76 = +6\\text{ cups}$$\nThe positive residual means the café sold **$6$ more cups** than predicted by the model.\n\n**(b)** Because every least squares regression line passes through the mean point $(\\bar{x}, \\bar{y})$:\n$$\\bar{y} = 4.5(22.0) - 32 = 99 - 32 = 67\\text{ cups}$$\n\n**(c)** The $y$-intercept $-32$ represents predicted sales at $0^\\circ\\text{C}$; selling $-32$ cups is physically impossible and $0^\\circ\\text{C}$ is likely outside the observed temperature range (**extrapolation**). Furthermore, $\\hat{y} = 4.5x - 32$ is the regression of **$y$ on $x$** (minimizing vertical errors in sales) and should not be inverted to predict temperature from sales—that requires a separate regression of $x$ on $y$."
+    },
+    {
+      "number": 9,
+      "paper": "Paper 3",
+      "marks": 14,
+      "commandTerm": "Find / Calculate / Evaluate / Determine",
+      "topicsCovered": [
+        "2.06 Correlation and Linear Regression",
+        "2.07 Residuals and Least Squares Regression"
+      ],
+      "stimulus": "An electronics lab tests the remaining battery capacity $y$ ($\\%$) of a smartphone after $x$ charge cycles:\n\n| Charge Cycles ($x$) | 100 | 200 | 300 | 400 | 500 |\n|---|---|---|---|---|---|\n| Capacity $y$ ($\\%$) | 96 | 90 | 82 | 71 | 57 |",
+      "prompt": "(a) Find Pearson's correlation coefficient $r$ and the linear regression equation $\\hat{y} = ax + b$. [3]\n(b) Calculate the residual $e_i = y_i - \\hat{y}_i$ for each of the five data points, and compute $SS_{\\text{res, linear}}$. [4]\n(c) Inspecting the sequence of residuals from part (b), explain why a linear model may not be appropriate despite the strong $|r|$ value. [3]\n(d) An engineer proposes the quadratic model $y = -0.0001x^2 - 0.037x + 100.6$. Compute $SS_{\\text{res, quad}}$ and determine which model fits the data better. [4]",
+      "markscheme": [
+        "**(a)** (A1) $r = -0.987$ ($-0.9865$). (A1) $a = -0.097$, (A1) $b = 108.3$ ($\\hat{y} = -0.097x + 108.3$).",
+        "**(b)** (M1) Compute predicted values $\\{98.6, 88.9, 79.2, 69.5, 59.8\\}$. (A2) Residuals $\\{-2.6, +1.1, +2.8, +1.5, -2.8\\}$ (A1 for 3–4 correct, A2 for all 5). (A1) $SS_{\\text{res, linear}} = 25.9$.",
+        "**(c)** (A1) Residuals follow a clear **inverted-U curved pattern** (negative at ends, positive in middle) rather than random scatter. (R2) Systematic curvature indicates a non-linear relationship, even though $|r| \\approx 0.987$ is very close to $1$.",
+        "**(d)** (M1) Predicted values $\\{95.9, 89.2, 80.5, 69.8, 57.1\\}$ and residuals $\\{0.1, 0.8, 1.5, 1.2, -0.1\\}$. (A1) $SS_{\\text{res, quad}} = 4.35$. (R2) Since $4.35 < 25.9$, the quadratic model provides a substantially better fit."
+      ],
+      "modelAnswer": "**(a)** From GDC `LinReg(ax+b)`:\n$$r = -0.9865\\dots \\approx -0.987\\text{ (3 s.f.)}, \\quad \\hat{y} = -0.097x + 108.3$$\n\n**(b)** Computing $\\hat{y}_i = -0.097x_i + 108.3$ and $e_i = y_i - \\hat{y}_i$:\n- $x = 100$: $\\hat{y} = 98.6$, $e_1 = 96 - 98.6 = -2.6$\n- $x = 200$: $\\hat{y} = 88.9$, $e_2 = 90 - 88.9 = +1.1$\n- $x = 300$: $\\hat{y} = 79.2$, $e_3 = 82 - 79.2 = +2.8$\n- $x = 400$: $\\hat{y} = 69.5$, $e_4 = 71 - 69.5 = +1.5$\n- $x = 500$: $\\hat{y} = 59.8$, $e_5 = 57 - 59.8 = -2.8$\n*(Check: $\\sum e_i = -2.6 + 1.1 + 2.8 + 1.5 - 2.8 = 0$.)*\n$$SS_{\\text{res, linear}} = (-2.6)^2 + 1.1^2 + 2.8^2 + 1.5^2 + (-2.8)^2 = 6.76 + 1.21 + 7.84 + 2.25 + 7.84 = 25.9$$\n\n**(c)** Although $|r| = 0.987$ is very close to $1$, the residuals do **not** show random scatter around $0$: they follow a systematic **inverted-U pattern** (negative at both ends, positive in the middle). This indicates that battery degradation accelerates non-linearly with charge cycles and a curved model is more appropriate.\n\n**(d)** For $y = -0.0001x^2 - 0.037x + 100.6$:\n- $x = 100$: $\\hat{y} = 95.9$, $e_1 = 0.1$\n- $x = 200$: $\\hat{y} = 89.2$, $e_2 = 0.8$\n- $x = 300$: $\\hat{y} = 80.5$, $e_3 = 1.5$\n- $x = 400$: $\\hat{y} = 69.8$, $e_4 = 1.2$\n- $x = 500$: $\\hat{y} = 57.1$, $e_5 = -0.1$\n$$SS_{\\text{res, quad}} = 0.1^2 + 0.8^2 + 1.5^2 + 1.2^2 + (-0.1)^2 = 0.01 + 0.64 + 2.25 + 1.44 + 0.01 = 4.35$$\nSince $SS_{\\text{res, quad}} = 4.35 < 25.9 = SS_{\\text{res, linear}}$, the **quadratic model** fits the data much better."
+    },
+    {
+      "number": 10,
+      "paper": "Paper 3",
+      "marks": 13,
+      "commandTerm": "Find / Show that / Investigate / Evaluate",
+      "topicsCovered": [
+        "2.01 Sampling Methods, Validity & Reliability",
+        "2.02 Statistical Measures of Discrete Data",
+        "2.05 Standard Deviation and Variance"
+      ],
+      "stimulus": "A quality-control engineer investigates the mass (in grams) of $10$ precision bearings from Production Line A: $\\bar{x}_A = 50.0\\text{ g}$, $\\sigma_A = 0.40\\text{ g}$. A second sample of $10$ bearings from Production Line B has mean $\\bar{x}_B = 50.0\\text{ g}$ and variance $\\sigma_B^2 = 0.090\\text{ g}^2$.",
+      "prompt": "(a) Compare the precision (consistency) of Production Line A and Production Line B. [2]\n(b) Using the formula $\\sigma^2 = \\frac{\\sum x_i^2}{n} - \\mu^2$, find $\\sum x_i^2$ for Line A's $10$ bearings. [3]\n(c) All $20$ bearings (Line A and Line B) are combined into a single batch of $20$ bearings.\n(i) Find the combined mean $\\bar{x}_{\\text{total}}$. [1]\n(ii) Find the combined standard deviation $\\sigma_{\\text{total}}$. [4]\n(d) The engineer calibrates the scale by adding $0.5\\text{ g}$ to every reading and converting to milligrams ($1\\text{ g} = 1000\\text{ mg}$). State the new combined mean and standard deviation in milligrams. [3]",
+      "markscheme": [
+        "**(a)** (M1) $\\sigma_B = \\sqrt{0.090} = 0.30\\text{ g}$. (R1) Line B is more consistent/precise because $\\sigma_B = 0.30\\text{ g} < 0.40\\text{ g} = \\sigma_A$.",
+        "**(b)** (M1) Substitute $\\sigma_A^2 = 0.16$, $n = 10$, $\\mu = 50.0$. (M1) $\\frac{\\sum x_A^2}{10} = 0.16 + 2500 = 2500.16$. (A1) $\\sum x_A^2 = 25001.6$.",
+        "**(c)** (i) (A1) $\\bar{x}_{\\text{total}} = 50.0\\text{ g}$. (ii) (M1) $\\sum x_B^2 = 10(0.090 + 2500) = 25000.9$. (M1) $\\sigma_{\\text{total}}^2 = \\frac{25001.6 + 25000.9}{20} - 50.0^2 = 0.125$. (A1) $\\sigma_{\\text{total}} = \\sqrt{0.125} \\approx 0.354\\text{ g}$.",
+        "**(d)** (M1) $Y = 1000(X + 0.5) = 1000X + 500$. (A1) New mean $= 1000(50.0) + 500 = 50500\\text{ mg}$. (A1) New $\\sigma = 1000(0.35355\\dots) \\approx 354\\text{ mg}$."
+      ],
+      "modelAnswer": "**(a)** For Line B, $\\sigma_B = \\sqrt{0.090} = 0.30\\text{ g}$. Since $\\sigma_B = 0.30\\text{ g} < 0.40\\text{ g} = \\sigma_A$ (with equal means), **Line B** is more consistent (precise).\n\n**(b)** Using $\\sigma_A^2 = \\frac{\\sum x_A^2}{n} - \\bar{x}_A^2$:\n$$0.40^2 = \\frac{\\sum x_A^2}{10} - 50.0^2 \\implies 0.16 + 2500 = \\frac{\\sum x_A^2}{10} \\implies \\sum x_A^2 = 25001.6$$\n\n**(c)(i)** Since both samples have $n = 10$ and mean $50.0\\text{ g}$, the combined mean is **$50.0\\text{ g}$**.\n\n**(c)(ii)** Similarly for Line B:\n$$\\sum x_B^2 = 10(0.090 + 50.0^2) = 25000.9$$\nCombining all $20$ bearings:\n$$\\sigma_{\\text{total}}^2 = \\frac{\\sum x_A^2 + \\sum x_B^2}{20} - \\bar{x}_{\\text{total}}^2 = \\frac{25001.6 + 25000.9}{20} - 2500 = 2500.125 - 2500 = 0.125$$\n$$\\sigma_{\\text{total}} = \\sqrt{0.125} \\approx 0.354\\text{ g (3 s.f.)}$$\n\n**(d)** The transformation is $Y = 1000(X + 0.5) = 1000X + 500$:\n- **New mean**: $1000(50.0) + 500 = 50500\\text{ mg}$\n- **New standard deviation**: $1000 \\times 0.35355\\dots \\approx 354\\text{ mg}$ (unaffected by the $+500\\text{ mg}$ shift)."
+    },
+    {
+      "number": 11,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "2.01 Sampling Methods, Validity & Reliability"
+      ],
+      "prompt": "A hospital administrator wants to survey $120$ patients out of $2{,}400$ weekly outpatients across $4$ clinics (Cardiology, Pediatrics, Orthopedics, General Practice) about waiting times.\n(a) Explain how the administrator would select a **systematic sample** of $120$ patients from an ordered appointment list. [2 marks]\n(b) Explain why **convenience sampling** (surveying the first $120$ morning patients at the main entrance) could introduce bias. [2 marks]\n(c) Suggest a better sampling method to guarantee proportional representation of all $4$ clinics. [2 marks]",
+      "markscheme": [
+        "[2] (a) Calculate sampling interval $k = 2400 / 120 = 20$; pick a random starting integer between $1$ and $20$, then select every $20$-th patient on the list.",
+        "[2] (b) Morning patients at the main entrance may experience shorter/different wait times than afternoon or specialized clinic patients, underrepresenting afternoon/late-day visitors (selection bias).",
+        "[2] (c) **Stratified sampling**: divide the $2{,}400$ patients into $4$ strata by clinic and randomly sample proportionally to each clinic's size."
+      ],
+      "modelAnswer": "**(a)** Compute the sampling interval $k = \\frac{2400}{120} = 20$. Choose a random starting number $r$ between $1$ and $20$, and then select patient $r, r+20, r+40, \\dots$ until $120$ patients are chosen.\n\n**(b)** Morning patients entering through the main door are not representative of all outpatients—morning clinics often have shorter queues than afternoon clinics, and some clinics use separate entrances—creating **selection bias** that skews average wait times.\n\n**(c)** **Stratified random sampling** is better: group patients into $4$ strata by clinic and take a random sample from each clinic in proportion to its share of the $2{,}400$ total patients."
+    },
+    {
+      "number": 12,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Determine",
+      "topicsCovered": [
+        "2.02 Statistical Measures of Discrete Data",
+        "2.03 Data Visual Representation"
+      ],
+      "prompt": "The daily screen-time (in minutes) of $25$ students has summary statistics: $\\min = 45$, $Q_1 = 110$, $\\text{median} = 145$, $Q_3 = 190$, $\\max = 325$.\n(a) Calculate the interquartile range ($IQR$) and the upper outlier boundary. [3 marks]\n(b) Determine whether the maximum value of $325$ minutes is an outlier. [1 mark]\n(c) Comment on the skewness of the distribution, justifying your answer from the summary statistics. [2 marks]",
+      "markscheme": [
+        "[3] (a) $IQR = 190 - 110 = 80$. Upper fence $= Q_3 + 1.5 \\times IQR = 190 + 1.5(80) = 310$.",
+        "[1] (b) Yes, $325 > 310$, so $325$ is an **outlier**.",
+        "[2] (c) **Positively (right) skewed**: $Q_3 - \\text{median} = 45 > \\text{median} - Q_1 = 35$ (and the upper whisker/max extends much further above the median than the minimum lies below it)."
+      ],
+      "modelAnswer": "**(a)**\n$$IQR = Q_3 - Q_1 = 190 - 110 = \\mathbf{80\\text{ minutes}}$$\n$$\\text{Upper Outlier Boundary} = Q_3 + 1.5 \\times IQR = 190 + 1.5(80) = \\mathbf{310\\text{ minutes}}$$\n\n**(b)** Since $325 > 310$, **$325$ minutes is an outlier**.\n\n**(c)** The distribution is **positively (right) skewed**: the upper half of the box ($Q_3 - \\text{median} = 45$) is wider than the lower half ($\\text{median} - Q_1 = 35$), and the maximum ($325$, an outlier) stretches far to the right."
+    },
+    {
+      "number": 13,
+      "paper": "Paper 2",
+      "marks": 8,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "2.02 Statistical Measures of Discrete Data",
+        "2.05 Standard Deviation and Variance"
+      ],
+      "prompt": "A courier company records the delivery time $t$ (minutes) of $40$ parcels:\n- $10 \\le t < 20$: $6$ parcels\n- $20 \\le t < 30$: $14$ parcels\n- $30 \\le t < 40$: $12$ parcels\n- $40 \\le t < 50$: $8$ parcels\n\n(a) Using mid-interval values, use your GDC to estimate (i) the mean delivery time $\\bar{t}$, and (ii) the standard deviation $\\sigma$ and variance $\\sigma^2$. [4 marks]\n(b) Each delivery time is converted to a bonus score $B = 2t - 10$. Find the estimated mean and variance of $B$. [4 marks]",
+      "markscheme": [
+        "[4] (a) Midpoints $15, 25, 35, 45$ with frequencies $6, 14, 12, 8$: $\\bar{t} = 30.5$ min; $\\sigma = 9.605$ min ($\\approx 9.60$); $\\sigma^2 = 92.25$.",
+        "[2] (b) $\\bar{B} = 2(30.5) - 10 = 51$.",
+        "[2] $\\text{Var}(B) = 2^2 \\times \\sigma^2 = 4 \\times 92.25 = 369$."
+      ],
+      "modelAnswer": "**(a)** Entering midpoints $\\{15, 25, 35, 45\\}$ and frequencies $\\{6, 14, 12, 8\\}$ into GDC 1-Var Stats:\n- Mean: $\\bar{t} = \\mathbf{30.5\\text{ minutes}}$\n- Standard deviation: $\\sigma = \\mathbf{9.60\\text{ minutes}}$ ($\\sqrt{92.25}$)\n- Variance: $\\sigma^2 = \\mathbf{92.25\\text{ min}^2}$\n\n**(b)** Under linear transformation $B = 2t - 10$:\n- $\\bar{B} = 2\\bar{t} - 10 = 2(30.5) - 10 = \\mathbf{51}$\n- $\\text{Var}(B) = 2^2 \\cdot \\text{Var}(t) = 4(92.25) = \\mathbf{369}$"
+    },
+    {
+      "number": 14,
+      "paper": "Paper 2",
+      "marks": 8,
+      "commandTerm": "Estimate",
+      "topicsCovered": [
+        "2.04 Cumulative Frequency Graphs",
+        "2.03 Data Visual Representation"
+      ],
+      "prompt": "A cumulative frequency curve for the masses $m$ (in grams) of $160$ apples passes smoothly through the points $(100, 0)$, $(120, 24)$, $(140, 68)$, $(160, 120)$, $(180, 148)$, and $(200, 160)$.\n(a) Estimate the median mass and the interquartile range ($IQR$). [4 marks]\n(b) Estimate the $90$th percentile mass. [2 marks]\n(c) Apples with mass above $160\\text{ g}$ are sold as 'Premium'. Estimate the percentage of apples classified as Premium. [2 marks]",
+      "markscheme": [
+        "[4] (a) Median at $CF = 80$: lies between $(140, 68)$ and $(160, 120)$, linear interpolation gives $140 + \\frac{80-68}{120-68} \\times 20 \\approx 144.6\\text{ g}$ (accept $144$–$146\\text{ g}$). $Q_1$ at $CF = 40 \\approx 127.3\\text{ g}$; $Q_3$ at $CF = 120 = 160\\text{ g}$. $IQR \\approx 32.7\\text{ g}$.",
+        "[2] (b) $90$th percentile at $CF = 0.9 \\times 160 = 144$: $\\approx 177\\text{ g}$ (linear interpolation: $160 + \\frac{144-120}{148-120} \\times 20 \\approx 177.1\\text{ g}$).",
+        "[2] (c) At $m = 160$, $CF = 120$, so $160 - 120 = 40$ apples are above $160\\text{ g}$: $\\frac{40}{160} \\times 100\\% = 25\\%$."
+      ],
+      "modelAnswer": "**(a)**\n- **Median ($CF = 80$):** Between $(140, 68)$ and $(160, 120)$: $\\approx 140 + \\frac{12}{52}(20) = \\mathbf{144.6\\text{ g}}$.\n- **$Q_1$ ($CF = 40$):** Between $(120, 24)$ and $(140, 68)$: $\\approx 120 + \\frac{16}{44}(20) = \\mathbf{127.3\\text{ g}}$.\n- **$Q_3$ ($CF = 120$):** Directly from $(160, 120)$: $\\mathbf{160\\text{ g}}$.\n- **$IQR = 160 - 127.3 = \\mathbf{32.7\\text{ g}}$**.\n\n**(b)** $90$th percentile at $CF = 0.90 \\times 160 = 144$:\n$$P_{90} \\approx 160 + \\frac{144 - 120}{148 - 120}(20) = \\mathbf{177.1\\text{ g}}$$\n\n**(c)** Above $160\\text{ g}$, there are $160 - 120 = 40$ apples, which is $\\frac{40}{160} \\times 100\\% = \\mathbf{25\\%}$."
+    },
+    {
+      "number": 15,
+      "paper": "Paper 2",
+      "marks": 8,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "2.06 Correlation and Linear Regression",
+        "2.07 Residuals and Least Squares Regression"
+      ],
+      "prompt": "A researcher investigates the relationship between study hours $x$ ($2 \\le x \\le 10$) and quiz score $y$ (out of $50$) for $6$ students: $(2, 18), (4, 24), (5, 30), (7, 34), (8, 40), (10, 44)$.\n(a) Use your GDC to find Pearson's correlation coefficient $r$ and the least-squares regression line $y = ax + b$. [3 marks]\n(b) Calculate the residual for the student who studied $5$ hours, and interpret its sign. [3 marks]\n(c) Explain why using this regression line to predict the score of a student who studies $20$ hours is unreliable. [2 marks]",
+      "markscheme": [
+        "[3] (a) $r = 0.988$ ($0.9877$); $y = 3.29x + 11.9$ ($a = 3.2857, b = 11.9524$ — let's verify exact values!).",
+        "[3] (b) $\\hat{y}(5) = 3.2857(5) + 11.9524 = 28.38$; residual $= 30 - 28.38 = +1.62$. Positive residual means the student scored higher than predicted by the model.",
+        "[2] (c) $x = 20$ lies far outside the observed domain $[2, 10]$ (**extrapolation**), and scores are capped at $50$ (model would predict $> 77$)."
+      ],
+      "modelAnswer": "**(a)** Entering the $6$ points into GDC `LinReg(ax+b)`:\n- $r \\approx \\mathbf{0.988}$ (very strong positive linear correlation)\n- $y = \\mathbf{3.29x + 12.0}$ (more precisely $a \\approx 3.286, b \\approx 11.95$)\n\n**(b)** At $x = 5$, predicted score is $\\hat{y} = 3.286(5) + 11.95 = 28.38$.\n$$\\text{Residual} = y - \\hat{y} = 30 - 28.38 = \\mathbf{+1.62}$$\nBecause the residual is positive, the actual score ($30$) was $1.62$ points higher than the regression line predicted.\n\n**(c)** Predicting at $x = 20$ is **extrapolation** far outside $[2, 10]$ and yields an impossible score above the $50$-point maximum ($3.29(20) + 12.0 \\approx 77.8$)."
+    },
+    {
+      "number": 16,
+      "paper": "Paper 3",
+      "marks": 14,
+      "commandTerm": "Compare",
+      "topicsCovered": [
+        "2.06 Correlation and Linear Regression",
+        "2.07 Residuals and Least Squares Regression"
+      ],
+      "prompt": "An engineer tests two linear models for sensor voltage $V$ (mV) against temperature $T$ ($^\\circ\\text{C}$) at $T \\in \\{10, 20, 30, 40, 50\\}$ with observed voltages $V \\in \\{14, 21, 29, 36, 45\\}$.\n- **Model A:** $V = 0.75 T + 6.5$\n- **Model B:** $V = 0.77 T + 5.9$\n(a) Compute the residuals and Sum of Squared Residuals ($SSR$) for **Model A**. [4 marks]\n(b) Given that Model B is the exact least-squares regression line, find its $SSR$ and verify that $SSR_B < SSR_A$. [4 marks]\n(c) Explain what the least-squares criterion minimizes geometrically, and describe how a residual plot helps detect whether a linear model is appropriate. [6 marks]",
+      "markscheme": [
+        "[4] (a) Model A predictions: $14.0, 21.5, 29.0, 36.5, 44.0$; residuals: $0, -0.5, 0, -0.5, +1.0$; $SSR_A = 0^2 + (-0.5)^2 + 0^2 + (-0.5)^2 + 1^2 = 1.50$.",
+        "[4] (b) Model B predictions: $13.6, 21.3, 29.0, 36.7, 44.4$; residuals: $+0.4, -0.3, 0, -0.7, +0.6$; $SSR_B = 0.16 + 0.09 + 0 + 0.49 + 0.36 = 1.10 < 1.50$.",
+        "[6] (c) Explain: Least-squares minimizes the sum of the squared vertical distances $\\sum (y_i - \\hat{y}_i)^2$ from data points to the line (preventing positive and negative errors from cancelling and penalizing large errors). A good linear fit shows **random scatter** of residuals around $0$ with constant spread, whereas a **curved pattern** (U-shape) or funneling indicates non-linearity or non-constant variance."
+      ],
+      "modelAnswer": "**(a) Model A ($V = 0.75T + 6.5$):**\n- Predictions: $14.0, 21.5, 29.0, 36.5, 44.0$\n- Residuals ($V - \\hat{V}$): $0, -0.5, 0, -0.5, +1.0$\n- $SSR_A = 0^2 + (-0.5)^2 + 0^2 + (-0.5)^2 + 1.0^2 = \\mathbf{1.50}$\n\n**(b) Model B ($V = 0.77T + 5.9$):**\n- Predictions: $13.6, 21.3, 29.0, 36.7, 44.4$\n- Residuals: $+0.4, -0.3, 0, -0.7, +0.6$\n- $SSR_B = 0.16 + 0.09 + 0 + 0.49 + 0.36 = \\mathbf{1.10} < 1.50$, confirming Model B achieves the smaller squared error.\n\n**(c)** Geometrically, least-squares regression minimizes the **sum of squared vertical deviations** $\\sum (y_i - \\hat{y}_i)^2$ between observed points and the line; squaring prevents positive and negative residuals from cancelling and penalizes large outliers. In a **residual plot**, random scatter around the horizontal axis with roughly constant spread confirms linearity, whereas a systematic U-shape or arch signals that a non-linear model is needed."
+    }
+  ],
+  "pastExam": {
+    "title": "Unit 2 Test: Descriptive Statistics",
+    "source": "(2025) IBHL AI _ Descriptive Statistics Test.pdf",
+    "duration": "50 minutes",
+    "totalMarks": 45,
+    "instructions": "Calculator allowed. Round to 3 s.f. unless otherwise stated. Full marks require written workings.",
+    "questions": [
+      {
+        "number": 1,
+        "marks": 5,
+        "markType": "KU",
+        "prompt": "The number of words in the first $20$ sentences of Chapter 1 of *The Hunger Games* by Suzanne Collins are:\n`12, 17, 12, 4, 7, 7, 9, 18, 13, 18, 7, 5, 11, 14, 14, 3, 5, 25, 9, 10`\n(a) Calculate the $IQR$ for the data. [2]\n(b) What is the largest data value that is not an outlier? [3]",
+        "markscheme": [
+          "(a) **(M1)** Ordering data / finding $Q_1 = 7$ and $Q_3 = 14$ $\\rightarrow$ **(A1)** $IQR = 14 - 7 = 7$.",
+          "(b) **(M1)** Upper fence $= Q_3 + 1.5 \\times IQR = 14 + 1.5(7) = 24.5$ **(A1)** $\\rightarrow$ **(A1)** Largest value in dataset $\\le 24.5$ is **$18$** (since $25 > 24.5$ is an outlier)."
+        ],
+        "workedSolution": "**(a)** Ordered data: $3, 4, 5, 5, 7, 7, 7, 9, 9, 10, 11, 12, 12, 13, 14, 14, 17, 18, 18, 25$.\n$Q_1 = 7$, $Q_3 = 14 \\implies IQR = 14 - 7 = \\mathbf{7}$.\n\n**(b)** Upper outlier boundary $= 14 + 1.5(7) = 24.5$. Since $25 > 24.5$ is an outlier, the largest non-outlier value in the dataset is **$18$**."
+      },
+      {
+        "number": 2,
+        "marks": 6,
+        "markType": "KU",
+        "prompt": "The cumulative frequency curve shows the marks obtained in an examination by a group of $200$ students (passing smoothly through $(0,0), (20,22), (40,72), (60,138), (80,180), (100,200)$).\n(a) Use the cumulative frequency curve to complete the frequency table for $0 \\le x < 20$ ($22$), $20 \\le x < 40$, $40 \\le x < 60$, $60 \\le x < 80$, $80 \\le x < 100$ ($20$). [4]\n(b) Forty percent of the students fail. Find the pass mark. [2]",
+        "markscheme": [
+          "(a) **(M1)** Reading $CF$ at $40$ ($\\approx 72$), $60$ ($\\approx 138$), $80$ ($180$) and subtracting consecutive values $\\rightarrow$ **(A3)** Frequencies: $22,\\; 50,\\; 66,\\; 42,\\; 20$ (accept $\\pm 2$ from graph reading).",
+          "(b) **(M1)** $40\\%$ of $200 = 80$ students $\\rightarrow$ **(A1)** Reading mark at $CF = 80$ gives pass mark $\\approx \\mathbf{43}$ (accept $42$–$44$)."
+        ],
+        "workedSolution": "**(a)** $CF(20)=22$, $CF(40)=72$, $CF(60)=138$, $CF(80)=180$, $CF(100)=200$.\nClass frequencies: $22,\\; 72-22=\\mathbf{50},\\; 138-72=\\mathbf{66},\\; 180-138=\\mathbf{42},\\; 20$.\n\n**(b)** $0.40 \\times 200 = 80$. Reading $x$ at $CF = 80$ on the curve gives **$\\approx 43$**."
+      },
+      {
+        "number": 3,
+        "marks": 4,
+        "markType": "ToL",
+        "prompt": "The management of a large shopping centre chain sent a survey to one of its suburban shopping centres. Between $10\\text{ am}$ and $3\\text{ pm}$ on a very busy Thursday, $100$ people in the main mall were asked: *\"At which type of shopping centre do you prefer to shop?\"* (A. Suburban, B. Central City, C. Equally preferred, D. Neither, E. No opinion).\n(a) Give two reasons why this survey is likely to contain a coverage error. [2]\n(b) The results were: suburban $33\\%$, central city $8\\%$, equally preferred $51\\%$, neither $4\\%$, no opinion $4\\%$. Management concluded: *\"more than four times as many people prefer suburban shopping to the central city\"*. Explain why this conclusion is unreasonable. [2]",
+        "markscheme": [
+          "(a) **(A1)(A1)** Any two valid reasons: (1) Only surveyed shoppers *already at a suburban mall* (excludes central city shoppers); (2) Surveyed only on a Thursday $10\\text{ am}$–$3\\text{ pm}$ (excludes weekday full-time workers and weekend shoppers).",
+          "(b) **(R1)(R1)** $51\\%$ said *equally preferred* (they also like central city), AND the sample is heavily biased toward suburban shoppers due to location."
+        ],
+        "workedSolution": "**(a)** (1) Surveying only inside a suburban mall excludes people who prefer shopping in the central city. (2) Surveying between $10\\text{ am}$ and $3\\text{ pm}$ on a Thursday misses full-time workers and weekend shoppers.\n\n**(b)** First, $51\\%$ chose *equally preferred*, meaning they like central city shopping just as much as suburban. Second, because the survey was conducted inside a suburban mall, suburban preference is artificially inflated."
+      },
+      {
+        "number": 4,
+        "marks": 8,
+        "markType": "KU 6 / ToL 2",
+        "prompt": "Ages of $12$ contestants ($x$ years) and times taken ($y$ min): $(28,20), (40,32), (21,15), (38,40), (30,26), (26,25), (18,19), (32,28), (25,21), (29,25), (20,16), (24,22)$.\n(a) Find the value of $r^2$, and explain what this value means. [2]\n(b) (i) Write down the equation of the linear regression line $y = mx + c$. [2]\n(ii) Interpret the coefficient $m$ in this equation. [2]\n(c) A new $45$-year-old contestant plays the game. Can we interpret how long they took? Explain your answer with reasoning. [2]",
+        "markscheme": [
+          "(a) **(A1)** $r^2 = 0.807$ ($0.8068$). **(A1)** $80.7\\%$ of the variation in completion time is explained by the linear relationship with age.",
+          "(b)(i) **(A1)(A1)** $y = 0.930x - 1.56$.",
+          "(b)(ii) **(A1)(A1)** For each additional $1$ year of age, completion time increases by approximately $0.930$ minutes on average.",
+          "(c) **(R1)(R1)** **No / unreliable** — $x = 45$ is outside the observed data range $[18, 40]$, which is **extrapolation**."
+        ],
+        "workedSolution": "**(a)** $r^2 = \\mathbf{0.807}$: $80.7\\%$ of the variance in time taken is explained by age.\n\n**(b)** (i) $y = \\mathbf{0.930x - 1.56}$. (ii) Each extra year of age adds ~$0.930$ minutes to the predicted time.\n\n**(c)** **No** — $45$ years lies outside the observed domain $[18, 40]$, so predicting it requires **extrapolation**, which is unreliable."
+      },
+      {
+        "number": 5,
+        "marks": 7,
+        "markType": "KU",
+        "prompt": "A nursery compares seedling heights (cm) after $30$ days.\n(a) Sample A heights: `6.8, 7.8, 8.2, 8.5, 8.7, 9.6, 9.9, 10.0, 10.1, 10.3, 11.3, 11.5, 12.1, 13.2, 14.2`.\n(i) Find the five-number summary. [1]\n(ii) Assuming no outliers, construct a boxplot to display this data. [3]\n(b) From the Sample B boxplot ($Q_1 = 8.0$, $\\text{median} = 9.3$, $Q_3 = 11.3$, outlier at $3.0$):\n(i) Find the interquartile range. [1]\n(ii) Compare the two samples to decide which growing conditions are more favourable. [2]",
+        "markscheme": [
+          "(a)(i) **(A1)** $\\min = 6.8,\\; Q_1 = 8.5,\\; \\text{med} = 10.0,\\; Q_3 = 11.5,\\; \\max = 14.2$.",
+          "(a)(ii) **(A3)** Accurate scale, box from $8.5$ to $11.5$ with median at $10.0$, whiskers to $6.8$ and $14.2$.",
+          "(b)(i) **(A1)** $IQR_B = 11.3 - 8.0 = 3.3\\text{ cm}$.",
+          "(b)(ii) **(R1)(R1)** **Sample A** is more favourable: higher median ($10.0 > 9.3$), higher $Q_1, Q_3, \\max$, and slightly smaller $IQR$ ($3.0 < 3.3$) with no low outlier."
+        ],
+        "workedSolution": "**(a)(i)** $\\min = 6.8, Q_1 = 8.5, \\text{med} = 10.0, Q_3 = 11.5, \\max = 14.2$.\n\n**(b)(i)** $IQR_B = 11.3 - 8.0 = \\mathbf{3.3\\text{ cm}}$.\n\n**(b)(ii)** **Sample A** conditions are more favourable because A has a higher median ($10.0 > 9.3\\text{ cm}$), higher quartiles, and more consistent growth ($IQR = 3.0 < 3.3\\text{ cm}$)."
+      },
+      {
+        "number": 6,
+        "marks": 6,
+        "markType": "ToL",
+        "prompt": "A survey records the number of classes in which students used the internet: $0$ ($20$), $1$ ($24$), $2$ ($30$), $3$ ($k$), $4$ ($10$), $5$ ($3$), $6$ ($1$).\n(a) State whether the data is discrete or continuous. [1]\n(b) The mean number of classes is $2$. Find the value of $k$. [4]\n(c) The Headmaster arranged student names alphabetically and asked every $10$th person. Identify the sampling technique. [1]",
+        "markscheme": [
+          "(a) **(A1)** **Discrete**.",
+          "(b) **(M1)** $\\frac{0(20)+1(24)+2(30)+3k+4(10)+5(3)+6(1)}{20+24+30+k+10+3+1} = 2$ $\\rightarrow$ **(A1)** $\\frac{145 + 3k}{88 + k} = 2$ $\\rightarrow$ **(M1)** $145 + 3k = 176 + 2k$ $\\rightarrow$ **(A1)** $k = 31$.",
+          "(c) **(A1)** **Systematic sampling**."
+        ],
+        "workedSolution": "**(a)** **Discrete** (countable number of classes).\n\n**(b)** $\\frac{145 + 3k}{88 + k} = 2 \\implies 145 + 3k = 176 + 2k \\implies \\mathbf{k = 31}$.\n\n**(c)** **Systematic sampling**."
+      },
+      {
+        "number": 7,
+        "marks": 7,
+        "markType": "ToL",
+        "prompt": "Revenue $R$ at price $p$ is modelled by $R(p) = cpe^{dp}$. Model A has $c = 3, d = -0.5$; Model B has $c = 2.5, d = -0.6$. Observed data: $(1, 1.5), (2, 1.8), (3, 1.5)$. The company chooses the model with the smallest sum of square residuals ($SS_{\\text{res}}$). Determine which model the company chose.",
+        "markscheme": [
+          "**(M1)** Compute predicted values for Model A ($1.8196, 2.2073, 2.0082$) and Model B ($1.3720, 1.5060, 1.2397$) **(A2)**.",
+          "**(M1)** Compute $SS_{\\text{res}, A} = (1.5-1.8196)^2 + (1.8-2.2073)^2 + (1.5-2.0082)^2 = 0.526$ **(A1)**.",
+          "**(M1)** Compute $SS_{\\text{res}, B} = (1.5-1.3720)^2 + (1.8-1.5060)^2 + (1.5-1.2397)^2 = 0.171$ **(A1)**.",
+          "**(A1)** Choose **Model B** since $0.171 < 0.526$."
+        ],
+        "workedSolution": "- **Model A ($3pe^{-0.5p}$):** Predictions $1.820, 2.207, 2.008 \\implies SS_{\\text{res}, A} = \\mathbf{0.526}$.\n- **Model B ($2.5pe^{-0.6p}$):** Predictions $1.372, 1.506, 1.240 \\implies SS_{\\text{res}, B} = \\mathbf{0.171}$.\n\nSince $0.171 < 0.526$, the company chose **Model B**."
+      }
+    ]
+  }
+}

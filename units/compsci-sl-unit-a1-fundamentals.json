@@ -1,0 +1,224 @@
+{
+  "unitId": "compsci-sl-unit-a1-fundamentals",
+  "subject": "compsci-sl",
+  "title": "A.1: Computer Fundamentals — Practice Question Bank",
+  "description": "16 IB Computer Science SL exam-style questions covering A1.1–A1.3.",
+  "questions": [
+    {
+      "number": 1,
+      "commandTerm": "Describe",
+      "marks": 4,
+      "syllabusRef": "A1.1.1, A1.1.5",
+      "question": "Describe how the Program Counter (PC), Memory Address Register (MAR), Memory Data Register (MDR), Instruction Register (IR), and system buses interact during the Fetch–Decode–Execute cycle.",
+      "markscheme": [
+        "Award [1 mark] for Fetch address transfer: PC copies the address of the next instruction into the MAR, which places it on the unidirectional address bus.",
+        "Award [1 mark] for Fetch data transfer: CU sends a read signal on the control bus; the instruction returns from RAM via the data bus into the MDR, is copied to the IR, and the PC increments.",
+        "Award [1 mark] for Decode: The Control Unit (CU) decodes the opcode in the IR and generates internal control signals.",
+        "Award [1 mark] for Execute: The ALU (or memory/I/O unit) executes the operation, storing intermediate arithmetic/logic results in the Accumulator (AC)."
+      ],
+      "modelAnswer": "During the Fetch stage, the Program Counter (PC) copies the memory address of the next instruction into the Memory Address Register (MAR), which transmits the address to RAM over the unidirectional address bus. The Control Unit (CU) sends a read signal via the control bus, and the instruction is returned over the bidirectional data bus into the Memory Data Register (MDR), then copied into the Instruction Register (IR) while the PC increments to point to the following instruction. During the Decode stage, the CU parses the opcode in the IR and activates the required hardware control lines. Finally, during the Execute stage, the ALU carries out any arithmetic or logical operation and stores intermediate results in the Accumulator (AC)."
+    },
+    {
+      "number": 2,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A1.1.2, A1.1.3",
+      "question": "Explain two architectural differences between a CPU and a GPU, and describe how they collaborate when rendering a 3D video game.",
+      "markscheme": [
+        "Award [1 mark] for core architecture difference: CPUs have few (8–24) powerful cores optimized for sequential logic (branch prediction), whereas GPUs have thousands of smaller cores optimized for parallel math.",
+        "Award [1 mark] for memory difference: CPUs use small, low-latency L1/L2/L3 caches for varied tasks, whereas GPUs use high-bandwidth VRAM for large pixel/matrix datasets.",
+        "Award [1 mark] for CPU role in gaming: Processes player inputs, game rules, physics, and AI state.",
+        "Award [1 mark] for GPU role in gaming: Receives updated scene data from the CPU and renders 3D vertices, textures, lighting, and shadows in parallel onto the display."
+      ],
+      "modelAnswer": "First, a CPU contains relatively few (typically 8–24) large, high-speed cores with branch prediction and out-of-order execution designed for sequential, step-by-step logic, whereas a GPU contains thousands of smaller cores designed to execute the same mathematical calculation across millions of pixels or vectors simultaneously. Second, CPUs rely on small, ultra-fast L1/L2/L3 caches for repeated access to small instructions, while GPUs use high-bandwidth VRAM to stream large graphical textures and frame buffers. In a 3D video game, the CPU processes player keystrokes, game physics, and AI logic to compute the new game state, then sends position and scene data to the GPU, which applies shaders, textures, and lighting in parallel to render each frame."
+    },
+    {
+      "number": 3,
+      "commandTerm": "Distinguish",
+      "marks": 4,
+      "syllabusRef": "A1.1.4, A1.1.7",
+      "question": "Distinguish between RAM, ROM, and L1–L3 Cache in primary memory, and explain why an SSD has lower access latency than an internal HDD.",
+      "markscheme": [
+        "Award [1 mark] for RAM vs. ROM: RAM is volatile and holds running programs/data; ROM is non-volatile and stores permanent startup firmware (BIOS) to bootstrap the OS.",
+        "Award [1 mark] for Cache: L1/L2/L3 cache is small, high-speed SRAM buffering frequent data between CPU and RAM (cache hit avoids slower RAM access; cache miss fetches from RAM).",
+        "Award [1 mark] for HDD mechanism: Uses spinning magnetic platters and a moving read/write head, introducing mechanical seek and rotational latency.",
+        "Award [1 mark] for SSD mechanism: Uses solid-state NAND flash (floating-gate transistors) with no moving parts, yielding much faster access times and lower latency."
+      ],
+      "modelAnswer": "RAM is volatile primary memory that stores active applications and data while powered on, whereas ROM is non-volatile primary memory that permanently stores the motherboard's BIOS firmware to test hardware and load the OS into RAM at startup. L1, L2, and L3 caches are ultra-fast SRAM buffers sitting between the CPU and RAM to store frequently used instructions and data; a cache hit serves the CPU immediately, whereas a cache miss requires fetching from slower RAM. For secondary storage, an internal HDD relies on spinning magnetic platters and a mechanical read/write arm, which creates physical seek latency, whereas an SSD stores electrical charges in NAND flash floating-gate transistors with no moving parts, resulting in significantly lower access latency."
+    },
+    {
+      "number": 4,
+      "commandTerm": "Apply",
+      "marks": 4,
+      "syllabusRef": "A1.1.8, A1.1.9",
+      "question": "A developer is building a web application on a PaaS platform (such as Heroku) that archives medical text reports and streams preview videos. (a) Apply Run-Length Encoding (RLE) to compress the string `AAAAAABBBCC` and state whether RLE is lossy or lossless. [2] (b) Explain why the developer should use lossless compression for medical reports but lossy compression for preview videos. [2]",
+      "markscheme": [
+        "Award [1 mark] for correct RLE output: `6A3B2C`.",
+        "Award [1 mark] for identifying RLE as lossless compression.",
+        "Award [1 mark] for justifying lossless for medical reports: exact bit-for-bit reconstruction is required so no diagnostic text/data is altered or lost.",
+        "Award [1 mark] for justifying lossy for preview videos: transform encoding/downsampling discards imperceptible visual/audio detail to achieve much smaller file sizes and faster streaming over limited bandwidth."
+      ],
+      "modelAnswer": "(a) Applying Run-Length Encoding (RLE) replaces each consecutive run with its count and character, compressing `AAAAAABBBCC` into `6A3B2C`. RLE is a **lossless** compression technique because the original string can be reconstructed identically. (b) Medical text reports require lossless compression because losing even a single character or number could corrupt critical patient diagnoses. Conversely, preview videos benefit from **lossy** compression (such as transform encoding and downsampling), which discards subtle frequency details imperceptible to human eyes and ears to dramatically reduce file size and network bandwidth during streaming."
+    },
+    {
+      "number": 5,
+      "commandTerm": "Calculate",
+      "marks": 4,
+      "syllabusRef": "A1.2.1, A1.2.2",
+      "question": "(a) Convert the decimal integer $187_{10}$ into 8-bit unsigned binary and hexadecimal. [2] (b) Convert the decimal integer $-5_{10}$ into 8-bit two's complement binary, showing your step-by-step working. [2]",
+      "markscheme": [
+        "Award [1 mark] for binary: $187 = 128 + 32 + 16 + 8 + 2 + 1 = 10111011_2$.",
+        "Award [1 mark] for hex: splitting into nibbles `1011` ($11 = \\text{B}$) and `1011` ($11 = \\text{B}$) gives $\\text{BB}_{16}$.",
+        "Award [1 mark] for positive binary and bit inversion: $+5 = 00000101_2 \\rightarrow \\text{invert} \\to 11111010_2$.",
+        "Award [1 mark] for adding 1 to LSB: $11111010_2 + 1 = 11111011_2$."
+      ],
+      "modelAnswer": "(a) Subtracting powers of 2 from $187$: $187 - 128 = 59$, $59 - 32 = 27$, $27 - 16 = 11$, $11 - 8 = 3$, $3 - 2 = 1$, $1 - 1 = 0$, giving 8-bit binary **$10111011_2$**. Splitting into two 4-bit nibbles `1011` ($11 = \\text{B}$) and `1011` ($11 = \\text{B}$) gives **$\\text{BB}_{16}$**. (b) To represent $-5_{10}$ in 8-bit two's complement: first write $+5_{10} = 00000101_2$; second invert all bits (one's complement) to get $11111010_2$; third add $1$ to the least significant bit to obtain **$11111011_2$**."
+    },
+    {
+      "number": 6,
+      "commandTerm": "Construct",
+      "marks": 4,
+      "syllabusRef": "A1.2.2",
+      "question": "Show step-by-step how the decimal real number $-5.75_{10}$ is encoded in the 32-bit IEEE 754 single-precision floating-point format (1 sign bit, 8-bit Excess-127 exponent, 23-bit mantissa).",
+      "markscheme": [
+        "Award [1 mark] for converting magnitude to binary and normalizing: $5.75_{10} = 101.11_2 = 1.0111_2 \\times 2^2$.",
+        "Award [1 mark] for sign bit: `1` (because the number is negative).",
+        "Award [1 mark] for biased exponent: $2 + 127 = 129_{10} = 10000001_2$.",
+        "Award [1 mark] for 23-bit mantissa (fractional part after `1.`): `01110000000000000000000`, giving `1 10000001 01110000000000000000000`."
+      ],
+      "modelAnswer": "1. Convert the magnitude $5.75_{10}$ to binary: $5 = 101_2$ and $0.75 = 0.5 + 0.25 = .11_2$, giving $101.11_2$.\n2. Normalize into the form $1.\\text{xxxxx} \\times 2^n$: shifting the binary point 2 places left yields $1.0111_2 \\times 2^2$ (exponent $n = 2$).\n3. Sign bit: `1` (negative).\n4. Biased exponent (Excess-127): $2 + 127 = 129_{10} = 10000001_2$.\n5. Mantissa (23 bits after the leading `1.`): `01110000000000000000000`.\nFinal 32-bit IEEE 754 representation: `1 10000001 01110000000000000000000`."
+    },
+    {
+      "number": 7,
+      "commandTerm": "Construct",
+      "marks": 4,
+      "syllabusRef": "A1.2.4, A1.2.5",
+      "question": "A baby monitor alarm ($X$) sounds only when the system is switched on ($A = 1$) AND either the baby is crying ($B = 1$) OR the room is too cold ($C = 1$). (a) Write the Boolean algebraic expression for $X$. [1] (b) Construct the complete 8-row truth table including an intermediate column $P = B + C$. [3]",
+      "markscheme": [
+        "Award [1 mark] for Boolean expression: $X = A \\cdot (B + C)$.",
+        "Award [1 mark] for listing all 8 binary input combinations (`000` to `111`) correctly.",
+        "Award [1 mark] for correct intermediate column $P = B + C$ (`0, 1, 1, 1, 0, 1, 1, 1`).",
+        "Award [1 mark] for correct final output column $X = A \\cdot P$ (`0, 0, 0, 0, 0, 1, 1, 1`)."
+      ],
+      "modelAnswer": "(a) $X = A \\cdot (B + C)$.\n\n(b) Complete truth table:\n| A | B | C | P = B + C | X = A · (B + C) |\n|---|---|---|-----------|-----------------|\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 1 | 0 |\n| 0 | 1 | 0 | 1 | 0 |\n| 0 | 1 | 1 | 1 | 0 |\n| 1 | 0 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 1 | 1 |\n| 1 | 1 | 0 | 1 | 1 |\n| 1 | 1 | 1 | 1 | 1 |"
+    },
+    {
+      "number": 8,
+      "commandTerm": "Simplify",
+      "marks": 4,
+      "syllabusRef": "A1.2.5",
+      "question": "Construct a 3-variable Karnaugh Map (using Gray code column ordering) for the Boolean function $F(A, B, C) = A'B'C + A'BC + AB'C + ABC$, group the adjacent 1s, and derive the simplified Boolean expression.",
+      "markscheme": [
+        "Award [1 mark] for setting up a 3-variable K-map with Gray code headers (`00, 01, 11, 10` for $BC$ and `0, 1` for $A$).",
+        "Award [1 mark] for placing `1`s in cells `(A=0, BC=01)`, `(A=0, BC=11)`, `(A=1, BC=01)`, `(A=1, BC=11)` and `0`s elsewhere.",
+        "Award [1 mark] for forming a single maximal rectangular group of four `1`s covering columns `01` and `11` across both rows.",
+        "Award [1 mark] for concluding the simplified expression $F = C$ (since both $A$ and $B$ change within the group, while $C = 1$ remains constant)."
+      ],
+      "modelAnswer": "Using Gray code column headers `00, 01, 11, 10` for $BC$ and rows `A=0`, `A=1`:\n\n| A \\ BC | 00 | 01 | 11 | 10 |\n|--------|----|----|----|----|\n| A = 0  | 0  | **1** | **1** | 0 |\n| A = 1  | 0  | **1** | **1** | 0 |\n\nAll four `1`s form a single $2 \\times 2$ rectangular group (power of 2) spanning rows `A=0, 1` and columns `BC=01, 11`. Within this group, $A$ changes (`0` to `1`) and $B$ changes (`0` to `1`), leaving only $C = 1$ constant. Therefore, the simplified expression is **$F = C$**."
+    },
+    {
+      "number": 9,
+      "commandTerm": "Compare",
+      "marks": 4,
+      "syllabusRef": "A1.3.3, A1.3.4",
+      "question": "(a) Compare Round Robin scheduling and Priority scheduling in an operating system, noting one trade-off of each. [2] (b) Explain why modern laptops use interrupt handling rather than polling for keyboard input. [2]",
+      "markscheme": [
+        "Award [1 mark] for Round Robin: gives each process a fixed time quantum in a circular queue for fairness, but a quantum that is too small creates high context-switching overhead.",
+        "Award [1 mark] for Priority Scheduling: executes highest-priority critical tasks first, but risks starvation of low-priority processes.",
+        "Award [1 mark] for interrupt efficiency: keyboard presses are sporadic; interrupts let the CPU run other tasks or sleep until a keystroke triggers an IRQ and jumps to the ISR.",
+        "Award [1 mark] for polling drawback: polling would waste CPU cycles continuously checking the keyboard status register, draining laptop battery."
+      ],
+      "modelAnswer": "(a) **Round Robin** assigns every ready process a fixed time slice (quantum) and rotates preempted processes to the back of the queue, ensuring fair responsiveness—though choosing too small a quantum causes excessive context-switching overhead. **Priority scheduling** runs the highest-priority process first so urgent tasks finish quickly, but low-priority processes can suffer **starvation** if high-priority tasks keep arriving. (b) Laptops use **interrupt handling** for keyboards because keystrokes occur sporadically; an interrupt lets the CPU perform other work or stay in low-power idle until a keystroke sends an IRQ, prompting the CPU to save context and run the keyboard ISR. **Polling** would force the CPU to waste cycles and battery continuously checking whether a key was pressed."
+    },
+    {
+      "number": 10,
+      "commandTerm": "Explain",
+      "marks": 6,
+      "syllabusRef": "A1.3.5, A1.3.6, A1.3.7",
+      "question": "An automated agricultural irrigation system uses soil moisture sensors and motorized water valves. (a) Explain how the sensors, transducers, controller, and actuators form a closed-loop feedback control system. [4] (b) Explain how a binary semaphore (mutex) prevents data corruption if two concurrent OS processes attempt to write sensor readings to the same log file. [2]",
+      "markscheme": [
+        "Award [1 mark] for Sensors: measure physical soil moisture levels continuously.",
+        "Award [1 mark] for Transducers: convert analogue sensor/physical signals into digital electrical signals readable by the controller (and controller signals to actuator energy).",
+        "Award [1 mark] for Controller & Feedback comparison: compares measured moisture against the target setpoint and decides whether water is needed.",
+        "Award [1 mark] for Actuators & Loop closure: motorized valve actuators open/close to water crops, changing soil moisture, which sensors re-measure in a continuous closed loop.",
+        "Award [1 mark] for mutex initialization/locking: binary semaphore starts at `1`; Process A atomically sets it to `0` before writing to the log file.",
+        "Award [1 mark] for blocking & release: Process B sees `0` and is blocked until Process A finishes and resets the semaphore to `1`, enforcing mutual exclusion."
+      ],
+      "modelAnswer": "(a) In this closed-loop control system, **sensors** continuously measure physical soil moisture levels, and **transducers** convert those analogue readings into digital electrical signals for the **controller** (microprocessor). The controller compares the current moisture against a target setpoint; if the soil is too dry, it sends commands to **actuators** (motorized water valves) to open and irrigate the field. As water increases soil moisture, the sensors detect the new state and feed updated data back to the controller, which closes the valves once the setpoint is reached. (b) To prevent two processes from corrupting the shared log file simultaneously, a **binary semaphore (mutex)** is initialized to `1` (available). When Process A writes, it atomically decrements the semaphore to `0` (locked); if Process B attempts to write, it sees `0` and is blocked until Process A finishes and signals the semaphore back to `1`, guaranteeing mutual exclusion."
+    },
+    {
+      "number": 11,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A1.1.6",
+      "question": "Explain how instruction pipelining improves CPU throughput, and explain why conditional branch instructions can reduce pipeline efficiency.",
+      "markscheme": [
+        "[2] **Pipelining throughput**: Overlaps the Fetch, Decode, and Execute stages of consecutive instructions (while Instruction 1 executes, Instruction 2 is decoded and Instruction 3 is fetched), completing roughly one instruction per clock cycle once full.",
+        "[2] **Branch hazard / stall**: A conditional branch (`IF ... GOTO`) means the CPU does not know which next instruction address to fetch until the branch condition is evaluated; mispredicted speculatively fetched instructions must be flushed, causing pipeline stalls (bubbles)."
+      ],
+      "modelAnswer": "**Instruction pipelining** divides the Fetch–Decode–Execute cycle into discrete hardware stages so multiple instructions are processed concurrently—like an assembly line. While instruction $i$ is in the Execute stage, instruction $i+1$ is in Decode and instruction $i+2$ is in Fetch. Once the pipeline is full, the CPU completes approximately one instruction per clock cycle rather than waiting for an entire instruction to finish before fetching the next, significantly increasing instruction **throughput**.\n\nHowever, **conditional branch instructions** introduce **control hazards**: the CPU cannot be certain which instruction follows the branch until the condition is resolved in the Execute stage. If the CPU's branch predictor guesses wrong, all speculatively fetched and decoded instructions in the pipeline must be discarded (**flushed**), creating idle clock cycles (**pipeline stalls**) and reducing effective throughput."
+    },
+    {
+      "number": 12,
+      "commandTerm": "Compare",
+      "marks": 4,
+      "syllabusRef": "A1.1.8",
+      "question": "Compare Infrastructure as a Service (IaaS), Platform as a Service (PaaS), and Software as a Service (SaaS) in terms of customer control and maintenance responsibility.",
+      "markscheme": [
+        "[1] **IaaS**: Provider manages physical hardware, networking, and virtualization; customer manages OS, runtime, middleware, and application (highest control, highest maintenance).",
+        "[1] **PaaS**: Provider also manages OS, runtime, and scaling; customer only deploys and manages application code and data.",
+        "[1] **SaaS**: Provider manages the entire stack including the application; customer only configures user settings and data (lowest control, lowest maintenance).",
+        "[1] Clear comparative trade-off (flexibility/customization vs. operational simplicity/vendor lock-in)."
+      ],
+      "modelAnswer": "Cloud computing models trade off customer control against provider-managed maintenance:\n- **IaaS (Infrastructure as a Service):** The cloud provider supplies virtualized compute, storage, and networking, while the customer installs and patches the operating system, runtime, and applications. This offers maximum architectural control but requires the most sysadmin effort.\n- **PaaS (Platform as a Service):** The provider manages the underlying hardware, OS, and language runtime; the customer focuses solely on writing and deploying application code and data. This speeds up development while limiting low-level OS customization.\n- **SaaS (Software as a Service):** The provider manages the entire stack end-to-end; users simply log in via a browser or app (e.g., Google Workspace). Maintenance is near zero, but customization is restricted to built-in settings."
+    },
+    {
+      "number": 13,
+      "commandTerm": "Calculate",
+      "marks": 4,
+      "syllabusRef": "A1.2.1, A1.2.3",
+      "question": "(a) Represent $-42_{10}$ in 8-bit two's complement binary. [2 marks]\n(b) Convert the hexadecimal color code `#3A7F` into 16-bit binary and state why hexadecimal is preferred by programmers over raw binary. [2 marks]",
+      "markscheme": [
+        "[2] (a) $+42_{10} = 00101010_2$. Invert bits $\\rightarrow 11010101_2$; add $1 \\rightarrow \\mathbf{11010110_2}$.",
+        "[2] (b) `3` $= 0011$, `A` $= 1010$, `7` $= 0111$, `F` $= 1111$ $\\rightarrow \\mathbf{0011\\,1010\\,0111\\,1111_2}$. Hexadecimal is preferred because each hex digit maps cleanly to 4 bits (a nibble), making long binary values compact and less error-prone for humans to read/write."
+      ],
+      "modelAnswer": "**(a)** Start with $+42_{10}$ in 8-bit unsigned binary: $32 + 8 + 2 = 00101010_2$.\n1. Invert all bits (one's complement): $11010101_2$\n2. Add $1$: $11010101_2 + 1 = \\mathbf{11010110_2}$.\n\n**(b)** Convert each hexadecimal digit to 4-bit binary:\n- `3` $= 0011$, `A` $(10) = 1010$, `7` $= 0111$, `F` $(15) = 1111$\n- Result: $\\mathbf{0011\\,1010\\,0111\\,1111_2}$.\n\nProgrammers prefer hexadecimal because 1 hex digit represents exactly 4 bits (one nibble), compressing long 16-, 32-, or 64-bit strings into compact, readable codes with fewer transcription errors."
+    },
+    {
+      "number": 14,
+      "commandTerm": "Simplify",
+      "marks": 4,
+      "syllabusRef": "A1.2.4, A1.2.5",
+      "question": "A logic circuit computes $Y = (A \\cdot B) + (A \\cdot \\overline{B})$.\n(a) Construct the truth table for $Y$. [2 marks]\n(b) Simplify the expression algebraically and state the equivalent hardware simplification. [2 marks]",
+      "markscheme": [
+        "[2] (a) Complete 4-row truth table for $(A, B) \\in \\{(0,0), (0,1), (1,0), (1,1)\\}$ yielding $Y = 0, 0, 1, 1$ respectively.",
+        "[2] (b) Factor $A$: $Y = A \\cdot (B + \\overline{B}) = A \\cdot 1 = \\mathbf{A}$. Equivalent hardware: remove all logic gates and connect input $A$ directly to output $Y$."
+      ],
+      "modelAnswer": "**(a) Truth Table:**\n- $A=0, B=0 \\implies Y = (0 \\cdot 0) + (0 \\cdot 1) = 0$\n- $A=0, B=1 \\implies Y = (0 \\cdot 1) + (0 \\cdot 0) = 0$\n- $A=1, B=0 \\implies Y = (1 \\cdot 0) + (1 \\cdot 1) = 1$\n- $A=1, B=1 \\implies Y = (1 \\cdot 1) + (1 \\cdot 0) = 1$\n\n**(b) Algebraic Simplification:**\n$$Y = (A \\cdot B) + (A \\cdot \\overline{B}) = A \\cdot (B + \\overline{B}) = A \\cdot 1 = A$$\nThe entire 3-gate circuit simplifies to a **direct wire from input $A$ to output $Y$** (input $B$ has no effect), saving silicon area, power, and propagation delay."
+    },
+    {
+      "number": 15,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A1.3.1, A1.3.2",
+      "question": "Explain how virtual memory enables a computer with 8 GB of physical RAM to run applications requiring 12 GB of memory, and explain the phenomenon of thrashing.",
+      "markscheme": [
+        "[2] **Virtual memory & paging**: The OS divides programs into fixed-size **pages** and physical RAM into **frames**, mapping virtual addresses to physical frames via a page table; inactive pages are swapped out to a **pagefile/swap space** on secondary storage (SSD/HDD) so active pages fit in 8 GB RAM.",
+        "[2] **Thrashing**: Occurs when active working sets exceed physical RAM, forcing the OS to continuously swap pages back and forth between RAM and slow disk/SSD—causing CPU utilization to plummet as the system spends most of its time paging."
+      ],
+      "modelAnswer": "**Virtual memory** abstracts physical memory by giving each process a contiguous virtual address space divided into fixed-size **pages**, while physical RAM is divided into matching **frames**. The OS and Memory Management Unit (MMU) track where each page resides using a **page table**. When active programs require 12 GB on an 8 GB RAM machine, the OS keeps only currently needed pages in RAM and moves inactive pages to a **swap space (pagefile)** on the SSD/HDD, swapping them back in on demand.\n\n**Thrashing** occurs when the combined active working sets of running programs exceed physical RAM. The OS is forced to constantly evict pages that are immediately needed again, spending nearly all its time transferring pages between RAM and much slower secondary storage rather than executing instructions—causing severe system slowdown."
+    },
+    {
+      "number": 16,
+      "commandTerm": "Distinguish",
+      "marks": 4,
+      "syllabusRef": "A1.3.5, A1.3.7",
+      "question": "Distinguish between an open-loop and a closed-loop control system, and explain the roles of sensors, an ADC, and actuators in a smart home thermostat.",
+      "markscheme": [
+        "[2] **Open-loop vs. closed-loop**: Open-loop runs on a fixed schedule/input without measuring output (e.g., a timed heater), whereas closed-loop continuously measures the output via sensors and uses **feedback** to adjust inputs toward a target setpoint.",
+        "[2] **Thermostat components**: Temperature **sensor** outputs an analog voltage; **ADC** (Analog-to-Digital Converter) digitizes it for the microcontroller; microcontroller compares reading to setpoint and signals **actuators** (relay/valve) to switch heating/cooling on or off."
+      ],
+      "modelAnswer": "An **open-loop control system** executes commands based solely on pre-set instructions or timers without checking the actual result (e.g., a space heater on a fixed 30-minute timer). A **closed-loop control system** continuously monitors the environment via sensors and feeds that measurement back to the controller to dynamically correct deviations from a target setpoint.\n\nIn a **smart home thermostat** (closed-loop): a **temperature sensor** measures room heat as a continuous analog signal; an **ADC (Analog-to-Digital Converter)** converts this into binary data for the microcontroller; the controller compares the reading against the user's target temperature and sends a control signal to an **actuator** (such as a furnace relay or smart radiator valve) to turn heating on or off."
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "unitId": "math-ai-hl-unit-3-functions",
+  "subject": "math-ai-hl",
+  "title": "Unit 3: Functions & Models — Practice Question Bank",
+  "description": "16 IB Math AI HL exam-style questions covering 3.01–3.09.",
+  "questions": [
+    {
+      "number": 1,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "3.01 Functions & Straight Lines",
+        "3.01 Perpendicular Bisectors"
+      ],
+      "prompt": "Point $A$ has coordinates $(x, 4)$ and point $B$ has coordinates $(9, y)$. $M$ is the midpoint of $[AB]$ and has coordinates $(-2, 7)$.\n(a) Find the value of $x$ and the value of $y$. [3 marks]\n(b) The line $l_1$ passes through $A$ and $B$. Find the equation of $l_1$ in the form $ax + by + d = 0$, where $a, b, d \\in \\mathbb{Z}$. [3 marks]",
+      "markscheme": [
+        "(M1) Equating midpoint coordinates: $\\frac{x + 9}{2} = -2$ and $\\frac{4 + y}{2} = 7$.",
+        "(A1) $x = -13$.",
+        "(A1) $y = 10$.",
+        "(M1) Gradient $m = \\frac{10 - 4}{9 - (-13)} = \\frac{6}{22} = \\frac{3}{11}$.",
+        "(M1) Substituting into point-slope form $y - 4 = \\frac{3}{11}(x + 13)$.",
+        "(A1) $3x - 11y + 83 = 0$."
+      ],
+      "modelAnswer": "**(a)** Using the midpoint formula $M = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)$:\n$$\\frac{x + 9}{2} = -2 \\implies x + 9 = -4 \\implies x = -13$$\n$$\\frac{4 + y}{2} = 7 \\implies 4 + y = 14 \\implies y = 10$$\nThus $A(-13, 4)$ and $B(9, 10)$.\n\n**(b)** Gradient of $l_1$:\n$$m = \\frac{10 - 4}{9 - (-13)} = \\frac{6}{22} = \\frac{3}{11}$$\nUsing point-slope form with $A(-13, 4)$:\n$$y - 4 = \\frac{3}{11}(x + 13) \\implies 11y - 44 = 3x + 39 \\implies 3x - 11y + 83 = 0$$"
+    },
+    {
+      "number": 2,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "3.02 Composition Functions",
+        "3.03 Inverse Functions"
+      ],
+      "prompt": "The perimeter, $P$, and the area, $A$, of a square with side length $x$ ($x > 0$) are given by $P = 4x$ and $A = x^2$.\n(a) Find an expression for:\n  (i) $P$ in terms of $A$; [2 marks]\n  (ii) $A$ in terms of $P$. [2 marks]\n(b) Viewing $P$ as a function of side length $x$ ($P(x) = 4x$) and $A$ as a function of side length $x$ ($A(x) = x^2$), find the value of $k > 0$ such that $P^{-1}(40) = A(k)$. [2 marks]",
+      "markscheme": [
+        "(M1) Expressing $x = \\sqrt{A}$.",
+        "(A1) $P(A) = 4\\sqrt{A}$.",
+        "(M1) Expressing $x = \\frac{P}{4}$.",
+        "(A1) $A(P) = \\frac{P^2}{16}$.",
+        "(M1) Finding $P^{-1}(40) = 10$ and equating $k^2 = 10$.",
+        "(A1) $k = \\sqrt{10}$ (or $3.16$)."
+      ],
+      "modelAnswer": "**(a)**\n(i) Since $A = x^2$ and $x > 0$, $x = \\sqrt{A}$. Substituting into $P = 4x$ gives $P(A) = 4\\sqrt{A}$.\n(ii) Since $P = 4x$, $x = \\frac{P}{4}$. Substituting into $A = x^2$ gives $A(P) = \\left(\\frac{P}{4}\\right)^2 = \\frac{P^2}{16}$.\n\n**(b)** From $P(x) = 4x$, $P^{-1}(40)$ is the side length $x$ with perimeter $40$: $4x = 40 \\implies P^{-1}(40) = 10$.\nEquating $A(k) = 10$:\n$$k^2 = 10 \\implies k = \\sqrt{10} \\approx 3.16 \\quad (k > 0)$$"
+    },
+    {
+      "number": 3,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "3.04 Parent Functions & Transformations"
+      ],
+      "prompt": "Let $f(x) = \\frac{1}{x}$. The graph of $y = g(x)$ is obtained from $y = f(x)$ by a vertical stretch of scale factor $3$, followed by a translation of $2$ units to the left and $5$ units downward.\n(a) Write down the equation of $g(x)$. [2 marks]\n(b) State the equations of the vertical and horizontal asymptotes of $y = g(x)$. [2 marks]\n(c) Find the coordinates of the $x$-intercept and $y$-intercept of $y = g(x)$. [2 marks]",
+      "markscheme": [
+        "(M1) Applying vertical stretch $3f(x)$ and shift $(x+2, -5)$.",
+        "(A1) $g(x) = \\frac{3}{x + 2} - 5$.",
+        "(A1) Vertical asymptote $x = -2$.",
+        "(A1) Horizontal asymptote $y = -5$.",
+        "(A1) $x$-intercept $(-1.4, 0)$ (or $(-\\frac{7}{5}, 0)$).",
+        "(A1) $y$-intercept $(0, -3.5)$ (or $(0, -\\frac{7}{2})$)."
+      ],
+      "modelAnswer": "**(a)** Vertical stretch s.f. $3$ gives $\\frac{3}{x}$; translating $2$ left replaces $x$ with $x + 2$; translating $5$ down subtracts $5$:\n$$g(x) = \\frac{3}{x + 2} - 5$$\n\n**(b)**\n- Vertical asymptote: $x = -2$.\n- Horizontal asymptote: $y = -5$.\n\n**(c)**\n- $x$-intercept ($g(x) = 0$): $\\frac{3}{x + 2} = 5 \\implies x + 2 = \\frac{3}{5} \\implies x = -1.4$, so $(-1.4, 0)$.\n- $y$-intercept ($x = 0$): $g(0) = \\frac{3}{2} - 5 = -3.5$, so $(0, -3.5)$."
+    },
+    {
+      "number": 4,
+      "paper": "Paper 1",
+      "marks": 7,
+      "commandTerm": "Justify",
+      "topicsCovered": [
+        "3.06 Spearman's Rank Correlation",
+        "3.09 Coefficient of Determination"
+      ],
+      "prompt": "A botanist records the daily sunlight hours $x$ and growth rate $y$ (mm/day) of 6 seedlings:\n\n| Sunlight $x$ (h) | 2 | 4 | 5 | 7 | 9 | 12 |\n|---|---|---|---|---|---|---|\n| Growth $y$ (mm/day) | 1.1 | 1.8 | 2.6 | 4.5 | 8.2 | 16.4 |\n\n(a) Use your GDC to find Pearson's correlation coefficient $r_p$ and the linear regression coefficient of determination $R^2$. [2 marks]\n(b) Calculate Spearman's rank correlation coefficient, $r_s$. [2 marks]\n(c) Explain why $r_s = 1$ even though $r_p < 1$, and state which coefficient better describes the relationship. [3 marks]",
+      "markscheme": [
+        "(A1) $r_p = 0.938$ (3 s.f.).",
+        "(A1) $R^2 = 0.880$ (3 s.f.).",
+        "(M1) Ranking $x$ and $y$ from $1$ to $6$.",
+        "(A1) $r_s = 1$.",
+        "(R1) $y$ increases strictly with $x$ (monotonic), so ranks match perfectly.",
+        "(R1) Growth accelerates non-linearly (concave up), reducing linear fit $r_p$.",
+        "(A1) $r_s$ better describes the relationship because it is non-linear monotonic."
+      ],
+      "modelAnswer": "**(a)** Entering $x$ in `L1` and $y$ in `L2` with `DiagnosticOn` and running `LinReg(ax+b)` gives:\n$$r_p = 0.938, \\qquad R^2 = 0.880 \\quad (3\\text{ s.f.})$$\n\n**(b)** Both $x$ and $y$ are strictly increasing, so their ranks are both $(1, 2, 3, 4, 5, 6)$:\n$$r_s = 1$$\n\n**(c)** As sunlight increases, growth rate increases at an accelerating (non-linear) rate. Because $y$ is **strictly monotonic**, all ranks agree ($r_s = 1$), whereas the curvature pulls points off a straight line ($r_p = 0.938 < 1$). **Spearman's $r_s$** better describes the relationship because it captures non-linear monotonicity without assuming linearity."
+    },
+    {
+      "number": 5,
+      "paper": "Paper 2",
+      "marks": 11,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "3.01 Straight Lines & Perpendicular Bisectors",
+        "3.04 Logarithmic Functions"
+      ],
+      "prompt": "Consider the function $f(x) = 5 - \\log_{10}(6 - 4x)$.\n(a) State the largest possible domain of $f$. [2 marks]\n(b) The line $l_1$ intersects the graph of $f$ at points $A(-1, y)$ and $B(x, 5)$. Find the exact values of $x$ and $y$. [3 marks]\n(c) Find the equation of $l_1$ in the form $y = mx + c$, where $m$ and $c$ are fractions. [2 marks]\n(d) The line $l_2$ is the perpendicular bisector of $[AB]$. Find the equation of $l_2$ in the form $ax + by + d = 0$, where $a, b, d \\in \\mathbb{Z}$. [4 marks]",
+      "markscheme": [
+        "(M1) Setting argument $6 - 4x > 0$.",
+        "(A1) $x < 1.5$ (or $x < \\frac{3}{2}$).",
+        "(A1) $y = f(-1) = 5 - \\log_{10}(10) = 4$, so $A(-1, 4)$.",
+        "(M1) Setting $5 - \\log_{10}(6 - 4x) = 5 \\implies \\log_{10}(6 - 4x) = 0 \\implies 6 - 4x = 1$.",
+        "(A1) $x = \\frac{5}{4}$ ($1.25$), so $B\\left(\\frac{5}{4}, 5\\right)$.",
+        "(M1) $m = \\frac{5 - 4}{5/4 - (-1)} = \\frac{1}{9/4} = \\frac{4}{9}$.",
+        "(A1) $y = \\frac{4}{9}x + \\frac{40}{9}$.",
+        "(A1) Midpoint $M = \\left(\\frac{1}{8}, \\frac{9}{2}\\right)$.",
+        "(A1) Perpendicular gradient $m_\\perp = -\\frac{9}{4}$.",
+        "(M1) Substituting $M$ and $m_\\perp$ into point-slope form.",
+        "(A1) $72x + 32y - 153 = 0$."
+      ],
+      "modelAnswer": "**(a)** The logarithm requires $6 - 4x > 0 \\implies 4x < 6 \\implies x < \\frac{3}{2}$ ($1.5$).\n\n**(b)**\n- At $A(-1, y)$: $y = 5 - \\log_{10}(6 - 4(-1)) = 5 - \\log_{10}(10) = 5 - 1 = 4$. Thus $A(-1, 4)$.\n- At $B(x, 5)$: $5 - \\log_{10}(6 - 4x) = 5 \\implies \\log_{10}(6 - 4x) = 0 \\implies 6 - 4x = 10^0 = 1 \\implies x = \\frac{5}{4}$. Thus $B\\left(\\frac{5}{4}, 5\\right)$.\n\n**(c)** Gradient of $l_1$: $m = \\frac{5 - 4}{5/4 - (-1)} = \\frac{1}{9/4} = \\frac{4}{9}$.\nUsing $A(-1, 4)$: $y - 4 = \\frac{4}{9}(x + 1) \\implies y = \\frac{4}{9}x + \\frac{40}{9}$.\n\n**(d)** Midpoint of $[AB]$:\n$$M = \\left(\\frac{-1 + 5/4}{2},\\; \\frac{4 + 5}{2}\\right) = \\left(\\frac{1}{8},\\; \\frac{9}{2}\\right)$$\nPerpendicular gradient: $m_\\perp = -\\frac{9}{4}$.\nEquation of $l_2$:\n$$y - \\frac{9}{2} = -\\frac{9}{4}\\left(x - \\frac{1}{8}\\right)$$\nMultiply through by $32$:\n$$32y - 144 = -72x + 9 \\implies 72x + 32y - 153 = 0$$"
+    },
+    {
+      "number": 6,
+      "paper": "Paper 2",
+      "marks": 12,
+      "commandTerm": "Evaluate",
+      "topicsCovered": [
+        "3.07 Quadratic & Cubic Models",
+        "3.09 Coefficient of Determination"
+      ],
+      "stimulus": "A café owner tests how the selling price $p$ (in dollars) of a specialty latte affects daily profit $P$ (in dollars). Data from 6 test weeks are recorded:\n\n| Price $p$ ($) | 3.00 | 4.00 | 5.00 | 6.00 | 7.00 | 8.00 |\n|---|---|---|---|---|---|---|\n| Daily Profit $P$ ($) | 120 | 215 | 270 | 282 | 250 | 175 |",
+      "prompt": "(a) Use your GDC to find:\n  (i) a quadratic regression model $P(p) = ap^2 + bp + c$; [2 marks]\n  (ii) a cubic regression model $P_3(p) = dp^3 + ep^2 + fp + g$. [2 marks]\n(b) State the $R^2$ value for both models and explain why the quadratic model is preferred over the cubic model despite a slightly lower $R^2$. [3 marks]\n(c) Using the quadratic model, find the price $p$ that maximizes daily profit and the predicted maximum profit. [3 marks]\n(d) Find the break-even prices where $P(p) = 0$ and state a reasonable domain for the profit model. [2 marks]",
+      "markscheme": [
+        "(A1)(A1) $P(p) = -21.25p^2 + 244.75p - 423.5$ (accept 3 s.f.: $-21.3p^2 + 245p - 424$).",
+        "(A1)(A1) $P_3(p) = 0.0926p^3 - 22.78p^2 + 252.8p - 436.9$ (3 s.f.).",
+        "(A1) Quadratic $R^2 = 0.999$, Cubic $R^2 = 0.999$ (more precisely $0.9991$ vs $0.9991$).",
+        "(R2) Quadratic already explains $99.9\\%$ of variation with fewer parameters (parsimony), avoids overfitting, and matches economic profit-curve theory (single peak).",
+        "(M1) Using vertex $p = -\\frac{b}{2a}$ or GDC maximum.",
+        "(A1) Optimal price $p \\approx \\$5.76$.",
+        "(A1) Maximum profit $P_{\\max} \\approx \\$281$.",
+        "(A1) Roots $p \\approx \\$2.12$ and $p \\approx \\$9.40$; domain $2.12 \\leq p \\leq 9.40$."
+      ],
+      "modelAnswer": "**(a)** Using GDC `STAT -> CALC`:\n(i) `QuadReg`: $P(p) = -21.25p^2 + 244.75p - 423.5$ (or $-21.3p^2 + 245p - 424$ to 3 s.f.).\n(ii) `CubicReg`: $P_3(p) = 0.0926p^3 - 22.78p^2 + 252.8p - 436.9$ (3 s.f.).\n\n**(b)** Both models achieve $R^2 \\approx 0.999$ ($99.9\\%$). The quadratic model is preferred by **parsimony**: it explains virtually all variation with fewer parameters, avoids **overfitting** random noise, and guarantees a single global maximum rather than turning upward again at extreme prices.\n\n**(c)** Using GDC `CALC -> maximum` (or $p = -\\frac{244.75}{2(-21.25)}$):\n- Optimal price: $p = \\$5.76$.\n- Predicted maximum daily profit: $P(5.759) \\approx \\$281$.\n\n**(d)** Solving $-21.25p^2 + 244.75p - 423.5 = 0$ on GDC gives $p \\approx \\$2.12$ and $p \\approx \\$9.40$.\nReasonable domain (non-negative profit): $2.12 \\leq p \\leq 9.40$."
+    },
+    {
+      "number": 7,
+      "paper": "Paper 2",
+      "marks": 11,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "3.08 Rational Functions & Direct/Indirect Variation",
+        "3.03 Inverse Functions"
+      ],
+      "stimulus": "A sound engineer measures the sound intensity $I$ (in $\\text{W/m}^2$) from a stage speaker at various distances $d$ (in metres):\n\n| Distance $d$ (m) | 2 | 4 | 6 | 10 |\n|---|---|---|---|---|\n| Intensity $I$ ($\\text{W/m}^2$) | 12.5 | 3.13 | 1.39 | 0.50 |",
+      "prompt": "(a) Use GDC power regression (`PwrReg`) to fit a model of the form $I = a d^b$ and state $R^2$. [3 marks]\n(b) Round $b$ to the nearest integer to write down the theoretical inverse-square model $I(d) = \\frac{a}{d^2}$ using $d = 2, I = 12.5$. [2 marks]\n(c) Calculate the predicted sound intensity at a distance of $d = 25\\text{ m}$. [2 marks]\n(d) Find $I^{-1}(I)$ for $d > 0$ and use it to find the distance at which sound intensity is $0.20\\text{ W/m}^2$. [4 marks]",
+      "markscheme": [
+        "(M1) Entering $d$ in `L1`, $I$ in `L2` and running `PwrReg`.",
+        "(A1) $I = 50.0 \\, d^{-2.00}$ (3 s.f.).",
+        "(A1) $R^2 = 1.00$ (or $0.99999$).",
+        "(M1) Substituting $(2, 12.5)$ into $I = \\frac{a}{d^2}$.",
+        "(A1) $a = 50 \\implies I(d) = \\frac{50}{d^2}$.",
+        "(M1)(A1) $I(25) = \\frac{50}{625} = 0.08\\text{ W/m}^2$.",
+        "(M1) Swapping variables and solving $d = \\sqrt{\\frac{50}{I}}$.",
+        "(A1) $I^{-1}(x) = \\sqrt{\\frac{50}{x}}$ ($x > 0$).",
+        "(M1)(A1) $d = \\sqrt{\\frac{50}{0.20}} = \\sqrt{250} \\approx 15.8\\text{ m}$."
+      ],
+      "modelAnswer": "**(a)** Running `PwrReg` on `L1, L2` gives:\n$$I = 50.0\\,d^{-2.00}, \\qquad R^2 = 1.000$$\n\n**(b)** With $b = -2$ and $(2, 12.5)$:\n$$12.5 = \\frac{a}{2^2} \\implies a = 50 \\implies I(d) = \\frac{50}{d^2} \\quad (d > 0)$$\n\n**(c)** At $d = 25\\text{ m}$:\n$$I(25) = \\frac{50}{25^2} = \\frac{50}{625} = 0.08\\text{ W/m}^2$$\n\n**(d)** Swap $d$ and $I$ in $I = \\frac{50}{d^2}$:\n$$x = \\frac{50}{y^2} \\implies y^2 = \\frac{50}{x} \\implies I^{-1}(x) = \\sqrt{\\frac{50}{x}} \\quad (x > 0)$$\nAt $x = 0.20\\text{ W/m}^2$:\n$$d = \\sqrt{\\frac{50}{0.20}} = \\sqrt{250} = 5\\sqrt{10} \\approx 15.8\\text{ m}$$"
+    },
+    {
+      "number": 8,
+      "paper": "Paper 2",
+      "marks": 12,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "3.01 Piecewise Functions",
+        "3.02 Composition Functions",
+        "3.03 Inverse Functions"
+      ],
+      "prompt": "A logistics company models its delivery fee $C(w)$ (in dollars) for a parcel of mass $w\\text{ kg}$ ($0 < w \\leq 20$) as:\n$$C(w) = \\begin{cases} 12, & 0 < w \\leq 5 \\\\ 2w + 2, & 5 < w \\leq 20 \\end{cases}$$\n(a) Evaluate $C(4)$ and $C(12)$. [2 marks]\n(b) Explain why $C(w)$ does **not** have an inverse function on $(0, 20]$, and state the largest sub-domain on which $C$ is one-to-one. [3 marks]\n(c) On the restricted domain $5 < w \\leq 20$, find $C^{-1}(x)$ and state its domain. [3 marks]\n(d) A 15% fuel surcharge function is defined by $S(c) = 1.15c$. Find $(S \\circ C)(w)$ for $5 < w \\leq 20$ and use it to calculate the total fee for a $14\\text{ kg}$ parcel. [4 marks]",
+      "markscheme": [
+        "(A1) $C(4) = 12$.",
+        "(A1) $C(12) = 2(12) + 2 = 26$.",
+        "(R1) On $(0, 5]$, $C(w) = 12$ is constant (many-to-one), failing the horizontal line test.",
+        "(A1)(A1) Largest one-to-one sub-domain: $5 < w \\leq 20$ (or $5 \\leq w \\leq 20$ since $2(5)+2 = 12$).",
+        "(M1) Solving $x = 2y + 2$ for $y$.",
+        "(A1) $C^{-1}(x) = \\frac{x - 2}{2}$.",
+        "(A1) Domain of $C^{-1}$: $12 < x \\leq 42$.",
+        "(M1)(A1) $(S \\circ C)(w) = 1.15(2w + 2) = 2.30w + 2.30$.",
+        "(M1)(A1) $(S \\circ C)(14) = 2.30(14) + 2.30 = \\$34.50$."
+      ],
+      "modelAnswer": "**(a)** $C(4) = \\$12$; $C(12) = 2(12) + 2 = \\$26$.\n\n**(b)** On $(0, 5]$, $C(w) = 12$ is a horizontal segment, so infinitely many weights map to $\\$12$, failing the **horizontal line test**. Because $2(5) + 2 = 12$, the function is strictly increasing on $5 \\leq w \\leq 20$ (or $5 < w \\leq 20$).\n\n**(c)** On $5 < w \\leq 20$, $C(w) = 2w + 2$ has range $12 < y \\leq 42$. Swapping $x$ and $y$:\n$$x = 2y + 2 \\implies C^{-1}(x) = \\frac{x - 2}{2}, \\quad 12 < x \\leq 42$$\n\n**(d)** For $5 < w \\leq 20$:\n$$(S \\circ C)(w) = S(2w + 2) = 1.15(2w + 2) = 2.30w + 2.30$$\nFor $w = 14\\text{ kg}$:\n$$(S \\circ C)(14) = 2.30(14) + 2.30 = 32.20 + 2.30 = \\$34.50$$"
+    },
+    {
+      "number": 9,
+      "paper": "Paper 3",
+      "marks": 20,
+      "commandTerm": "Investigate",
+      "topicsCovered": [
+        "3.06 Spearman's Rank Correlation",
+        "3.07 Quadratic & Cubic Models",
+        "3.09 Coefficient of Determination"
+      ],
+      "stimulus": "An environmental scientist investigates how water temperature $T$ ($^\\circ\\text{C}$) affects dissolved oxygen saturation $D$ (mg/L) and algal growth rate $G$ (units/day) in a lake. Measurements at 6 temperatures are recorded:\n\n| $T$ ($^\\circ\\text{C}$) | 5 | 10 | 15 | 20 | 25 | 30 |\n|---|---|---|---|---|---|---|\n| $D$ (mg/L) | 12.8 | 11.3 | 10.1 | 9.1 | 8.3 | 7.6 |\n| $G$ (units/day) | 1.2 | 2.8 | 5.1 | 7.2 | 6.4 | 3.0 |",
+      "prompt": "(a) **Part A — Dissolved Oxygen ($D$ vs. $T$):**\n  (i) Calculate Pearson's $r_p$ and Spearman's $r_s$ between $T$ and $D$. [3 marks]\n  (ii) Fit a linear model $\\hat{D} = mT + c$ and state $R^2$. [2 marks]\n  (iii) Fit a quadratic model $D_q(T) = aT^2 + bT + c$ and state $R^2$. [2 marks]\n  (iv) Compare the residuals at $T = 5^\\circ\\text{C}$ and $T = 30^\\circ\\text{C}$ for both models, and justify which model is more reliable for $T \\in [5, 30]$. [3 marks]\n\n(b) **Part B — Algal Growth ($G$ vs. $T$):**\n  (i) Compute $SS_{\\text{tot}}$ for the algal growth data $G$. [3 marks]\n  (ii) Fit a quadratic model $G_q(T)$ to $(T, G)$ using your GDC, state its $R^2$, and calculate $SS_{\\text{res}}$ from $R^2$ and $SS_{\\text{tot}}$. [4 marks]\n  (iii) Explain why Spearman's $r_s$ is **not** an appropriate summary statistic for the relationship between $T$ and $G$. [3 marks]",
+      "markscheme": [
+        "**Part A**: (A1) $r_p = -0.990$; (A1)(A1) $r_s = -1$.",
+        "(A1) $\\hat{D} = -0.206T + 13.5$; (A1) $R^2 = 0.981$.",
+        "(A1) $D_q(T) = 0.00464T^2 - 0.369T + 14.5$; (A1) $R^2 = 0.9997$.",
+        "(M1)(A1) Linear residuals at $T=5$ ($+0.33$) and $T=30$ ($+0.28$) show systematic curvature, whereas quadratic residuals are $< 0.03$.",
+        "(R1) Quadratic model captures the asymptotic flattening of oxygen solubility and has near-zero residuals.",
+        "**Part B**: (A1) $\\bar{G} = 4.2833$; (M1)(A1) $SS_{\\text{tot}} = 27.01$ (accept $27.0$).",
+        "(A1)(A1) $G_q(T) = -0.0295T^2 + 1.15T - 4.46$ (3 s.f.), $R^2 = 0.916$.",
+        "(M1)(A1) $SS_{\\text{res}} = (1 - 0.916) \\times 27.01 \\approx 2.27$.",
+        "(R1)(R1)(R1) $G$ rises to a peak near $20^\\circ\\text{C}$ and then falls—it is **non-monotonic**, whereas Spearman's $r_s$ only detects monotonic trends."
+      ],
+      "modelAnswer": "**Part A**\n(i) Using GDC `LinReg` on $(T, D)$: $r_p = -0.990$. Since $D$ strictly decreases as $T$ increases, ranks are $(1,2,3,4,5,6)$ vs $(6,5,4,3,2,1)$, giving $r_s = -1$.\n(ii) Linear model: $\\hat{D} = -0.206T + 13.5$ (3 s.f.), $R^2 = 0.981$.\n(iii) Quadratic model (`QuadReg`): $D_q(T) = 0.00464T^2 - 0.369T + 14.5$, $R^2 = 0.9997$.\n(iv) Linear residuals: at $T=5$, $12.8 - 12.47 = +0.33$; at $T=30$, $7.6 - 7.32 = +0.28$ (both positive at the ends, negative in the middle—a U-shaped residual pattern). Quadratic residuals are all within $\\pm 0.03$. Thus the quadratic model is superior for $T \\in [5, 30]$.\n\n**Part B**\n(i) $\\bar{G} = \\frac{1.2 + 2.8 + 5.1 + 7.2 + 6.4 + 3.0}{6} = \\frac{25.7}{6} \\approx 4.2833$.\n$$SS_{\\text{tot}} = \\sum (G_i - 4.2833)^2 = 9.507 + 2.200 + 0.667 + 8.507 + 4.480 + 1.647 = 27.01 \\approx 27.0$$\n(ii) `QuadReg` gives $G_q(T) = -0.0295T^2 + 1.15T - 4.46$ with $R^2 = 0.916$.\n$$SS_{\\text{res}} = (1 - R^2) SS_{\\text{tot}} = (1 - 0.916)(27.01) \\approx 2.27$$\n(iii) Algal growth increases up to $T \\approx 20^\\circ\\text{C}$ and then decreases as heat stresses the algae. Because this relationship is **non-monotonic** (inverted-U), Spearman's $r_s$—which only tests monotonic agreement—cannot capture the strong curved dependence."
+    },
+    {
+      "number": 10,
+      "paper": "Paper 3",
+      "marks": 20,
+      "commandTerm": "Investigate",
+      "topicsCovered": [
+        "3.03 Inverse Functions",
+        "3.04 Transformations",
+        "3.07 Cubic Models",
+        "3.08 Rational Functions"
+      ],
+      "stimulus": "A chemical engineer designs a cylindrical reaction vessel of fixed volume $V = 500\\text{ cm}^3$. The total surface area $S$ (in $\\text{cm}^2$) of the closed cylinder as a function of its radius $r$ (in $\\text{cm}$, $r > 0$) is given by $S(r) = 2\\pi r^2 + \\frac{1000}{r}$.",
+      "prompt": "(a) Explain how $S(r)$ combines a direct variation term and an indirect variation term, and describe its asymptotic behavior as $r \\to 0^+$ and as $r \\to \\infty$. [4 marks]\n(b) Using your GDC, find the coordinates of the local minimum of $S(r)$ for $r > 0$, and state the optimal radius and height of the cylinder. [4 marks]\n(c) Explain why $S(r)$ does not have an inverse function on $(0, \\infty)$, and write down two maximal restricted domains on which $S^{-1}$ exists. [4 marks]\n(d) A thicker protective coating transforms the surface area cost function to $C(r) = 1.5\\,S(r - 0.5) + 40$ (for $r > 0.5$).\n  (i) Describe the geometric transformations mapping $S(r)$ to $C(r)$. [3 marks]\n  (ii) Find the new minimum cost and the radius at which it occurs. [3 marks]\n  (iii) Evaluate $C^{-1}(600)$ on the domain $r \\geq r_{\\min}$ using your GDC. [2 marks]",
+      "markscheme": [
+        "(A1)(A1) $2\\pi r^2$ is direct variation ($\\propto r^2$); $\\frac{1000}{r}$ is inverse variation ($\\propto r^{-1}$).",
+        "(A1)(A1) As $r \\to 0^+$, $S(r) \\to \\infty$ (vertical asymptote $r = 0$); as $r \\to \\infty$, $S(r) \\to \\infty$ (behaves like $2\\pi r^2$).",
+        "(M1)(A1) GDC minimum at $(4.30, 348.7)$ (3 s.f.: $r = 4.30\\text{ cm}, S_{\\min} = 349\\text{ cm}^2$).",
+        "(M1)(A1) $h = \\frac{500}{\\pi r^2} \\approx 8.60\\text{ cm}$ ($h = 2r$).",
+        "(R2) $S(r)$ decreases then increases (U-shaped), failing the horizontal line test.",
+        "(A1)(A1) Maximal one-to-one domains: $0 < r \\leq 4.30$ and $r \\geq 4.30$.",
+        "(A1)(A1)(A1) Translation $0.5$ right, vertical stretch s.f. $1.5$, translation $40$ up.",
+        "(M1)(A1) New radius $r = 4.30 + 0.5 = 4.80\\text{ cm}$.",
+        "(A1) New minimum cost $C_{\\min} = 1.5(348.73) + 40 \\approx 563$ ($563.1$).",
+        "(M1)(A1) Solving $C(r) = 600$ on $r \\geq 4.80$ gives $r \\approx 6.04\\text{ cm}$."
+      ],
+      "modelAnswer": "**(a)** $2\\pi r^2$ is a **direct variation** term ($\\propto r^2$, area of top and bottom circles) and $\\frac{1000}{r}$ is an **indirect (inverse) variation** term ($\\propto r^{-1}$, lateral area). As $r \\to 0^+$, $\\frac{1000}{r} \\to \\infty$ (vertical asymptote $r = 0$). As $r \\to \\infty$, $\\frac{1000}{r} \\to 0$ and $S(r) \\sim 2\\pi r^2 \\to \\infty$.\n\n**(b)** Graphing $S(r)$ on GDC and using `CALC -> minimum` gives $(4.301, 348.73)$.\n- Optimal radius: $r \\approx 4.30\\text{ cm}$, minimum surface area: $S_{\\min} \\approx 349\\text{ cm}^2$.\n- Optimal height: $h = \\frac{500}{\\pi (4.301)^2} \\approx 8.60\\text{ cm}$ (notice $h = 2r$).\n\n**(c)** Because $S(r)$ decreases on $(0, 4.301]$ and increases on $[4.301, \\infty)$, it is **many-to-one** and fails the **horizontal line test**. Maximal restricted domains for $S^{-1}$ are $(0, 4.301]$ and $[4.301, \\infty)$.\n\n**(d)**\n(i) $C(r) = 1.5\\,S(r - 0.5) + 40$ applies: (1) horizontal translation $0.5$ units right; (2) vertical stretch of scale factor $1.5$; (3) vertical translation $40$ units up.\n(ii) Minimum occurs at $r = 4.301 + 0.5 = 4.80\\text{ cm}$ with $C_{\\min} = 1.5(348.73) + 40 = 563\\text{ (3 s.f.)}$.\n(iii) Solving $C(r) = 600$ on $r \\geq 4.80$ via GDC `intersect` gives $r \\approx 6.04\\text{ cm}$."
+    },
+    {
+      "number": 11,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "3.01 Functions & Straight Lines Review",
+        "3.03 Inverse Functions Review"
+      ],
+      "prompt": "Let $f(x) = 3x - 7$ for $x \\in \\mathbb{R}$.\n(a) Find the equation of the line perpendicular to $y = f(x)$ passing through the point $(6, 5)$, in the form $ax + by + c = 0$. [3 marks]\n(b) Find the inverse function $f^{-1}(x)$ and solve $f(x) = f^{-1}(x)$. [3 marks]",
+      "markscheme": [
+        "[3] (a) Gradient of $f$ is $3$, so perpendicular gradient $m_\\perp = -\\frac{1}{3}$. Using $y - 5 = -\\frac{1}{3}(x - 6) \\implies 3y - 15 = -x + 6 \\implies x + 3y - 21 = 0$.",
+        "[3] (b) $f^{-1}(x) = \\frac{x + 7}{3}$. Setting $3x - 7 = \\frac{x+7}{3} \\implies 9x - 21 = x + 7 \\implies 8x = 28 \\implies x = 3.5$ (or $\\frac{7}{2}$)."
+      ],
+      "modelAnswer": "**(a)** The gradient of $y = 3x - 7$ is $m = 3$, so the perpendicular gradient is $m_\\perp = -\\frac{1}{3}$. Through $(6, 5)$:\n$$y - 5 = -\\frac{1}{3}(x - 6) \\implies 3y - 15 = -x + 6 \\implies \\mathbf{x + 3y - 21 = 0}$$\n\n**(b)** Swap $x$ and $y$ in $y = 3x - 7$:\n$$x = 3y - 7 \\implies f^{-1}(x) = \\mathbf{\\frac{x + 7}{3}}$$\nSolving $f(x) = f^{-1}(x)$ (which lies on $y = x$):\n$$3x - 7 = x \\implies 2x = 7 \\implies \\mathbf{x = 3.5}$$"
+    },
+    {
+      "number": 12,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "3.02 Composition Functions Review",
+        "3.04 Parent Functions and Transformations"
+      ],
+      "prompt": "Let $f(x) = x^2 + 2$ ($x \\in \\mathbb{R}$) and $g(x) = \\sqrt{x - 1}$ ($x \\ge 1$).\n(a) Find $(f \\circ g)(x)$ and state its domain. [2 marks]\n(b) Find $(g \\circ f)(x)$ and state its domain. [2 marks]\n(c) Describe the sequence of geometric transformations that maps $y = \\sqrt{x}$ to $y = 3\\sqrt{x - 1} - 4$. [2 marks]",
+      "markscheme": [
+        "[2] (a) $(f \\circ g)(x) = (\\sqrt{x-1})^2 + 2 = x + 1$, with domain $x \\ge 1$.",
+        "[2] (b) $(g \\circ f)(x) = \\sqrt{(x^2 + 2) - 1} = \\sqrt{x^2 + 1}$, with domain $x \\in \\mathbb{R}$ (since $x^2 + 1 \\ge 1 > 0$ for all real $x$).",
+        "[2] (c) Vertical stretch by scale factor $3$ parallel to the $y$-axis, followed by a translation of $\\binom{1}{-4}$ (1 unit right, 4 units down)."
+      ],
+      "modelAnswer": "**(a)** $(f \\circ g)(x) = f(\\sqrt{x-1}) = (\\sqrt{x-1})^2 + 2 = \\mathbf{x + 1}$, with domain **$x \\ge 1$** (inherited from $g$).\n\n**(b)** $(g \\circ f)(x) = g(x^2 + 2) = \\sqrt{(x^2 + 2) - 1} = \\mathbf{\\sqrt{x^2 + 1}}$, with domain **$x \\in \\mathbb{R}$** (since $x^2 + 2 \\ge 2 \\ge 1$ always).\n\n**(c)** Starting from $y = \\sqrt{x}$:\n1. Vertical stretch by scale factor **$3$** (away from the $x$-axis).\n2. Translation by vector **$\\begin{pmatrix} 1 \\\\ -4 \\end{pmatrix}$** ($1$ unit right, $4$ units down)."
+    },
+    {
+      "number": 13,
+      "paper": "Paper 2",
+      "marks": 9,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "3.06 Spearman's Rank Correlation"
+      ],
+      "prompt": "Two music critics rank $6$ albums from $1$ (best) to $6$ (worst):\n- Critic A: $1, 2, 3, 4, 5, 6$\n- Critic B: $2, 1, 4, 3, 6, 5$\n(a) Compute the rank differences $d_i$ and $\\sum d_i^2$. [3 marks]\n(b) Calculate Spearman's rank correlation coefficient $r_s = 1 - \\frac{6 \\sum d_i^2}{n(n^2 - 1)}$. [3 marks]\n(c) Explain why Spearman's $r_s$ is sometimes preferred over Pearson's $r$ when analyzing ordinal rankings or non-linear monotonic data. [3 marks]",
+      "markscheme": [
+        "[3] (a) $d_i = -1, +1, -1, +1, -1, +1$; $d_i^2 = 1, 1, 1, 1, 1, 1$; $\\sum d_i^2 = 6$.",
+        "[3] (b) $r_s = 1 - \\frac{6(6)}{6(35)} = 1 - \\frac{6}{35} = \\frac{29}{35} \\approx 0.829$.",
+        "[3] (c) Spearman's $r_s$ works on ordinal ranks (no equal-interval assumption), detects **non-linear monotonic** trends, and is **robust to extreme outliers**."
+      ],
+      "modelAnswer": "**(a)**\n- $d_i = A_i - B_i$: $-1, +1, -1, +1, -1, +1$\n- $d_i^2$: $1, 1, 1, 1, 1, 1 \\implies \\sum d_i^2 = \\mathbf{6}$\n\n**(b)** With $n = 6$:\n$$r_s = 1 - \\frac{6(6)}{6(6^2 - 1)} = 1 - \\frac{36}{210} = \\frac{29}{35} \\approx \\mathbf{0.829}$$\n\n**(c)** Unlike Pearson's $r$ (which measures strictly *linear* association and is sensitive to outliers), Spearman's $r_s$ evaluates any **monotonic** relationship, requires only **ordinal** rank data, and resists distortion from extreme outliers."
+    },
+    {
+      "number": 14,
+      "paper": "Paper 2",
+      "marks": 10,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "3.07 Quadratic and Cubic Function Models",
+        "3.09 Coefficient of Determination (R²)"
+      ],
+      "prompt": "A drone's battery flight time $T$ (minutes) is modeled as a quadratic function of payload mass $m$ (kg): $T(m) = -1.5m^2 + 3m + 36$ for $0 \\le m \\le 6$.\n(a) Find the maximum flight time and the payload mass at which it occurs. [3 marks]\n(b) Find the payload mass $m$ at which flight time drops to $0$ minutes. [3 marks]\n(c) A cubic regression on experimental data gives $R^2 = 0.962$ compared to $R^2 = 0.941$ for the quadratic model. Interpret $R^2 = 0.941$ and give one reason why the quadratic model might still be preferred. [4 marks]",
+      "markscheme": [
+        "[3] (a) Vertex at $m = -\\frac{3}{2(-1.5)} = 1\\text{ kg}$; $T(1) = -1.5 + 3 + 36 = 37.5\\text{ minutes}$.",
+        "[3] (b) Solve $-1.5m^2 + 3m + 36 = 0 \\implies m^2 - 2m - 24 = 0 \\implies (m - 6)(m + 4) = 0 \\implies m = 6\\text{ kg}$.",
+        "[4] (c) $94.1\\%$ of the variation in flight time $T$ is explained by the quadratic model in $m$. A quadratic may still be preferred to avoid **overfitting** (Occam's razor / simpler physical interpretation) since the cubic gain is small ($0.021$)."
+      ],
+      "modelAnswer": "**(a)** Axis of symmetry: $m = -\\frac{b}{2a} = -\\frac{3}{2(-1.5)} = \\mathbf{1\\text{ kg}}$.\n$$T(1) = -1.5(1)^2 + 3(1) + 36 = \\mathbf{37.5\\text{ minutes}}$$\n\n**(b)** Setting $T(m) = 0$:\n$$-1.5m^2 + 3m + 36 = 0 \\implies m^2 - 2m - 24 = 0 \\implies (m - 6)(m + 4) = 0$$\nSince $m \\ge 0$, flight time reaches $0$ at **$m = 6\\text{ kg}$**.\n\n**(c)** $R^2 = 0.941$ means **$94.1\\%$ of the variance in flight time** is explained by the quadratic model. Even though a cubic achieves a slightly higher $R^2$ ($0.962$), adding extra polynomial terms always increases $R^2$ on sample data and risks **overfitting** noise; the simpler quadratic generalizes more reliably."
+    },
+    {
+      "number": 15,
+      "paper": "Paper 2",
+      "marks": 9,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "3.08 Rational Functions & Direct/Indirect Variation"
+      ],
+      "prompt": "The illumination intensity $I$ (lux) of a stage spotlight varies inversely as the square of the distance $d$ (meters) from the stage ($d > 0$). At $d = 2\\text{ m}$, $I = 120\\text{ lux}$.\n(a) Write down an equation for $I$ in terms of $d$. [2 marks]\n(b) Calculate the intensity at $d = 5\\text{ m}$, and find the distance where $I = 7.5\\text{ lux}$. [4 marks]\n(c) State the equations of the horizontal and vertical asymptotes of $I(d) = \\frac{k}{d^2}$. [3 marks]",
+      "markscheme": [
+        "[2] (a) $I = \\frac{k}{d^2}$; $120 = \\frac{k}{2^2} \\implies k = 480$, so $I(d) = \\frac{480}{d^2}$.",
+        "[4] (b) At $d = 5$: $I = \\frac{480}{25} = 19.2\\text{ lux}$. Setting $\\frac{480}{d^2} = 7.5 \\implies d^2 = 64 \\implies d = 8\\text{ m}$.",
+        "[3] (c) Vertical asymptote: $d = 0$; Horizontal asymptote: $I = 0$."
+      ],
+      "modelAnswer": "**(a)** Inverse-square variation: $I = \\frac{k}{d^2}$. Substituting $(2, 120)$:\n$$120 = \\frac{k}{4} \\implies k = 480 \\implies \\mathbf{I(d) = \\frac{480}{d^2}}$$\n\n**(b)**\n- At $d = 5\\text{ m}$: $I(5) = \\frac{480}{25} = \\mathbf{19.2\\text{ lux}}$.\n- When $I = 7.5$: $\\frac{480}{d^2} = 7.5 \\implies d^2 = 64 \\implies \\mathbf{d = 8\\text{ m}}$ ($d > 0$).\n\n**(c)** Vertical asymptote: **$d = 0$**; Horizontal asymptote: **$I = 0$**."
+    },
+    {
+      "number": 16,
+      "paper": "Paper 3",
+      "marks": 14,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "3.01 Functions & Straight Lines Review",
+        "3.03 Inverse Functions Review",
+        "3.04 Parent Functions and Transformations"
+      ],
+      "prompt": "A cloud-storage provider charges a monthly fee $C(x)$ (in dollars) for $x$ TB of data ($x \\ge 0$), modeled by the piecewise function:\n$$C(x) = \\begin{cases} 10 + 4x, & 0 \\le x \\le 5 \\\\ 20 + 2x, & x > 5 \\end{cases}$$\n(a) Verify that $C(x)$ is continuous at $x = 5$, and sketch/describe the two linear segments. [3 marks]\n(b) Explain why $C(x)$ is one-to-one on $[0, \\infty)$ and therefore has an inverse $C^{-1}(y)$. [3 marks]\n(c) Find the piecewise formula for $C^{-1}(y)$, clearly stating the domain of each piece. [5 marks]\n(d) A client's monthly bill is $\\$46$. Use $C^{-1}$ to find how many TB of storage they used. [3 marks]",
+      "markscheme": [
+        "[3] (a) Left limit at $5$: $10 + 4(5) = 30$; right limit: $20 + 2(5) = 30$. Both equal $30$, so continuous at $(5, 30)$.",
+        "[3] (b) Both linear pieces have strictly positive gradients ($4 > 0$ and $2 > 0$) and join continuously at $(5, 30)$, so $C(x)$ is strictly increasing (passes horizontal line test).",
+        "[5] (c) Piece 1 ($0 \\le x \\le 5 \\iff 10 \\le y \\le 30$): $C^{-1}(y) = \\frac{y - 10}{4}$. Piece 2 ($x > 5 \\iff y > 30$): $C^{-1}(y) = \\frac{y - 20}{2}$.",
+        "[3] (d) Since $46 > 30$, use Piece 2: $x = \\frac{46 - 20}{2} = 13\\text{ TB}$."
+      ],
+      "modelAnswer": "**(a)** At $x = 5$: $10 + 4(5) = 30$ and $20 + 2(5) = 30$. Since both pieces meet at $(5, 30)$, $C(x)$ is continuous.\n\n**(b)** Both segments have strictly positive slopes ($4$ on $[0, 5]$ and $2$ on $(5, \\infty)$) and meet continuously, so $C(x)$ is strictly increasing on $[0, \\infty)$ and passes the horizontal line test.\n\n**(c)** Inverting each piece:\n- For $0 \\le x \\le 5$, $10 \\le y \\le 30$: $y = 10 + 4x \\implies x = \\frac{y - 10}{4}$.\n- For $x > 5$, $y > 30$: $y = 20 + 2x \\implies x = \\frac{y - 20}{2}$.\n$$C^{-1}(y) = \\begin{cases} \\dfrac{y - 10}{4}, & 10 \\le y \\le 30 \\\\[6pt] \\dfrac{y - 20}{2}, & y > 30 \\end{cases}$$\n\n**(d)** Since $y = 46 > 30$: $C^{-1}(46) = \\frac{46 - 20}{2} = \\mathbf{13\\text{ TB}}$."
+    }
+  ],
+  "pastExam": {
+    "title": "Unit 3 Review Exam: Functions, Transformations & Regression Models",
+    "source": "Functions and Lines Review.pdf & Unit 3 Review.pdf",
+    "duration": "75 minutes",
+    "totalMarks": 54,
+    "instructions": "Calculator allowed. Give exact answers or round to 3 s.f. unless otherwise stated.",
+    "questions": [
+      {
+        "number": 1,
+        "marks": 8,
+        "markType": "KU",
+        "prompt": "The coordinates of point $A$ are $(1, 7)$ and the coordinates of point $B$ are $(5, 5)$. $M$ is the midpoint of $[AB]$.\n(a) Find the coordinates of $M$. [2]\n(b) The line $l_1$ passes through $A$ and $B$. Find the equation of $l_1$ in the form $y = mx + c$. [3]\n(c) A new line, $l_2$, is the perpendicular bisector of $[AB]$. Find the equation of $l_2$ in the form $y = mx + c$. [3]",
+        "markscheme": [
+          "(a) **(M1)(A1)** $M = \\left(\\frac{1+5}{2}, \\frac{7+5}{2}\\right) = (3, 6)$.",
+          "(b) **(M1)** $m_1 = \\frac{5-7}{5-1} = -\\frac{1}{2}$; **(M1)** $7 = -\\frac{1}{2}(1) + c \\implies c = 7.5$ $\\rightarrow$ **(A1)** $y = -0.5x + 7.5$.",
+          "(c) **(M1)** $m_2 = 2$; **(M1)** $6 = 2(3) + c \\implies c = 0$ $\\rightarrow$ **(A1)** $y = 2x$."
+        ],
+        "workedSolution": "**(a)** $M = (3, 6)$.\n**(b)** $m_1 = -\\frac{1}{2}$, passing through $(1, 7) \\implies y = -\\frac{1}{2}x + \\frac{15}{2}$.\n**(c)** $m_2 = 2$, passing through $(3, 6) \\implies y = 2x$."
+      },
+      {
+        "number": 2,
+        "marks": 7,
+        "markType": "KU",
+        "prompt": "The line $l_1$ intersects the $y$-axis at $A(0, 10)$ and the $x$-axis at $B(5, 0)$.\n(a) Find the equation of $l_1$ in the form $y = mx + c$. [2]\n(b) Find the distance $AB$. [2]\n(c) A second line, $l_2$, is parallel to $l_1$ and intersects the $x$-axis at $C(8, 0)$. Find the equation of $l_2$ in the form $ax + by + d = 0$, where $a, b, d \\in \\mathbb{Z}$. [2]\n(d) Find the coordinates of the point where $l_2$ intersects the $y$-axis. [1]",
+        "markscheme": [
+          "(a) **(A1)(A1)** $m = -2, c = 10 \\implies y = -2x + 10$.",
+          "(b) **(M1)(A1)** $AB = \\sqrt{5^2 + 10^2} = \\sqrt{125} = 5\\sqrt{5} \\approx 11.2$.",
+          "(c) **(M1)(A1)** $y - 0 = -2(x - 8) \\implies 2x + y - 16 = 0$.",
+          "(d) **(A1)** $(0, 16)$."
+        ],
+        "workedSolution": "**(a)** $y = -2x + 10$. **(b)** $\\sqrt{125} = 5\\sqrt{5} \\approx 11.2$. **(c)** $2x + y - 16 = 0$. **(d)** $(0, 16)$."
+      },
+      {
+        "number": 3,
+        "marks": 7,
+        "markType": "KU",
+        "prompt": "David's stall sells sugar at $\\$2$ per kg with a $\\$4$ discount if a customer buys $15\\text{ kg}$ or more: $S(x) = 2x - 4$ for $x \\ge 15$.\n(a) Find the total cost of buying $30\\text{ kg}$ of sugar from David's stall. [2]\n(b) Find $S^{-1}(46)$. [2]\nPeter sells sugar at $\\$1.80$ per kg (no discount) when $x > 15$. Peter's stall is cheaper than David's when $x > k$.\n(c) Find the minimum value of $k$. [3]",
+        "markscheme": [
+          "(a) **(M1)(A1)** $S(30) = 2(30) - 4 = \\$56$.",
+          "(b) **(M1)(A1)** $2x - 4 = 46 \\implies x = 25\\text{ kg}$.",
+          "(c) **(M1)** $1.8x < 2x - 4$ $\\rightarrow$ **(M1)** $4 < 0.2x$ $\\rightarrow$ **(A1)** $k = 20$."
+        ],
+        "workedSolution": "**(a)** $S(30) = \\mathbf{\\$56}$. **(b)** $S^{-1}(46) = \\mathbf{25\\text{ kg}}$. **(c)** $1.8x < 2x - 4 \\implies x > 20$, so $k = \\mathbf{20}$."
+      },
+      {
+        "number": 4,
+        "marks": 6,
+        "markType": "KU",
+        "prompt": "A quadratic function $f(x) = 2x^2 + bx + c$ has $y$-intercept $(0, -30)$ and $x$-intercepts $(-5, 0)$ and $(3, 0)$.\n(a) Write down the value of $c$. [1]\n(b) Find the value of $b$ and write down $f(x)$. [3]\n(c) Calculate the coordinates of the vertex of the graph of $f$. [2]",
+        "markscheme": [
+          "(a) **(A1)** $c = -30$.",
+          "(b) **(M1)** $2(3)^2 + 3b - 30 = 0 \\implies 3b = 12$ $\\rightarrow$ **(A1)** $b = 4$ $\\rightarrow$ **(A1)** $f(x) = 2x^2 + 4x - 30$.",
+          "(c) **(M1)(A1)** $x = -1, f(-1) = -32 \\implies (-1, -32)$."
+        ],
+        "workedSolution": "**(a)** $c = -30$. **(b)** $b = 4$, $f(x) = 2x^2 + 4x - 30$. **(c)** Vertex at $(-1, -32)$."
+      },
+      {
+        "number": 5,
+        "marks": 7,
+        "markType": "TL",
+        "prompt": "A function is defined by $f(x) = 2 - \\frac{12}{x + 5}$ for $-7 \\le x \\le 7$, $x \\neq -5$.\n(a) Find the range of $f$. [3]\n(b) Find an expression for the inverse function $f^{-1}(x)$. [3]\n(c) Write down the range of $f^{-1}(x)$. [1]",
+        "markscheme": [
+          "(a) **(A1)** $f(-7) = 8$ and $f(7) = 1$ $\\rightarrow$ **(A1)(A1)** Range: $f(x) \\le 1$ or $f(x) \\ge 8$.",
+          "(b) **(M1)** Swap $x, y$: $x = 2 - \\frac{12}{y+5}$ $\\rightarrow$ **(A1)** $\\frac{12}{2-x} = y + 5$ $\\rightarrow$ **(A1)** $f^{-1}(x) = \\frac{12}{2 - x} - 5$ (or $\\frac{2 + 5x}{2 - x}$).",
+          "(c) **(A1)** $-7 \\le f^{-1}(x) \\le 7,\\; f^{-1}(x) \\neq -5$."
+        ],
+        "workedSolution": "**(a)** $f(x) \\le 1$ or $f(x) \\ge 8$. **(b)** $f^{-1}(x) = \\frac{12}{2 - x} - 5$. **(c)** $-7 \\le f^{-1}(x) \\le 7,\\; f^{-1}(x) \\neq -5$."
+      },
+      {
+        "number": 6,
+        "marks": 7,
+        "markType": "KU",
+        "prompt": "Let $f(x) = x^2 + 2x + 1$ and $g(x) = x - 5$, for $x \\in \\mathbb{R}$.\n(a) Find $f(8)$. [2]\n(b) Find $(g \\circ f)(x)$. [2]\n(c) Solve $(g \\circ f)(x) = 0$. [3]",
+        "markscheme": [
+          "(a) **(M1)(A1)** $8^2 + 2(8) + 1 = 81$.",
+          "(b) **(M1)(A1)** $(x^2 + 2x + 1) - 5 = x^2 + 2x - 4$.",
+          "(c) **(M1)** $x^2 + 2x - 4 = 0$ $\\rightarrow$ **(A1)(A1)** $x = 1.24$ and $x = -3.24$ (exact: $-1 \\pm \\sqrt{5}$)."
+        ],
+        "workedSolution": "**(a)** $81$. **(b)** $x^2 + 2x - 4$. **(c)** $x \\approx 1.24, -3.24$."
+      },
+      {
+        "number": 7,
+        "marks": 6,
+        "markType": "TL",
+        "prompt": "The sound intensity $I$ ($\text{W m}^{-2}$) of a siren varies inversely with the square of the distance $d$ (m). At $d = 3\\text{ m}$, $I = 5\\text{ W m}^{-2}$.\n(a) Show that $I = \\frac{45}{d^2}$. [2]\n(b) Sketch the curve of $I$ for $d > 0$, labelling the point $(3, 5)$. [2]\n(c) Campers can only hear the siren if $I > 1.2 \\times 10^{-5}\\text{ W m}^{-2}$. Find the minimum distance, in kilometres, where campers can no longer hear the siren. [2]",
+        "markscheme": [
+          "(a) **(M1)** $I = \\frac{k}{d^2} \\implies 5 = \\frac{k}{9}$ $\\rightarrow$ **(A1)** $k = 45 \\implies I = \\frac{45}{d^2}$ (AG).",
+          "(b) **(A1)(A1)** Decreasing curve in first quadrant asymptotic to both axes, point $(3, 5)$ labelled.",
+          "(c) **(M1)** $\\frac{45}{d^2} = 1.2 \\times 10^{-5} \\implies d = 1936.49\\text{ m}$ $\\rightarrow$ **(A1)** $1.94\\text{ km}$."
+        ],
+        "workedSolution": "**(a)** $k = 5 \\times 3^2 = 45$. **(c)** $d = \\sqrt{45 / (1.2 \\times 10^{-5})} = 1936.5\\text{ m} = \\mathbf{1.94\\text{ km}}$."
+      },
+      {
+        "number": 8,
+        "marks": 6,
+        "markType": "TL",
+        "prompt": "A mathematics teacher records homework tasks submitted ($x$) and end-of-year mark ($y$ out of $10$) for $10$ students: $(5,4), (6,4), (12,8), (15,5), (10,6), (25,10), (20,9), (22,6), (10,10), (17,3)$.\n(a) Find Pearson's $r$ and comment on its strength. [2]\n(b) Find Spearman's rank correlation $r_s$ and comment on its strength. [4]",
+        "markscheme": [
+          "(a) **(A1)** $r \\approx 0.412$; **(A1)** weak positive linear correlation.",
+          "(b) **(M2)** Ranking both lists (averaging ties: $x=10$ gets $7.5$; $y=10$ gets $1.5$, etc.) $\\rightarrow$ **(A1)** $r_s \\approx 0.393$ $\\rightarrow$ **(A1)** weak positive monotonic association."
+        ],
+        "workedSolution": "**(a)** $r \\approx 0.412$ (weak positive linear correlation). **(b)** $r_s \\approx 0.393$ (weak positive monotonic association)."
+      }
+    ]
+  }
+}

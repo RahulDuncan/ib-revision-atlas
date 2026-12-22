@@ -1,0 +1,223 @@
+{
+  "unitId": "business-hl-unit-1-intro",
+  "subject": "business-hl",
+  "title": "Unit 1: Introduction to Business Management — Practice Question Bank",
+  "description": "16 IB Business Management HL exam-style questions covering 1.1–1.6.",
+  "questions": [
+    {
+      "number": 1,
+      "commandTerm": "Define",
+      "marks": 2,
+      "syllabusRef": "1.1",
+      "question": "Define the term adding value in the context of business activity.",
+      "markscheme": [
+        "Award [1 mark] for stating that adding value increases the worth/appeal of a good or service to customers.",
+        "Award [1 mark] for explaining that it is measured as the positive difference between the selling price and the cost of bought-in inputs/resources."
+      ],
+      "modelAnswer": "Adding value is the process of enhancing a good or service so that it is worth more to customers than the cost of the bought-in resources used to produce it. Financially, it is measured as the difference between a product's selling price and the direct cost of its raw materials or inputs."
+    },
+    {
+      "number": 2,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "1.2",
+      "question": "Explain two differences between a privately held company and a publicly held company.",
+      "markscheme": [
+        "Mark as 2 + 2: Award [1 mark] for identifying each valid difference and [1 mark] for a clear explanation of its implication.",
+        "Difference 1 — Share trading & access to finance: Privately held companies sell shares privately (often to family/friends), whereas publicly held companies trade shares openly on a stock exchange via an IPO, enabling access to vastly larger capital.",
+        "Difference 2 — Control & disclosure: Privately held companies retain tight founder/family control and financial privacy, whereas publicly held companies face diluted ownership, strict public reporting rules, and potential hostile takeover risk."
+      ],
+      "modelAnswer": "First, a privately held company can only sell shares privately (typically to family, friends, or private investors), which restricts the amount of equity capital it can raise; in contrast, a publicly held company trades its shares on a public stock exchange, allowing it to raise large sums from institutional and retail investors. Second, owners of a privately held company retain tight control and financial privacy, whereas a publicly held company must publish audited accounts, answer to short-term dividend pressures from external shareholders, and faces the risk of a hostile takeover."
+    },
+    {
+      "number": 3,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "1.3",
+      "question": "With reference to an organization of your choice, explain one strategic objective and one tactical objective it might pursue.",
+      "markscheme": [
+        "Mark as 2 + 2: Award [1 mark] for a valid strategic objective and [1 mark] for explaining its long-term, whole-organization scope in context.",
+        "Award [1 mark] for a valid tactical objective and [1 mark] for explaining its short-term, functional scope in context.",
+        "Ensure clear distinction between long-term corporate direction (strategic) and short-term operational execution (tactical)."
+      ],
+      "modelAnswer": "For Patagonia, a strategic objective is achieving full supply-chain carbon neutrality and circular product repairability over the next decade; this is a long-term, organization-wide goal aligned with its ethical mission that shapes corporate strategy across all departments. A tactical objective supporting this would be the Marketing and Operations departments launching a quarterly 'Worn Wear' repair campaign in selected flagship stores to increase garment repairs by 15% this year; this is short-term, specific, and focused on a single functional area."
+    },
+    {
+      "number": 4,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "1.4",
+      "question": "A regional airline plans to automate 30% of its airport check-in desks to cut operating costs. Explain how this decision could create stakeholder conflict between two named stakeholder groups.",
+      "markscheme": [
+        "Award [1 mark] for identifying two relevant stakeholder groups (e.g., shareholders/management vs. employees/unions, or customers).",
+        "Award [1 mark] for explaining the mutually exclusive interest of the first group (e.g., shareholders gain lower wage costs and higher profit margins).",
+        "Award [1 mark] for explaining the incompatible interest of the second group (e.g., check-in staff face redundancies and job insecurity).",
+        "Award [1 mark] for explicitly linking the incompatibility to stakeholder conflict in the airline context."
+      ],
+      "modelAnswer": "Automating 30% of check-in desks creates direct conflict between shareholders and employees. Shareholders (internal owners) support automation because reducing ground-staff payroll lowers fixed and semi-variable costs, boosting profitability and potential dividends. Conversely, check-in employees and their unions oppose the move because it threatens job security and leads to redundancies. Because maximizing cost savings through headcount reduction is mutually exclusive with preserving existing check-in jobs, the airline faces industrial action, lower morale among remaining staff, and potential service disruption."
+    },
+    {
+      "number": 5,
+      "commandTerm": "Calculate",
+      "marks": 4,
+      "syllabusRef": "1.5",
+      "question": "Alric's Candles has monthly fixed costs of $5,500 and average variable costs of $2.50 per candle. It currently produces and sells 5,000 candles per month, though its factory capacity is 7,000 candles per month. (a) Calculate the current average cost per candle. [2] (b) Calculate the average cost per candle if Alric's operates at full capacity, and state what concept this illustrates. [2]",
+      "markscheme": [
+        "(a) Award [1 mark] for calculating Total Cost: $5,500 + (5,000 × $2.50) = $18,000.",
+        "(a) Award [1 mark] for dividing by output: $18,000 / 5,000 = $3.60 per candle.",
+        "(b) Award [1 mark] for calculating full-capacity AC: [$5,500 + (7,000 × $2.50)] / 7,000 = $23,000 / 7,000 = $3.29 (accept $3.286).",
+        "(b) Award [1 mark] for identifying internal economies of scale (spreading fixed costs over higher output)."
+      ],
+      "modelAnswer": "(a) At 5,000 candles per month, Total Variable Cost = $5,000 \\times \\$2.50 = \\$12,500$. Total Cost = $\\$5,500 + \\$12,500 = \\$18,000$. Average Cost = $\\frac{\\$18,000}{5,000} = \\$3.60$ per candle.\n\n(b) At full capacity (7,000 candles), Total Variable Cost = $7,000 \\times \\$2.50 = \\$17,500$. Total Cost = $\\$5,500 + \\$17,500 = \\$23,000$. Average Cost = $\\frac{\\$23,000}{7,000} \\approx \\$3.29$ per candle. This reduction in unit cost from $3.60 to $3.29 illustrates internal economies of scale as fixed overheads are spread across greater output."
+    },
+    {
+      "number": 6,
+      "commandTerm": "Calculate",
+      "marks": 4,
+      "syllabusRef": "1.6",
+      "question": "A retailer is deciding between Option A (launch an e-commerce platform costing $120,000) and Option B (open a pop-up store costing $40,000). For Option A, high demand (probability 0.65) yields a payoff of $240,000 and low demand (probability 0.35) yields $100,000. For Option B, high demand (probability 0.5) yields $90,000 and low demand (probability 0.5) yields $50,000. Calculate the Net Expected Monetary Value (EMV) of both options and recommend the best financial choice.",
+      "markscheme": [
+        "Award [1 mark] for Option A gross EMV: (0.65 × $240,000) + (0.35 × $100,000) = $156,000 + $35,000 = $191,000.",
+        "Award [1 mark] for Option A net EMV: $191,000 − $120,000 = $71,000.",
+        "Award [1 mark] for Option B net EMV: [(0.5 × $90,000) + (0.5 × $50,000)] − $40,000 = $70,000 − $40,000 = $30,000.",
+        "Award [1 mark] for recommending Option A on financial grounds ($71,000 > $30,000)."
+      ],
+      "modelAnswer": "For Option A (E-commerce platform): Gross EMV = $(0.65 \\times \\$240,000) + (0.35 \\times \\$100,000) = \\$156,000 + \\$35,000 = \\$191,000$. Subtracting the $120,000 initial cost gives a Net EMV of **$71,000**.\n\nFor Option B (Pop-up store): Gross EMV = $(0.5 \\times \\$90,000) + (0.5 \\times \\$50,000) = \\$45,000 + \\$25,000 = \\$70,000$. Subtracting the $40,000 initial cost gives a Net EMV of **$30,000**.\n\nOn purely quantitative financial grounds, the retailer should choose **Option A**, as its Net EMV ($71,000) exceeds Option B ($30,000) by $41,000."
+    },
+    {
+      "number": 7,
+      "commandTerm": "Recommend",
+      "marks": 6,
+      "syllabusRef": "1.2 & 1.3",
+      "question": "EcoThread is a fast-growing sustainable clothing start-up currently operating as a two-person partnership. To fund automated ethical textile machinery, the founders are considering converting into a privately held company (Ltd) or a for-profit social enterprise cooperative. Recommend the most suitable legal structure for EcoThread.",
+      "markscheme": [
+        "Award [1–2 marks] for basic knowledge of privately held companies and cooperatives with limited application.",
+        "Award [3–4 marks] for analyzing advantages and disadvantages of both structures in EcoThread's context (liability, finance, ethical mission).",
+        "Award [5–6 marks] for a justified recommendation weighing stakeholder impact (founders, investors, employees/members) and CUEGIS concepts (Ethics, Strategy, Change)."
+      ],
+      "modelAnswer": "EcoThread faces a strategic choice between raising capital efficiently and protecting its ethical culture.\n\nConverting to a **privately held company (Ltd)** provides **limited liability**, protecting the two founders' personal assets if machinery loans default, while allowing them to sell shares to aligned impact investors without losing control to the public stock market. However, external shareholders may eventually pressure management to prioritize profit margins over costly sustainable sourcing.\n\nAlternatively, a **for-profit cooperative** embeds democratic member governance and social purpose into its constitution, strengthening employee and customer loyalty (Ethics & Culture). However, cooperatives often struggle to raise large upfront capital for automated machinery because external equity investors lack voting control and dividend upside.\n\n**Recommendation:** EcoThread should convert into a **privately held company (Ltd)** (potentially seeking B-Corp certification). In the short term, securing machinery finance and limiting personal liability are critical for survival and scale, while keeping shares private allows the founders to vet ethical investors and preserve their sustainability strategy."
+    },
+    {
+      "number": 8,
+      "commandTerm": "Evaluate",
+      "marks": 10,
+      "syllabusRef": "1.5",
+      "question": "Top Star (TS) is a domestic sports footwear manufacturer facing falling retail-store sales and rising online complaints due to an outdated website. TS lacks finance to develop a new running-shoe line or expand internationally. Its directors are evaluating two external growth options: Option 1 is a horizontal merger with multinational footwear manufacturer All Champion (which may close TS's local factories); Option 2 is a forward vertical merger with an established domestic and international footwear retailer. Evaluate the two merger options for TS.",
+      "markscheme": [
+        "Award [1–2 marks] for descriptive response with minimal application to TS.",
+        "Award [3–4 marks] for balanced analysis of Option 1 and Option 2 applied to TS's problems (finance, website, international reach).",
+        "Award [5–6 marks] for integrated application of both options with a reasoned conclusion.",
+        "Award [7–8 marks] for effective evaluation comparing short- vs. long-term impacts, stakeholder conflicts (local workers/community vs. shareholders/customers), and missing information.",
+        "Award [9–10 marks] for sustained, nuanced evaluation integrating CUEGIS (Change, Culture, Ethics, Globalization, Strategy) and clear prioritization of arguments."
+      ],
+      "modelAnswer": "Top Star (TS) must address three urgent weaknesses: insufficient R&D finance, a poor e-commerce platform, and weak international presence.\n\n**Option 1: Horizontal Merger with All Champion (MNC Manufacturer)**\nMerging with a large manufacturer directly solves TS's R&D capital shortage and unlocks purchasing and technical **economies of scale**, lowering unit production costs for its new running-shoe line. Leveraging All Champion's global footprint also supports **Globalization** into overseas markets. However, **Culture** and **Ethics** pose severe risks: closing TS's domestic factories would trigger redundancies, local community backlash, and reputational damage—alienating loyal domestic customers. Furthermore, All Champion may not fix TS's core distribution weakness (its poor website and falling retail sales).\n\n**Option 2: Forward Vertical Merger with an International Footwear Retailer**\nAcquiring a retailer with strong domestic and international outlets immediately solves TS's distribution bottleneck and declining retail sales, while likely providing a proven e-commerce infrastructure to replace TS's flawed website. TS gains direct customer data and higher retail margins without closing its local factories, protecting employee morale and community **stakeholders**. However, **Strategy** and finance remain constrained: a retailer may not supply the specialized manufacturing R&D capital needed to engineer a competitive running shoe, and competing brands stocked by the retailer might pull their products due to conflict of interest.\n\n**Evaluation & Conclusion:**\nIn the short term, Option 1 offers stronger manufacturing cost synergies, but at an unacceptable ethical and reputational cost in TS's home market. In the long term, **Option 2 (Forward Vertical Merger)** is preferable if TS can separately finance modest R&D (e.g., via retained retail profits or a bank loan), because securing modern omnichannel distribution (online + international retail) directly resolves its declining sales while preserving brand goodwill. Missing information—such as exact merger valuations, the retailer's e-commerce capability, and All Champion's contractual guarantees on factory retention—would be needed before finalizing the deal."
+    },
+    {
+      "number": 9,
+      "commandTerm": "Evaluate",
+      "marks": 10,
+      "syllabusRef": "1.6",
+      "question": "A developing economy's government is offering a 10-year tax holiday and relaxed environmental regulations to attract a major multinational electronics manufacturer (MNC). Evaluate the impact of this MNC's entry on the host country's stakeholders.",
+      "markscheme": [
+        "Award [1–2 marks] for generic listing of MNC pros and cons.",
+        "Award [3–4 marks] for explaining positive and negative impacts on the host country.",
+        "Award [5–6 marks] for structured analysis of multiple host-country stakeholders (workers, local SMEs, government, environment/community).",
+        "Award [7–8 marks] for clear evaluation weighing short- vs. long-term trade-offs, sustainability, and regulatory risks.",
+        "Award [9–10 marks] for thorough evaluation integrating CUEGIS (Globalization, Ethics, Strategy, Change) and conditional judgment."
+      ],
+      "modelAnswer": "Attracting a major electronics MNC through tax holidays and deregulated environmental rules creates sharp trade-offs across host-country stakeholders.\n\n**Positive Impacts (Short- to Medium-Term):**\nFor **local employees**, the MNC creates direct factory jobs, often paying higher wages than domestic firms and transferring technical and managerial skills (**Globalization** & **Change**). **Local suppliers** in logistics, packaging, and catering can win stable contracts, stimulating wider GDP growth and multiplier effects.\n\n**Negative Impacts & Ethical Risks (Medium- to Long-Term):**\nHowever, the **host government** forfeits 10 years of corporate tax revenue—funds that could otherwise finance public education or infrastructure—and risks the MNC relocating once the tax holiday expires ('footloose' capital). **Local SMEs** may be crowded out by the MNC's superior economies of scale and wage competition. Most critically, relaxing environmental rules threatens the **local community** with industrial pollution and resource depletion (**Ethics**), which can damage long-term public health and agricultural livelihoods.\n\n**Evaluation & Conclusion:**\nWhile the MNC provides immediate employment and export gains, granting *unconditional* tax holidays and environmental deregulation is unsustainable. The net impact depends on **Strategy**: the government should condition tax incentives on local R&D skill-transfer targets and enforce strict international environmental standards, ensuring host-country citizens capture lasting value rather than bearing hidden social costs."
+    },
+    {
+      "number": 10,
+      "commandTerm": "Evaluate",
+      "marks": 10,
+      "syllabusRef": "1.3 & 1.4",
+      "question": "To what extent should a publicly held company prioritize ethical objectives and Corporate Social Responsibility (CSR) over maximizing shareholder value?",
+      "markscheme": [
+        "Award [1–2 marks] for one-sided assertion without theoretical or stakeholder depth.",
+        "Award [3–4 marks] for explaining both ethical/CSR arguments and shareholder-primacy arguments.",
+        "Award [5–6 marks] for balanced analysis referencing stakeholders and business examples.",
+        "Award [7–8 marks] for evaluation distinguishing short-term cost vs. long-term value creation and stakeholder power.",
+        "Award [9–10 marks] for sustained synthesis integrating CUEGIS (Ethics, Strategy, Culture) and a clear 'to what extent' judgment."
+      ],
+      "modelAnswer": "Whether a publicly held company (PLC) should prioritize ethical objectives and CSR over shareholder value is a central debate in corporate **Strategy** and **Ethics**.\n\n**Arguments for Prioritizing Shareholder Value:**\nFollowing Milton Friedman's view, PLC directors have a fiduciary duty to shareholders—who hold high power and high interest on the Mendelow Grid—to maximize returns. Costly CSR initiatives (e.g., paying above-market living wages or switching to expensive renewable materials) can erode short-term profit margins, reduce dividends, and depress the share price, exposing the PLC to hostile takeovers or executive dismissal.\n\n**Arguments for Prioritizing Ethical Objectives & CSR:**\nConversely, ignoring **stakeholders** such as customers, employees, and pressure groups creates severe long-term risk. In an era of social media transparency, unethical practices trigger consumer boycotts, regulatory fines, and high staff turnover. Proactive CSR—as seen at Patagonia or in sustainable supply-chain investments—builds brand equity, attracts motivated talent (**Culture**), and future-proofs the firm against tightening environmental laws.\n\n**Evaluation & Conclusion:**\nIn the **short term**, ethical objectives often conflict with maximum profit; however, in the **long term**, CSR and shareholder value are increasingly complementary rather than mutually exclusive. A PLC should prioritize ethical objectives *to the extent* that they are embedded into core operations rather than superficial 'greenwashing', because sustainable stakeholder trust is essential for durable long-term shareholder returns."
+    },
+    {
+      "number": 11,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "1.1",
+      "question": "Explain how two of the four functional departments (Human Resources, Finance and Accounts, Marketing, Operations Management) work together to add value for a smartphone manufacturer.",
+      "markscheme": [
+        "Mark as 2 + 2: Award [1 mark] for identifying each department's specific role and [1 mark] for explaining how their collaboration increases perceived value or reduces unit costs.",
+        "Example 1: Marketing conducts consumer research on camera/battery preferences and communicates insights to Operations Management, which designs and manufactures features customers are willing to pay a premium for.",
+        "Example 2: Finance allocates R&D/capital budgets while HR recruits and trains specialized engineers, enabling higher product quality and brand differentiation."
+      ],
+      "modelAnswer": "First, **Marketing** conducts market research to identify features customers value most (such as longer battery life or pro-grade cameras) and builds brand desirability, then shares these specifications with **Operations Management**, which sources quality components and optimizes assembly to deliver those features reliably at lower unit cost—widening the gap between selling price and input cost. Second, **Human Resources** recruits and trains skilled software and hardware engineers, while **Finance and Accounts** budgets R&D funding and monitors cost control so innovation remains profitable."
+    },
+    {
+      "number": 12,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "1.2",
+      "question": "Explain two differences between a cooperative and a non-profit social enterprise.",
+      "markscheme": [
+        "Mark as 2 + 2: Award [1 mark] for each valid difference and [1 mark] for a clear explanation.",
+        "Difference 1 — Ownership & governance: Cooperatives are owned and democratically controlled by their members (one member, one vote) for mutual member benefit, whereas non-profit social enterprises are typically governed by a board of trustees/directors to serve a broader social or environmental mission.",
+        "Difference 2 — Distribution of surplus: Cooperatives may distribute surplus/profits back to members as patronage dividends, whereas non-profit social enterprises must reinvest 100% of any financial surplus back into their social mission."
+      ],
+      "modelAnswer": "First, a **cooperative** is owned and democratically controlled by its members (workers, consumers, or producers) on a 'one member, one vote' basis to serve members' mutual interests, whereas a **non-profit social enterprise** is governed by trustees or directors to advance a broader social or environmental cause for external beneficiaries. Second, cooperatives can distribute part of their financial surplus to members as dividends or rebates, whereas non-profit social enterprises are legally or constitutionally required to reinvest all surpluses back into their social mission."
+    },
+    {
+      "number": 13,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "1.3",
+      "question": "Explain how a SWOT analysis and a STEEPLE analysis complement each other when a business sets its strategic objectives.",
+      "markscheme": [
+        "Mark as 2 + 2: Award [1 mark] for explaining SWOT (internal strengths/weaknesses + external opportunities/threats) and [1 mark] for explaining STEEPLE (macro-environmental external audit: Social, Technological, Economic, Environmental, Political, Legal, Ethical).",
+        "Award [1–2 marks] for explaining how STEEPLE feeds the 'O' and 'T' of SWOT so strategic objectives align internal capabilities with external realities."
+      ],
+      "modelAnswer": "A **STEEPLE analysis** systematically scans the external macro-environment across seven dimensions (Social, Technological, Economic, Environmental, Political, Legal, and Ethical) to identify emerging trends beyond the firm's control. Those findings directly populate the **Opportunities** and **Threats** quadrants of a **SWOT analysis**, which pairs them with an internal audit of the firm's **Strengths** and **Weaknesses**. Together, they prevent managers from setting unrealistic objectives: the business can match its internal strengths to external STEEPLE opportunities while building contingencies for weaknesses and external threats."
+    },
+    {
+      "number": 14,
+      "commandTerm": "Discuss",
+      "marks": 6,
+      "syllabusRef": "1.4",
+      "question": "A pharmaceutical company faces pressure from shareholders for higher short-term dividends while patient advocacy groups and governments demand lower prices for life-saving medicines. Discuss how the company can manage this stakeholder conflict.",
+      "markscheme": [
+        "Identify the conflict: **Shareholders** (high interest, high power) prioritize short-term profit/dividends, whereas **patients/advocacy groups** and **governments** prioritize affordability and access.",
+        "Explain 2 concrete management strategies (e.g., **tiered/differential pricing** across high- and low-income markets, **voluntary licensing** to generic makers in developing nations, or **CSR/ESG reporting** showing long-term brand/regulatory risk reduction).",
+        "Provide a balanced discussion weighing short-term margin dilution against long-term patent/regulatory protection and corporate reputation."
+      ],
+      "modelAnswer": "This conflict pits **shareholders** (who seek high margins and short-term dividends to justify R&D risk) against **patients and governments** (who demand affordable access and hold regulatory/price-cap power). To manage this tension, the firm can adopt **tiered pricing**: charging higher prices in wealthy markets with insurance coverage while offering subsidized or discounted prices in low-income regions. This expands volume and satisfies governments without eroding core market margins.\n\nAdditionally, the firm can issue **voluntary licenses** to local generic manufacturers in developing countries in exchange for modest royalties, or communicate via **ESG reporting** how equitable access reduces the risk of compulsory licensing, boycotts, or punitive price controls. While tiered pricing and licensing may slightly trim short-term unit margins, they protect long-term patent legitimacy and sustainable shareholder value."
+    },
+    {
+      "number": 15,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "1.5",
+      "question": "Distinguish between internal (organic) growth and external (inorganic) growth, and explain one advantage and one limitation of franchising as a growth strategy.",
+      "markscheme": [
+        "[2] Distinguish: **Internal growth** expands using the firm's own retained profits/resources (new branches, R&D, capacity), whereas **external growth** expands rapidly by joining with or acquiring other businesses (mergers, acquisitions, takeovers, joint ventures, strategic alliances, or franchising).",
+        "[2] Franchising: **Advantage** — rapid expansion using franchisees' capital and local market knowledge with lower financial risk to the franchisor. **Limitation** — loss of direct operational control; one franchisee's poor quality can damage the entire brand's reputation."
+      ],
+      "modelAnswer": "**Internal (organic) growth** occurs when a business expands using its own internal resources—such as reinvesting retained profits to open new stores or launch new products—whereas **external (inorganic) growth** involves expanding by partnering with or acquiring external organizations (e.g., mergers, acquisitions, joint ventures, or franchising).\n\nOne major **advantage of franchising** is rapid expansion with minimal capital expenditure, since franchisees pay an upfront fee and fund local store setup while bringing local market knowledge. A key **limitation** is reduced operational control: if a single franchisee delivers poor hygiene or customer service, it can tarnish the entire brand's reputation."
+    },
+    {
+      "number": 16,
+      "commandTerm": "Evaluate",
+      "marks": 10,
+      "syllabusRef": "1.6",
+      "question": "Evaluate whether a regional retail chain should rely on a decision tree as its primary tool when deciding whether to expand internationally.",
+      "markscheme": [
+        "Define **decision tree** (quantitative diagram mapping strategic options, chance nodes, probabilities, financial payoffs, and expected values).",
+        "Analyze **strengths**: forces managers to quantify payoffs and risks, visualizes sequential outcomes clearly, and compares expected monetary values (EMVs) objectively.",
+        "Analyze **limitations**: probabilities and future payoffs in unfamiliar foreign markets are subjective estimates ('garbage in, garbage out'); ignores qualitative factors (cultural distance, political/legal risk, brand fit, HR readiness); uses static expected values that ignore risk appetite.",
+        "Provide a supported **evaluation/conclusion**: useful as a structured starting point, but must be combined with STEEPLE, market research, and qualitative judgment before committing capital."
+      ],
+      "modelAnswer": "A **decision tree** is a quantitative decision-making tool that maps out alternative courses of action, uncertain future events (chance nodes), estimated probabilities, and projected financial payoffs to calculate Expected Values (EV).\n\n**Strengths for international expansion:** Building a decision tree forces the retail chain's directors to explicitly list all expansion options (e.g., entering Country X vs. staying domestic), consider both optimistic and pessimistic demand scenarios, and compare options using a common financial metric (net EV after deducting setup costs). This reduces gut-feel bias and makes assumptions transparent to shareholders.\n\n**Limitations:** In an unfamiliar international market, assigning exact probabilities (e.g., a $60\\%$ chance of high demand) and accurate payoffs is highly subjective—if assumptions are flawed, the EV calculation suffers from 'garbage in, garbage out.' Furthermore, decision trees ignore critical **qualitative factors** such as local consumer culture, supply-chain regulations, political instability, and whether the firm has bilingual managers. Relying purely on EV also overlooks the firm's risk tolerance: a catastrophic loss scenario may be unacceptable even if the average EV looks positive.\n\n**Evaluation:** The retail chain should **not** rely on a decision tree as its sole or primary tool. Instead, it should use a decision tree alongside a **STEEPLE analysis**, local **market research**, and **force field analysis** to weigh both financial risk and qualitative strategic fit."
+    }
+  ]
+}

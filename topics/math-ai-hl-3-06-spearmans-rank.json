@@ -1,0 +1,131 @@
+{
+  "id": "math-ai-hl-3-06-spearmans-rank",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-3-functions",
+  "order": 5,
+  "syllabusCode": "3.06",
+  "title": "Spearman's Rank Correlation",
+  "sourceFile": "gslides:1HeUMJ-HffBg7WQJsDEGwrWAo-rcUaS2MvmLFmeXAAz4",
+  "summary": "Inspired by Anscombe's Quartet—four datasets with identical means, regression lines, and Pearson's $r_p$ despite radically different scatter plots—this topic emphasizes combining graphical inspection with correlation metrics. Spearman's rank correlation coefficient ($r_s$) measures the strength and direction of a **monotonic** relationship between two variables by applying Pearson's formula to their **ranks**, making it robust to non-linear curves and outliers.",
+  "sections": [
+    {
+      "heading": "1. Anscombe's Quartet & Why Graphs Matter",
+      "bullets": [
+        "**Anscombe's Quartet (1973)**: Four distinct bivariate datasets constructed by Francis Anscombe that share virtually identical summary statistics: $\\bar{x} = 9$, $\\bar{y} = 7.50$, linear regression $y = 3.00 + 0.50x$, and Pearson's $r_p \\approx 0.816$.",
+        "**Visual Diagnosis**: Despite identical $r_p$, Dataset I is truly linear, Dataset II is a smooth quadratic curve, Dataset III is a near-perfect line distorted by one vertical outlier, and Dataset IV is a vertical cluster with one extreme leverage point.",
+        "**Modelling Lesson**: *Always* plot a scatter diagram before relying on $r_p$ or linear regression—summary statistics alone cannot distinguish linear from curved or outlier-driven data."
+      ]
+    },
+    {
+      "heading": "2. Pearson's r_p vs. Spearman's Rank Correlation r_s",
+      "bullets": [
+        "**Pearson's $r_p$**: Measures the strength and direction of a **linear** relationship between raw numerical values $(x_i, y_i)$. Sensitive to outliers and non-linearity.",
+        "**Spearman's $r_s$**: Measures the strength and direction of a **monotonic** relationship (consistently increasing or consistently decreasing, even if curved) by computing Pearson's correlation on the **ranks** of $x$ and $y$.",
+        "**Range & Sign**: $-1 \\leq r_s \\leq 1$. $r_s = +1$ means perfect monotonic agreement (strictly increasing); $r_s = -1$ means perfect monotonic disagreement (strictly decreasing); $r_s = 0$ means no monotonic trend.",
+        "**Handling Tied Ranks**: When two or more observations have the exact same value, assign each the **average (mean) of the rank positions** they would occupy (e.g., if two values tie for 3rd and 4th, both receive rank $3.5$, and the next value receives rank $5$)."
+      ],
+      "table": {
+        "headers": ["Feature", "Pearson's $r_p$", "Spearman's Rank $r_s$"],
+        "rows": [
+          ["What it tests", "Linearity ($y \\approx ax + b$)", "Monotonicity (consistently up or down)"],
+          ["Data used", "Raw $(x, y)$ values", "Ranks $(R_x, R_y)$ from $1$ to $n$"],
+          ["Outlier sensitivity", "High (a single outlier can inflate/deflate $r_p$)", "Low (ranks cap the influence of extreme values)"],
+          ["Non-linear monotonic curve (e.g., $y = e^x$)", "$r_p < 1$", "$r_s = 1$ (perfect monotonic agreement)"]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Spearman's Rank Correlation Coefficient (r_s)",
+      "definition": "The Pearson product-moment correlation coefficient calculated on the ranks of two variables, measuring the strength and direction of a monotonic relationship between -1 and +1."
+    },
+    {
+      "term": "Monotonic Relationship",
+      "definition": "A relationship between two variables where, as x increases, y either never decreases (monotonic increasing) or never increases (monotonic decreasing)."
+    },
+    {
+      "term": "Anscombe's Quartet",
+      "definition": "Four datasets with identical means, variances, linear regression equations, and Pearson's r_p, demonstrating that graphical inspection is essential alongside summary statistics."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Non-Linear Monotonic Data: Why r_s = 1 While r_p < 1",
+      "caption": "Left: Raw exponential data (x, y) curves upward, giving r_p = 0.87. Right: Plotting the ranks (R_x, R_y) yields a perfect straight line with r_s = 1.00.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Raw Data (Pearson r_p) vs. Ranked Data (Spearman r_s)</text><line x1=\"50\" y1=\"260\" x2=\"250\" y2=\"260\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"55\" x2=\"50\" y2=\"260\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"150\" y=\"285\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">x (Raw)</text><text x=\"30\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 30,158)\">y (Raw)</text><path d=\"M 65 250 Q 175 242 230 72\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-dasharray=\"4,4\"/><circle cx=\"70\" cy=\"248\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"105\" cy=\"242\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"140\" cy=\"225\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"175\" cy=\"185\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"210\" cy=\"115\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"232\" cy=\"70\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"145\" y=\"75\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">Curved Monotonic: r_p ≈ 0.87</text><line x1=\"320\" y1=\"260\" x2=\"520\" y2=\"260\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"55\" x2=\"320\" y2=\"260\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"420\" y=\"285\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Rank(x)</text><text x=\"300\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 300,158)\">Rank(y)</text><line x1=\"340\" y1=\"240\" x2=\"500\" y2=\"80\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"340\" cy=\"240\" r=\"4.5\" fill=\"#16a34a\"/><circle cx=\"372\" cy=\"208\" r=\"4.5\" fill=\"#16a34a\"/><circle cx=\"404\" cy=\"176\" r=\"4.5\" fill=\"#16a34a\"/><circle cx=\"436\" cy=\"144\" r=\"4.5\" fill=\"#16a34a\"/><circle cx=\"468\" cy=\"112\" r=\"4.5\" fill=\"#16a34a\"/><circle cx=\"500\" cy=\"80\" r=\"4.5\" fill=\"#16a34a\"/><text x=\"420\" y=\"75\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#166534\">Rank Scatter: r_s = 1.00</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: Computing Spearman's r_s (Including Ties)",
+      "meta": "TI-84+ CE / TI-Nspire CX II",
+      "context": "Because the TI-84+ does not have a dedicated `Spearman` button, you compute $r_s$ by entering the **ranks** into `L1` and `L2` and running Pearson's `LinReg(ax+b)`.",
+      "impact": "1. Turn `DiagnosticOn` (`2nd` -> `0: CATALOG`). 2. Rank $x$ values from $1$ to $n$ (averaging ties) into `L1` and rank $y$ values into `L2`. 3. Press `STAT` -> `CALC` -> `4: LinReg(ax+b)` on `L1, L2`. The displayed `r` value is **exact** $r_s$ (valid even when ties exist!)."
+    },
+    {
+      "title": "Choosing Between r_p and r_s in Exam Justification",
+      "meta": "IB AI HL Interpretation Template",
+      "context": "A scatter diagram shows a strictly increasing, concave-up curve (e.g., bacterial growth or compound interest) or contains one extreme outlier.",
+      "impact": "State: *\"Spearman's rank correlation $r_s$ is more appropriate than Pearson's $r_p$ because the scatter diagram shows a non-linear monotonic relationship (or an outlier), and $r_s$ measures monotonic agreement without assuming linearity.\"*"
+    }
+  ],
+  "examTips": [
+    "Always check whether you ranked both variables in the **same direction** (e.g., smallest = 1 to largest = $n$, or largest = 1 to smallest = $n$). As long as both $x$ and $y$ use the same convention, $r_s$ is identical.",
+    "Never use the hand formula $1 - \\frac{6\\sum d^2}{n(n^2-1)}$ when there are **tied ranks**—always use your GDC's `LinReg` on the averaged rank lists `L1` and `L2`.",
+    "When asked to *interpret* $r_s$, always include three elements: **strength** (strong/moderate/weak), **direction** (positive/negative), and **context** (e.g., *\"strong positive monotonic correlation between...\"*)."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "IB AI HL Style — Monotonic Ranking",
+      "marks": 5,
+      "commandTerm": "Calculate",
+      "prompt": "Five students record their weekly hours of piano practice ($x$) and their judges' score ($y$) in a recital:\n\n| Student | A | B | C | D | E |\n|---|---|---|---|---|---|\n| Hours ($x$) | 2 | 4 | 6 | 9 | 15 |\n| Score ($y$) | 52 | 64 | 71 | 75 | 78 |\n\n(a) Rank the values of $x$ and $y$ from $1$ (lowest) to $5$ (highest). [2 marks]\n(b) Calculate Spearman's rank correlation coefficient, $r_s$. [2 marks]\n(c) Interpret the value of $r_s$ in context. [1 mark]",
+      "workedSolution": "**(a)** Ranks (1 = lowest to 5 = highest):\n- $x$ ranks: $1, 2, 3, 4, 5$.\n- $y$ ranks: $1, 2, 3, 4, 5$.\n\n**(b)** Since the ranks match identically ($d = 0$ for all pairs), applying Pearson's correlation to the ranks gives:\n$$r_s = 1$$\n\n**(c)** There is a **perfect positive monotonic correlation** between weekly piano practice hours and recital score (as practice hours increase, recital score strictly increases).",
+      "markscheme": [
+        "(A1) Correct $x$-ranks: $1, 2, 3, 4, 5$.",
+        "(A1) Correct $y$-ranks: $1, 2, 3, 4, 5$.",
+        "(M1) Computing correlation on ranks.",
+        "(A1) $r_s = 1$.",
+        "(A1) Perfect positive monotonic correlation in context."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "IB AI HL Style — Tied Ranks & GDC",
+      "marks": 6,
+      "commandTerm": "Find",
+      "prompt": "A café records the daily high temperature ($T^\\circ\\text{C}$) and hot chocolate sales ($S$ cups) over 6 winter days:\n\n| Day | 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|---|\n| $T$ ($^\\circ\\text{C}$) | 4 | 7 | 7 | 11 | 14 | 18 |\n| $S$ (cups) | 85 | 72 | 76 | 60 | 60 | 42 |\n\n(a) Assign ranks to $T$ and $S$ from $1$ (lowest) to $6$ (highest), handling ties appropriately. [2 marks]\n(b) Find Spearman's rank correlation coefficient $r_s$ using your GDC. [2 marks]\n(c) State why $r_s$ is negative and interpret its strength. [2 marks]",
+      "workedSolution": "**(a)**\n- $T$ values sorted: $4, 7, 7, 11, 14, 18$. Positions 2 and 3 tie at $7$, so each gets $\\frac{2+3}{2} = 2.5$.\n  $R_T = (1,\\; 2.5,\\; 2.5,\\; 4,\\; 5,\\; 6)$.\n- $S$ values sorted: $42, 60, 60, 72, 76, 85$. Positions 2 and 3 tie at $60$, so each gets $2.5$.\n  Corresponding $R_S = (6,\\; 4,\\; 5,\\; 2.5,\\; 2.5,\\; 1)$.\n\n**(b)** Entering `L1` $= R_T$ and `L2` $= R_S$ into GDC `LinReg(ax+b)` gives:\n$$r_s = -0.971 \\quad (3\\text{ s.f.})$$\n\n**(c)** $r_s < 0$ because as temperature increases, hot chocolate sales tend to decrease (rank disagreement). Since $|r_s| = 0.971$ is very close to $1$, there is a **very strong negative monotonic correlation** between temperature and hot chocolate sales.",
+      "markscheme": [
+        "(A1) Correct $R_T$: $1, 2.5, 2.5, 4, 5, 6$.",
+        "(A1) Correct $R_S$: $6, 4, 5, 2.5, 2.5, 1$.",
+        "(M1) Running `LinReg` on the two rank lists.",
+        "(A1) $r_s = -0.971$ (accept $-0.97$).",
+        "(R1) Negative sign indicates rank disagreement (higher $T$, lower $S$).",
+        "(A1) Very strong negative monotonic correlation."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "IB AI HL Style — Anscombe & Outlier Analysis",
+      "marks": 6,
+      "commandTerm": "Justify",
+      "prompt": "A biologist measures the body mass $x$ (kg) and metabolic rate $y$ (W) of 7 mammals:\n$(1.2, 4.1), (2.5, 7.0), (4.0, 10.2), (6.1, 13.8), (8.5, 17.5), (10.0, 20.1), (45.0, 22.0)$.\n(a) Calculate Pearson's correlation coefficient $r_p$ and Spearman's rank correlation coefficient $r_s$. [3 marks]\n(b) Explain why $r_p$ and $r_s$ differ noticeably for this dataset. [2 marks]\n(c) State which coefficient is more appropriate to describe the overall trend and justify your choice. [1 mark]",
+      "workedSolution": "**(a)** Using GDC:\n- Entering raw data into `L1, L2` and running `LinReg`: $r_p = 0.728$ (3 s.f.).\n- Ranks of $x$: $1, 2, 3, 4, 5, 6, 7$. Ranks of $y$: $1, 2, 3, 4, 5, 6, 7$. Thus $r_s = 1.00$.\n\n**(b)** The point $(45.0, 22.0)$ is an extreme **outlier / high-leverage point** in $x$ that flattens the linear fit, pulling Pearson's $r_p$ down to $0.728$. However, because $y$ still increases with $x$ at every step, the rank order is preserved, keeping Spearman's $r_s = 1$.\n\n**(c)** **Spearman's $r_s$** is more appropriate because the relationship is strictly monotonic but non-linear (levelling off at high mass), and $r_s$ is resistant to the extreme outlier $(45.0, 22.0)$.",
+      "markscheme": [
+        "(A1) $r_p = 0.728$.",
+        "(M1) Ranking both variables $1$ to $7$.",
+        "(A1) $r_s = 1$.",
+        "(R1) $(45.0, 22.0)$ is an outlier / non-linear levelling-off reduces linear fit $r_p$.",
+        "(R1) Rank ordering is unaffected by the magnitude of the outlier, so $r_s = 1$.",
+        "(A1) $r_s$ is more appropriate due to non-linearity and outlier resistance."
+      ]
+    }
+  ]
+}

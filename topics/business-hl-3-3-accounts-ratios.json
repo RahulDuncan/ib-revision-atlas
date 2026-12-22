@@ -1,0 +1,118 @@
+{
+  "id": "business-hl-3-3-accounts-ratios",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-3-finance",
+  "order": 1,
+  "syllabusCode": "3.3–3.5",
+  "title": "Costs, Revenues, Final Accounts & Ratio Analysis",
+  "sourceFile": "extracted/business-hl__unit-3__3-3-3-5-costs-revenues-accounts-ratio-analyses.txt",
+  "summary": "Units 3.3, 3.4, and 3.5 cover cost classification and revenue streams, the construction and stakeholder purpose of Final Accounts (Profit & Loss Account and Statement of Financial Position / Balance Sheet), intangible assets, HL-only depreciation methods (straight-line and units of production), and Profitability & Liquidity Ratio Analysis.",
+  "sections": [
+    {
+      "heading": "3.3 Costs, Revenues & Revenue Streams",
+      "bullets": [
+        "**Costs vs. Price**: Costs are expenditures incurred by the business (setup costs vs. ongoing running costs), whereas price is what the customer pays.",
+        "**Fixed vs. Variable costs**: **Fixed costs (TFC)** do not change with output (e.g., rent, loan interest, management salaries); **Variable costs (TVC)** vary directly with output (e.g., raw materials, packaging, sales commissions). Total cost: $TC = TFC + TVC$.",
+        "**Direct vs. Indirect costs (Overheads)**: **Direct costs** are specifically traceable to a product or project (e.g., direct materials, project consultancy); **Indirect costs** cannot be traced to a single product (e.g., utilities, insurance, legal/accounting fees).",
+        "**Revenues & Revenue Streams**: $\\text{Total Revenue (TR)} = P \\times Q$, and $\\text{Average Revenue (AR)} = \\frac{TR}{Q} = P$. Non-sales **revenue streams** include advertising, transaction fees, royalties, subscriptions, sponsorships, merchandise, interest, dividends, donations, and government subventions."
+      ]
+    },
+    {
+      "heading": "3.4 Final Accounts: Profit & Loss (P&L) and Balance Sheet",
+      "bullets": [
+        "**Purpose to stakeholders**: Shareholders assess profitability/dividends; banks assess creditworthiness; employees assess job security; tax authorities verify tax liabilities; managers benchmark performance.",
+        "**Profit & Loss Account (Income Statement)**: Reports trading performance over a period of time across three parts: **Trading Account** (Gross Profit), **Profit & Loss Account** (Profit before interest & tax, Profit for period), and **Appropriation Account** (Dividends and Retained Profit). For non-profits, 'profit' is termed **surplus** and no dividends are paid.",
+        "**Balance Sheet (Statement of Financial Position)**: Snapshot of **Assets** (Non-current and Current), **Liabilities** (Current and Non-current), and **Shareholder Equity** (Share capital + Retained profit) on a single date: $\\text{Net Assets} = \\text{Total Assets} - \\text{Total Liabilities} = \\text{Equity}$.",
+        "**Intangible assets**: Non-physical assets that earn revenue—**Brands**, **Patents**, **Copyrights**, **Goodwill** (value above book value), and **Registered Trademarks** (often omitted or understated on balance sheets due to valuation subjectivity)."
+      ]
+    },
+    {
+      "heading": "3.4 Depreciation (HL Only)",
+      "bullets": [
+        "**Purpose**: Spreads the historic cost of a non-current asset over its useful life to reflect wear and tear or obsolescence.",
+        "**Straight-line method**: Reduces asset value by a constant annual amount: $\\text{Annual Depreciation} = \\frac{\\text{Purchase Cost} - \\text{Residual Value}}{\\text{Useful Lifespan}}$. Simple and predictable, though unrealistic for assets like vehicles that lose value faster early on.",
+        "**Units of production method**: Allocates depreciation based on actual usage rather than time: $\\text{Depreciation per Unit} = \\frac{\\text{Purchase Cost} - \\text{Residual Value}}{\\text{Total Expected Output}}$, then multiply by annual units produced. Ideal for factory machinery and photocopiers."
+      ]
+    },
+    {
+      "heading": "3.5 Profitability & Liquidity Ratio Analysis",
+      "bullets": [
+        "**Historical vs. Inter-firm comparison**: Ratios compare performance over time (historical) or against industry rivals (inter-firm).",
+        "**Profitability ratios**: **Gross Profit Margin (GPM)** measures direct production efficiency; **Profit Margin** measures overall efficiency after overheads (using PBIT); **ROCE** ('key ratio') measures return on total capital invested and should exceed commercial bank interest rates.",
+        "**Liquidity ratios**: **Current Ratio** (desirable: $1.5:1$ to $2.0:1$) checks whether current assets cover current liabilities; **Acid Test (Quick) Ratio** excludes stock/inventory (least liquid current asset) and should be at least $1.0:1$.",
+        "**Improving ratios**: Improve profitability by raising prices (if inelastic) or cutting direct/indirect costs; improve liquidity by selling excess stock, chasing debtors, or converting short-term overdrafts into long-term loans.",
+        "**Limitations**: Ratios use historical data, ignore qualitative factors (brand, morale, ethics), and can be distorted by differing accounting policies or window dressing."
+      ],
+      "table": {
+        "headers": ["Ratio", "Formula", "Benchmark / Interpretation"],
+        "rows": [
+          ["Gross Profit Margin (GPM)", "(Gross Profit / Sales Revenue) × 100", "Higher % = stronger direct cost control or pricing power"],
+          ["Profit Margin", "(Profit Before Interest & Tax / Sales Revenue) × 100", "Accounts for both direct & indirect costs (overheads)"],
+          ["ROCE", "(PBIT / Capital Employed) × 100", "Capital Employed = Non-current Liabilities + Equity; must beat bank interest"],
+          ["Current Ratio", "Current Assets / Current Liabilities", "Ideal 1.5–2.0 : 1; <1 signals working capital risk"],
+          ["Acid Test (Quick) Ratio", "(Current Assets − Stock) / Current Liabilities", "Should be ≥ 1.0 : 1; excludes illiquid inventory"]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Profit & Loss Account",
+      "definition": "A financial statement showing a firm's trading revenues, costs, and resulting profit or loss over a specific time period (usually one year)."
+    },
+    {
+      "term": "Return on Capital Employed (ROCE)",
+      "definition": "A key profitability ratio measuring profit before interest and tax as a percentage of total long-term capital invested in the business.",
+      "formula": "\\text{ROCE} = \\frac{\\text{PBIT}}{\\text{Non-current Liabilities} + \\text{Equity}} \\times 100"
+    },
+    {
+      "term": "Acid Test (Quick) Ratio",
+      "definition": "A strict liquidity ratio measuring a firm's ability to pay short-term liabilities using only its most liquid current assets (excluding inventory).",
+      "formula": "\\text{Acid Test} = \\frac{\\text{Current Assets} - \\text{Stock}}{\\text{Current Liabilities}}"
+    },
+    {
+      "term": "Straight-Line Depreciation (HL)",
+      "definition": "A method of spreading the cost of a non-current asset evenly over its useful lifespan.",
+      "formula": "\\text{Annual Depreciation} = \\frac{\\text{Purchase Cost} - \\text{Residual Value}}{\\text{Lifespan}}"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "IB Standard Profit & Loss Account Format",
+      "caption": "Exact 11-line IB Business Management structure for a for-profit company's Income Statement.",
+      "type": "html",
+      "content": "<table style=\"width:100%;border-collapse:collapse;font-family:sans-serif;font-size:13px;\"><thead><tr style=\"background:#0f172a;color:#ffffff;\"><th style=\"padding:8px;text-align:left;\">Line Item</th><th style=\"padding:8px;text-align:left;\">Component / Calculation</th></tr></thead><tbody><tr><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">1. Sales Revenue</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">Price × Quantity sold</td></tr><tr><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">2. Cost of Sales</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">Opening stock + Purchases − Closing stock</td></tr><tr style=\"background:#e0f2fe;font-weight:bold;\"><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">3. Gross Profit</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">(1) − (2)</td></tr><tr><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">4. Expenses</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">Indirect / overhead costs (incl. depreciation)</td></tr><tr style=\"background:#e0f2fe;font-weight:bold;\"><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">5. Profit Before Interest &amp; Tax (PBIT)</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">(3) − (4)</td></tr><tr><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">6. Interest</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">Finance costs on loans</td></tr><tr><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">7. Profit Before Tax</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">(5) − (6)</td></tr><tr><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">8. Tax</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">Corporate income tax</td></tr><tr style=\"background:#dcfce7;font-weight:bold;\"><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">9. Profit for Period</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">(7) − (8)</td></tr><tr><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">10. Dividends</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">Distributed to shareholders (omitted for non-profits)</td></tr><tr style=\"background:#fef9c3;font-weight:bold;\"><td style=\"padding:7px;\">11. Retained Profit</td><td style=\"padding:7px;\">(9) − (10)</td></tr></tbody></table>"
+    },
+    {
+      "title": "Cost Structure Diagram: Fixed, Variable & Total Costs",
+      "caption": "How Total Fixed Costs (TFC) remain constant while Total Variable Costs (TVC) and Total Costs (TC) scale with output.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"250\" fill=\"#f8fafc\" rx=\"10\"/><line x1=\"70\" y1=\"25\" x2=\"70\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"70\" y1=\"205\" x2=\"510\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"35\" y=\"115\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,115)\" text-anchor=\"middle\">Costs ($)</text><text x=\"290\" y=\"232\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Output / Sales Volume (Q)</text><line x1=\"70\" y1=\"145\" x2=\"480\" y2=\"145\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\"/><text x=\"486\" y=\"149\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#d97706\">TFC</text><line x1=\"70\" y1=\"205\" x2=\"480\" y2=\"85\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><text x=\"486\" y=\"89\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0284c7\">TVC</text><line x1=\"70\" y1=\"145\" x2=\"480\" y2=\"25\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"486\" y=\"29\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">TC = TFC + TVC</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Intangible Assets & Margin Power",
+      "meta": "Apple Inc. · 2023",
+      "context": "Apple leverages immense intangible assets—its global brand, iOS ecosystem patents, copyrights, and registered trademarks—alongside high-margin Services revenue streams (App Store, iCloud).",
+      "impact": "Allows Apple to sustain high Gross Profit Margins and ROCE far above traditional hardware manufacturers."
+    },
+    {
+      "title": "High-Volume Scale vs. Margin Structure",
+      "meta": "Amazon · 2023",
+      "context": "Amazon operates a massive retail business with thin retail margins alongside high-margin cloud (AWS) and advertising revenue streams.",
+      "impact": "Illustrates why Profit Margin and ROCE must be analyzed alongside revenue-stream mix rather than looking at raw sales turnover alone."
+    },
+    {
+      "title": "Machinery Depreciation Under Usage",
+      "meta": "STC Photocopier Case · 2024",
+      "context": "When purchasing $380,000 of photocopiers with a $50,000 residual value over 5 years, straight-line depreciation charges $66,000/year, whereas units-of-production charges $0.015 per copy.",
+      "impact": "Units-of-production aligns depreciation expense with actual revenue-generating output, avoiding overstated expenses during low-volume periods."
+    }
+  ],
+  "examTips": [
+    "**Cost formulae are NOT on the IB formula sheet**—memorize $TC = TFC + TVC$, $TR = P \\times Q$, and the exact 11-line P&L format.",
+    "Always use **Profit Before Interest and Tax (PBIT)**—not Profit for Period—when calculating IB **Profit Margin** and **ROCE**.",
+    "When interpreting **ROCE** in an exam, state: *'For every $100 of capital employed, Company X generates $Y in PBIT'*, and compare it against commercial bank interest rates."
+  ]
+}

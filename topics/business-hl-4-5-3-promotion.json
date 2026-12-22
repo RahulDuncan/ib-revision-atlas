@@ -1,0 +1,76 @@
+{
+  "id": "business-hl-4-5-3-promotion",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-4-marketing",
+  "order": 7,
+  "syllabusCode": "4.5.3",
+  "title": "The Seven Ps: Promotion",
+  "sourceFile": "Business Management /Unit 4 - Marketing/Unit 4.5.3 - Promotion.txt",
+  "summary": "Unit 4.5.3 covers Promotion—how businesses communicate with customers to inform, persuade, differentiate, and build devotion (PIDD). It contrasts Above-the-Line (ATL), Below-the-Line (BTL), and Through-the-Line (TTL) promotional strategies (AO2), and evaluates Social Media Marketing (SMM) as a modern promotional strategy (AO3).",
+  "sections": [
+    {
+      "heading": "Purpose of Promotion (PIDD) & ATL / BTL / TTL (AO2)",
+      "bullets": [
+        "**Objectives of Promotion (PIDD)**: **P**ersuasion (creating interest and encouraging demand), **I**nformation (generating brand awareness and product details), **D**ifferentiation (standing out from rivals), and **D**evotion (building long-term brand loyalty).",
+        "**Above-the-Line (ATL) Promotion**: Paid-for marketing communications through independent **mass media** (TV, radio, cinema, magazines, newspapers, outdoor billboards, celebrity endorsements). Reaches huge audiences quickly, but is expensive and untargeted.",
+        "**Below-the-Line (BTL) Promotion**: Promotional activities over which the firm has **direct control** (direct mail, PR, sponsorships, point-of-sale displays, email, loyalty programs, merchandising, trade fairs, sales promotions/free samples). Highly targeted and cost-efficient, though narrower in initial reach.",
+        "**Through-the-Line (TTL) Promotion**: An integrated strategy combining **both ATL and BTL**—for example, a film studio pairing TV/cinema trailers (ATL) with point-of-sale cinema displays, merchandise, and targeted online cookies/in-app ads (TTL)."
+      ],
+      "table": {
+        "headers": ["Category", "Control & Medium", "Examples", "Best Used For"],
+        "rows": [
+          ["Above-the-Line (ATL)", "Paid independent mass media", "TV, radio, cinema, newspapers, billboards, celebrity endorsements", "Mass-market brand awareness & national launches"],
+          ["Below-the-Line (BTL)", "Direct organizational control", "PR, loyalty cards, email, point-of-sale, trade fairs, free samples", "Targeted conversion, retention, niche/SME budgets"],
+          ["Through-the-Line (TTL)", "Integrated ATL + BTL", "TV campaign + in-store POS + targeted digital retargeting", "Omnichannel launches maximizing reach & conversion"]
+        ]
+      }
+    },
+    {
+      "heading": "Social Media Marketing (SMM) as a Promotional Strategy (AO3)",
+      "bullets": [
+        "**What Is SMM?**: Using user-generated and brand-published content on social platforms to build engagement, shareability, and targeted traffic.",
+        "**Advantages of SMM**: Rapid **brand awareness** and viral reach, **cost-effectiveness** compared to TV/print ATL, two-way **customer engagement**, **micro-targeted advertising** (demographics/interests), and **real-time measurable analytics** (clicks, conversions).",
+        "**Disadvantages & Ethical Risks**: **Time-consuming** content creation and **consistent monitoring** required; **high risk of viral negative publicity**; **rapidly shifting algorithms**; **cybersecurity and data privacy concerns**; and ethical critiques (e.g., Brené Brown's concern over exploiting human vulnerability/FOMO for commercial gain)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Above-the-Line (ATL) Promotion",
+      "definition": "Paid promotional communication using independent mass media (such as TV, radio, cinema, print, and outdoor advertising) to reach a broad audience."
+    },
+    {
+      "term": "Below-the-Line (BTL) Promotion",
+      "definition": "Promotional activities directly controlled by the business—such as PR, loyalty programs, direct email, point-of-sale displays, and trade fairs—without mass-media intermediaries."
+    },
+    {
+      "term": "Through-the-Line (TTL) Promotion",
+      "definition": "An integrated promotional approach combining mass-reach ATL campaigns with targeted BTL/digital tactics to drive both awareness and conversion."
+    },
+    {
+      "term": "Social Media Marketing (SMM)",
+      "definition": "The strategic use of social networking platforms and user-shareable content to build brand awareness, engage customers, and run targeted, measurable campaigns."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "The Promotional Mix: ATL, BTL & TTL Integration",
+      "caption": "Comparison of mass-media ATL, directly controlled BTL, and integrated TTL promotional channels.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">ATL vs. BTL vs. TTL Promotional Strategy</text><rect x=\"20\" y=\"46\" width=\"172\" height=\"166\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"106\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">Above-the-Line (ATL)</text><text x=\"106\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#475569\">Mass Media · Broad Reach</text><text x=\"106\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• TV, Radio, Cinema</text><text x=\"106\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Newspapers &amp; Magazines</text><text x=\"106\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Billboards &amp; Transit Ads</text><text x=\"106\" y=\"172\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Celebrity Endorsements</text><rect x=\"214\" y=\"46\" width=\"172\" height=\"166\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"300\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">Through-the-Line (TTL)</text><text x=\"300\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#475569\">Integrated ATL + BTL</text><text x=\"300\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• TV + Cinema POS + Merch</text><text x=\"300\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Social Media + Retargeting</text><text x=\"300\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Cookie-Driven Ads</text><text x=\"300\" y=\"172\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• In-App Gaming Adverts</text><rect x=\"408\" y=\"46\" width=\"172\" height=\"166\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"494\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400e\">Below-the-Line (BTL)</text><text x=\"494\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#475569\">Direct Control · Targeted</text><text x=\"494\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• PR &amp; Sponsorships</text><text x=\"494\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Loyalty Programmes &amp; Email</text><text x=\"494\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Point-of-Sale &amp; Samples</text><text x=\"494\" y=\"172\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Trade Fairs &amp; Direct Mail</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Böcker's Agile Social Media Moment",
+      "meta": "Böcker Crane Co. · Real-Time SMM",
+      "context": "Following news of a high-profile heist involving a crane, crane manufacturer Böcker posted a witty social ad translating to 'When you need to move fast.'",
+      "impact": "Generated massive organic brand awareness at near-zero media spend, illustrating how agile SMM can break through advertising clutter."
+    }
+  ],
+  "examTips": [
+    "Remember the defining line between **ATL and BTL**: ATL uses paid *independent mass media*, while BTL uses *directly controlled* channels.",
+    "In **Social Media Marketing (AO3)** evaluations, contrast low upfront cost and real-time targeting against **reputational backlash risk, constant moderation labor, and privacy/ethical concerns**.",
+    "Link promotional choices back to **PIDD** (Persuade, Inform, Differentiate, Devotion) and the product's **PLC stage**."
+  ]
+}

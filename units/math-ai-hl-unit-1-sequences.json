@@ -1,0 +1,445 @@
+{
+  "unitId": "math-ai-hl-unit-1-sequences",
+  "subject": "math-ai-hl",
+  "title": "Unit 1: Sequences & Series — Practice Question Bank",
+  "description": "16 IB Math AI HL exam-style questions covering 1.02–1.08.",
+  "questions": [
+    {
+      "number": 1,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "1.02 Arithmetic Sequences and Series"
+      ],
+      "prompt": "In an arithmetic sequence, the third term is $u_3 = 14$ and the eighth term is $u_8 = 39$.\n(a) Find the common difference $d$ and the first term $u_1$. [2 marks]\n(b) Calculate the sum of the first $15$ terms, $S_{15}$. [2 marks]\n(c) Find the smallest positive integer $n$ such that $S_n > 1000$. [2 marks]",
+      "markscheme": [
+        "(M1) Setting up $u_1 + 2d = 14$ and $u_1 + 7d = 39$ (or $d = \\frac{39 - 14}{8 - 3}$).",
+        "(A1) $d = 5$ and $u_1 = 4$.",
+        "(M1) Substituting into $S_{15} = \\frac{15}{2}\\bigl(2(4) + 14(5)\\bigr)$.",
+        "(A1) $S_{15} = 585$.",
+        "(M1) Setting $\\frac{n}{2}(8 + 5(n-1)) > 1000$ or graphing/tabling on GDC.",
+        "(A1) $n = 20$ (since $S_{19} = 931$ and $S_{20} = 1030$)."
+      ],
+      "modelAnswer": "**(a)** Using $d = \\frac{u_8 - u_3}{8 - 3} = \\frac{39 - 14}{5} = 5$.\nThen $u_1 = u_3 - 2d = 14 - 2(5) = 4$.\n\n**(b)** Using $S_n = \\frac{n}{2}\\bigl(2u_1 + (n-1)d\\bigr)$:\n$$S_{15} = \\frac{15}{2}\\bigl(2(4) + 14(5)\\bigr) = \\frac{15}{2}(78) = 585$$\n\n**(c)** Solve $\\frac{n}{2}(8 + 5n - 5) > 1000 \\implies n(5n + 3) > 2000 \\implies 5n^2 + 3n - 2000 > 0$.\nUsing GDC Polynomial Root Finder (or Table), the positive root is $n \\approx 19.70$.\nChecking integers: $S_{19} = 931 < 1000$ and $S_{20} = 1030 > 1000$.\nTherefore, the smallest such integer is **$n = 20$**."
+    },
+    {
+      "number": 2,
+      "paper": "Paper 1",
+      "marks": 5,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "1.03 Arithmetic Series and Sigma Notation",
+        "1.06 Summation Notation & Formative"
+      ],
+      "prompt": "(a) Evaluate $\\sum_{r=3}^{12} (4r - 3)$. [2 marks]\n(b) Find the positive integer $n$ such that $\\sum_{r=1}^{n} (4r - 3) = 561$. [3 marks]",
+      "markscheme": [
+        "(M1) Identifying $u_3 = 9$, $u_{12} = 45$, and $12 - 3 + 1 = 10$ terms (or using GDC summation).",
+        "(A1) $270$.",
+        "(M1) Setting up $\\frac{n}{2}(2(1) + 4(n-1)) = 561$.",
+        "(A1) Forming $2n^2 - n - 561 = 0$.",
+        "(A1) $n = 17$."
+      ],
+      "modelAnswer": "**(a)** The series is arithmetic with first term at $r = 3$: $u_3 = 4(3) - 3 = 9$, last term at $r = 12$: $u_{12} = 4(12) - 3 = 45$, and number of terms $12 - 3 + 1 = 10$.\n$$S = \\frac{10}{2}(9 + 45) = 5(54) = 270$$\n\n**(b)** Starting at $r = 1$, $u_1 = 1$ and $d = 4$:\n$$\\frac{n}{2}\\bigl(2(1) + 4(n-1)\\bigr) = 561 \\implies n(2n - 1) = 561 \\implies 2n^2 - n - 561 = 0$$\nSolving via GDC Polynomial Root Finder (or $(2n + 33)(n - 17) = 0$) gives $n = 17$ (rejecting $n = -16.5$)."
+    },
+    {
+      "number": 3,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "1.04 Geometric Sequence and Series"
+      ],
+      "prompt": "A geometric sequence has second term $u_2 = 18$ and fifth term $u_5 = \\frac{16}{3}$.\n(a) Find the common ratio $r$ and the first term $u_1$. [3 marks]\n(b) Find the smallest integer $n$ such that $S_n > 80$. [3 marks]",
+      "markscheme": [
+        "(M1) Setting $r^3 = \\frac{u_5}{u_2} = \\frac{16/3}{18} = \\frac{8}{27}$.",
+        "(A1) $r = \\frac{2}{3}$.",
+        "(A1) $u_1 = \\frac{18}{2/3} = 27$.",
+        "(M1) Setting up $\\frac{27(1 - (2/3)^n)}{1 - 2/3} > 80 \\implies 81(1 - (2/3)^n) > 80$.",
+        "(M1) Solving $(2/3)^n < \\frac{1}{81}$ via logs or GDC ($n > 10.838\\dots$).",
+        "(A1) $n = 11$."
+      ],
+      "modelAnswer": "**(a)** Since $\\frac{u_5}{u_2} = r^3$:\n$$r^3 = \\frac{16/3}{18} = \\frac{16}{54} = \\frac{8}{27} \\implies r = \\frac{2}{3}$$\nThen $u_1 = \\frac{u_2}{r} = \\frac{18}{2/3} = 27$.\n\n**(b)** Using $S_n = \\frac{u_1(1 - r^n)}{1 - r} > 80$:\n$$\\frac{27\\left(1 - (2/3)^n\\right)}{1 - 2/3} > 80 \\implies 81\\left(1 - \\left(\\frac{2}{3}\\right)^n\\right) > 80$$\n$$1 - \\left(\\frac{2}{3}\\right)^n > \\frac{80}{81} \\implies \\left(\\frac{2}{3}\\right)^n < \\frac{1}{81}$$\nTaking logarithms (note $\\ln(2/3) < 0$ reverses the inequality):\n$$n > \\frac{\\ln(1/81)}{\\ln(2/3)} \\approx 10.84$$\nHence the smallest integer is **$n = 11$**."
+    },
+    {
+      "number": 4,
+      "paper": "Paper 1",
+      "marks": 5,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "1.05 Geometric Series: Infinite & Mixed Practice"
+      ],
+      "prompt": "Consider the infinite geometric series $\\sum_{n=0}^{\\infty} \\left(\\frac{2x - 1}{4}\\right)^n$.\n(a) Find the set of values of $x$ for which the series converges. [3 marks]\n(b) Find the exact sum to infinity when $x = 1.5$. [2 marks]",
+      "markscheme": [
+        "(M1) Identifying $r = \\frac{2x - 1}{4}$ and applying $|r| < 1$.",
+        "(M1) Solving $-1 < \\frac{2x - 1}{4} < 1 \\implies -4 < 2x - 1 < 4$.",
+        "(A1) $-\\frac{3}{2} < x < \\frac{5}{2}$ (or $-1.5 < x < 2.5$).",
+        "(M1) Substituting $x = 1.5$ to get $u_1 = 1$ and $r = \\frac{2(1.5)-1}{4} = 0.5$.",
+        "(A1) $S_\\infty = \\frac{1}{1 - 0.5} = 2$."
+      ],
+      "modelAnswer": "**(a)** The common ratio is $r = \\frac{2x - 1}{4}$. For convergence, $|r| < 1$:\n$$-1 < \\frac{2x - 1}{4} < 1 \\implies -4 < 2x - 1 < 4 \\implies -3 < 2x < 5$$\n$$-1.5 < x < 2.5$$\n\n**(b)** When $x = 1.5$, the first term ($n = 0$) is $u_1 = 1$ and $r = \\frac{2(1.5) - 1}{4} = 0.5$.\n$$S_\\infty = \\frac{1}{1 - 0.5} = 2$$"
+    },
+    {
+      "number": 5,
+      "paper": "Paper 2",
+      "marks": 8,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "1.07 Financial Math: Compound Interest & Depreciation"
+      ],
+      "stimulus": "Elena invests $\\text{USD } 45\\,000$ in a savings bond offering a nominal annual interest rate of $4.8\\%$ compounded monthly. During the same period, annual inflation is projected to remain constant at $2.6\\%$ per year.",
+      "prompt": "(a) Calculate the nominal value of Elena's investment after $6$ years. [2 marks]\n(b) Calculate the real value (in today's purchasing power) of Elena's investment after $6$ years. [3 marks]\n(c) Determine how many complete years it will take for Elena's nominal investment to first exceed $\\text{USD } 75\\,000$. [3 marks]",
+      "markscheme": [
+        "(M1) Substituting $PV = 45\\,000, r = 4.8, k = 12, n = 6$ into $FV = PV\\left(1 + \\frac{r}{100k}\\right)^{kn}$ (or TVM Solver).",
+        "(A1) $\\text{USD } 59\\,984.61$ ($\\text{USD } 60\\,000$ to 3 s.f.).",
+        "(M1) Deflating by $(1.026)^6$: $\\frac{59\\,984.61\\dots}{1.026^6}$.",
+        "(A2) $\\text{USD } 51\\,422.79$ ($\\text{USD } 51\\,400$ to 3 s.f.).",
+        "(M1) Setting $45\\,000(1.004)^{12n} > 75\\,000$ or TVM Solver with $FV = 75\\,000$.",
+        "(A1) $N \\approx 127.96$ months ($10.66$ years).",
+        "(A1) $11$ complete years."
+      ],
+      "modelAnswer": "**(a)** Using $FV = 45\\,000\\left(1 + \\frac{4.8}{1200}\\right)^{12 \\times 6} = 45\\,000(1.004)^{72}$:\n$$FV = \\text{USD } 59\\,984.61$$\n\n**(b)** Accounting for $2.6\\%$ annual inflation over $6$ years, the real purchasing power is:\n$$\\text{Real Value} = \\frac{59\\,984.61}{1.026^6} = \\text{USD } 51\\,422.79$$\n\n**(c)** In TVM Solver: $I\\% = 4.8, PV = -45\\,000, PMT = 0, FV = 75\\,000, P/Y = 12, C/Y = 12$.\nSolving for $N$ gives $N \\approx 127.96$ months, which is $\\frac{127.96}{12} \\approx 10.66$ years.\nThus it takes **$11$ complete years** for the nominal balance to exceed $\\text{USD } 75\\,000$."
+    },
+    {
+      "number": 6,
+      "paper": "Paper 2",
+      "marks": 9,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "1.08 Financial Math: Annuities and Amortization"
+      ],
+      "stimulus": "Marcus purchases an electric car priced at $\\text{USD } 32\\,000$. He pays a $20\\%$ deposit upfront and finances the remaining balance with a $5$-year loan at $7.2\\%$ p.a. compounded monthly, with repayments made at the end of each month.",
+      "prompt": "(a) Calculate the amount Marcus borrows. [1 mark]\n(b) Find Marcus's monthly repayment. [3 marks]\n(c) Calculate the total interest Marcus pays over the $5$-year loan. [2 marks]\n(d) Find the outstanding loan balance immediately after $2$ years of repayments. [3 marks]",
+      "markscheme": [
+        "(A1) Loan $= 32\\,000 \\times 0.80 = \\text{USD } 25\\,600$.",
+        "(M1) TVM Solver setup: $N = 60, I\\% = 7.2, PV = 25\\,600, FV = 0, P/Y = 12, C/Y = 12$, `END`.",
+        "(A2) Monthly payment $= \\text{USD } 509.33$.",
+        "(M1) Computing $60 \\times 509.3298\\dots - 25\\,600$.",
+        "(A1) Total interest $= \\text{USD } 4959.79$ ($\\text{USD } 4960$ to 3 s.f.).",
+        "(M1) TVM Solver with $N = 24, I\\% = 7.2, PV = 25\\,600, PMT = -509.33, P/Y = C/Y = 12$.",
+        "(A2) Outstanding balance $= \\text{USD } 16\\,446.64$ ($\\text{USD } 16\\,400$ to 3 s.f.)."
+      ],
+      "modelAnswer": "**(a)** Deposit $= 0.20 \\times 32\\,000 = \\text{USD } 6400$, so loan amount $= 32\\,000 - 6400 = \\text{USD } 25\\,600$.\n\n**(b)** In TVM Solver: $N = 60$, $I\\% = 7.2$, $PV = +25\\,600$, $FV = 0$, $P/Y = 12$, $C/Y = 12$, `END`.\nSolving for $PMT$ gives $PMT = -509.3298\\dots$, so the monthly repayment is **$\\text{USD } 509.33$**.\n\n**(c)** Total repaid $= 60 \\times 509.3298\\dots = \\text{USD } 30\\,559.79$.\n$$\\text{Total Interest} = 30\\,559.79 - 25\\,600 = \\text{USD } 4959.79$$\n\n**(d)** Keep $I\\% = 7.2, PV = 25\\,600, PMT = -509.3298, P/Y = 12, C/Y = 12$, change $N = 24$, and solve for $FV$:\n$$FV = -16\\,446.64$$\nThe outstanding balance after $2$ years is **$\\text{USD } 16\\,446.64$**."
+    },
+    {
+      "number": 7,
+      "paper": "Paper 2",
+      "marks": 9,
+      "commandTerm": "Determine",
+      "topicsCovered": [
+        "1.02 Arithmetic Sequences and Series",
+        "1.04 Geometric Sequence and Series"
+      ],
+      "stimulus": "Two solar panel manufacturers, AlphaSolar and BetaSolar, launch new production lines in Month $1$. AlphaSolar produces $1200$ panels in Month $1$ and increases monthly output by a constant $150$ panels each month. BetaSolar produces $800$ panels in Month $1$ and increases monthly output by $10\\%$ each month.",
+      "prompt": "(a) Find the number of panels produced by each company in Month $12$. [3 marks]\n(b) Determine the first month $n$ in which BetaSolar's monthly production exceeds AlphaSolar's monthly production. [3 marks]\n(c) Determine the first month $n$ in which BetaSolar's cumulative total production exceeds AlphaSolar's cumulative total production. [3 marks]",
+      "markscheme": [
+        "(M1) Using $u_{12}^{(A)} = 1200 + 11(150)$ and $u_{12}^{(B)} = 800(1.1)^{11}$.",
+        "(A1) AlphaSolar: $2850$ panels.",
+        "(A1) BetaSolar: $2282$ (or $2283$) panels ($2282.49\\dots$).",
+        "(M1) Setting up $800(1.1)^{n-1} > 1200 + 150(n-1)$ and graphing/tabling on GDC.",
+        "(A2) $n = 17$ (Month 17: Beta $\\approx 3676 >$ Alpha $= 3600$; Month 16: $3342 < 3450$).",
+        "(M1) Setting up $\\frac{800(1.1^n - 1)}{0.1} > \\frac{n}{2}(2400 + 150(n-1))$ on GDC.",
+        "(A2) $n = 24$ (Month 24: Beta $\\approx 70\\,798 >$ Alpha $= 70\\,200$; Month 23: $63\\,634 < 65\\,550$)."
+      ],
+      "modelAnswer": "**(a)** AlphaSolar is arithmetic ($u_1 = 1200, d = 150$): $u_{12}^{(A)} = 1200 + 11(150) = 2850$ panels.\nBetaSolar is geometric ($u_1 = 800, r = 1.1$): $u_{12}^{(B)} = 800(1.1)^{11} \\approx 2282.5$ panels.\n\n**(b)** Solve $800(1.1)^{x-1} > 1200 + 150(x-1)$ via GDC Graph/Table:\n- At $n = 16$: $u_{16}^{(A)} = 3450$, $u_{16}^{(B)} \\approx 3341.8$\n- At $n = 17$: $u_{17}^{(A)} = 3600$, $u_{17}^{(B)} \\approx 3676.0$\nBetaSolar's monthly production first exceeds AlphaSolar's in **Month $17$**.\n\n**(c)** Solve $8000(1.1^x - 1) > \\frac{x}{2}(2400 + 150(x-1))$ via GDC Graph/Table:\n- At $n = 23$: $S_{23}^{(A)} = 65\\,550$, $S_{23}^{(B)} \\approx 63\\,634.4$\n- At $n = 24$: $S_{24}^{(A)} = 70\\,200$, $S_{24}^{(B)} \\approx 70\\,797.9$\nBetaSolar's cumulative production first exceeds AlphaSolar's in **Month $24$**."
+    },
+    {
+      "number": 8,
+      "paper": "Paper 2",
+      "marks": 8,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "1.07 Financial Math: Compound Interest & Depreciation",
+        "1.08 Financial Math: Annuities and Amortization"
+      ],
+      "stimulus": "Upon retirement, Priya deposits $\\text{USD } 300\\,000$ into an annuity fund earning $5.4\\%$ p.a. compounded monthly. She withdraws $\\text{USD } 2200$ at the end of every month.",
+      "prompt": "(a) Find the number of full monthly withdrawals of $\\text{USD } 2200$ Priya can make before the fund is depleted. [3 marks]\n(b) Calculate the remaining balance in the fund after $10$ years ($120$ months). [3 marks]\n(c) After $10$ years, Priya decides she wants the remaining balance to last for $12$ more years ($144$ months) exactly. Find the new monthly withdrawal amount she can take. [2 marks]",
+      "markscheme": [
+        "(M1) TVM Solver setup: $I\\% = 5.4, PV = -300\\,000, PMT = +2200, FV = 0, P/Y = 12, C/Y = 12$, `END`.",
+        "(A1) $N = 211.80$ months.",
+        "(A1) $211$ full monthly withdrawals.",
+        "(M1) TVM Solver with $N = 120$ and solving for $FV$.",
+        "(A2) Balance $= \\text{USD } 165\\,146.67$ ($\\text{USD } 165\\,000$ to 3 s.f.).",
+        "(M1) TVM Solver with $N = 144, I\\% = 5.4, PV = -165\\,146.67, FV = 0, P/Y = C/Y = 12$.",
+        "(A1) New monthly withdrawal $= \\text{USD } 1560.41$ ($\\text{USD } 1560$ to 3 s.f.)."
+      ],
+      "modelAnswer": "**(a)** In TVM Solver: $I\\% = 5.4, PV = -300\\,000, PMT = 2200, FV = 0, P/Y = 12, C/Y = 12$, `END`.\nSolving for $N$ yields $N \\approx 211.80$ months, so Priya can make **$211$ full withdrawals**.\n\n**(b)** Change $N = 120$ and solve for $FV$: $FV = +165\\,146.67$.\nThe remaining balance after $10$ years is **$\\text{USD } 165\\,146.67$**.\n\n**(c)** Set $N = 144, I\\% = 5.4, PV = -165\\,146.67, FV = 0, P/Y = 12, C/Y = 12$, and solve for $PMT$:\n$$PMT = +1560.41$$\nShe can withdraw **$\\text{USD } 1560.41$** per month for the next $12$ years."
+    },
+    {
+      "number": 9,
+      "paper": "Paper 3",
+      "marks": 16,
+      "commandTerm": "Show that",
+      "topicsCovered": [
+        "1.04 Geometric Sequence and Series",
+        "1.08 Financial Math: Annuities and Amortization"
+      ],
+      "stimulus": "Maya opens an education savings plan by depositing $\\text{USD } 1800$ at the start of Year $1$. The account pays $4.5\\%$ compound interest per annum, credited at the end of each year. At the start of each subsequent year, Maya deposits another $\\text{USD } 1800$.",
+      "prompt": "(a) Without using the financial app, show that at the end of $n$ years, the total amount $A_n$ in Maya's account is given by:\n$$A_n = 41\\,800(1.045^n - 1)$$ [5 marks]\n(b) Calculate the balance in Maya's account at the end of $15$ years. [2 marks]\n(c) Find the first year in which Maya's account balance exceeds $\\text{USD } 50\\,000$. [3 marks]\n(d) Suppose instead that after $15$ years, Maya stops making deposits and begins withdrawing a fixed amount $W$ at the end of each year for $10$ years, leaving a zero balance after the $10^{\\text{th}}$ withdrawal. Still earning $4.5\\%$ p.a., calculate $W$ and determine the total interest Maya earns across the entire $25$-year period. [6 marks]",
+      "markscheme": [
+        "(M1) Writing $A_n = 1800(1.045 + 1.045^2 + \\dots + 1.045^n)$.",
+        "(M1) Identifying geometric series with $u_1 = 1.045$, $r = 1.045$, $n$ terms.",
+        "(M1) Applying $S_n = 1800 \\cdot \\frac{1.045(1.045^n - 1)}{1.045 - 1}$.",
+        "(A2) Simplifying $\\frac{1881}{0.045} = 41\\,800$ to obtain $41\\,800(1.045^n - 1)$ (AG).",
+        "(M1) Substituting $n = 15$ into $41\\,800(1.045^{15} - 1)$.",
+        "(A1) $\\text{USD } 39\\,094.81$.",
+        "(M1) Setting $41\\,800(1.045^n - 1) > 50\\,000$.",
+        "(M1) Solving $1.045^n > 2.19617\\dots \\implies n > 17.87$.",
+        "(A1) Year $18$.",
+        "(M1) TVM Solver for payout phase: $N = 10, I\\% = 4.5, PV = -39\\,094.81, FV = 0, P/Y = C/Y = 1$.",
+        "(A1) $W = \\text{USD } 4940.76$.",
+        "(M1) Total withdrawn $= 10 \\times 4940.76 = \\text{USD } 49\\,407.60$; total deposited $= 15 \\times 1800 = \\text{USD } 27\\,000$.",
+        "(A3) Total interest earned $= 49\\,407.60 - 27\\,000 = \\text{USD } 22\\,407.60$."
+      ],
+      "modelAnswer": "**(a)** The $1^{\\text{st}}$ deposit earns interest for $n$ years ($1800 \\cdot 1.045^n$), the $2^{\\text{nd}}$ for $n-1$ years, and the $n^{\\text{th}}$ deposit earns interest for $1$ year ($1800 \\cdot 1.045$).\n$$A_n = 1800(1.045 + 1.045^2 + \\dots + 1.045^n)$$\nSumming the geometric series ($u_1 = 1.045$, $r = 1.045$, $n$ terms):\n$$A_n = 1800 \\cdot \\frac{1.045(1.045^n - 1)}{1.045 - 1} = \\frac{1881}{0.045}(1.045^n - 1) = 41\\,800(1.045^n - 1)$$\n\n**(b)** At $n = 15$:\n$$A_{15} = 41\\,800(1.045^{15} - 1) = \\text{USD } 39\\,094.81$$\n\n**(c)** Solve $41\\,800(1.045^n - 1) > 50\\,000 \\implies 1.045^n > 1 + \\frac{50\\,000}{41\\,800} = 2.19617\\dots$\n$$n > \\frac{\\ln(2.19617\\dots)}{\\ln(1.045)} \\approx 17.87$$\nThus the balance first exceeds $\\text{USD } 50\\,000$ at the end of **Year $18$**.\n\n**(d)** Using TVM Solver with $N = 10, I\\% = 4.5, PV = -39\\,094.81, FV = 0, P/Y = 1, C/Y = 1$, `END`:\nSolving for $PMT$ gives $W = \\text{USD } 4940.76$ per year.\nOver the $25$-year period, Maya deposits $15 \\times 1800 = \\text{USD } 27\\,000$ and withdraws $10 \\times 4940.76 = \\text{USD } 49\\,407.60$.\nTherefore, total interest earned is $49\\,407.60 - 27\\,000 = \\text{USD } 22\\,407.60$."
+    },
+    {
+      "number": 10,
+      "paper": "Paper 3",
+      "marks": 17,
+      "commandTerm": "Show that",
+      "topicsCovered": [
+        "1.04 Geometric Sequence and Series",
+        "1.05 Geometric Series: Infinite & Mixed Practice",
+        "1.06 Summation Notation & Formative"
+      ],
+      "stimulus": "A geometric design is constructed by starting with a square $Q_1$ of side length $16\\text{ cm}$. A second square $Q_2$ is inscribed inside $Q_1$ by joining the midpoints of the four sides of $Q_1$. This process is repeated indefinitely to form squares $Q_1, Q_2, Q_3, \\dots, Q_n, \\dots$",
+      "prompt": "(a) Show that the side length of $Q_2$ is $8\\sqrt{2}\\text{ cm}$, and write down the side length $s_n$ of $Q_n$ in terms of $n$. [3 marks]\n(b) Let $A_n$ be the area of square $Q_n$. Find:\n  (i) an expression for $A_n$ in terms of $n$.\n  (ii) the sum to infinity of the areas $\\sum_{n=1}^{\\infty} A_n$. [5 marks]\n(c) Let $P_n$ be the perimeter of square $Q_n$. Find the exact sum to infinity of the perimeters $\\sum_{n=1}^{\\infty} P_n$, expressing your answer in the form $a(b + \\sqrt{2})$, where $a, b \\in \\mathbb{Z}$. [5 marks]\n(d) Find the smallest integer $k$ such that the partial sum of the areas $\\sum_{n=1}^{k} A_n$ differs from the infinite sum by less than $0.1\\text{ cm}^2$. [4 marks]",
+      "markscheme": [
+        "(M1) Applying Pythagoras to right triangle with legs $8\\text{ cm}$ and $8\\text{ cm}$: $s_2 = \\sqrt{8^2 + 8^2} = 8\\sqrt{2}$.",
+        "(A1) Correct simplification to $8\\sqrt{2}$ (AG).",
+        "(A1) $s_n = 16\\left(\\frac{1}{\\sqrt{2}}\\right)^{n-1}$ (or $16 \\cdot 2^{-(n-1)/2}$).",
+        "(M1) Squaring $s_n$ to get $A_n = 256\\left(\\frac{1}{2}\\right)^{n-1}$.",
+        "(A1) $A_n = 256(0.5)^{n-1}$.",
+        "(M1) Identifying $u_1 = 256, r = 0.5$ ($|r| < 1$).",
+        "(A2) $\\sum_{n=1}^\\infty A_n = \\frac{256}{1 - 0.5} = 512\\text{ cm}^2$.",
+        "(M1) Writing $P_n = 4s_n = 64\\left(\\frac{1}{\\sqrt{2}}\\right)^{n-1}$.",
+        "(M1) Substituting into $S_\\infty = \\frac{64}{1 - 1/\\sqrt{2}}$.",
+        "(M1) Rationalizing denominator: $\\frac{64\\sqrt{2}}{\\sqrt{2} - 1} \\cdot \\frac{\\sqrt{2} + 1}{\\sqrt{2} + 1}$.",
+        "(A2) $64(2 + \\sqrt{2})\\text{ cm}$ ($a = 64, b = 2$).",
+        "(M1) Setting $512 - S_k < 0.1 \\implies 512(0.5)^k < 0.1$.",
+        "(M1) Solving $(0.5)^k < \\frac{0.1}{512} \\implies k > \\frac{\\ln(1/5120)}{\\ln(0.5)} \\approx 12.32$.",
+        "(A2) $k = 13$."
+      ],
+      "modelAnswer": "**(a)** Joining midpoints of $Q_1$ creates four corner right triangles with legs $\\frac{16}{2} = 8\\text{ cm}$. By Pythagoras:\n$$s_2 = \\sqrt{8^2 + 8^2} = \\sqrt{128} = 8\\sqrt{2}\\text{ cm}$$\nEach square's side is multiplied by $r_s = \\frac{8\\sqrt{2}}{16} = \\frac{1}{\\sqrt{2}}$, so:\n$$s_n = 16\\left(\\frac{1}{\\sqrt{2}}\\right)^{n-1}$$\n\n**(b)** **(i)** Squaring the side length gives the area:\n$$A_n = s_n^2 = 256\\left(\\frac{1}{2}\\right)^{n-1}$$\n**(ii)** This is a geometric series with $u_1 = 256$ and $r = \\frac{1}{2}$ ($|r| < 1$):\n$$\\sum_{n=1}^{\\infty} A_n = \\frac{256}{1 - \\frac{1}{2}} = 512\\text{ cm}^2$$\n\n**(c)** The perimeter is $P_n = 4s_n = 64\\left(\\frac{1}{\\sqrt{2}}\\right)^{n-1}$, with $u_1 = 64$ and $r = \\frac{1}{\\sqrt{2}} < 1$:\n$$\\sum_{n=1}^{\\infty} P_n = \\frac{64}{1 - \\frac{1}{\\sqrt{2}}} = \\frac{64\\sqrt{2}}{\\sqrt{2} - 1} = \\frac{64\\sqrt{2}(\\sqrt{2} + 1)}{2 - 1} = 64(2 + \\sqrt{2})\\text{ cm}$$\n\n**(d)** Note that $S_\\infty - S_k = 512 - 512\\left(1 - (0.5)^k\\right) = 512(0.5)^k$. Solve:\n$$512(0.5)^k < 0.1 \\implies (0.5)^k < \\frac{1}{5120}$$\n$$k > \\frac{\\ln(1/5120)}{\\ln(0.5)} \\approx 12.32$$\nTherefore, the smallest integer is **$k = 13$**."
+    },
+    {
+      "number": 11,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "1.02 Arithmetic Sequences and Series",
+        "1.03 Arithmetic Series and Sigma Notation"
+      ],
+      "prompt": "In an arithmetic sequence, the fourth term is $u_4 = 17$ and the sum of the first $10$ terms is $S_{10} = 215$.\n(a) Find the first term $u_1$ and the common difference $d$. [3 marks]\n(b) Calculate $\\sum_{k=5}^{20} u_k$. [3 marks]",
+      "markscheme": [
+        "(M1) Setting up $u_1 + 3d = 17$ and $\\frac{10}{2}(2u_1 + 9d) = 215 \\implies 2u_1 + 9d = 43$.",
+        "(A1) Solving simultaneously to obtain $d = 3$.",
+        "(A1) $u_1 = 8$.",
+        "(M1) Recognizing $\\sum_{k=5}^{20} u_k = S_{20} - S_4$ (or summing $16$ terms from $u_5 = 20$ to $u_{20} = 65$).",
+        "(A1) $S_{20} = 730$ and $S_4 = 50$ (or $16/2 \\times (20 + 65)$).",
+        "(A1) $680$."
+      ],
+      "modelAnswer": "**(a)** From the given information:\n$$u_1 + 3d = 17 \\implies u_1 = 17 - 3d$$\n$$S_{10} = \\frac{10}{2}(2u_1 + 9d) = 215 \\implies 2u_1 + 9d = 43$$\nSubstituting $u_1 = 17 - 3d$:\n$$2(17 - 3d) + 9d = 43 \\implies 34 + 3d = 43 \\implies d = 3$$\nThen $u_1 = 17 - 3(3) = \\mathbf{8}$.\n\n**(b)** Using $\\sum_{k=5}^{20} u_k = S_{20} - S_4$:\n- $S_{20} = \\frac{20}{2}(2(8) + 19(3)) = 10(16 + 57) = 730$\n- $S_4 = \\frac{4}{2}(2(8) + 3(3)) = 2(16 + 9) = 50$\n$$\\sum_{k=5}^{20} u_k = 730 - 50 = \\mathbf{680}$$"
+    },
+    {
+      "number": 12,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "1.04 Geometric Sequence and Series",
+        "1.05 Geometric Series: Infinite & Mixed Practice"
+      ],
+      "prompt": "An infinite geometric series has first term $u_1 = 12$ and sum to infinity $S_\\infty = 18$.\n(a) Find the common ratio $r$ and the exact value of $u_4$. [3 marks]\n(b) Find the smallest positive integer $n$ such that $S_\\infty - S_n < 0.01$. [3 marks]",
+      "markscheme": [
+        "(M1) Using $S_\\infty = \\frac{u_1}{1 - r} = 18$.",
+        "(A1) $r = \\frac{1}{3}$.",
+        "(A1) $u_4 = 12\\left(\\frac{1}{3}\\right)^3 = \\frac{12}{27} = \\frac{4}{9}$.",
+        "(M1) Setting $S_\\infty - S_n = \\frac{u_1 r^n}{1 - r} = 18\\left(\\frac{1}{3}\\right)^n < 0.01$.",
+        "(A1) $3^n > 1800 \\implies n > \\frac{\\ln 1800}{\\ln 3} \\approx 6.82$.",
+        "(A1) $n = 7$."
+      ],
+      "modelAnswer": "**(a)** Using $S_\\infty = \\frac{u_1}{1 - r}$:\n$$18 = \\frac{12}{1 - r} \\implies 1 - r = \\frac{12}{18} = \\frac{2}{3} \\implies r = \\mathbf{\\frac{1}{3}}$$\n$$u_4 = u_1 r^3 = 12\\left(\\frac{1}{3}\\right)^3 = \\frac{12}{27} = \\mathbf{\\frac{4}{9}}$$\n\n**(b)** The remainder after $n$ terms is:\n$$S_\\infty - S_n = \\frac{u_1 r^n}{1 - r} = 18\\left(\\frac{1}{3}\\right)^n < 0.01$$\n$$3^n > 1800$$\nSince $3^6 = 729$ and $3^7 = 2187$, the smallest integer is **$n = 7$**."
+    },
+    {
+      "number": 13,
+      "paper": "Paper 2",
+      "marks": 7,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "1.07 Financial Math: Compound Interest & Depreciation"
+      ],
+      "prompt": "Sofia invests $\\text{USD } 15\\,000$ in a savings account paying a nominal annual interest rate of $4.8\\%$, compounded monthly, for $8$ years.\n(a) Calculate the nominal value of her investment after $8$ years, correct to the nearest cent. [3 marks]\n(b) During this $8$-year period, average annual inflation is $2.5\\%$. Calculate the real value of her investment after $8$ years in today's purchasing power. [2 marks]\n(c) Find the minimum number of complete years required for her nominal investment to exceed $\\text{USD } 25\\,000$. [2 marks]",
+      "markscheme": [
+        "(M1) Using $FV = 15000\\left(1 + \\frac{0.048}{12}\\right)^{12 \\times 8}$.",
+        "(A2) $\\text{USD } 22\\,002.63$.",
+        "(M1)(A1) $\\text{Real value} = \\frac{22002.63}{(1.025)^8} = \\text{USD } 18\\,058.59$.",
+        "(M1)(A1) Solving $15000(1.004)^{12t} > 25000 \\implies t > 10.66$, so **$11$ complete years**."
+      ],
+      "modelAnswer": "**(a)** With $r = 0.048$, $k = 12$, $n = 8$:\n$$FV = 15000\\left(1 + \\frac{0.048}{12}\\right)^{96} = 15000(1.004)^{96} = \\mathbf{\\text{USD } 22,005.32}$$\n\n**(b)** Adjusting for $2.5\\%$ annual inflation over $8$ years:\n$$\\text{Real Value} = \\frac{22005.32}{(1.025)^8} = \\mathbf{\\text{USD } 18,060.79}$$\n\n**(c)** Using GDC Finance Solver (or logs) for $15000(1.004)^{12t} = 25000$:\n$$12t = \\frac{\\ln(5/3)}{\\ln(1.004)} \\approx 127.96\\text{ months} \\implies t \\approx 10.66\\text{ years}$$\nThus, **$11$ complete years** are required."
+    },
+    {
+      "number": 14,
+      "paper": "Paper 2",
+      "marks": 8,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "1.08 Financial Math: Annuities and Amortization"
+      ],
+      "prompt": "Liam takes out a mortgage of $\\text{USD } 320\\,000$ at a nominal interest rate of $5.4\\%$ per annum, compounded monthly, to be repaid in equal monthly installments over $20$ years.\n(a) Find Liam's monthly payment, correct to the nearest cent. [3 marks]\n(b) Calculate the total interest Liam will pay over the full $20$-year term. [2 marks]\n(c) Calculate the remaining loan balance immediately after his $60$th monthly payment (at the end of Year $5$). [3 marks]",
+      "markscheme": [
+        "(M1) Using GDC TVM Solver with $N = 240, I\\% = 5.4, PV = 320000, FV = 0, P/Y = 12, C/Y = 12$.",
+        "(A2) Monthly payment $= \\text{USD } 2183.20$.",
+        "(M1)(A1) Total paid $= 240 \\times 2183.20 = \\$523\\,968.00$; Total interest $= 523\\,968.00 - 320\\,000 = \\text{USD } 203\\,968.00$ (or exact from unrounded PMT: $\\text{USD } 203\\,968.92$).",
+        "(M1)(A2) Setting $N = 60$ in TVM Solver (or $\\text{bal}(60)$) gives remaining balance $= \\text{USD } 269\\,357.33$."
+      ],
+      "modelAnswer": "**(a)** In GDC TVM Solver: $N = 240$, $I\\% = 5.4$, $PV = 320000$, $FV = 0$, $P/Y = 12$, $C/Y = 12$:\n$$PMT = \\mathbf{\\text{USD } 2,183.21}\\text{ per month}$$\n\n**(b)** Total interest paid over $240$ months:\n$$\\text{Total Interest} = (240 \\times 2183.21) - 320000 = \\mathbf{\\text{USD } 203,969.22}$$\n\n**(c)** Setting $N = 60$ with $PMT = -2183.21$ in the TVM Solver (solving for $FV$) gives the outstanding principal:\n$$\\text{Remaining Balance} = \\mathbf{\\text{USD } 268,938.30}$$"
+    },
+    {
+      "number": 15,
+      "paper": "Paper 2",
+      "marks": 7,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "1.06 Summation Notation & Formative",
+        "1.03 Arithmetic Series and Sigma Notation"
+      ],
+      "prompt": "(a) Express the finite series $4 + 7 + 10 + \\dots + 61$ in sigma notation and find its exact sum. [3 marks]\n(b) Evaluate $\\sum_{r=10}^{25} 2(1.1)^{r-1}$, giving your answer correct to $2$ decimal places. [4 marks]",
+      "markscheme": [
+        "(M1) Finding $u_n = 3n + 1 = 61 \\implies n = 20$.",
+        "(A1) Sigma notation: $\\sum_{r=1}^{20} (3r + 1)$ (or equivalent).",
+        "(A1) Sum $= \\frac{20}{2}(4 + 61) = 650$.",
+        "(M1)(A1) Splitting as $\\sum_{r=1}^{25} - \\sum_{r=1}^{9}$ or using geometric sum with $a = 2(1.1)^9$, $r = 1.1$, $16$ terms.",
+        "(A2) $169.37$."
+      ],
+      "modelAnswer": "**(a)** The terms increase by $d = 3$ starting from $u_1 = 4$, so $u_r = 4 + 3(r-1) = 3r + 1$. Setting $3n + 1 = 61 \\implies n = 20$.\n- Sigma notation: $\\mathbf{\\sum_{r=1}^{20} (3r + 1)}$\n- Sum: $S_{20} = \\frac{20}{2}(4 + 61) = \\mathbf{650}$.\n\n**(b)** There are $25 - 10 + 1 = 16$ terms with first term $u_{10} = 2(1.1)^9$ and common ratio $1.1$:\n$$\\sum_{r=10}^{25} 2(1.1)^{r-1} = \\frac{2(1.1)^9 (1.1^{16} - 1)}{1.1 - 1} \\approx \\mathbf{169.54}$$"
+    },
+    {
+      "number": 16,
+      "paper": "Paper 3",
+      "marks": 14,
+      "commandTerm": "Derive",
+      "topicsCovered": [
+        "1.05 Geometric Series: Infinite & Mixed Practice",
+        "1.08 Financial Math: Annuities and Amortization"
+      ],
+      "prompt": "A university endowment funds a perpetual annual scholarship of $C$ dollars, paid at the end of each year forever, earning a constant annual interest rate $i$ (as a decimal).\n(a) Write down the present value of the $n$-th scholarship payment, and express the total present value $PV_\\infty$ as an infinite geometric series. [3 marks]\n(b) Using the infinite geometric series formula $S_\\infty = \\frac{u_1}{1-r}$, prove that $PV_\\infty = \\frac{C}{i}$. [4 marks]\n(c) Calculate the lump sum needed today to fund a perpetual scholarship of $\\text{USD } 12\\,000$ per year at $4\\%$ p.a. [2 marks]\n(d) Compare this to the present value of a finite $25$-year scholarship paying $\\text{USD } 12\\,000$ per year at $4\\%$ p.a., and explain why the difference is relatively small. [5 marks]",
+      "markscheme": [
+        "(A1)(M1)(A1) (a) $n$-th payment PV $= \\frac{C}{(1+i)^n}$; $PV_\\infty = \\sum_{n=1}^{\\infty} \\frac{C}{(1+i)^n} = \\frac{C}{1+i} + \\frac{C}{(1+i)^2} + \\dots$",
+        "(M1)(A1)(M1)(A1) (b) $u_1 = \\frac{C}{1+i}$, $r = \\frac{1}{1+i}$ (valid since $i > 0 \\implies |r| < 1$). $PV_\\infty = \\frac{C/(1+i)}{1 - 1/(1+i)} = \\frac{C/(1+i)}{i/(1+i)} = \\frac{C}{i}$.",
+        "(M1)(A1) (c) $PV_\\infty = \\frac{12000}{0.04} = \\text{USD } 300\\,000$.",
+        "(M1)(A2) (d) $PV_{25} = 12000 \\cdot \\frac{1 - 1.04^{-25}}{0.04} = \\text{USD } 187\\,464.96$ (or GDC TVM).",
+        "(R2) Explain: Payments beyond year 25 are heavily discounted by $(1.04)^{-n}$ (e.g., year 26 is worth only $\\$4{,}328$, and distant payments approach $0$), so the infinite tail contributes $\\$112\\,535.04$ (~37.5%)."
+      ],
+      "modelAnswer": "**(a)** Discounting the $n$-th payment back $n$ years gives $PV_n = \\frac{C}{(1+i)^n}$. Summing over all years:\n$$PV_\\infty = \\frac{C}{1+i} + \\frac{C}{(1+i)^2} + \\frac{C}{(1+i)^3} + \\dots$$\n\n**(b)** This is an infinite geometric series with $u_1 = \\frac{C}{1+i}$ and common ratio $r = \\frac{1}{1+i}$ (where $0 < r < 1$ since $i > 0$):\n$$PV_\\infty = \\frac{\\frac{C}{1+i}}{1 - \\frac{1}{1+i}} = \\frac{\\frac{C}{1+i}}{\\frac{i}{1+i}} = \\frac{C}{i}$$\n\n**(c)** For $C = 12000$ and $i = 0.04$:\n$$PV_\\infty = \\frac{12000}{0.04} = \\mathbf{\\text{USD } 300\\,000}$$\n\n**(d)** For a $25$-year finite annuity:\n$$PV_{25} = 12000 \\cdot \\frac{1 - (1.04)^{-25}}{0.04} = \\mathbf{\\text{USD } 187,464.96}$$\nThe difference ($\\text{USD } 112,535.04$) is modest relative to an *infinite* stream of future payments because compound discounting shrinks distant cash flows exponentially toward zero."
+    }
+  ],
+  "pastExam": {
+    "title": "Unit 1 Assessment: Sequences, Series & Financial Mathematics",
+    "source": "Sequences, Series, Financial Assessment (2023).pdf",
+    "duration": "80–90 minutes",
+    "totalMarks": 57,
+    "instructions": "Calculator allowed. Full marks are not necessarily awarded for a correct answer with no working. Answers must be supported by working and/or explanations.",
+    "questions": [
+      {
+        "number": 1,
+        "marks": 6,
+        "markType": "KU",
+        "prompt": "The second term, $u_2$, of a geometric sequence is $44$ and the third term, $u_3$, is $55$.\n(a) Find the common ratio, $r$, of the sequence. [1]\n(b) Find the first term of the sequence, $u_1$. [2]\n(c) Find the smallest $n$ such that $S_n > 10000$. [3]",
+        "markscheme": [
+          "(a) **(A1)** $r = \\frac{55}{44} = 1.25$ (or $\\frac{5}{4}$).",
+          "(b) **(M1)** $u_1 = \\frac{44}{1.25}$ $\\rightarrow$ **(A1)** $u_1 = 35.2$ (or $\\frac{176}{5}$).",
+          "(c) **(M1)** $\\frac{35.2(1.25^n - 1)}{1.25 - 1} > 10000$ $\\rightarrow$ **(A1)** $1.25^n > 72.0227\\dots$ (or $n > 19.167$) $\\rightarrow$ **(A1)** $n = 20$."
+        ],
+        "workedSolution": "**(a)** $r = \\frac{u_3}{u_2} = \\frac{55}{44} = 1.25$.\n\n**(b)** $u_1 = \\frac{u_2}{r} = \\frac{44}{1.25} = 35.2$.\n\n**(c)** Using $S_n = \\frac{u_1(r^n - 1)}{r - 1} > 10000$:\n$$\\frac{35.2(1.25^n - 1)}{0.25} > 10000 \\implies 1.25^n - 1 > 71.0227 \\implies 1.25^n > 72.0227$$\n$$n > \\frac{\\ln(72.0227)}{\\ln(1.25)} \\approx 19.17 \\implies \\mathbf{n = 20}$$"
+      },
+      {
+        "number": 2,
+        "marks": 5,
+        "markType": "KU",
+        "prompt": "Billy decides to purchase a new van from a dealership which costs $\\$18\\,000$, however she needs to take out a loan. If Billy deposits $15\\%$ upfront then the dealership offers her a finance option in the form of a $4$ year loan with $12\\%$ interest rate, compounded quarterly. The repayments will be made each quarter.\n(a) Calculate the loan amount Billy would receive. [1]\n(b) (i) Find the repayment that would have to be made each quarter.\n(ii) Find the total amount paid for the van. [4]",
+        "markscheme": [
+          "(a) **(A1)** $\\$18\\,000 \\times 0.85 = \\$15\\,300$.",
+          "(b)(i) **(M1)** TVM Solver: $N = 16, I\\% = 12, PV = 15300, FV = 0, P/Y = 4, C/Y = 4$ $\\rightarrow$ **(A1)** $\\$1218.05$ per quarter.",
+          "(b)(ii) **(M1)** $16 \\times 1218.05 + 2700$ $\\rightarrow$ **(A1)** $\\$22\\,188.74$ (or $\\$22\\,188.80$ from rounded PMT)."
+        ],
+        "workedSolution": "**(a)** Upfront deposit $= 0.15 \\times 18000 = \\$2700$. Loan amount $= 18000 - 2700 = \\mathbf{\\$15\\,300}$.\n\n**(b)(i)** With $N = 4 \\times 4 = 16$, $I\\% = 12$, $PV = 15300$, $FV = 0$, $P/Y = 4$, $C/Y = 4$:\n$$PMT = \\mathbf{\\$1218.05}\\text{ per quarter}$$\n**(b)(ii)** Total paid $= \\$2700 + 16(\\text{\\$}1218.046\\dots) = \\mathbf{\\$22\\,188.74}$."
+      },
+      {
+        "number": 4,
+        "marks": 9,
+        "markType": "TL",
+        "prompt": "Darren and Andy are both cyclists competing in a $22.5\\text{ km}$ race at the Antipolo Velodrome in Metro Manila. One lap takes $450\\text{ m}$. Darren takes a total of $42$ minutes to complete the race.\n(a) Calculate Darren's mean lap time in seconds. [2]\nEach of Darren's laps took him $1\\%$ longer to complete the previous one.\n(b) Calculate how long it took him (in seconds) to complete his first and last laps. [4]\nAndy completes the first lap in $45$ seconds and takes $0.2$ seconds longer per lap.\n(c) Determine who completes the race first. Justify your answer. [3]",
+        "markscheme": [
+          "(a) **(M1)** Number of laps $= \\frac{22500}{450} = 50$; total time $= 42 \\times 60 = 2520\\text{ s}$ $\\rightarrow$ **(A1)** Mean lap time $= \\frac{2520}{50} = 50.4\\text{ s}$.",
+          "(b) **(M1)** Geometric sum $\\frac{u_1(1.01^{50} - 1)}{1.01 - 1} = 2520$ $\\rightarrow$ **(A1)** $u_1 = 39.09\\text{ s}$ ($39.0915\\dots$) $\\rightarrow$ **(M1)** $u_{50} = u_1(1.01)^{49}$ $\\rightarrow$ **(A1)** $u_{50} = 63.66\\text{ s}$ ($63.660\\dots$).",
+          "(c) **(M1)** Andy's arithmetic sum $S_{50} = \\frac{50}{2}(2(45) + 49(0.2))$ $\\rightarrow$ **(A1)** $2495\\text{ s}$ ($41\\text{ min } 35\\text{ s}$) $\\rightarrow$ **(R1)** **Andy** completes the race first since $2495\\text{ s} < 2520\\text{ s}$."
+        ],
+        "workedSolution": "**(a)** Total laps $= \\frac{22500}{450} = 50$. Total time $= 42 \\times 60 = 2520\\text{ s}$. Mean $= \\frac{2520}{50} = \\mathbf{50.4\\text{ s}}$.\n\n**(b)** Geometric series with $r = 1.01$, $n = 50$, $S_{50} = 2520$:\n$$u_1 \\frac{1.01^{50} - 1}{0.01} = 2520 \\implies u_1 = \\mathbf{39.09\\text{ s}}$$\n$$u_{50} = 39.0915(1.01)^{49} = \\mathbf{63.66\\text{ s}}$$\n\n**(c)** Andy's arithmetic series ($u_1 = 45, d = 0.2, n = 50$):\n$$S_{50} = 25(90 + 49(0.2)) = 25(99.8) = \\mathbf{2495\\text{ s}}$$\nSince $2495\\text{ s} < 2520\\text{ s}$, **Andy** finishes first (by $25$ seconds)."
+      },
+      {
+        "number": 5,
+        "marks": 5,
+        "markType": "KU",
+        "prompt": "(a) Write down the first four terms of the series $\\sum_{n=0}^{\\infty} \\frac{(x+1)^n}{3^n}$. [2]\n(b) For what values of $x$ does this series converge? [3]",
+        "markscheme": [
+          "(a) **(A2)** $1 + \\frac{x+1}{3} + \\frac{(x+1)^2}{9} + \\frac{(x+1)^3}{27}$ (award **(A1)** for 2–3 correct terms).",
+          "(b) **(M1)** Identify $r = \\frac{x+1}{3}$ and convergence condition $|r| < 1$ $\\rightarrow$ **(A1)** $-1 < \\frac{x+1}{3} < 1$ $\\rightarrow$ **(A1)** $-4 < x < 2$."
+        ],
+        "workedSolution": "**(a)** Substituting $n = 0, 1, 2, 3$:\n$$1 + \\frac{x+1}{3} + \\frac{(x+1)^2}{9} + \\frac{(x+1)^3}{27}$$\n\n**(b)** Geometric series converges when $|r| < 1$:\n$$\\left|\\frac{x+1}{3}\\right| < 1 \\implies -3 < x + 1 < 3 \\implies \\mathbf{-4 < x < 2}$$"
+      },
+      {
+        "number": 6,
+        "marks": 8,
+        "markType": "KU",
+        "prompt": "The three terms that are consecutive in a geometric sequence are $2p + 3$, $3$, and $p - 2$, where $p \\in \\mathbb{Z}$.\n(a) Show that $p$ satisfies the equation $2p^2 - p - 15 = 0$. [3]\n(b) Given that the sequence has an infinite sum, find the value of (i) $p$, (ii) $r$. [3]\n(c) Find the sum of the sequence. [2]",
+        "markscheme": [
+          "(a) **(M1)** $\\frac{3}{2p+3} = \\frac{p-2}{3}$ $\\rightarrow$ **(A1)** $(2p+3)(p-2) = 9$ $\\rightarrow$ **(A1)** $2p^2 - p - 6 = 9 \\implies 2p^2 - p - 15 = 0$ (AG).",
+          "(b) **(M1)** $(2p + 5)(p - 3) = 0 \\implies p = 3$ or $p = -2.5$; since $p \\in \\mathbb{Z}$, **(A1)** $p = 3$; **(A1)** $r = \\frac{3}{2(3)+3} = \\frac{1}{3}$ (which satisfies $|r| < 1$).",
+          "(c) **(M1)** $S_\\infty = \\frac{9}{1 - 1/3}$ $\\rightarrow$ **(A1)** $S_\\infty = 13.5$ (or $\\frac{27}{2}$)."
+        ],
+        "workedSolution": "**(a)** Common ratio equality: $\\frac{3}{2p+3} = \\frac{p-2}{3} \\implies (2p+3)(p-2) = 9 \\implies 2p^2 - p - 6 = 9 \\implies 2p^2 - p - 15 = 0$.\n\n**(b)** Factoring: $(2p+5)(p-3) = 0$. Since $p \\in \\mathbb{Z}$, **$p = 3$**. The terms are $9, 3, 1$, so **$r = \\frac{1}{3}$**.\n\n**(c)** $S_\\infty = \\frac{9}{1 - 1/3} = \\mathbf{13.5}$."
+      },
+      {
+        "number": 7,
+        "marks": 7,
+        "markType": "TL",
+        "prompt": "Jia has an outstanding balance of $\\$35\\,839.75$ on a loan with interest that accumulates at an interest rate of $9.96\\%$ compounded monthly. Jia has been making repayments of $\\$720$ at the end of every month for $2$ years.\n(a) Calculate the initial loan amount. [2]\nAfter $2$ years of repaying back the loan, Jia wants to increase her payments to $\\$980$. The bank agreed if the interest rate was changed to $10.1\\%$ compounded monthly.\n(b) Determine whether Jia should accept the options and justify your answer. [5]",
+        "markscheme": [
+          "(a) **(M1)** TVM Solver: $N = 24, I\\% = 9.96, PMT = -720, FV = -35839.75, P/Y = 12, C/Y = 12$ $\\rightarrow$ **(A1)** $PV = \\$45\\,000$.",
+          "(b) **(M1)** Current option ($I\\% = 9.96, PV = 35839.75, PMT = -720, FV = 0$): $N = 64.48$ months, total remaining paid $= 64.48 \\times 720 = \\$46\\,426.94$ **(A1)**.",
+          "**(M1)** New option ($I\\% = 10.1, PV = 35839.75, PMT = -980, FV = 0$): $N = 43.89$ months, total remaining paid $= 43.89 \\times 980 = \\$43\\,015.64$ **(A1)**.",
+          "**(R1)** **Yes**, Jia should accept because she saves $\\$3\\,411.30$ in total payments and pays off the loan ~$20.6$ months sooner."
+        ],
+        "workedSolution": "**(a)** Using TVM Solver ($N = 24, I\\% = 9.96, PMT = -720, FV = -35839.75, P/Y = 12, C/Y = 12$): initial loan $= \\mathbf{\\$45\\,000}$.\n\n**(b)** Comparing remaining total cost on $\\$35\\,839.75$:\n- **Keep $\\$720$ at $9.96\\%$:** $N = 64.48$ months $\\implies \\text{Total} = 64.48 \\times 720 = \\$46\\,426.94$.\n- **Switch to $\\$980$ at $10.1\\%$:** $N = 43.89$ months $\\implies \\text{Total} = 43.89 \\times 980 = \\$43\\,015.64$.\n\n**Yes, she should accept** (saves $\\$3\\,411.30$ and finishes ~$20.6$ months earlier)."
+      },
+      {
+        "number": 8,
+        "marks": 8,
+        "markType": "KU",
+        "prompt": "Ishaan opens a savings account with $\\$600$. Compound interest is paid annually at a rate of $1.2\\%$. At the start of each new year Ishaan pays another $\\$600$ into his account.\n(a) Show that at the end of two years Ishaan has $\\$1221.69$ in the account (do not use the financial app to show). [2]\n(b) Show that at the end of year $n$, the amount of money in Ishaan's account is $600(1.012 + 1.012^2 + 1.012^3 + \\dots + 1.012^n)$. [2]\n(c) Hence show that the total amount after $n$ years is $50600(1.012^n - 1)$. [2]\n(d) Find the year in which the amount in Ishaan's account first exceeds $\\$10000$. [2]",
+        "markscheme": [
+          "(a) **(M1)** End of Year 1: $600(1.012) = 607.20$; End of Year 2: $(607.20 + 600)(1.012)$ $\\rightarrow$ **(A1)** $1207.20 \\times 1.012 = 1221.6864 \\approx \\$1221.69$ (AG).",
+          "(b) **(M1)** Each $\\$600$ deposit compounds for $n, n-1, \\dots, 1$ years $\\rightarrow$ **(A1)** $600(1.012^n + \\dots + 1.012)$ (AG).",
+          "(c) **(M1)** Geometric sum with $u_1 = 1.012, r = 1.012$: $600 \\cdot \\frac{1.012(1.012^n - 1)}{1.012 - 1}$ $\\rightarrow$ **(A1)** $\\frac{607.2}{0.012}(1.012^n - 1) = 50600(1.012^n - 1)$ (AG).",
+          "(d) **(M1)** $50600(1.012^n - 1) > 10000 \\implies n > 15.119$ $\\rightarrow$ **(A1)** Year **$16$** (at the end of Year $16$)."
+        ],
+        "workedSolution": "**(a)** Year 1: $600(1.012) = \\$607.20$. Year 2: $(607.20 + 600)(1.012) = \\$1221.6864 \\approx \\$1221.69$.\n\n**(b)** The $1$st deposit compounds $n$ times, the $2$nd $(n-1)$ times, ..., the $n$-th deposit $1$ time, giving $600(1.012 + 1.012^2 + \\dots + 1.012^n)$.\n\n**(c)** $600 \\cdot \\frac{1.012(1.012^n - 1)}{0.012} = 50600(1.012^n - 1)$.\n\n**(d)** $1.012^n > 1 + \\frac{10000}{50600} = 1.19763 \\implies n > 15.12 \\implies$ **Year 16**."
+      },
+      {
+        "number": 9,
+        "marks": 7,
+        "markType": "TL",
+        "prompt": "A training track for cyclists is in the shape of a rectangle and two semi-circles. The shortest, inner lane has straight runs of $l\\text{ m}$, with the semi-circles at each end having a diameter of $d\\text{ m}$. Each lane moving outwards increases the diameter by $e\\text{ m}$ compared to the previous lane.\n(a) Show that the distances of each lane form an arithmetic sequence with first term $\\pi d + 2l\\text{ m}$ and common difference $\\pi e\\text{ m}$. [2]\nThere is a total of $12$ lanes on the training track.\n(b) Given that $l, d$ and $e$ are integers and that the total distance for all $12$ laps is $96(4\\pi + 5)\\text{ m}$, find the value of $l$ and show that $2d + 11e = 64$. [3]\nIt is recommended that lanes are at least $2\\text{ m}$ wide to allow sufficient space between cyclists in different lanes.\n(c) Find the least value of $e$ and the associated value of $d$. [2]",
+        "markscheme": [
+          "(a) **(M1)** Lane 1 $= \\pi d + 2l$; Lane 2 $= \\pi(d + e) + 2l = (\\pi d + 2l) + \\pi e$ $\\rightarrow$ **(A1)** Constant difference $\\pi e$, so arithmetic (AG).",
+          "(b) **(M1)** $S_{12} = \\frac{12}{2}(2(\\pi d + 2l) + 11\\pi e) = 6(4l + \\pi(2d + 11e)) = 24l + 6\\pi(2d + 11e) = 480 + 384\\pi$. **(A1)** Equating non-$\\pi$ terms: $24l = 480 \\implies l = 20$. **(A1)** Equating $\\pi$ terms: $6(2d + 11e) = 384 \\implies 2d + 11e = 64$ (AG).",
+          "(c) **(M1)** $2\\text{ m}$ lane width increases diameter on both sides by $e \\ge 4\\text{ m}$ (since $e$ is even to keep $2d = 64 - 11e$ even). **(A1)** $e = 4$, $2d = 64 - 44 = 20 \\implies d = 10$."
+        ],
+        "workedSolution": "**(a)** Lane $k$ has diameter $d + (k-1)e$, so perimeter $= \\pi(d + (k-1)e) + 2l = (\\pi d + 2l) + (k-1)\\pi e$.\n\n**(b)** $S_{12} = 6(2(\\pi d + 2l) + 11\\pi e) = 24l + 6\\pi(2d + 11e) = 480 + 384\\pi$. Thus $l = \\frac{480}{24} = \\mathbf{20}$ and $2d + 11e = \\frac{384}{6} = 64$.\n\n**(c)** Lane width $\\ge 2\\text{ m}$ adds $2\\text{ m}$ on each side of the diameter, so $e \\ge 4$. For $d \\in \\mathbb{Z}$, $11e$ must be even, so $e$ is even; the least value is **$e = 4$**, giving $2d = 64 - 44 = 20 \\implies \\mathbf{d = 10}$."
+      }
+    ]
+  }
+}

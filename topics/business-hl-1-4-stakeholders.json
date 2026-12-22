@@ -1,0 +1,97 @@
+{
+  "id": "business-hl-1-4-stakeholders",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-1-intro",
+  "order": 4,
+  "syllabusCode": "1.4",
+  "title": "Stakeholders",
+  "sourceFile": "extracted/business-hl__unit-1__unit-1-4-stakeholders.txt",
+  "summary": "Unit 1.4 examines internal and external stakeholders, how their interests differ from shareholders, how managers prioritize competing demands using stakeholder mapping (Power–Interest Grid), and why business decisions trigger stakeholder conflict.",
+  "sections": [
+    {
+      "heading": "Internal vs. External Stakeholders (AO2)",
+      "bullets": [
+        "**Stakeholders**: Any individuals, groups, or organizations with a vested interest in the actions and outcomes of a business.",
+        "**Stakeholder vs. Shareholder**: Shareholders are a *subset* of stakeholders who own shares in a limited company; stakeholders include all affected parties (employees, customers, communities, etc.).",
+        "**Internal stakeholders**: Directly part of the organization—**Employees** (seek job security, fair pay, safe conditions), **Managers/Directors** (seek bonuses, career progression, strategic autonomy), and **Shareholders** (seek dividends and capital growth).",
+        "**External stakeholders**: Outside the organization—**Customers** (quality, fair prices), **Suppliers** (timely payment, repeat orders), **Government** (tax revenue, legal compliance, jobs), **Competitors** (fair competition), **Local community** (jobs, minimal pollution), and **Pressure groups** (ethical/environmental accountability)."
+      ],
+      "table": {
+        "headers": ["Category", "Stakeholder Group", "Primary Interests / Objectives"],
+        "rows": [
+          ["Internal", "Employees", "Fair wages, job security, safe working environment, career development"],
+          ["Internal", "Managers & Directors", "Profitability, growth targets, performance bonuses, autonomy"],
+          ["Internal", "Shareholders (Owners)", "High dividends, rising share price, strong corporate governance"],
+          ["External", "Customers", "Value for money, product quality, safety, ethical sourcing"],
+          ["External", "Suppliers", "Prompt payment, stable long-term contracts, fair pricing"],
+          ["External", "Government & Pressure Groups", "Tax compliance, employment, environmental & social responsibility"]
+        ]
+      }
+    },
+    {
+      "heading": "Stakeholder Mapping: Power–Interest Grid (AO2)",
+      "bullets": [
+        "**Purpose**: Managers cannot satisfy every stakeholder equally; Mendelow's Power–Interest Grid classifies stakeholders by their **level of power** (ability to influence decisions) and **level of interest** (concern over outcomes).",
+        "**Manage Closely (High Power, High Interest)**: Key players (e.g., major institutional shareholders, key regulators, unionized workforces) requiring active engagement and consultation.",
+        "**Keep Satisfied (High Power, Low Interest)**: Powerful actors who do not monitor daily operations unless provoked (e.g., government tax authorities, major creditors).",
+        "**Keep Informed (Low Power, High Interest)**: Engaged groups lacking direct authority (e.g., local community groups, niche customers, NGOs) who should receive regular communication.",
+        "**Monitor (Low Power, Low Interest)**: Minimal effort required beyond standard public reporting."
+      ]
+    },
+    {
+      "heading": "Conflict Between Stakeholders (AO2)",
+      "bullets": [
+        "**Nature of conflict**: Occurs when stakeholder objectives are **mutually exclusive** or incompatible—satisfying one group directly harms another.",
+        "**Common triggers**: Cost-cutting (redundancies or automation please shareholders via higher margins, but harm employees and local communities), price increases (boost profit but alienate customers), or environmental trade-offs (cheaper fossil-fuel operations vs. pressure-group demands).",
+        "**Managing conflict**: Transparent communication, negotiation/compromise (e.g., profit-sharing schemes, phased restructuring), and aligning decisions with long-term CUEGIS sustainability."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Stakeholder",
+      "definition": "Any individual, group, or organization that has a direct or indirect vested interest in the decisions, actions, and outcomes of a business."
+    },
+    {
+      "term": "Stakeholder Conflict",
+      "definition": "A situation in which the objectives and interests of different stakeholder groups are mutually exclusive or incompatible, making it impossible to satisfy all parties simultaneously."
+    },
+    {
+      "term": "Pressure Group",
+      "definition": "An external organization formed by individuals with shared interests (e.g., environmental or labour rights) that seeks to influence business and government decisions through lobbying, boycotts, or media campaigns."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Stakeholder Power–Interest Grid (Mendelow's Matrix)",
+      "caption": "Strategic framework for prioritizing stakeholder engagement based on relative power and interest.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"300\" fill=\"#f8fafc\" rx=\"10\"/><text x=\"295\" y=\"25\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Stakeholder Power–Interest Grid</text><text x=\"25\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 25,160)\" text-anchor=\"middle\">LEVEL OF POWER</text><text x=\"295\" y=\"285\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">LEVEL OF INTEREST</text><text x=\"65\" y=\"85\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">High</text><text x=\"65\" y=\"235\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">Low</text><text x=\"180\" y=\"268\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Low</text><text x=\"410\" y=\"268\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">High</text><rect x=\"75\" y=\"42\" width=\"215\" height=\"105\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"182\" y=\"68\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">KEEP SATISFIED</text><text x=\"182\" y=\"90\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">High Power / Low Interest</text><text x=\"182\" y=\"112\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">e.g., Government, Major Banks</text><rect x=\"295\" y=\"42\" width=\"215\" height=\"105\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"402\" y=\"68\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">MANAGE CLOSELY</text><text x=\"402\" y=\"90\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">High Power / High Interest</text><text x=\"402\" y=\"112\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">e.g., Key Shareholders, Executives</text><rect x=\"75\" y=\"152\" width=\"215\" height=\"105\" fill=\"#e2e8f0\" stroke=\"#64748b\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"182\" y=\"178\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">MONITOR</text><text x=\"182\" y=\"200\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Low Power / Low Interest</text><text x=\"182\" y=\"222\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">e.g., General Public</text><rect x=\"295\" y=\"152\" width=\"215\" height=\"105\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\" rx=\"4\"/><text x=\"402\" y=\"178\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">KEEP INFORMED</text><text x=\"402\" y=\"200\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Low Power / High Interest</text><text x=\"402\" y=\"222\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">e.g., Local Community, NGOs</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Accountability & Athlete Stakeholders",
+      "meta": "International Olympic Committee (IOC) · 2024",
+      "context": "The IOC generates billions from broadcast rights and corporate sponsors, while athletes—the core performers—often receive no direct Olympic prize money from the IOC and face strict sponsorship restrictions.",
+      "impact": "Highlights tension between commercial stakeholders (sponsors, broadcasters) and core internal/operational participants (athletes), prompting ongoing governance debates."
+    },
+    {
+      "title": "Customer & Artist vs. Platform Conflict",
+      "meta": "Taylor Swift & Ticketmaster · 2022–2023",
+      "context": "During the Eras Tour presale, Ticketmaster's platform crashed and dynamic pricing frustrated millions of fans, prompting public backlash from Taylor Swift and U.S. antitrust scrutiny.",
+      "impact": "Demonstrated how failing to satisfy high-interest customers and key partners can trigger severe reputational damage and government regulatory intervention."
+    },
+    {
+      "title": "Store Unionization & Shareholder Margins",
+      "meta": "Starbucks · 2021–2024",
+      "context": "Baristas in hundreds of U.S. stores organized with Workers United demanding higher wages, predictable scheduling, and collective bargaining, which management resisted to control labour costs.",
+      "impact": "Created prolonged internal-external stakeholder conflict involving employees, unions, customers, and shareholders before negotiations resumed in 2024."
+    }
+  ],
+  "examTips": [
+    "In 10-mark **Evaluate** or **Recommend** essays, always analyze how the decision impacts at least **two contrasting stakeholder groups** (e.g., shareholders vs. employees or customers vs. local community).",
+    "Do not treat 'customers' or 'employees' as monolithic—use the **Power–Interest Grid** to note that organized unions or major corporate clients hold far more power than individual actors.",
+    "Explain *why* stakeholder conflict arises (mutually exclusive goals) rather than merely listing who is unhappy."
+  ]
+}

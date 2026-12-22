@@ -1,0 +1,88 @@
+{
+  "id": "business-hl-1-6-mncs",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-1-intro",
+  "order": 6,
+  "syllabusCode": "1.6",
+  "title": "Multinational Companies (MNCs) & Decision Trees",
+  "sourceFile": "extracted/business-hl__unit-1__unit-1-6-multinational-companies-mncs.txt",
+  "summary": "Unit 1.6 evaluates the definition of Multinational Companies (MNCs), their positive and negative impacts on host countries, how governments attract foreign direct investment, and the construction and evaluation of Decision Trees (BMT 6) for quantitative strategic decision-making.",
+  "sections": [
+    {
+      "heading": "What Is a Multinational Company (MNC)? (AO3)",
+      "bullets": [
+        "**Definition**: Any business organization that has physical operations (production, sales, or service facilities) in **two or more countries** outside its home country.",
+        "**Exporting vs. MNC**: A firm that merely *exports* goods to overseas customers from domestic factories does **not** qualify as an MNC.",
+        "**Why host countries attract MNCs**: Governments offer tax incentives, subsidies, special economic zones (SEZs), deregulated labour markets, and infrastructure to attract **Foreign Direct Investment (FDI)**."
+      ]
+    },
+    {
+      "heading": "Impact of MNCs on Host Countries (AO3)",
+      "bullets": [
+        "**Positive impacts**: Job creation and higher incomes; economic growth and GDP expansion; technology and managerial skill transfer; improved local infrastructure; increased tax revenues (if not avoided); greater consumer choice and competition.",
+        "**Negative impacts**: Exploitation of low-wage labour or weak environmental standards; repatriation of profits back to the home country; crowding out of local SMEs unable to match MNC economies of scale; cultural homogenization; excessive political lobbying power; risk of sudden relocation ('footloose' capital).",
+        "**Sustainability debate**: Whether MNCs are net-positive depends on host-country governance, labour protections, and whether local supply chains are integrated rather than bypassed."
+      ],
+      "table": {
+        "headers": ["Stakeholder in Host Country", "Potential Benefits of MNC Entry", "Potential Drawbacks of MNC Entry"],
+        "rows": [
+          ["Local Employees", "New jobs, higher wages than local norms, skills training", "Job insecurity if MNC relocates; potential labour exploitation"],
+          ["Local Businesses", "Supply-chain contracts, technology spillover", "Fierce competition driving local SMEs out of business"],
+          ["Host Government", "FDI inflows, GDP growth, infrastructure investment", "Tax avoidance (transfer pricing), pressure to lower regulations"],
+          ["Consumers & Environment", "Lower prices, wider choice, higher quality", "Resource depletion, pollution, loss of local culture"]
+        ]
+      }
+    },
+    {
+      "heading": "Decision Trees (BMT 6) (AO3)",
+      "bullets": [
+        "**Purpose**: A quantitative visual tool used to evaluate mutually exclusive strategic options under uncertainty by calculating **Expected Monetary Value (EMV)**.",
+        "**Construction rules (left to right)**: Draw a **square** for a decision node (choices controlled by management) and a **circle** for a chance node (uncertain outcomes with probabilities summing to $1.0$).",
+        "**Calculation**: Work right to left—multiply each outcome's financial return by its probability, sum them at the chance node, and subtract the initial investment cost to find net expected value. Reject inferior branches using **parallel lines (`//`)**.",
+        "**Strengths & weaknesses**: Forces logical quantification of risks and costs; however, probabilities and payoffs are subjective estimates, and it ignores qualitative factors (ethics, staff morale, brand image)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Multinational Company (MNC)",
+      "definition": "A business organization that owns or controls production or service operations in two or more countries."
+    },
+    {
+      "term": "Foreign Direct Investment (FDI)",
+      "definition": "Long-term capital investment by a foreign company into physical assets, subsidiaries, or operations in a host country."
+    },
+    {
+      "term": "Expected Monetary Value (EMV)",
+      "definition": "The probability-weighted average financial outcome of a decision option, minus its initial cost, used in decision tree analysis.",
+      "formula": "\\text{Net EMV} = \\sum (P_i \\times \\text{Payoff}_i) - \\text{Initial Cost}"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Decision Tree Structure & Expected Value Calculation",
+      "caption": "Standard IB notation: squares for decision nodes, circles for chance nodes, and double-slash (//) to prune rejected options.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"250\" fill=\"#f8fafc\" rx=\"10\"/><rect x=\"30\" y=\"110\" width=\"24\" height=\"24\" fill=\"#0284c7\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"42\" y=\"152\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Decision</text><line x1=\"54\" y1=\"116\" x2=\"175\" y2=\"65\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"110\" y=\"78\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Expand ($100k)</text><line x1=\"54\" y1=\"128\" x2=\"175\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"105\" y1=\"145\" x2=\"115\" y2=\"165\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"112\" y1=\"148\" x2=\"122\" y2=\"168\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"108\" y=\"182\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#64748b\">Status Quo ($0)</text><circle cx=\"187\" cy=\"65\" r=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"187\" y=\"92\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">EMV=$160k</text><line x1=\"199\" y1=\"60\" x2=\"340\" y2=\"35\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"270\" y=\"40\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">High Demand (0.6)</text><text x=\"350\" y=\"39\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#16a34a\">$200k</text><line x1=\"199\" y1=\"70\" x2=\"340\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"270\" y=\"95\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Low Demand (0.4)</text><text x=\"350\" y=\"99\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#d97706\">$100k</text><circle cx=\"187\" cy=\"185\" r=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"187\" y=\"212\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#64748b\" text-anchor=\"middle\">EMV=$40k</text><line x1=\"199\" y1=\"185\" x2=\"340\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"270\" y=\"178\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#64748b\">Certain (1.0)</text><text x=\"350\" y=\"189\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#64748b\">$40k</text><rect x=\"415\" y=\"28\" width=\"130\" height=\"185\" fill=\"#e2e8f0\" rx=\"6\"/><text x=\"480\" y=\"52\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Net Benefit</text><text x=\"480\" y=\"75\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\" text-anchor=\"middle\">Expand:</text><text x=\"480\" y=\"92\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#16a34a\" text-anchor=\"middle\">$160k - $100k = +$60k</text><text x=\"480\" y=\"130\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\" text-anchor=\"middle\">Status Quo:</text><text x=\"480\" y=\"147\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#64748b\" text-anchor=\"middle\">$40k - $0 = +$40k</text><text x=\"480\" y=\"185\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0284c7\" text-anchor=\"middle\">Choose: Expand</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "FDI Incentives & Manufacturing Relocation",
+      "meta": "Samsung Electronics in Vietnam · 2008–2024",
+      "context": "Attracted by tax holidays, low-cost skilled labour, and infrastructure in Bac Ninh and Thai Nguyen, Samsung invested over $22 billion to make Vietnam its largest smartphone manufacturing hub.",
+      "impact": "Generated hundreds of thousands of jobs and boosted Vietnam's tech exports, though raising concerns over reliance on a single MNC and limited local R&D spillover."
+    },
+    {
+      "title": "Supply-Chain Ethics & Host-Country Scrutiny",
+      "meta": "Shein · 2023–2024",
+      "context": "Ultra-fast-fashion MNC Shein expanded rapidly across global markets using agile contract manufacturing, while facing intense scrutiny over factory working hours and environmental waste.",
+      "impact": "Illustrates the tension between consumer benefits (ultra-low prices) and host/supply-chain labour and sustainability standards."
+    }
+  ],
+  "examTips": [
+    "In **Evaluate** or **Justify** questions on MNCs, avoid one-sided answers—always weigh host-country benefits (FDI, jobs, tech transfer) against drawbacks (profit repatriation, local SME displacement, regulatory race to the bottom).",
+    "For **Decision Trees**, always check that probabilities at every chance node sum to $1.0$, subtract the **initial cost** of each option before comparing, and clearly mark rejected branches with `//`.",
+    "Remember that a Decision Tree only captures quantitative EMV—always include qualitative limitations (reliability of probability estimates, risk appetite, ethical/stakeholder factors) in your evaluation."
+  ]
+}

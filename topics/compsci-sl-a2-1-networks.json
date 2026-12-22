@@ -1,0 +1,139 @@
+{
+  "id": "compsci-sl-a2-1-networks",
+  "subject": "compsci-sl",
+  "unitId": "compsci-sl-unit-a2-networks",
+  "order": 1,
+  "syllabusCode": "A2.1",
+  "title": "Network Fundamentals",
+  "sourceFile": "extracted/compsci-sl__a2__a-2-network-fundamentals-a2-1.txt",
+  "summary": "Topic A2.1 introduces the core building blocks of computer networking: network classifications (LAN, WAN, PAN, VPN), modern digital infrastructure (Internet, Cloud, Distributed Systems, Edge Computing, 5G Mobile Networks), essential hardware devices (NIC, Switch, Router, WAP, Modem, Gateway, Firewall), transport/application protocols (TCP, UDP, HTTP, HTTPS, DHCP), and the 4-layer TCP/IP model.",
+  "sections": [
+    {
+      "heading": "A2.1.1 Network Types and Characteristics",
+      "bullets": [
+        "A **computer network** interconnects computers and devices to share digital/physical resources and information.",
+        "**LAN (Local Area Network)**: Connects devices within a small geographical area (home, school lab, 5-story office). High internal bandwidth (100 Mbps to 10 Gbps).",
+        "**WAN (Wide Area Network)**: Interconnects multiple LANs across cities, countries, or continents (e.g., multinational bank branches linked via private leased lines).",
+        "**PAN (Personal Area Network)**: Centered around an individual person within ~10 metres (e.g., smartwatch syncing with a smartphone via Bluetooth).",
+        "**VPN (Virtual Private Network)**: Creates an encrypted private tunnel over public internet infrastructure, enabling remote employees to access internal company systems securely without expensive dedicated WAN lines."
+      ],
+      "table": {
+        "headers": ["Network Type", "Geographical Scope", "Typical Speed / Tech", "Example Scenario"],
+        "rows": [
+          ["PAN", "~10 metres (around one person)", "Bluetooth, NFC", "Smartwatch syncing steps to smartphone"],
+          ["LAN", "Single building, home, or campus", "100 Mbps – 10 Gbps (Ethernet, Wi-Fi)", "School computer lab sharing local server & printer"],
+          ["WAN", "Cities, countries, continents", "Leased lines, fibre, ISP backbones", "Global bank branches sharing transaction servers"],
+          ["VPN", "Logical private tunnel over public internet", "Encrypted tunneling (IPsec/TLS)", "Remote employee accessing corporate intranet from home"]
+        ]
+      }
+    },
+    {
+      "heading": "A2.1.2 Modern Digital Infrastructure: Benefits and Limitations",
+      "bullets": [
+        "**The Internet**: Global network of networks built in the 1970s without a centralized master security plan—enabling instant communication and e-commerce, but inherently vulnerable to hacking, DoS, and phishing.",
+        "**Cloud Computing**: Renting scalable compute/storage from hyperscale data centers (AWS, Azure, Google Cloud). Reduces upfront CapEx and maintenance, but requires reliable high-speed internet and raises third-party data privacy concerns.",
+        "**Distributed Systems**: Multiple networked computers coordinating toward a common goal (e.g., BitTorrent, blockchains, CDNs, ATM banking networks). High **fault tolerance** (no single point of failure), but complex to manage and maintain **data consistency** across nodes.",
+        "**Edge Computing**: Places compute and caching servers close to end users (e.g., Netflix/Spotify regional caches, smart security cameras processing motion locally). Reduces **latency** and preserves core bandwidth, but increases physical/network **attack vectors** and maintenance overhead.",
+        "**Mobile Networks (5G)**: Globally ubiquitous without underground cabling; 5G targets up to 10 Gbps peak (100 Mbps average), though signal strength varies and tower gaps create **dead zones**."
+      ]
+    },
+    {
+      "heading": "A2.1.3 Network Hardware Devices",
+      "bullets": [
+        "**NIC (Network Interface Card)**: Hardware interface (Ethernet, fibre-optic, or Wi-Fi) converting raw signals to digital data; carries a unique **MAC address** for local hardware delivery.",
+        "**Switch**: Connects devices within a LAN and forwards Ethernet frames specifically to the destination port using **MAC addresses** (unlike hubs that broadcast to all ports).",
+        "**Router**: Interconnects different networks (e.g., LAN to WAN) by examining **destination IP addresses** and consulting static/dynamic **routing tables** to select the optimal next hop.",
+        "**WAP (Wireless Access Point)**: Bridges wired Ethernet infrastructure to wireless Wi-Fi devices using security standards (WPA/WPA2/WPA3).",
+        "**Modem (Modulator–Demodulator)**: Converts digital data from a router into analogue signals (and vice versa) over telephone, cable, or satellite ISP lines.",
+        "**Gateway**: Bridges networks using disparate protocols (e.g., IPv4 to IPv6, or private LAN IPs to public IPs via **NAT**).",
+        "**Firewall**: Filters incoming/outgoing packets against security rules; **hardware firewalls** protect the network perimeter, while **software firewalls** protect individual devices."
+      ],
+      "table": {
+        "headers": ["Device", "Addressing / Translation", "Primary Role"],
+        "rows": [
+          ["NIC", "Hardware MAC address", "Physical/wireless network interface for a host device"],
+          ["Switch", "MAC address table", "Forwards frames to specific destination devices inside a LAN"],
+          ["Router", "IP address + Routing table", "Directs packets across distinct networks (LAN ↔ WAN)"],
+          ["WAP", "Wi-Fi (WPA2/WPA3) ↔ Ethernet", "Provides wireless connectivity into a wired LAN"],
+          ["Modem", "Digital ↔ Analogue signals", "Connects local network to ISP telephone/cable/fibre line"],
+          ["Gateway", "Protocol / NAT translation", "Bridges networks with different protocols or address spaces"],
+          ["Firewall", "IP / Port / Packet rules", "Monitors and blocks unauthorized traffic at perimeter or host"]
+        ]
+      }
+    },
+    {
+      "heading": "A2.1.4 & A2.1.5 Transport/Application Protocols and the TCP/IP Model",
+      "bullets": [
+        "A **protocol** defines format, timing, sequencing, and error checking for network communication. **Stateful protocols** (TCP, FTP, SSH, Telnet) track session context; **stateless protocols** (HTTP, UDP, DNS) treat each request independently.",
+        "**TCP (Transmission Control Protocol)**: Connection-oriented transport protocol using a **handshake**, **sequence numbers**, **acknowledgments (ACKs)**, **flow control** (window size), and **checksums** for reliable, ordered delivery.",
+        "**UDP (User Datagram Protocol)**: Connectionless transport protocol with minimal overhead and no delivery guarantee; supports **multicasting** and suits real-time video streaming/gaming where occasional packet loss is acceptable.",
+        "**HTTP & HTTPS**: HTTP transfers hypermedia (HTML/CSS/JS) via a stateless text request/response model; web apps use **cookies** to maintain login/cart sessions. **HTTPS** wraps HTTP in **TLS** (formerly SSL) to guarantee **encryption, authentication, and data integrity**.",
+        "**DHCP (Dynamic Host Configuration Protocol)**: Automatically assigns IP addresses, either **dynamically** (for a timed **lease**) or **statically** (bound to a device's MAC address), alongside a 32-bit **subnet mask** separating network and host bits.",
+        "**TCP/IP Model (HL)**: Four conceptual layers—**Application** (forms messages: HTTP, DNS, DHCP), **Transport** (segments data, ports, error handling: TCP/UDP), **Internet** (routes packets across networks: IP), and **Network Interface / Link** (physical transmission over NICs/cables/Wi-Fi)."
+      ],
+      "codeBlocks": [
+        {
+          "label": "Subnet Mask Bitwise AND Example (192.168.1.10 /24)",
+          "language": "text",
+          "code": "IP Address:   192.168.1.10   -> 11000000.10101000.00000001.00001010\nSubnet Mask:  255.255.255.0  -> 11111111.11111111.11111111.00000000\n----------------------------------------------------------------------\nNetwork ID:   192.168.1.0    -> 11000000.10101000.00000001.00000000\nHost ID:      .10            ->                            00001010"
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Stateful vs. Stateless Protocol",
+      "definition": "A stateful protocol (e.g., TCP, SSH) retains session state across requests, whereas a stateless protocol (e.g., HTTP, UDP) treats every request independently without stored session history."
+    },
+    {
+      "term": "Transmission Control Protocol (TCP)",
+      "definition": "A connection-oriented transport-layer protocol providing reliable, ordered, error-checked byte-stream delivery via handshakes, sequence numbers, acknowledgments, and flow control."
+    },
+    {
+      "term": "User Datagram Protocol (UDP)",
+      "definition": "A connectionless, low-overhead transport-layer protocol that sends datagrams without handshakes or guaranteed delivery, ideal for live streaming and multicasting."
+    },
+    {
+      "term": "DHCP (Dynamic Host Configuration Protocol)",
+      "definition": "A network management protocol that automatically assigns IP addresses (via dynamic leases or static MAC bindings) and subnet masks to devices joining a network."
+    },
+    {
+      "term": "Edge Computing",
+      "definition": "A distributed architecture that moves computation and data caching closer to the physical location of end users or IoT sensors to reduce latency and save core bandwidth."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "TCP/IP 4-Layer Model & Protocol Stack",
+      "caption": "Responsibilities, key protocols, and data units across the four layers of the TCP/IP model.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">TCP/IP 4-Layer Architecture</text><rect x=\"30\" y=\"46\" width=\"500\" height=\"54\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"125\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">4. Application Layer</text><text x=\"125\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#334155\">Data / Messages</text><text x=\"365\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Forms user messages &amp; app sessions</text><text x=\"365\" y=\"87\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10\" fill=\"#1e40af\">HTTP, HTTPS, DNS, DHCP, FTP, SSH</text><rect x=\"30\" y=\"110\" width=\"500\" height=\"54\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"125\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#166534\">3. Transport Layer</text><text x=\"125\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#334155\">Segments / Datagrams</text><text x=\"365\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Port addressing, segmentation, flow &amp; error control</text><text x=\"365\" y=\"151\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10\" fill=\"#166534\">TCP (reliable), UDP (fast/connectionless)</text><rect x=\"30\" y=\"174\" width=\"500\" height=\"54\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"125\" y=\"198\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400e\">2. Internet Layer</text><text x=\"125\" y=\"215\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#334155\">Packets</text><text x=\"365\" y=\"198\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Logical IP addressing &amp; path routing across networks</text><text x=\"365\" y=\"215\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10\" fill=\"#92400e\">IP (IPv4 / IPv6), Routers, NAT</text><rect x=\"30\" y=\"238\" width=\"500\" height=\"54\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"125\" y=\"262\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">1. Network Interface</text><text x=\"125\" y=\"279\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#334155\">Frames / Bits</text><text x=\"365\" y=\"262\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Physical transmission via MAC addresses &amp; media</text><text x=\"365\" y=\"279\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">Ethernet, Wi-Fi, NICs, Switches</text><text x=\"280\" y=\"310\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">Encapsulation flows top → bottom on send; decapsulation flows bottom → top on receive.</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Netflix & Spotify Regional Edge Caching",
+      "meta": "Edge Computing & CDN | Global Streaming",
+      "context": "Streaming platforms deploy local server clusters in major cities to cache popular movies and songs close to subscribers.",
+      "impact": "Dramatically reduces playback latency and preserves central data-center bandwidth, though more distributed nodes require tighter endpoint security."
+    },
+    {
+      "title": "Global ATM Banking Distributed Network",
+      "meta": "Distributed System | Financial Transactions",
+      "context": "Thousands of ATMs coordinate with distributed banking servers to verify accounts, check balances, and commit withdrawals consistently.",
+      "impact": "Provides high fault tolerance if one node fails, while requiring strict synchronization to prevent double-spending."
+    },
+    {
+      "title": "Smart Security Cameras with Local Motion Detection",
+      "meta": "Edge IoT | Real-Time Video Analytics",
+      "context": "Modern smart cameras analyze video frames locally on-device for movement or object recognition instead of streaming raw 24/7 video to the cloud.",
+      "impact": "Cuts uplink bandwidth usage and response latency."
+    }
+  ],
+  "examTips": [
+    "Distinguish **Switch** (operates within a LAN using **MAC addresses**) from **Router** (connects different networks using **IP addresses** and routing tables).",
+    "When asked why **HTTP** needs **cookies**, explain that HTTP is **stateless**, so cookies store session identifiers on the client to maintain login or shopping-cart state across requests.",
+    "Always justify **TCP** when data integrity and order matter (file transfer, banking, web pages) and **UDP** when low latency matters more than occasional packet loss (VoIP, live video, multiplayer gaming).",
+    "For **DHCP**, mention both **dynamic allocation** (timed IP lease) and **static allocation** (permanent IP mapped to MAC address)."
+  ]
+}

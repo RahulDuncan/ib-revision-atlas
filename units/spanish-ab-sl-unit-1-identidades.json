@@ -1,0 +1,296 @@
+{
+  "unitId": "spanish-ab-sl-unit-1-identidades",
+  "subject": "spanish-ab-sl",
+  "title": "Unit 1: Identidades y Familia — Reading, Writing & Oral Practice",
+  "description": "12 IB Spanish Ab Initio SL exam-style questions covering 1.1–1.3 across Writing (5), Reading (5), and Speaking (2), plus interactive grammar & reading drills.",
+  "questions": [
+    {
+      "number": 1,
+      "paper": "Writing",
+      "marks": 12,
+      "commandTerm": "Write",
+      "topicsCovered": [
+        "1.1 Introducción al Curso y Autobiografías"
+      ],
+      "prompt": "**Paper 1 — Productive Skills (Section A, 70–100 words)**\n\nYou have just joined an international Spanish-speaking student exchange forum. Write an introductory **blog entry (*entrada de blog*)** to introduce yourself to other students.\n- Greet the readers and say how you feel today with a reason.\n- State your name, age, birthday, nationality, hometown, and where you live now.\n- Mention one thing you are studying or like doing.\n\n*Audience*: Teenagers in the exchange program · *Purpose*: To introduce yourself · *Text Type*: Blog entry",
+      "markscheme": [
+        "**Criterion A (Language, 6 marks)**: Accurate present-tense *estar* (mood), *llamarse*, *tener + años*, *ser de*, *vivir en*; lowercase months/nationalities; connectors (*ya que, aunque, pero*).",
+        "**Criterion B (Message, 4 marks)**: All bullet points covered clearly (greeting + mood + reason, name, age, birthday in *el [num] de [mes]*, origin vs. residence, study/interest).",
+        "**Criterion C (Conceptual Understanding, 2 marks)**: Appropriate blog conventions (catchy title, welcoming tone, closing invitation to comment)."
+      ],
+      "modelAnswer": "**¡Hola desde Manila! Mi presentación**\n\n¡Hola a todos! ¿Qué tal estáis? Hoy estoy muy bien ya que estoy entusiasmado por conocer a nuevos amigos, aunque estoy un poco cansado después del colegio.\n\nMe llamo Rahul y tengo dieciséis años. Mi cumpleaños es el quince de agosto. Soy filipino y soy de Manila, donde vivo ahora con mi familia. Soy estudiante de Bachillerato Internacional y me encanta aprender idiomas y jugar al fútbol.\n\n¿Y vosotros? ¿De dónde sois? ¡Escribidme un comentario!"
+    },
+    {
+      "number": 2,
+      "paper": "Writing",
+      "marks": 12,
+      "commandTerm": "Write",
+      "topicsCovered": [
+        "1.2 La Familia y las Relaciones",
+        "1.3 La Descripción Física y el Género de los Sustantivos"
+      ],
+      "prompt": "**Paper 1 — Productive Skills (Section A, 80–110 words)**\n\nWrite an **email (*correo electrónico*)** to your Spanish host family before your visit. Describe your own family and relationships:\n- Say how many people are in your family and name two family members with their ages.\n- Describe the physical appearance of one family member (height, hair, eyes, glasses/features).\n- Explain who you get along well with (and/or don't get along with) and why.\n\n*Audience*: Your Spanish host family · *Purpose*: To share family background · *Text Type*: Semi-formal/friendly email",
+      "markscheme": [
+        "**Criterion A (Language, 6 marks)**: Correct possessive adjectives (*mi/mis*), *tener el pelo / los ojos*, *ser* + adjective agreement, *llevarse bien con / caer bien*.",
+        "**Criterion B (Message, 4 marks)**: Family size, two named members + ages, detailed physical description of one, relationship + justified reason.",
+        "**Criterion C (Conceptual Understanding, 2 marks)**: Email conventions (*Asunto*, greeting *Estimada familia / Querida familia*, polite closing *Un abrazo / Hasta pronto*)."
+      ],
+      "modelAnswer": "**Asunto:** ¡Saludos de vuestro estudiante de intercambio!\n\nQuerida familia:\n\n¡Hola! Estoy muy contento de conoceros pronto. Os escribo para contaros un poco sobre mi familia. Hay cuatro personas en mi familia: mis padres, mi hermana menor y yo. Mi padre se llama Carlos y tiene cuarenta y siete años. Es alto y fuerte, tiene el pelo negro y corto, los ojos marrones y lleva gafas.\n\nMe llevo muy bien con mi madre porque es cariñosa y comprensiva. También me cae bien mi hermana menor, Lucía, que tiene trece años, aunque a veces es un poco irritante.\n\n¡Tengo muchas ganas de veros!\n\nUn abrazo,\nRahul"
+    },
+    {
+      "number": 3,
+      "paper": "Writing",
+      "marks": 12,
+      "commandTerm": "Write",
+      "topicsCovered": [
+        "1.1 Introducción al Curso y Autobiografías",
+        "1.3 La Descripción Física y el Género de los Sustantivos"
+      ],
+      "prompt": "**Paper 1 — Productive Skills (Section B, 100–130 words)**\n\nYour school magazine is publishing a special issue on role models. Write a short **article (*artículo*)** describing a famous Hispanic athlete, singer, or actor you admire.\n- Include a headline and introduce their name, age, nationality, hometown, and current residence.\n- Describe their physical appearance and clothing/style.\n- Explain two personality traits and why you admire them.\n\n*Audience*: School magazine readers · *Purpose*: To inform and describe · *Text Type*: Article",
+      "markscheme": [
+        "**Criterion A (Language, 6 marks)**: Accurate *ser / tener / llevar*, adjective placement and gender agreement, *muy* (not *mucho*) before adjectives, connectors (*ya que, además, sin embargo*).",
+        "**Criterion B (Message, 4 marks)**: All biographical details, physical + clothing description, and two justified personality traits.",
+        "**Criterion C (Conceptual Understanding, 2 marks)**: Clear article format (title, byline, structured paragraphs, engaging conclusion)."
+      ],
+      "modelAnswer": "**Un modelo a seguir: Carlos Alcaraz**\n*Por Rahul Duncan*\n\nHoy presento a Carlos Alcaraz, un famoso tenista español que admiro mucho. Tiene veintitrés años, es de Murcia en el sur de España, y viaja por todo el mundo para competir.\n\nEn cuanto a su aspecto físico, Carlos es alto, atlético y de talla media. Tiene el pelo negro y corto y los ojos marrones. En la pista, normalmente lleva una camiseta roja, un pantalón blanco y zapatillas deportivas.\n\nLo admiro porque es muy trabajador, simpático y generoso con sus aficionados. Además, siempre parece feliz y entusiasmado cuando juega. Sin duda, es una gran inspiración para los jóvenes."
+    },
+    {
+      "number": 4,
+      "paper": "Reading",
+      "marks": 6,
+      "commandTerm": "Identify",
+      "topicsCovered": [
+        "1.1 Introducción al Curso y Autobiografías",
+        "1.2 La Familia y las Relaciones"
+      ],
+      "stimulus": "*¡Hola! Me llamo Maite, soy venezolana y soy de Caracas pero vivo en Mérida. Tengo diecisiete años y mi cumpleaños es el doce de enero. Hay cinco personas en mi familia, son mis padres, mi hermana mayor y mi hermano menor. Me llevo bien con mis padres puesto que son comprensivos y me apoyan mucho. Sin embargo, no me llevo bien con mis hermanos. Mi hermana mayor se llama Fabiana, tiene veinte años y no me cae bien ya que es grosera y no me ayuda. Además no me llevo bien con mi hermano menor que se llama Fernando, tiene catorce años y es muy irritante.*",
+      "prompt": "Answer in English based on the text:\n(a) What is Maite's nationality and where does she live now? [2 marks]\n(b) Why does she get along well with her parents? [2 marks]\n(c) Find the exact Spanish word in the text that means **'furthermore'**. [1 mark]\n(d) How many years older than Maite is her sister Fabiana? [1 mark]",
+      "markscheme": [
+        "[2] Venezuelan (*venezolana*); lives in Mérida (*vivo en Mérida*, not Caracas which is her hometown).",
+        "[2] Because they are understanding (*comprensivos*) and support her a lot (*me apoyan mucho*).",
+        "[1] *Además*",
+        "[1] 3 years older (20 − 17 = 3)."
+      ],
+      "modelAnswer": "(a) She is Venezuelan and lives in Mérida.\n(b) Because they are understanding and support her a lot.\n(c) *Además*\n(d) 3 years older (Fabiana is 20 and Maite is 17)."
+    },
+    {
+      "number": 5,
+      "paper": "Reading",
+      "marks": 6,
+      "commandTerm": "Justify",
+      "topicsCovered": [
+        "1.2 La Familia y las Relaciones",
+        "1.3 La Descripción Física y el Género de los Sustantivos"
+      ],
+      "stimulus": "*Mi padre se llama Ricardo y tiene cuarenta y ocho años. Es alto y delgado, tiene el pelo negro y los ojos verdes. Mi madre se llama Patricia; es baja y tiene el pelo rizado. Mi padre es bastante estricto, pero mi madre es más cariñosa y comprensiva que él. Me llevo muy bien con mis hermanos, aunque a veces son un poco pesados. Tomás es paciente y generoso. Valentina es simpática, pero un poco traviesa.*",
+      "prompt": "Decide whether each statement is **Verdadero (V)** or **Falso (F)** and justify with an exact quote from the text:\n(a) Ricardo es bajo y tiene los ojos azules. [2 marks]\n(b) La madre es menos comprensiva que el padre. [2 marks]\n(c) Sofía nunca tiene problemas con sus hermanos porque siempre son perfectos. [2 marks]",
+      "markscheme": [
+        "[2] (a) **Falso** — *\"Es alto y delgado, tiene el pelo negro y los ojos verdes.\"*",
+        "[2] (b) **Falso** — *\"mi madre es más cariñosa y comprensiva que él.\"*",
+        "[2] (c) **Falso** — *\"a veces son un poco pesados\"* (or *\"Valentina es... un poco traviesa\"*)."
+      ],
+      "modelAnswer": "(a) **Falso** — *\"Es alto y delgado, tiene el pelo negro y los ojos verdes.\"*\n(b) **Falso** — *\"mi madre es más cariñosa y comprensiva que él.\"*\n(c) **Falso** — *\"aunque a veces son un poco pesados.\"* (1 mark for Falso + 1 mark for exact quote)."
+    },
+    {
+      "number": 6,
+      "paper": "Reading",
+      "marks": 5,
+      "commandTerm": "Match",
+      "topicsCovered": [
+        "1.3 La Descripción Física y el Género de los Sustantivos"
+      ],
+      "stimulus": "*El español tiene reglas claras para el género de los sustantivos: los nombres terminados en -o suelen ser masculinos (el pelo), mientras que los terminados en -a, -ción o -dad son femeninos (la barba, la descripción, la nacionalidad). Sin embargo, existen palabras compuestas como 'el paraguas' y 'el parabrisas' que son siempre masculinas.*",
+      "prompt": "Based on the passage and your knowledge of Spanish noun gender:\n(a) Choose the correct definite article (**el / la / los / las**) for: (i) `paraguas`, (ii) `nacionalidad`, (iii) `ojos`, (iv) `gafas`. [4 marks]\n(b) Find the Spanish phrase in the text for **'compound words'**. [1 mark]",
+      "markscheme": [
+        "[1] (i) *el paraguas*",
+        "[1] (ii) *la nacionalidad*",
+        "[1] (iii) *los ojos*",
+        "[1] (iv) *las gafas*",
+        "[1] *palabras compuestas*"
+      ],
+      "modelAnswer": "(a) (i) **el** paraguas, (ii) **la** nacionalidad, (iii) **los** ojos, (iv) **las** gafas.\n(b) *palabras compuestas*."
+    },
+    {
+      "number": 7,
+      "paper": "Speaking",
+      "marks": 10,
+      "commandTerm": "Present",
+      "topicsCovered": [
+        "1.2 La Familia y las Relaciones",
+        "1.3 La Descripción Física y el Género de los Sustantivos"
+      ],
+      "stimulus": "Visual stimulus: A multi-generational Hispanic family having dinner together outdoors. An older man with white hair and glasses is smiling next to a young girl with curly dark hair.",
+      "prompt": "**Individual Oral (IO) — Part 1 & Part 2**\n\nPrepare a 60-second spoken presentation describing the image under the theme *Identidades*, then answer two follow-up questions:\n1. *¿Cómo es físicamente tu mejor amigo o un miembro de tu familia?*\n2. *¿Con quién te llevas mejor en tu familia y por qué?*",
+      "markscheme": [
+        "**Criterion A (Language, 4 marks)**: Accurate *ser / tener / llevar*, adjective agreement (*pelo rizado, pelo blanco, gafas*), and connectors (*ya que, aunque, además*).",
+        "**Criterion B1 (Visual Stimulus, 3 marks)**: Links photo to *Identidades*, describes people's appearance and ages speculatively (*yo diría que...*), and makes a cultural link.",
+        "**Criterion C (Interactive Skills, 3 marks)**: Direct, extended answers to both follow-up questions with justified opinions."
+      ],
+      "modelAnswer": "**Part 1 (Presentation):** *En esta presentación hablaré sobre el área temática de las identidades ya que la imagen muestra una familia unida. En el primer plano veo a un abuelo y a su nieta. El abuelo tiene el pelo blanco, lleva gafas y parece muy cariñoso. La chica es joven y tiene el pelo negro y rizado. Yo diría que son españoles y están celebrando un cumpleaños. Que yo sepa, las reuniones familiares son muy importantes en la cultura hispana.*\n\n**Follow-up Q1:** *Mi padre es alto y delgado, tiene el pelo negro y corto, los ojos marrones y lleva gafas.*\n**Follow-up Q2:** *Me llevo mejor con mi madre porque es muy comprensiva, generosa y siempre me apoya con mis estudios.*"
+    },
+    {
+      "number": 8,
+      "paper": "Speaking",
+      "marks": 8,
+      "commandTerm": "Discuss",
+      "topicsCovered": [
+        "1.1 Introducción al Curso y Autobiografías",
+        "1.2 La Familia y las Relaciones"
+      ],
+      "prompt": "**Individual Oral (IO) — Interactive Conversation**\n\nRespond to the following three teacher prompts in complete Spanish sentences:\n(a) *¿Cómo estás hoy y por qué?*\n(b) *¿De dónde eres, dónde vives y cuándo es tu cumpleaños?*\n(c) *¿Tienes hermanos? ¿Cómo te llevas con ellos?*",
+      "markscheme": [
+        "[2] (a) *Estoy + [mood]* with correct gender agreement and causal connector (*porque / ya que*).",
+        "[3] (b) Accurate distinction between *soy de...* (origin), *vivo en...* (residence), and *mi cumpleaños es el [num] de [mes]*.",
+        "[3] (c) *Tengo / No tengo hermanos* + relationship verb (*me llevo bien / mal*) + personality adjectives with agreement."
+      ],
+      "modelAnswer": "**(a)** *Hoy estoy muy bien ya que estoy entusiasmado por el fin de semana, aunque estoy un poco cansado.*\n**(b)** *Soy filipino, soy de Manila y vivo aquí con mi familia. Mi cumpleaños es el quince de agosto.*\n**(c)** *Sí, tengo una hermana menor que se llama Sofía. Normalmente me llevo bien con ella porque es graciosa, aunque a veces es un poco irritante.*"
+    },
+    {
+      "number": 9,
+      "paper": "Reading",
+      "marks": 6,
+      "commandTerm": "Identify",
+      "topicsCovered": [
+        "1.1 Introducción al Curso y Autobiografías",
+        "1.3 La Descripción Física y el Género de los Sustantivos"
+      ],
+      "stimulus": "*Me llamo Mateo y soy argentino, de Córdoba, pero actualmente vivo en Barcelona con mis padres y mi abuela. Tengo diecisiete años y mi cumpleaños es el cuatro de mayo. Soy bastante alto, tengo el pelo castaño y rizado y llevo gafas desde niño. En el colegio estudio ciencias y español, y me llevo estupendamente con mi abuela porque es muy generosa y paciente.*",
+      "prompt": "Answer in English based on Mateo's introduction:\n(a) Where was Mateo born and where does he live now? [2 marks]\n(b) Give three details about Mateo's physical appearance. [2 marks]\n(c) Why does he get along well with his grandmother? [2 marks]",
+      "markscheme": [
+        "[2] Born in Córdoba (Argentina); lives in Barcelona.",
+        "[2] Any three of: quite tall, brown hair, curly hair, wears glasses.",
+        "[2] Because she is very generous (*generosa*) and patient (*paciente*)."
+      ],
+      "modelAnswer": "(a) He was born in Córdoba, Argentina, and currently lives in Barcelona.\n(b) He is quite tall, has curly brown hair, and wears glasses.\n(c) Because she is very generous and patient."
+    },
+    {
+      "number": 10,
+      "paper": "Reading",
+      "marks": 5,
+      "commandTerm": "Complete",
+      "topicsCovered": [
+        "1.2 La Familia y las Relaciones",
+        "1.3 La Descripción Física y el Género de los Sustantivos"
+      ],
+      "stimulus": "*En mi familia somos cuatro: mi madre, mi padrastro, mi hermano menor y yo. Mi padrastro se llama Javier; es muy ___ (trabajador / trabajadora) y ___ (simpático / simpáticos). Mi madre tiene los ojos ___ (verde / verdes) y el pelo ___ (largo / larga). Aunque a veces discuto con mi hermano, siempre me ___ (llevo / lleva) bien con él al final del día.*",
+      "prompt": "Read the text and select the grammatically correct form from each pair in parentheses:\n1. *trabajador / trabajadora* [1]\n2. *simpático / simpáticos* [1]\n3. *verde / verdes* [1]\n4. *largo / larga* [1]\n5. *llevo / lleva* [1]",
+      "markscheme": [
+        "[1] *trabajador* (masculine singular agreeing with *mi padrastro*).",
+        "[1] *simpático* (masculine singular).",
+        "[1] *verdes* (plural agreeing with *los ojos*).",
+        "[1] *largo* (masculine singular agreeing with *el pelo*).",
+        "[1] *llevo* (1st-person singular *me llevo bien*)."
+      ],
+      "modelAnswer": "1. **trabajador**\n2. **simpático**\n3. **verdes**\n4. **largo**\n5. **llevo**"
+    },
+    {
+      "number": 11,
+      "paper": "Writing",
+      "marks": 12,
+      "commandTerm": "Write",
+      "topicsCovered": [
+        "1.1 Introducción al Curso y Autobiografías",
+        "1.2 La Familia y las Relaciones"
+      ],
+      "prompt": "**Paper 1 — Productive Skills (Section A, 70–100 words)**\n\nYou are creating a profile for a Spanish-language pen-pal website. Write a short **personal profile (*perfil personal*)** introducing yourself and your family.\n- State your name, age, birthday, nationality, and where you live.\n- Mention two family members, their ages, and one personality adjective for each.\n- Explain one hobby you enjoy and ask two questions to your future pen-pal.\n\n*Audience*: Teenagers learning languages · *Purpose*: To find a pen-pal · *Text Type*: Personal profile",
+      "markscheme": [
+        "**Criterion A (Language, 6 marks)**: Accurate *llamarse, tener años, ser de, vivir en*, lowercase months/nationalities, adjective agreement.",
+        "**Criterion B (Message, 4 marks)**: All biographical details, two family members + ages + personality, hobby + two questions.",
+        "**Criterion C (Conceptual Understanding, 2 marks)**: Friendly profile tone, clear structure, direct engagement with reader."
+      ],
+      "modelAnswer": "**¡Busco un amigo por correspondencia!**\n\n¡Hola! Me llamo Elena y tengo dieciséis años. Mi cumpleaños es el nueve de marzo. Soy mexicana, de Guadalajara, pero ahora vivo en Monterrey con mi familia.\n\nEn mi familia hay cuatro personas. Mi hermana mayor, Sofía, tiene diecinueve años y es muy inteligente y trabajadora. Mi hermano menor, Lucas, tiene doce años; es divertido aunque un poco travieso. En mi tiempo libre me encanta leer novelas y escuchar música.\n\n¿Cómo te llamas? ¿Cuántos años tienes y qué te gusta hacer? ¡Escríbeme pronto!"
+    },
+    {
+      "number": 12,
+      "paper": "Writing",
+      "marks": 12,
+      "commandTerm": "Write",
+      "topicsCovered": [
+        "1.2 La Familia y las Relaciones",
+        "1.3 La Descripción Física y el Género de los Sustantivos"
+      ],
+      "prompt": "**Paper 1 — Productive Skills (Section B, 100–130 words)**\n\nWrite a **diary entry (*entrada de diario*)** about a weekend family gathering.\n- Mention the date and how you felt before and during the event.\n- Describe the physical appearance and clothing of two relatives who attended.\n- Explain who you got along best with and why.\n\n*Audience*: Yourself (personal diary) · *Purpose*: To reflect on a family event · *Text Type*: Diary entry",
+      "markscheme": [
+        "**Criterion A (Language, 6 marks)**: Accurate *estar* (emotions), *ser / tener / llevar* (appearance & clothing), noun gender & adjective agreement, connectors (*sin embargo, ya que, además*).",
+        "**Criterion B (Message, 4 marks)**: Date + feelings, two relatives' appearance + clothing, relationship + justified reason.",
+        "**Criterion C (Conceptual Understanding, 2 marks)**: Diary conventions (date header, *Querido diario*, reflective first-person voice, sign-off)."
+      ],
+      "modelAnswer": "**Sábado, 14 de noviembre**\n\nQuerido diario:\n\nHoy tuvimos una comida familiar en el jardín de mis abuelos. Al principio estaba un poco cansado, pero ahora estoy muy contento porque lo pasamos genial.\n\nVino mi tío Alejandro, que es alto, tiene el pelo gris y corto, los ojos azules y llevaba una camisa blanca muy elegante. También vino mi prima Clara; es baja y delgada, tiene el pelo largo y castaño y llevaba un vestido verde.\n\nMe llevé estupendamente con Clara ya que es muy simpática, graciosa y siempre me escucha. Sin embargo, mi primo pequeño estuvo un poco pesado durante la tarde. ¡Ojalá nos reunamos otra vez pronto!\n\nHasta mañana."
+    }
+  ],
+  "interactivePractices": [
+    {
+      "id": "u1-p1",
+      "type": "fill",
+      "category": "Grammar · Ser vs. Estar",
+      "prompt": "Hoy ___ (estar, yo) muy contento porque es viernes.",
+      "answer": [
+        "estoy"
+      ],
+      "hint": "1st person singular of *estar* for mood/emotion.",
+      "explanation": "Use **estoy** (*estar*) for temporary moods and feelings."
+    },
+    {
+      "id": "u1-p2",
+      "type": "fill",
+      "category": "Grammar · Noun Gender & Articles",
+      "prompt": "Complete with the correct definite article (el / la / los / las): ___ nacionalidad española.",
+      "answer": [
+        "la"
+      ],
+      "hint": "Nouns ending in *-dad* are feminine.",
+      "explanation": "Nouns ending in *-dad* (like *la nacionalidad, la ciudad*) are always feminine singular."
+    },
+    {
+      "id": "u1-p3",
+      "type": "fill",
+      "category": "Grammar · Noun Gender & Articles",
+      "prompt": "Complete with the correct definite article (el / la / los / las): ___ paraguas rojo.",
+      "answer": [
+        "el"
+      ],
+      "hint": "Compound nouns (*paraguas*) ending in -s are masculine singular.",
+      "explanation": "**El paraguas** is a compound noun (verb + plural noun) and is masculine singular."
+    },
+    {
+      "id": "u1-p4",
+      "type": "mcq",
+      "category": "Reading · Origin vs. Residence",
+      "stimulus": "*Me llamo Lucía, soy peruana y soy de Cusco, aunque ahora vivo en Lima con mis padres.*",
+      "prompt": "Where was Lucía born and where does she live now?",
+      "options": [
+        "Born in Lima; lives in Cusco",
+        "Born in Cusco; lives in Lima",
+        "Born in Madrid; lives in Cusco",
+        "Born in Lima; lives in Lima"
+      ],
+      "correctIndex": 1,
+      "explanation": "*Soy de Cusco* indicates origin/birthplace, while *vivo en Lima* indicates current residence."
+    },
+    {
+      "id": "u1-p5",
+      "type": "fill",
+      "category": "Grammar · Adjective Agreement",
+      "prompt": "Mi hermana tiene los ojos ___ (verde) y el pelo rizado.",
+      "answer": [
+        "verdes"
+      ],
+      "hint": "*Los ojos* is masculine plural.",
+      "explanation": "Adjectives must agree in number with *los ojos* (plural) -> **verdes**."
+    },
+    {
+      "id": "u1-p6",
+      "type": "mcq",
+      "category": "Writing · Connectors & Register",
+      "prompt": "Which sentence uses the correct connector and intensifier for IB Paper 1?",
+      "options": [
+        "Me llevo bien con mi madre mucho comprensiva.",
+        "Me llevo bien con mi madre porque es muy comprensiva.",
+        "Me llevo bien con mi madre pero es muy comprensiva.",
+        "Me llevo bien con mi madre aunque es muy comprensivo."
+      ],
+      "correctIndex": 1,
+      "explanation": "Use **muy** (not *mucho*) before adjectives, **porque** for cause, and feminine **comprensiva** for *mi madre*."
+    }
+  ]
+}

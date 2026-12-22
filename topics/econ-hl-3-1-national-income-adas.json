@@ -1,0 +1,121 @@
+{
+  "id": "econ-hl-3-1-national-income-adas",
+  "subject": "econ-hl",
+  "unitId": "econ-hl-unit-3-macro",
+  "order": 1,
+  "syllabusCode": "3.1–3.2",
+  "title": "National Income Accounting, AD/AS & Macroeconomic Equilibrium",
+  "sourceFile": "extracted/econ-hl__macro__national-income-ad-as-macro-equilibrium-3-1-3-2.txt",
+  "summary": "Macroeconomics studies national economic performance across five core objectives (GUIDE): steady economic Growth, low Unemployment, low and steady Inflation, sustainable national Debt, and Equitable income distribution. National income is measured via GDP (output, income, and expenditure methods) and GNI, adjusted for inflation using the GDP deflator and for cross-country price differences via Purchasing Power Parity (PPP). Aggregate Demand (AD) and Aggregate Supply (SRAS/LRAS) determine macroeconomic equilibrium, with New Classical models predicting automatic self-correction to full employment ($Y_f$) and Keynesian models highlighting sticky wages/prices and persistent recessionary gaps.",
+  "sections": [
+    {
+      "heading": "1. Measuring National Income & Well-Being (3.1)",
+      "bullets": [
+        "**Circular Flow of Income**: Models the flow of income and spending between households and firms, balanced by **leakages** (savings $S$, taxes $T$, imports $M$) and **injections** (investment $I$, government spending $G$, exports $X$).",
+        "**Three GDP Methods**: (1) **Output method** (value added across primary, secondary, and tertiary sectors); (2) **Income method** (wages + rent + interest + profit); (3) **Expenditure method**: $GDP = C + I + G + (X - M)$.",
+        "**Nominal vs. Real GDP**: **Nominal GDP (NGDP)** is valued at current prices (including inflation). **Real GDP (RGDP)** removes inflation using the **GDP deflator** (base year $= 100$): $RGDP = \\frac{NGDP}{\\text{GDP Deflator}} \\times 100$.",
+        "**GDP vs. GNI**: **GNI** $= GDP + \\text{net factor income from abroad}$ (e.g., overseas worker remittances enter Philippine GNI, while repatriated profits of foreign MNCs leave Indian GNI).",
+        "**Shortcomings of GDP/GNI**: Excludes non-marketed output (household favors, subsistence farming), underground/parallel markets, product quality improvements, negative externalities/resource depletion, income distribution, hours worked/leisure, and domestic price-level differences.",
+        "**PPP & Alternative Indicators**: **Purchasing Power Parity (PPP)** converts currencies using a common basket of goods (e.g., *The Economist*'s Big Mac Index) to reflect real living standards. Alternative indices include the **OECD Better Life Index** (material conditions + quality of life), **World Happiness Index**, and **Happy Planet Index (HPI)** (wellbeing, life expectancy, inequality relative to ecological footprint)."
+      ]
+    },
+    {
+      "heading": "2. The Business Cycle & Economic Growth (3.1)",
+      "bullets": [
+        "**Four Phases**: (1) **Recovery/Expansion** (rising $AD$, employment, and incomes); (2) **Boom/Peak** (output near or above potential $Y_f$, creating inflationary pressure); (3) **Recession** (defined as **two consecutive quarters of negative real GDP growth**, falling $AD$, rising unemployment); (4) **Trough** (contraction bottoms out before recovery begins).",
+        "**GDP Fall vs. Slower Growth**: A **recession** means real GDP is *shrinking* (negative growth), whereas a **slowdown** means real GDP is still *growing* at a slower positive rate.",
+        "**Actual vs. Potential Growth**: **Actual growth** is an increase in real GDP driven by higher $AD$ or $SRAS$ (moving closer to the PPC). **Potential (long-run) growth** is an outward shift of $LRAS$ (and the PPC) caused by increases in the **quantity** or **quality** of factors of production."
+      ]
+    },
+    {
+      "heading": "3. Aggregate Demand (AD) & Aggregate Supply (SRAS / LRAS) (3.2)",
+      "bullets": [
+        "**Aggregate Demand ($AD$)**: Total spending on domestic goods and services at every **Average Price Level (APL)** over a given period: $AD = C + I + G + (X - M)$.",
+        "**Shifters of AD**: **$C$** (income taxes, interest rates, household wealth from housing/stocks, consumer confidence, household debt); **$I$** (interest rates, business taxes, technological change, business confidence, corporate debt); **$G$** (fiscal/political priorities); **$(X - M)$** (foreign incomes, exchange rate movements, trade barriers).",
+        "**Short-Run Aggregate Supply ($SRAS$)**: Upward-sloping because resource prices (especially money wages) are fixed in the short run, so expanding output raises marginal costs (diminishing returns) and prices. **Supply-side shocks** shifting $SRAS$ include changes in wage rates, raw material/oil prices, imported input prices, and indirect taxes/subsidies.",
+        "**Long-Run Aggregate Supply ($LRAS$)**: In the **New Classical** view, $LRAS$ is vertical (perfectly inelastic) at full-employment output $Y_f$, independent of APL and determined solely by factor quantity/quality."
+      ]
+    },
+    {
+      "heading": "4. New Classical vs. Keynesian Macroeconomic Equilibrium (3.2)",
+      "bullets": [
+        "**New Classical Self-Correction**: Wages, prices, and interest rates are **flexible**. In an **inflationary gap** ($Y_1 > Y_f$), firms bid up scarce labor/inputs, raising wages and shifting $SRAS$ **left** until equilibrium returns to $Y_f$ at a higher APL. In a **deflationary (recessionary) gap** ($Y_1 < Y_f$), unemployed resources push wages/costs down, shifting $SRAS$ **right** until equilibrium returns to $Y_f$ at a lower APL.",
+        "**Keynesian 3-Phase AS Curve**: Wages and prices are **'sticky' downward** due to labor contracts, minimum wage laws, and menu/input contracts. Phase 1 (**horizontal / perfectly elastic**): spare capacity allows output to expand without raising APL. Phase 2 (**upward-sloping**): bottlenecks emerge as the economy nears $Y_f$. Phase 3 (**vertical**): full capacity at $Y_f$; higher $AD$ causes pure inflation.",
+        "**Keynesian Persistent Deflationary Gap**: Because wages do not fall easily, an economy can get stuck below $Y_f$ in long-run equilibrium, requiring expansionary government intervention ($G$ or tax cuts) to shift $AD$ right."
+      ],
+      "table": {
+        "headers": ["Feature", "New Classical Model", "Keynesian Model"],
+        "rows": [
+          ["**Wage & Price Flexibility**", "Fully flexible upward and downward", "Sticky downward (contracts, minimum wages)"],
+          ["**AS Curve Shape**", "Upward-sloping $SRAS$; vertical $LRAS$ at $Y_f$", "Single 3-phase $AS$ (horizontal $\\rightarrow$ curved $\\rightarrow$ vertical)"],
+          ["**Recessionary Gap**", "Temporary; self-corrects via falling wages ($SRAS$ right)", "Can persist indefinitely without demand-side policy"],
+          ["**Cost-Push / Stagflation**", "Easily shown via leftward $SRAS$ shift", "Cannot cleanly isolate short-run cost-push shocks"]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Gross Domestic Product (GDP)",
+      "definition": "The total monetary value of all final goods and services produced within a country's borders in a given time period (usually one year).",
+      "formula": "GDP = C + I + G + (X - M)"
+    },
+    {
+      "term": "Real GDP & GDP Deflator",
+      "definition": "Real GDP adjusts nominal GDP for price changes (inflation) relative to a base year using the GDP deflator.",
+      "formula": "\\text{Real GDP} = \\frac{\\text{Nominal GDP}}{\\text{GDP Deflator}} \\times 100"
+    },
+    {
+      "term": "Gross National Income (GNI)",
+      "definition": "The total income earned by a country's residents and domestically owned factors of production, regardless of where the income is generated.",
+      "formula": "GNI = GDP + \\text{Net Factor Income from Abroad}"
+    },
+    {
+      "term": "Aggregate Demand (AD)",
+      "definition": "The total planned spending on a country's goods and services at various average price levels in a given time period."
+    },
+    {
+      "term": "Inflationary vs. Deflationary Gap",
+      "definition": "An inflationary gap occurs when equilibrium real output exceeds full-employment potential output (Y > Yf); a deflationary (recessionary) gap occurs when equilibrium real output falls below full employment (Y < Yf)."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "New Classical Model: Inflationary Gap & Automatic Self-Correction",
+      "caption": "An outward AD shift (AD1 to AD2) creates an inflationary gap (Y1 > Yf). Competition for scarce labor bids up wages, shifting SRAS1 left to SRAS2 and restoring Yf at a higher price level P3.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">New Classical: Inflationary Gap Self-Correction</text><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"280\" x2=\"500\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"80,40 76,50 84,50\" fill=\"#0f172a\"/><polygon points=\"506,280 496,276 496,284\" fill=\"#0f172a\"/><text x=\"68\" y=\"294\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"35\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,160)\" text-anchor=\"middle\">Average Price Level (APL)</text><text x=\"290\" y=\"306\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Real GDP (rGDP)</text><line x1=\"250\" y1=\"50\" x2=\"250\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><line x1=\"110\" y1=\"95\" x2=\"370\" y2=\"255\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/><line x1=\"170\" y1=\"60\" x2=\"440\" y2=\"230\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"120\" y1=\"255\" x2=\"420\" y2=\"95\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><line x1=\"90\" y1=\"195\" x2=\"365\" y2=\"50\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><line x1=\"80\" y1=\"185\" x2=\"250\" y2=\"185\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"80\" y1=\"148\" x2=\"312\" y2=\"148\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"312\" y1=\"148\" x2=\"312\" y2=\"280\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"80\" y1=\"111\" x2=\"250\" y2=\"111\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><circle cx=\"250\" cy=\"185\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"312\" cy=\"148\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"250\" cy=\"111\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"52\" y=\"189\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">P1</text><text x=\"52\" y=\"152\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">P2</text><text x=\"52\" y=\"115\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">P3</text><text x=\"250\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0f172a\">Yf</text><text x=\"312\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#2563eb\">Y1</text><text x=\"250\" y=\"45\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">LRAS</text><text x=\"375\" y=\"260\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">AD1</text><text x=\"445\" y=\"235\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#2563eb\">AD2</text><text x=\"425\" y=\"98\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#16a34a\">SRAS1</text><text x=\"370\" y=\"54\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#dc2626\">SRAS2</text></svg>"
+    },
+    {
+      "title": "Keynesian 3-Phase AS Curve & Deflationary Gap",
+      "caption": "In Phase 1 (spare capacity), expanding AD1 to AD2 increases real GDP (Y1 to Y2) without raising APL. Near Yf (Phase 2-3), further AD expansion triggers inflation.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Keynesian AS Curve: Spare Capacity to Full Employment</text><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"280\" x2=\"500\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"80,40 76,50 84,50\" fill=\"#0f172a\"/><polygon points=\"506,280 496,276 496,284\" fill=\"#0f172a\"/><text x=\"68\" y=\"294\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"35\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,160)\" text-anchor=\"middle\">Average Price Level (APL)</text><text x=\"290\" y=\"306\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Real GDP (rGDP)</text><path d=\"M 80 220 L 260 220 Q 370 220 390 140 L 390 55\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><line x1=\"390\" y1=\"140\" x2=\"390\" y2=\"280\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"105\" y1=\"125\" x2=\"225\" y2=\"260\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/><line x1=\"165\" y1=\"105\" x2=\"300\" y2=\"260\" stroke=\"#2563eb\" stroke-width=\"2.3\"/><line x1=\"285\" y1=\"60\" x2=\"445\" y2=\"220\" stroke=\"#dc2626\" stroke-width=\"2.3\"/><line x1=\"189\" y1=\"220\" x2=\"189\" y2=\"280\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"264\" y1=\"220\" x2=\"264\" y2=\"280\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"80\" y1=\"158\" x2=\"382\" y2=\"158\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><text x=\"52\" y=\"224\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">P1</text><text x=\"52\" y=\"162\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">P2</text><text x=\"189\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">Y1</text><text x=\"264\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">Y2</text><text x=\"390\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0f172a\">Yf</text><text x=\"396\" y=\"62\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#16a34a\">Keynesian AS</text><text x=\"228\" y=\"268\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">AD1</text><text x=\"304\" y=\"268\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">AD2</text><text x=\"448\" y=\"225\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">AD3</text><text x=\"170\" y=\"208\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#166534\">Phase 1: Spare Capacity</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Philippines Remittances & the GDP–GNI Gap",
+      "meta": "Philippines · 2023",
+      "context": "Overseas Filipino Workers (OFWs) remitted over $37 billion in 2023—income earned abroad and excluded from Philippine GDP, yet counted in Philippine GNI.",
+      "impact": "Philippine GNI consistently exceeds GDP by roughly 8–10%, illustrating why GNI better captures resident purchasing power in remittance-dependent economies."
+    },
+    {
+      "title": "2021–2023 Global Energy & Supply-Chain Shock (Leftward SRAS Shift)",
+      "meta": "Global / Eurozone · 2021–2023",
+      "context": "Post-COVID shipping bottlenecks and the 2022 Russia–Ukraine war drove up natural gas, oil, and grain prices, shifting SRAS sharply leftward across Europe.",
+      "impact": "Average price levels surged while real GDP growth stalled (stagflation), a phenomenon cleanly modeled by a leftward SRAS shift in the New Classical diagram."
+    },
+    {
+      "title": "U.S. COVID-19 Fiscal Stimulus & AD Expansion",
+      "meta": "United States · 2020–2022",
+      "context": "During the 2020 recessionary gap, the U.S. enacted multi-trillion-dollar stimulus packages (CARES Act, American Rescue Plan), shifting AD rightward.",
+      "impact": "Real GDP recovered rapidly back toward Yf (supporting Keynesian demand management), but continued AD strength into tight labor markets contributed to an inflationary gap by 2021–2022."
+    }
+  ],
+  "examTips": [
+    "Always label AD/AS axes as **Average Price Level (APL)** on the y-axis and **Real GDP (rGDP)** on the x-axis—never 'Price' and 'Quantity' (those are microeconomic labels).",
+    "Use the **New Classical** diagram whenever a question involves **cost-push inflation / supply shocks** (since Keynesian AS cannot clearly show a leftward SRAS shift), and use the **Keynesian** diagram when analyzing **spare capacity and sticky wages**.",
+    "Remember the distinction between a **fall in real GDP** (negative growth/recession) and a **fall in the rate of GDP growth** (slower positive growth)."
+  ]
+}

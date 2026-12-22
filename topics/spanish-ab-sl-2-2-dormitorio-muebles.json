@@ -1,0 +1,154 @@
+{
+  "id": "spanish-ab-sl-2-2-dormitorio-muebles",
+  "subject": "spanish-ab-sl",
+  "unitId": "spanish-ab-sl-unit-2-la-casa",
+  "order": 2,
+  "syllabusCode": "2.2",
+  "title": "El Dormitorio, los Muebles y las Preposiciones",
+  "sourceFile": "gdoc:1LppYKCDojNAtchdFFc1h8EK0U9Zi09VXkpmQHcP87Fw",
+  "summary": "Topic 2.2 focuses on bedroom and living-room furniture vocabulary, spatial prepositions (**encima de, debajo de, al lado de, delante de, detrás de, enfrente de, entre**), contractions **del** and **al**, and combining **estar** with color/size adjectives.",
+  "sections": [
+    {
+      "heading": "Furniture & Bedroom Vocabulary",
+      "bullets": [
+        "**Masculine furniture nouns**: *el armario* (wardrobe), *el sillón* (armchair), *el escritorio* (desk), *el espejo* (mirror), *el sofá* (sofa), *el cuadro* (painting/picture).",
+        "**Feminine furniture nouns**: *la cama (doble)* (bed / double bed), *la ventana* (window), *la mesa* (table), *la mesita de noche* (nightstand), *la lámpara* (lamp), *la puerta* (door), *la pared* (wall), *la televisión* (TV), *las estanterías* (shelves), *las cortinas* (curtains)."
+      ],
+      "table": {
+        "headers": [
+          "Preposition",
+          "English",
+          "With *el* (Contraction **del**)"
+        ],
+        "rows": [
+          [
+            "*encima de*",
+            "on top of / above",
+            "*encima del escritorio*"
+          ],
+          [
+            "*debajo de*",
+            "underneath / below",
+            "*debajo de la cama* (no change with *la*)"
+          ],
+          [
+            "*al lado de*",
+            "next to / beside",
+            "*al lado del armario*"
+          ],
+          [
+            "*enfrente de*",
+            "opposite / facing",
+            "*enfrente del espejo*"
+          ],
+          [
+            "*delante de*",
+            "in front of",
+            "*delante de la ventana*"
+          ],
+          [
+            "*detrás de*",
+            "behind",
+            "*detrás de la puerta*"
+          ],
+          [
+            "*entre ... y ...*",
+            "between ... and ...",
+            "*entre la mesa y el armario*"
+          ],
+          [
+            "*en*",
+            "on / in",
+            "*en la pared* (on the wall)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Grammar Rules: Estar, Contractions & Agreement",
+      "bullets": [
+        "**Always use estar for location**: Use **está** for one item (*La lámpara está encima de la mesa*) and **están** for plural items (*Las estanterías están encima de la cama*).",
+        "**Mandatory contraction de + el = del**: Whenever a preposition ending in *de* (*al lado de, encima de, debajo de, enfrente de*) is followed by masculine singular **el**, contract to **del**: *al lado del armario*, *encima del sofá*. Never write *de el*.",
+        "**Adjective agreement on furniture**: *el sillón amarillo*, *la mesa marrón*, *la cama doble*, *el espejo largo*, *la ventana pequeña*, *la televisión negra*."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Contracción del",
+      "definition": "Mandatory fusion of *de + el → del* after spatial prepositions: *El sillón está al lado del escritorio*."
+    },
+    {
+      "term": "Preposiciones de lugar",
+      "definition": "Spatial expressions used with **estar** to describe where objects are located relative to each other (*encima de, debajo de, al lado de, delante de, detrás de, enfrente de, entre*)."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Bedroom Spatial Prepositions Diagram",
+      "caption": "Visual map of *estar* + spatial prepositions around *la cama*, *el armario*, *la mesa*, and *la ventana*.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"250\" rx=\"10\" fill=\"#faf8f5\"/><rect x=\"16\" y=\"14\" width=\"568\" height=\"34\" rx=\"6\" fill=\"#a64b3c\"/><text x=\"300\" y=\"36\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">Preposiciones de Lugar con ESTAR</text><rect x=\"40\" y=\"70\" width=\"110\" height=\"150\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"95\" y=\"148\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e1e1e\" text-anchor=\"middle\">el armario</text><rect x=\"220\" y=\"110\" width=\"160\" height=\"95\" rx=\"6\" fill=\"#e8edf3\" stroke=\"#2f4a6b\"/><text x=\"300\" y=\"160\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#2f4a6b\" text-anchor=\"middle\">la cama doble</text><rect x=\"240\" y=\"65\" width=\"120\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"300\" y=\"82\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\" text-anchor=\"middle\">las estanterías</text><text x=\"300\" y=\"103\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#a64b3c\" text-anchor=\"middle\">encima de la cama</text><rect x=\"440\" y=\"120\" width=\"120\" height=\"75\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"500\" y=\"170\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e1e1e\" text-anchor=\"middle\">la mesa</text><rect x=\"475\" y=\"78\" width=\"50\" height=\"32\" rx=\"4\" fill=\"#f3f0eb\" stroke=\"#a64b3c\"/><text x=\"500\" y=\"98\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#a64b3c\" text-anchor=\"middle\">lámpara</text><text x=\"300\" y=\"228\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\" text-anchor=\"middle\">La cama está entre el armario y la mesa. · La lámpara está encima de la mesa.</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Sentence Building with Furniture & Colors",
+      "meta": "Doc: El dormitorio y los muebles",
+      "context": "*La cama doble está entre la mesa y el armario. El sillón amarillo está al lado de la mesa marrón.*",
+      "impact": "Demonstrates post-nominal color/size adjectives (*amarillo, marrón, doble*) and *estar* for exact spatial relationships."
+    }
+  ],
+  "examTips": [
+    "**Writing**: Remember **de + el = del** (*encima del escritorio*, *al lado del armario*). Leaving *de el* uncontracted is a common accuracy deduction.",
+    "**Reading**: Distinguish **enfrente de** (opposite/facing across the room) from **delante de** (in front of) and **al lado de** (next to).",
+    "**Speaking**: In photo descriptions, use *en la pared* (on the wall) and *al lado de* / *encima de* to describe background objects precisely.",
+    "**Listening**: Listen for singular **está** vs. plural **están** and spatial prepositions to identify object positions on room-plan tasks."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "skill": "Writing",
+      "source": "El dormitorio y los muebles (Spanglish Task)",
+      "marks": 4,
+      "commandTerm": "Translate",
+      "prompt": "Convert into complete Spanish:\n(a) La bed está between el wardrobe y la door. [2 marks]\n(b) The lámpara está on top of la table. [2 marks]",
+      "workedSolution": "(a) *La cama está entre el armario y la puerta.*\n(b) *La lámpara está encima de la mesa.*",
+      "markscheme": [
+        "[2] *La cama está entre el armario y la puerta.*",
+        "[2] *La lámpara está encima de la mesa.*"
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "skill": "Writing",
+      "source": "El dormitorio y los muebles (Sentence Reordering)",
+      "marks": 6,
+      "commandTerm": "Construct",
+      "prompt": "Arrange the fragments into three grammatically correct Spanish sentences:\n(a) `amarilla / El sillón / al lado de / la mesa / marrón / está` [2 marks]\n(b) `enfrente de / largo / la ventana / está / El espejo / pequeña` [2 marks]\n(c) `la mesa / está / negra / La televisión / al lado de / encima de / la ventana` [2 marks]",
+      "workedSolution": "(a) *El sillón está al lado de la mesa amarilla y marrón* (or *El sillón amarillo...* note *amarilla* is feminine, so it agrees with *la mesa*: *El sillón marrón está al lado de la mesa amarilla* — note *marrón* is invariable for gender!).\n(b) *El espejo largo está enfrente de la ventana pequeña.*\n(c) *La televisión negra está encima de la mesa, al lado de la ventana.*",
+      "markscheme": [
+        "[2] *El sillón marrón está al lado de la mesa amarilla.* (matches feminine *amarilla* with *mesa*).",
+        "[2] *El espejo largo está enfrente de la ventana pequeña.*",
+        "[2] *La televisión negra está encima de la mesa, al lado de la ventana.*"
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "skill": "Writing",
+      "source": "Paper 1 Practice (Descripción de mi dormitorio)",
+      "marks": 6,
+      "commandTerm": "Write",
+      "prompt": "Write a short paragraph (55–75 words) in Spanish describing your ideal bedroom (*mi dormitorio ideal*).\n- Mention at least 4 pieces of furniture.\n- Use at least 3 different prepositions of place (*debajo de, encima de, al lado de, delante de, entre*).\n- Include one opinion with a connector (*porque / ya que / aunque*).",
+      "workedSolution": "*Mi dormitorio ideal es muy amplio y luminoso. En el centro hay una cama grande con una lámpara en la mesita de noche al lado de la ventana. Delante de la ventana tengo un escritorio moderno con mi ordenador encima de la mesa. Entre el escritorio y la puerta hay una estantería llena de libros, y debajo de la cama hay una alfombra azul. Me encanta este dormitorio ya que es muy cómodo para estudiar y descansar.*",
+      "markscheme": [
+        "[2] At least 4 bedroom furniture items spelled accurately with correct gender/articles.",
+        "[2] At least 3 prepositions of place used accurately (*al lado de, delante de, encima de, entre, debajo de*).",
+        "[2] Justified opinion using *porque / ya que / aunque* and *hay / tengo*."
+      ]
+    }
+  ]
+}

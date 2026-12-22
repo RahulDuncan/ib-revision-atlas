@@ -1,0 +1,145 @@
+{
+  "id": "econ-hl-4-1-international-trade",
+  "subject": "econ-hl",
+  "unitId": "econ-hl-unit-4-global",
+  "order": 1,
+  "syllabusCode": "4.1–4.4",
+  "title": "International Trade: Benefits, Protectionism & Economic Integration",
+  "sourceFile": "extracted/econ-hl__global__international-trade-4-1-4-4.txt",
+  "summary": "International trade expands consumption possibilities beyond domestic production limits by lowering prices, increasing product variety, and enabling economies of scale. At Higher Level, the law of **comparative advantage** demonstrates how specialization based on lower opportunity cost yields mutual gains from trade—though real-world frictions like overspecialization and structural unemployment motivate **protectionism** (tariffs, quotas, subsidies, and administrative barriers). Countries also pursue **economic integration** across six stages—from preferential trading areas to monetary unions—while the **World Trade Organization (WTO)** arbitrates multilateral trade rules.",
+  "sections": [
+    {
+      "heading": "4.1 Benefits and Disadvantages of International Trade",
+      "bullets": [
+        "**Lower prices & greater choice**: Foreign producers may enjoy lower labor costs, superior resource endowments, or advanced technology; trade also intensifies competition, driving down prices and expanding consumer variety.",
+        "**Resource differences & economies of scale**: Resource-scarce nations (e.g., Singapore) rely on trade for raw materials, while access to larger global markets allows firms to expand output and achieve lower long-run average costs.",
+        "**Increased efficiency & foreign exchange**: Trade reallocates resources toward more productive sectors (explained by absolute and comparative advantage at HL) and supplies hard foreign currency needed to purchase imports.",
+        "**Free trade diagram (imports vs. exports)**: With a perfectly elastic world supply ($S_{\\text{world}}$) at world price $P_w$: if $P_w < P_e$, domestic supply falls to $Q_1$, domestic demand rises to $Q_2$, and imports equal $Q_2 - Q_1$; if $P_w > P_e$, domestic demand falls to $Q_1$, domestic supply rises to $Q_2$, and exports equal $Q_2 - Q_1$.",
+        "**Disadvantages of trade**: **Overspecialization** exposes economies to structural unemployment if demand shifts or offshoring/automation hits (e.g., Michigan's 20th-century automotive belt); **infant industries** may struggle to survive against established foreign multinationals."
+      ]
+    },
+    {
+      "heading": "4.1 Comparative & Absolute Advantage (HL Only)",
+      "bullets": [
+        "**Absolute advantage**: A country can produce more of a good using the same resources (or the same output using fewer resources) than another country (e.g., France holding absolute advantage over Poland in both wine and cheese due to superior capital).",
+        "**Comparative advantage**: A country has a **lower opportunity cost** in producing a good than another country. Even if one nation has an absolute advantage in both goods, mutual gains from trade exist as long as opportunity costs differ.",
+        "**Output vs. Input calculations**: For **output** data, $\\text{Opp. Cost of Good X} = \\frac{\\text{Sacrifice of Good Y}}{\\text{Gain of Good X}}$. For **input** data (hours/resources per unit), the formula inverts: $\\text{Opp. Cost of Good X} = \\frac{\\text{Hours for X}}{\\text{Hours for Y}}$ (lower hours = lower opportunity cost).",
+        "**Special case (parallel PPCs)**: If two countries have identical opportunity costs, their linear PPCs are parallel and specialization yields zero gains from trade.",
+        "**Limitations of the theory**: Assumes fixed factors and technology, perfect factor mobility, homogenous goods, zero transport costs, perfect knowledge, and completely free trade—ignoring structural adjustment costs and export-price volatility."
+      ],
+      "table": {
+        "headers": ["Question Type", "Formula for Opportunity Cost of X", "Cross-Multiplication Shortcut", "Example Benchmark"],
+        "rows": [
+          ["Output (units produced)", "$\\frac{\\text{Output of Y}}{\\text{Output of X}}$", "Larger cross-product identifies comparative advantage", "US vs. Saudi Arabia (food & oil)"],
+          ["Input (hours per unit)", "$\\frac{\\text{Hours for X}}{\\text{Hours for Y}}$", "Smaller cross-product identifies comparative advantage", "Canada vs. UK (sausages & burgers)"]
+        ]
+      }
+    },
+    {
+      "heading": "4.2 Types of Trade Protectionism & Welfare Effects",
+      "bullets": [
+        "**Arguments for protectionism**: Protecting domestic industries and employment from cheaper foreign competition; preventing **overspecialization** (e.g., synthetic rubber devastating Malaysia's natural rubber industry); stopping **dumping** (selling below cost/market price); enforcing health, safety, and environmental standards; raising **tariff revenue** (vital in developing economies with weak tax bases); and correcting a current account deficit.",
+        "**Arguments against protectionism**: Higher prices for consumers and input-buying firms, reduced consumer choice, lower competition and innovation, risk of retaliatory **trade wars**, and global resource misallocation.",
+        "**Tariffs (tax on imports)**: Shifts $S_{\\text{world}}$ up from $P_w$ to $P_w + t$. Domestic production rises ($0\\text{–}Q_1 \\to 0\\text{–}Q_2$), consumption falls ($Q_4 \\to Q_3$), and imports shrink ($Q_1\\text{–}Q_4 \\to Q_2\\text{–}Q_3$). Consumer surplus falls by $(c+d+e+f)$; producer surplus rises by $c$; government collects revenue $e$; **deadweight welfare loss** is $d$ (productive inefficiency) $+\\ f$ (lost consumer surplus).",
+        "**Quotas (legal import limit)**: Restricts imports to $Q_1\\text{–}Q_3$, shifting effective supply to $S_d + \\text{Quota}$ and raising price to $P_{\\text{Quota}}$. Domestic production rises ($0\\text{–}Q_1 + Q_3\\text{–}Q_4$), generating **quota rents** ($g+h$) for foreign/licensed exporters rather than government tax revenue, plus welfare losses $j$ (inefficient domestic output) and $k$ (lost consumption).",
+        "**Production subsidies**: Government pays domestic firms per unit, shifting $S_d$ downward/rightward while price stays at $P_w$. Domestic output rises ($0\\text{–}Q_1 \\to 0\\text{–}Q_3$) and imports fall ($Q_1\\text{–}Q_2 \\to Q_3\\text{–}Q_2$). Consumers do not face higher prices, but taxpayers fund the subsidy ($e+f+g$) and welfare loss $g$ arises from inefficient domestic production.",
+        "**Administrative barriers & sanctions**: Excessive customs red tape, strict product/safety standards, **embargoes** (total trade bans, e.g., US embargo on Cuba since the 1960s), and **sanctions** (e.g., 2022 restrictions on Russian oil and gas)."
+      ],
+      "table": {
+        "headers": ["Measure", "Price Effect", "Consumer Surplus", "Government Budget", "Welfare Loss Components"],
+        "rows": [
+          ["Tariff", "Rises ($P_w \\to P_w + t$)", "Falls ($-(c+d+e+f)$)", "Gains tax revenue ($+e$)", "Inefficient domestic output ($d$) + lost consumption ($f$)"],
+          ["Import Quota", "Rises ($P_w \\to P_{\\text{Quota}}$)", "Falls", "No revenue (unless licenses auctioned); quota rents ($g+h$) go to exporters", "Inefficient domestic output ($j$) + lost consumption ($k$)"],
+          ["Export/Prod. Subsidy", "Unchanged ($P_w$)", "Unchanged", "Loses subsidy expenditure ($-(e+f+g)$)", "Inefficient domestic output ($g$) only"]
+        ]
+      }
+    },
+    {
+      "heading": "4.3–4.4 Economic Integration, Trading Blocs & the WTO",
+      "bullets": [
+        "**Bilateral vs. multilateral agreements**: Bilateral agreements reduce barriers between two countries; multilateral agreements span multiple countries. A **trading bloc** coordinates trade policies among members.",
+        "**Six degrees of economic integration**: (1) **Preferential Trading Area (PTA)** (reduced tariffs on select goods, e.g., ACP); (2) **Free Trade Area (FTA)** (zero internal tariffs, independent external tariffs, e.g., USMCA); (3) **Customs Union** (FTA + common external tariff, e.g., EU customs union); (4) **Common Market** (customs union + free movement of goods, capital, labor, and harmonized standards, e.g., EU, CARICOM); (5) **Economic & Monetary Union** (common market + single currency and central bank, e.g., Eurozone); (6) **Complete Economic Integration** (full monetary and fiscal harmonization).",
+        "**Monetary union trade-offs**: Eliminates exchange rate risk, lowers transaction costs, and harmonizes prices, *but* strips members of independent monetary policy and exchange-rate adjustment (e.g., Greece during the 2015 austerity crisis) and incurs conversion costs.",
+        "**Trade creation vs. trade diversion (HL Only)**: **Trade creation** occurs when tariff removal shifts production from a higher-cost domestic producer to a lower-cost bloc member (e.g., UK lawnmowers entering France after 1973), raising efficiency and consumer surplus. **Trade diversion** occurs when a common external tariff forces a member to switch from a lower-cost non-member to a higher-cost bloc member (e.g., UK shifting from Thai textiles to costlier EU textiles after 1973), reducing global welfare.",
+        "**World Trade Organization (WTO)**: Sets global trade rules, enforces non-discrimination (Most-Favored-Nation principle), and resolves disputes. **Limitations**: Dominance of large economies (US, EU), rules that can constrain infant-industry protection in developing nations, proliferation of bilateral/regional deals outside WTO frameworks, and tension between multilateral free trade and domestic political pressures."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Absolute Advantage",
+      "definition": "The ability of a country to produce a greater quantity of a good or service using the same amount of resources (or the same quantity using fewer resources) than another country."
+    },
+    {
+      "term": "Comparative Advantage",
+      "definition": "The ability of a country to produce a good or service at a lower opportunity cost than another country, forming the basis for mutually beneficial specialization and trade.",
+      "formula": "\\text{Opportunity Cost of Good X (Output)} = \\frac{\\text{Sacrifice of Good Y}}{\\text{Gain of Good X}}"
+    },
+    {
+      "term": "Tariff",
+      "definition": "A tax levied by a government on imported goods, raising the domestic price above the world price ($P_w + t$) to protect domestic producers and raise fiscal revenue."
+    },
+    {
+      "term": "Import Quota",
+      "definition": "A legal physical limit on the quantity of a specific good that may be imported into a country over a given period."
+    },
+    {
+      "term": "Dumping",
+      "definition": "The practice of exporting a large quantity of a good to another country at a price below its domestic market price or cost of production, threatening domestic firms."
+    },
+    {
+      "term": "Trade Creation (HL)",
+      "definition": "An increase in economic welfare occurring when joining a customs union replaces higher-cost domestic production with lower-cost imports from a member country."
+    },
+    {
+      "term": "Trade Diversion (HL)",
+      "definition": "A reduction in economic welfare occurring when a customs union's common external tariff shifts imports away from a lower-cost non-member toward a higher-cost member country."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Comparative Advantage & Gains from Trade (PPC)",
+      "caption": "Specialization according to comparative advantage enables both the US (food) and Saudi Arabia (oil) to trade and consume at points H and G outside their respective production possibility curves.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Comparative Advantage: Specialization &amp; Consumption Outside PPC</text><line x1=\"55\" y1=\"270\" x2=\"255\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"270\" x2=\"55\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"155\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Oil (barrels)</text><text x=\"22\" y=\"160\" text-anchor=\"middle\" transform=\"rotate(-90 22 160)\" font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Food (tons)</text><text x=\"155\" y=\"44\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e3a8a\">United States</text><line x1=\"55\" y1=\"80\" x2=\"155\" y2=\"270\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"55\" y1=\"80\" x2=\"230\" y2=\"270\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><circle cx=\"142\" cy=\"175\" r=\"4.5\" fill=\"#16a34a\"/><text x=\"150\" y=\"172\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">H (with trade)</text><text x=\"62\" y=\"76\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">1000t</text><text x=\"150\" y=\"283\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#1e3a8a\">100 bbl</text><line x1=\"325\" y1=\"270\" x2=\"525\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"325\" y1=\"270\" x2=\"325\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"425\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Oil (barrels)</text><text x=\"292\" y=\"160\" text-anchor=\"middle\" transform=\"rotate(-90 292 160)\" font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Food (tons)</text><text x=\"425\" y=\"44\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#9a3412\">Saudi Arabia</text><line x1=\"325\" y1=\"200\" x2=\"505\" y2=\"270\" stroke=\"#ea580c\" stroke-width=\"2.5\"/><line x1=\"325\" y1=\"105\" x2=\"505\" y2=\"270\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><circle cx=\"415\" cy=\"187\" r=\"4.5\" fill=\"#16a34a\"/><text x=\"422\" y=\"182\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#15803d\">G (with trade)</text><text x=\"330\" y=\"196\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#9a3412\">100t</text><text x=\"495\" y=\"283\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#9a3412\">1000 bbl</text><text x=\"280\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#475569\">Solid = Domestic PPC | Dashed = Trading Possibility Curve (Consumption outside PPC)</text></svg>"
+    },
+    {
+      "title": "Welfare Effects of an Import Tariff",
+      "caption": "A per-unit tariff raises the import price from Pw to Pw + t, expanding domestic supply (Q1 to Q2), contracting demand (Q4 to Q3), generating tax revenue (e), and creating deadweight welfare losses (d + f).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Import Tariff Diagram: Revenue &amp; Deadweight Welfare Loss</text><line x1=\"70\" y1=\"265\" x2=\"500\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"70\" y1=\"265\" x2=\"70\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"285\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Quantity</text><text x=\"26\" y=\"155\" text-anchor=\"middle\" transform=\"rotate(-90 26 155)\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Price</text><polygon points=\"150,220 200,220 200,175\" fill=\"#fca5a5\" opacity=\"0.85\"/><polygon points=\"350,220 395,220 350,175\" fill=\"#fca5a5\" opacity=\"0.85\"/><rect x=\"200\" y=\"175\" width=\"150\" height=\"45\" fill=\"#93c5fd\" opacity=\"0.8\"/><polygon points=\"70,175 200,175 150,220 70,220\" fill=\"#86efac\" opacity=\"0.7\"/><line x1=\"95\" y1=\"255\" x2=\"340\" y2=\"60\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><text x=\"346\" y=\"62\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">Sd</text><line x1=\"140\" y1=\"55\" x2=\"455\" y2=\"255\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"460\" y=\"255\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Dd</text><line x1=\"70\" y1=\"220\" x2=\"475\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"480\" y=\"224\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Sw (Pw)</text><line x1=\"70\" y1=\"175\" x2=\"475\" y2=\"175\" stroke=\"#7c3aed\" stroke-width=\"2\"/><text x=\"480\" y=\"179\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#7c3aed\">Sw + t</text><text x=\"50\" y=\"224\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Pw</text><text x=\"50\" y=\"179\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#7c3aed\">Pw+t</text><line x1=\"150\" y1=\"220\" x2=\"150\" y2=\"265\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><line x1=\"200\" y1=\"175\" x2=\"200\" y2=\"265\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><line x1=\"350\" y1=\"175\" x2=\"350\" y2=\"265\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><line x1=\"395\" y1=\"220\" x2=\"395\" y2=\"265\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><text x=\"150\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#0f172a\">Q1</text><text x=\"200\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#0f172a\">Q2</text><text x=\"350\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#0f172a\">Q3</text><text x=\"395\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#0f172a\">Q4</text><text x=\"125\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">c (+PS)</text><text x=\"184\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">d</text><text x=\"275\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e40af\">e (Tax Rev.)</text><text x=\"365\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">f</text></svg>"
+    },
+    {
+      "title": "Import Quota & Quota Rents",
+      "caption": "An import quota caps imports at Q1–Q3, shifting supply to Sd + Quota and raising price to PQuota. Area (g + h) represents quota rents captured by foreign/licensed exporters rather than government revenue.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Import Quota Diagram: Price Rise, Quota Rents &amp; Welfare Loss</text><line x1=\"70\" y1=\"265\" x2=\"500\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"70\" y1=\"265\" x2=\"70\" y2=\"40\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"285\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Quantity</text><text x=\"26\" y=\"155\" text-anchor=\"middle\" transform=\"rotate(-90 26 155)\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Price</text><rect x=\"150\" y=\"175\" width=\"130\" height=\"45\" fill=\"#fde68a\" opacity=\"0.85\"/><polygon points=\"280,220 345,220 345,175\" fill=\"#fca5a5\" opacity=\"0.85\"/><polygon points=\"345,220 400,220 345,175\" fill=\"#fca5a5\" opacity=\"0.85\"/><line x1=\"95\" y1=\"255\" x2=\"340\" y2=\"60\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><text x=\"346\" y=\"62\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">Sd</text><line x1=\"280\" y1=\"220\" x2=\"445\" y2=\"88\" stroke=\"#0284c7\" stroke-width=\"2.4\"/><text x=\"450\" y=\"92\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0284c7\">Sd + Quota</text><line x1=\"140\" y1=\"55\" x2=\"455\" y2=\"255\" stroke=\"#dc2626\" stroke-width=\"2.4\"/><text x=\"460\" y=\"255\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">Dd</text><line x1=\"70\" y1=\"220\" x2=\"475\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"175\" x2=\"345\" y2=\"175\" stroke=\"#7c3aed\" stroke-width=\"1.8\" stroke-dasharray=\"5,4\"/><text x=\"50\" y=\"224\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#0f172a\">Pw</text><text x=\"65\" y=\"179\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#7c3aed\">PQuota</text><line x1=\"150\" y1=\"220\" x2=\"150\" y2=\"265\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><line x1=\"280\" y1=\"220\" x2=\"280\" y2=\"265\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><line x1=\"345\" y1=\"175\" x2=\"345\" y2=\"265\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><line x1=\"400\" y1=\"220\" x2=\"400\" y2=\"265\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><text x=\"150\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#0f172a\">Q1</text><text x=\"280\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#0f172a\">Q3</text><text x=\"345\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#0f172a\">Q4</text><text x=\"400\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#0f172a\">Q2</text><text x=\"215\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">g+h (Quota Rents)</text><text x=\"325\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">j</text><text x=\"362\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">k</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "US Tariffs on Chinese Goods",
+      "meta": "United States & China · 2018–2020",
+      "context": "During his first term, President Trump imposed sweeping tariffs on Chinese imports to protect domestic manufacturing and reduce bilateral trade deficits.",
+      "impact": "While targeted domestic producers gained temporary protection, US consumers and import-reliant firms faced higher prices, retaliatory tariffs hit US agricultural exports, and deadweight welfare losses rose."
+    },
+    {
+      "title": "UK Entry into the European Economic Community (Trade Creation & Diversion)",
+      "meta": "United Kingdom · 1973",
+      "context": "Upon joining the EEC (now EU), the UK eliminated internal tariffs with member states while adopting the bloc's common external tariff.",
+      "impact": "Lower-cost UK lawnmower exports expanded into France (trade creation), while common external tariffs displaced cheaper Thai textiles in favor of higher-cost EU textile producers (trade diversion)."
+    },
+    {
+      "title": "Eurozone Monetary Union & Greek Austerity Crisis",
+      "meta": "Greece & Eurozone · 2015",
+      "context": "As a Eurozone member (20 states by 2023), Greece shared the euro and European Central Bank monetary policy, preventing independent currency devaluation or interest rate cuts.",
+      "impact": "Unable to restore export competitiveness via exchange rate depreciation, Greece relied on fiscal austerity, triggering severe recession and widespread public protests in 2015."
+    }
+  ],
+  "examTips": [
+    "**Check output vs. input tables carefully**: In HL Paper 3 comparative advantage problems, verify whether the table reports *units produced per hour* (output: larger cross-product wins) or *hours needed per unit* (input: smaller cross-product wins) before computing opportunity costs.",
+    "**Convert tariff diagrams to quota diagrams cleanly**: Remember that $P_{\\text{Quota}}$ sits where $S_d + \\text{Quota}$ intersects $D_d$; unlike tariffs, quotas transfer the middle rectangle ($g+h$) to foreign/licensed exporters as quota rents rather than to the domestic government.",
+    "**Always evaluate protectionism with stakeholder trade-offs**: Contrast short-term gains for domestic producers and employment against higher consumer prices, regressive income effects, productive inefficiency, and retaliation risk.",
+    "**Distinguish Customs Union vs. Common Market**: A Customs Union adds a common external tariff to an FTA; a Common Market adds free movement of labor and capital plus harmonized product standards."
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "compsci-sl-a1-3-fundamentals",
+  "subject": "compsci-sl",
+  "unitId": "compsci-sl-unit-a1-fundamentals",
+  "order": 3,
+  "syllabusCode": "A1.3",
+  "title": "Operating Systems and Control Systems",
+  "sourceFile": "extracted/compsci-sl__a1__a-1-computer-fundamentals-a1-3.txt",
+  "summary": "Topic A1.3 examines how an Operating System (OS) acts as the intermediary between users, applications, and hardware—managing memory (including virtual memory), hierarchical file systems, device drivers (buffering, caching, spooling, PnP), security, GUI, virtualization, networking, CPU scheduling, and interrupts vs. polling. It also covers multitasking synchronization (semaphores, locks, monitors, deadlock) and closed-loop control systems (sensors, controllers, transducers, actuators).",
+  "sections": [
+    {
+      "heading": "A1.3.1 & A1.3.2 Role and Core Functions of an Operating System",
+      "bullets": [
+        "An **Operating System (OS)** manages hardware and software resources, abstracts hardware complexity (e.g., saving a file without addressing raw disk sectors), and provides a secure, consistent environment for applications.",
+        "**Memory Management**: Allocates/deallocates RAM to processes using paging and segmentation, and implements **virtual memory** (temporarily swapping data between RAM and disk) to run larger programs and support multitasking.",
+        "**File Management**: Organizes files in a hierarchical directory tree, enforces naming rules and extensions (e.g., `.jpg`, `.exe`), manages permissions, and performs maintenance such as **defragmentation** on HDDs.",
+        "**Device & I/O Management**: Uses **device drivers** (including **Plug and Play (PnP)** auto-detection) and optimizes I/O via **buffering** (RAM staging to handle speed mismatches), **caching** (fast L1/L2/L3 storage), and **spooling** (queuing print jobs so the CPU can continue other work).",
+        "**Security & Accounting**: Enforces user authentication (passwords, biometrics), authorization/access levels, encryption, audit logging, and malware protection (firewalls, IDS, antivirus), while tracking CPU, memory, disk, and network usage per process ID/user ID.",
+        "**GUI, Virtualization & Networking**: Provides WIMP interfaces (windows, icons, menus, pointers) and accessibility tools; runs multiple isolated **Virtual Machines (VMs)** via a **hypervisor** (supporting live migration); and manages NICs, **DHCP**, firewalls, and **VPNs**."
+      ],
+      "table": {
+        "headers": ["I/O Technique", "Mechanism", "Primary Problem Solved"],
+        "rows": [
+          ["Buffering", "Temporary RAM storage between sender and receiver", "Handles speed mismatches (e.g., video streaming vs. display, keyboard vs. CPU)."],
+          ["Caching", "Stores frequently accessed instructions/data in fast SRAM", "Reduces average memory access latency between CPU and slower RAM."],
+          ["Spooling", "Queues output jobs in a disk/memory buffer sequentially", "Prevents slow peripherals (e.g., printers) from blocking the CPU."]
+        ]
+      }
+    },
+    {
+      "heading": "A1.3.3 Approaches to CPU Scheduling",
+      "bullets": [
+        "The **OS scheduler** allocates CPU time to ready processes to maximize utilization, maintain fairness, and ensure responsiveness.",
+        "**First-Come, First-Served (FCFS)**: Executes processes strictly in arrival order. Simple to implement, but suffers from the **convoy effect** (short processes stuck waiting behind a long CPU-bound process).",
+        "**Round Robin (RR)**: Assigns each process a fixed time slice (**quantum**). When the quantum expires, the process is preempted and moved to the back of the ready queue. Choosing a quantum that is too small causes excessive **context-switching overhead**.",
+        "**Priority Scheduling**: Assigns each process a priority level (ties broken by FCFS). Ensures critical tasks run immediately, but low-priority processes risk **starvation**.",
+        "**Multilevel Queue Scheduling (Hybrid)**: Partitions the ready queue into separate priority queues (e.g., foreground interactive vs. background batch), each using its own internal algorithm (RR or FCFS)."
+      ],
+      "table": {
+        "headers": ["Scheduling Algorithm", "Selection Rule", "Key Advantage", "Key Drawback"],
+        "rows": [
+          ["FCFS", "Order of arrival in ready queue", "Simple, zero starvation", "Convoy effect increases average wait time"],
+          ["Round Robin", "Fixed time quantum in circular queue", "Fair time-sharing, responsive", "High context-switch overhead if quantum is too small"],
+          ["Priority", "Highest priority process first", "Immediate execution of critical tasks", "Starvation of low-priority processes"],
+          ["Multilevel Queue", "Separate queues by process type/priority", "Balances interactive & batch workloads", "Complex tuning; lower queues can starve"]
+        ]
+      }
+    },
+    {
+      "heading": "A1.3.4 Polling vs. Interrupt Handling",
+      "bullets": [
+        "**Interrupt Handling**: A hardware device (keyboard, mouse, NIC, disk controller, airbag sensor) sends an **interrupt signal** to the CPU. The CPU pauses its current program, saves its state/context (registers, PC, flags), jumps to the **Interrupt Service Routine (ISR)** to handle the event, then restores context and resumes.",
+        "Interrupts minimize CPU idle time and give instant response to sporadic events, though excessive interrupt frequency causes context-switching overhead and higher battery draw.",
+        "**Polling**: The CPU periodically checks each peripheral's status register at fixed intervals. Simple and guarantees bounded, predictable latency for regular events, but wastes CPU cycles and drains battery when devices are idle, and risks missing urgent sporadic events."
+      ],
+      "codeBlocks": [
+        {
+          "label": "Pseudocode Comparison: Polling Loop vs. Interrupt Service Routine",
+          "language": "text",
+          "code": "// POLLING (CPU actively loops)\nLOOP FOREVER:\n    IF keyboard_status_ready() THEN\n        key = read_keyboard()\n        process_key(key)\n    ENDIF\nENDLOOP\n\n// INTERRUPT-DRIVEN (CPU runs main tasks until IRQ arrives)\nON_INTERRUPT(KEYBOARD_IRQ):\n    save_context(PC, registers, flags)\n    key = read_keyboard()\n    process_key(key)\n    restore_context()\n    resume_program()"
+        }
+      ]
+    },
+    {
+      "heading": "A1.3.5 Multitasking, Resource Contention, and Deadlock (HL)",
+      "bullets": [
+        "**Resource Contention** occurs when concurrent processes compete for shared CPU time, memory, files, or I/O devices. Mutual exclusion prevents data corruption.",
+        "**Semaphores**: Atomic integer synchronization variables supporting `wait` (decrement) and `signal` (increment). A **binary semaphore (mutex)** (`0` or `1`) locks a single resource (e.g., a log file); a **counting semaphore** (e.g., initialized to `3`) manages a pool of $N$ identical resources (e.g., database connections).",
+        "**Locks & Monitors**: **Locks** (mutexes, readers-writer locks) restrict write access to one process at a time. **Monitors** encapsulate shared variables and synchronized methods with condition variables so only one process executes inside the monitor at once.",
+        "**Deadlock**: Occurs when processes wait cyclically for resources held by each other. Handled via **prevention** (breaking deadlock conditions), **avoidance** (e.g., **Banker's algorithm** checking safe states), **detection**, and **recovery** (terminating processes or reallocating resources)."
+      ]
+    },
+    {
+      "heading": "A1.3.6 & A1.3.7 Control System Components and Applications (HL)",
+      "bullets": [
+        "**Open-Loop Control**: Executes purely from initial input without measuring output or correcting errors.",
+        "**Closed-Loop (Feedback) Control**: Continuously monitors output via sensors and feeds data back to the controller to adjust the process toward the target setpoint.",
+        "**Core Components**: **Sensors** (measure temperature, pressure, moisture, speed, position—the 'eyes and ears'), **Transducers** (convert physical/energy signals into controller-compatible electrical signals and vice versa), **Controller** (microprocessor/thermostat running the control algorithm—the 'brain'), and **Actuators** (motors, valves, heaters—the 'muscles' executing physical changes).",
+        "**Real-World Applications**: **Home Thermostat** (temperature sensor → HVAC heater/cooler), **Automatic Elevator** (position/door sensors → motor braking), **Autonomous Vehicles** (LiDAR/camera sensors → steering/braking actuators), **Washing Machine** (water-level/load sensors → intake valves/drum motor), **Traffic Signals** (vehicle/pedestrian sensors → light timing), **Smart Irrigation** (soil moisture sensors → water valves), and **Home Security** (motion/door sensors → alarm/alerts)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Virtual Memory",
+      "definition": "A memory-management technique where the OS temporarily transfers inactive pages from RAM to secondary disk storage, allowing systems to run programs larger than physical RAM."
+    },
+    {
+      "term": "Interrupt Service Routine (ISR)",
+      "definition": "A specialized OS/driver function that executes automatically when a hardware or software interrupt signal arrives, servicing the event before restoring the interrupted program's context."
+    },
+    {
+      "term": "Semaphore (Binary vs. Counting)",
+      "definition": "An integer synchronization primitive modified atomically; a binary semaphore (0/1) enforces mutual exclusion (mutex), while a counting semaphore tracks a pool of $N$ available resource instances."
+    },
+    {
+      "term": "Deadlock",
+      "definition": "A state in which two or more concurrent processes are permanently blocked because each holds a resource the other needs to proceed."
+    },
+    {
+      "term": "Closed-Loop Control System",
+      "definition": "A control architecture that uses sensors to continuously measure system output and feed it back to a controller, which adjusts actuators to minimize deviation from the target setpoint."
+    },
+    {
+      "term": "Transducer",
+      "definition": "A device that converts one form of energy or signal into another, bridging physical sensors/actuators and digital controllers."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Interrupt Handling vs. Polling Execution Flow",
+      "caption": "Interrupt-driven I/O lets the CPU execute useful work until an IRQ triggers a context switch to the ISR, whereas polling wastes cycles checking device status.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Interrupt Handling Lifecycle</text><rect x=\"30\" y=\"52\" width=\"115\" height=\"48\" fill=\"#dbeafe\" stroke=\"#2563eb\" rx=\"6\"/><text x=\"87\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">1. Main Program</text><text x=\"87\" y=\"89\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#334155\">CPU executing</text><line x1=\"145\" y1=\"76\" x2=\"175\" y2=\"76\" stroke=\"#dc2626\" stroke-width=\"2\"/><polygon points=\"180,76 172,71 172,81\" fill=\"#dc2626\"/><rect x=\"180\" y=\"52\" width=\"115\" height=\"48\" fill=\"#fee2e2\" stroke=\"#dc2626\" rx=\"6\"/><text x=\"237\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#991b1b\">2. IRQ Signal</text><text x=\"237\" y=\"89\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#7f1d1d\">Save PC &amp; Regs</text><line x1=\"295\" y1=\"76\" x2=\"325\" y2=\"76\" stroke=\"#d97706\" stroke-width=\"2\"/><polygon points=\"330,76 322,71 322,81\" fill=\"#d97706\"/><rect x=\"330\" y=\"52\" width=\"105\" height=\"48\" fill=\"#fef3c7\" stroke=\"#d97706\" rx=\"6\"/><text x=\"382\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">3. Run ISR</text><text x=\"382\" y=\"89\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#334155\">Service device</text><line x1=\"435\" y1=\"76\" x2=\"465\" y2=\"76\" stroke=\"#16a34a\" stroke-width=\"2\"/><polygon points=\"470,76 462,71 462,81\" fill=\"#16a34a\"/><rect x=\"470\" y=\"52\" width=\"70\" height=\"48\" fill=\"#dcfce7\" stroke=\"#16a34a\" rx=\"6\"/><text x=\"505\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#166534\">4. Return</text><text x=\"505\" y=\"89\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#14532d\">Restore</text><text x=\"280\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Closed-Loop Feedback Control System</text><rect x=\"30\" y=\"178\" width=\"95\" height=\"46\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" rx=\"6\"/><text x=\"77\" y=\"199\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">Setpoint Input</text><text x=\"77\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">Target value</text><line x1=\"125\" y1=\"201\" x2=\"165\" y2=\"201\" stroke=\"#334155\" stroke-width=\"2\"/><polygon points=\"170,201 162,196 162,206\" fill=\"#334155\"/><rect x=\"170\" y=\"178\" width=\"105\" height=\"46\" fill=\"#dbeafe\" stroke=\"#2563eb\" rx=\"6\"/><text x=\"222\" y=\"199\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">Controller</text><text x=\"222\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">Algorithm (Brain)</text><line x1=\"275\" y1=\"201\" x2=\"310\" y2=\"201\" stroke=\"#334155\" stroke-width=\"2\"/><polygon points=\"315,201 307,196 307,206\" fill=\"#334155\"/><rect x=\"315\" y=\"178\" width=\"105\" height=\"46\" fill=\"#fef3c7\" stroke=\"#d97706\" rx=\"6\"/><text x=\"367\" y=\"199\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">Actuator</text><text x=\"367\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">Physical action</text><line x1=\"420\" y1=\"201\" x2=\"455\" y2=\"201\" stroke=\"#334155\" stroke-width=\"2\"/><polygon points=\"460,201 452,196 452,206\" fill=\"#334155\"/><rect x=\"460\" y=\"178\" width=\"78\" height=\"46\" fill=\"#dcfce7\" stroke=\"#16a34a\" rx=\"6\"/><text x=\"499\" y=\"199\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">Output</text><text x=\"499\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">Environment</text><polyline points=\"499,224 499,276 355,276\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\"/><rect x=\"240\" y=\"256\" width=\"115\" height=\"40\" fill=\"#d1fae5\" stroke=\"#059669\" rx=\"6\"/><text x=\"297\" y=\"274\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#065f46\">Sensor &amp; Transducer</text><text x=\"297\" y=\"288\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#047857\">Feedback signal</text><polyline points=\"240,276 222,276 222,230\" fill=\"none\" stroke=\"#059669\" stroke-width=\"2\"/><polygon points=\"222,224 217,232 227,232\" fill=\"#059669\"/></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Automotive Airbag Deployment via Hardware Interrupts",
+      "meta": "Embedded Real-Time Control | Safety-Critical",
+      "context": "Collision sensors immediately fire a high-priority hardware interrupt to the vehicle's microcontroller, triggering the airbag deployment ISR within milliseconds.",
+      "impact": "Polling would risk missing or delaying the crash event while the CPU checks other subsystems; interrupts guarantee instant response."
+    },
+    {
+      "title": "Database Connection Pool via Counting Semaphore",
+      "meta": "OS Concurrency | Multi-Process Server",
+      "context": "A web server limits concurrent database connections to 3 using a counting semaphore initialized to 3. Processes A, B, and C each decrement it to 0, blocking Process D until one releases.",
+      "impact": "Prevents resource exhaustion and race conditions without busy-waiting."
+    },
+    {
+      "title": "Smart Agricultural Irrigation Feedback Loop",
+      "meta": "Closed-Loop Control System | Precision Farming",
+      "context": "Soil moisture sensors continuously feed moisture readings via transducers to a microcontroller, which compares them to a target threshold and opens/closes water valve actuators.",
+      "impact": "Automates water conservation and maintains optimal crop hydration without manual intervention."
+    }
+  ],
+  "examTips": [
+    "Always distinguish **buffering** (handling speed mismatch in RAM), **caching** (storing frequent data in fast SRAM), and **spooling** (queuing jobs for slow peripherals like printers).",
+    "When comparing **scheduling algorithms**, explicitly mention **convoy effect** (FCFS), **time quantum & context-switch overhead** (Round Robin), and **starvation** (Priority Scheduling).",
+    "In **interrupt vs. polling** questions, link interrupts to **sporadic/urgent events and battery efficiency** (CPU sleeps or works on other tasks until IRQ), and polling to **predictable, regular intervals**.",
+    "For **control systems**, always trace the complete **closed-loop feedback path**: Sensor $\\rightarrow$ Transducer (ADC) $\\rightarrow$ Controller comparison with setpoint $\\rightarrow$ Actuator $\\rightarrow$ Environment output $\\rightarrow$ Sensor."
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "econ-hl-4-7-economic-development",
+  "subject": "econ-hl",
+  "unitId": "econ-hl-unit-4-global",
+  "order": 3,
+  "syllabusCode": "4.7–4.10",
+  "title": "Economic Development: Sustainability, Measurement, Barriers & Strategies",
+  "sourceFile": "extracted/econ-hl__global__winters-25-economic-development-4-7-4-10-25-28.txt",
+  "summary": "**Economic development** is multidimensional—encompassing rising living standards, poverty reduction, and expanded human freedoms—and is distinct from **economic growth** (higher real GDP). **Sustainable development** balances present needs with future generations' capacity, reinforced by the UN **Sustainable Development Goals (SDGs)** and Kate Raworth's **Doughnut Economy** framework. Measuring development requires both **single indicators** (GDP/GNI per capita at PPP, health, education, inequality, energy, environment) and **composite indicators** (**HDI**, **IHDI**, **GII**, **HPI**). Overcoming the **poverty cycle** requires confronting economic, political, and social barriers through targeted aid, FDI, and trade strategies.",
+  "sections": [
+    {
+      "heading": "4.7 Economic Growth vs. Economic Development & Sustainability",
+      "bullets": [
+        "**Economic growth vs. development**: Growth is an increase in real output over time driven by natural factors, human capital, physical capital (**capital widening** vs. **capital deepening**), and institutional factors. Development is a broader improvement in living standards, inclusivity, poverty reduction, and freedom for the population as a whole.",
+        "**Sustainable development**: Development that meets the needs of the present without compromising the ability of future generations to meet their own needs, operationalized globally through the UN **Sustainable Development Goals (SDGs)** (2030 agenda) and frameworks like the **circular economy** / Kate Raworth's **Doughnut Economy**.",
+        "**Poverty–sustainability link (HL Only)**: Poverty can drive environmental degradation—through overfishing, deforestation, inability to afford fertilizers (soil degradation), and higher birth rates—which in turn traps households in poverty by eroding natural capital."
+      ]
+    },
+    {
+      "heading": "4.8 Measuring Development: Single & Composite Indicators",
+      "bullets": [
+        "**Characteristics of developing economies**: Low living standards (low income, inequality, poor health/education), low productivity, high population growth and dependency burdens, high unemployment/underemployment, heavy dependence on primary commodities, imperfect markets/information, and vulnerability in international relations.",
+        "**Financial single indicators**: **GNI per capita** measures income received by residents (better for living standards), while **GDP per capita** measures domestic output. If $\\text{GNI} > \\text{GDP}$, net factor income and remittances from abroad are positive.",
+        "**Purchasing Power Parity (PPP)**: Adjusts income for cross-country price-level differences (e.g., Philippine nominal GDP per capita of $\\$3,725.55$ rises to $\\$11,326$ in PPP terms due to lower domestic prices; informally illustrated by *The Economist*'s Big Mac Index).",
+        "**Health, education & social/environmental indicators**: Life expectancy at birth, infant mortality (per 1,000), maternal mortality (per 100,000), literacy rate and years of schooling, Lorenz curve/inequality, electricity access, and clean water/carbon footprints.",
+        "**Composite indicators**: **HDI** (0–1, combining life expectancy, mean/expected years of schooling, and GNI per capita PPP); **IHDI** (HDI discounted for inequality); **GII** (0–1, higher = worse gender inequality across reproductive health, empowerment, and labor participation); **Happy Planet Index (HPI)** (wellbeing, life expectancy, inequality of outcomes, and ecological footprint).",
+        "**Limitations of indicators**: No single metric captures multidimensional development; indicators can conflict (e.g., high HDI vs. low HPI due to high ecological footprint); and data quality suffers from missing estimates, outdated surveys, and inconsistent national definitions."
+      ],
+      "table": {
+        "headers": ["Indicator", "Type", "Dimensions Captured", "Interpretation / Key Limitation"],
+        "rows": [
+          ["GNI per capita (PPP)", "Single (Financial)", "Resident income adjusted for local price levels", "Reflects purchasing power, but ignores inequality, health, and environment"],
+          ["HDI / IHDI", "Composite", "Health (life expectancy), Education (schooling), Living standards (GNI PPP)", "0 to 1 (higher = better); HDI ignores inequality & sustainability, IHDI adjusts for inequality"],
+          ["Gender Inequality Index (GII)", "Composite", "Reproductive health, political/educational empowerment, labor force participation", "0 to 1 (higher = greater gender inequality)"],
+          ["Happy Planet Index (HPI)", "Composite", "Wellbeing, life expectancy, inequality of outcomes, ecological footprint", "Rewards sustainable wellbeing; penalizes high-carbon wealthy nations"]
+        ]
+      }
+    },
+    {
+      "heading": "4.9 Barriers to Economic Growth & Development",
+      "bullets": [
+        "**The Poverty Cycle (Poverty Trap)**: Low incomes force households to spend everything on necessities, leaving zero savings for physical or human capital investment, perpetuating low productivity and low incomes across generations.",
+        "**Economic barriers**: (1) **Infrastructure & technology deficits** (including misallocated \"roads to nowhere\" and capital-intensive tech raising unemployment); (2) **Low human capital** (underfunded schools, healthcare, and sanitation); (3) **Primary sector dependence** (price-inelastic supply and demand cause severe commodity price volatility); (4) **Limited market access** (non-convertible currencies and rich-country protectionism like the EU's Common Agricultural Policy); (5) **Informal economy** (no worker protections, lost tax revenue, lower HDI); (6) **Capital flight & indebtedness** (1970s oil-crisis legacy, USD-denominated debt); (7) **Geography** (landlocked transport costs, tropical climate and endemic diseases like malaria).",
+        "**Political & social barriers**: **Weak institutional frameworks** (insecure property rights, weak legal systems, regressive/corrupt tax collection, and banks requiring collateral that the poor lack); **gender inequality** (excluding women from education, property, and labor markets forfeits huge productivity and lower-fertility spillovers); **corruption** (abuse of public office for private gain raises costs, deters FDI, and misallocates resources); and **political instability** (e.g., Somalia)."
+      ]
+    },
+    {
+      "heading": "4.10 Core Growth & Development Strategies (Aid, FDI & Trade)",
+      "bullets": [
+        "**Foreign Aid (ODA)**: Concessional, non-commercial transfers—classified as **humanitarian** (emergencies) or **development** (bilateral or multilateral). *Benefits*: breaks the poverty cycle, funds health/education, and provides debt relief. *Drawbacks*: **tied aid** (must buy donor goods), **conditional aid**, corruption/cronyism, aid dependency, and loan-induced debt traps.",
+        "**Foreign Direct Investment (FDI)**: Long-term investment by MNCs seeking larger markets, tariff-jumping, lower costs/regulations, or raw materials. *Benefits*: jobs, skills, R&D transfer, capital inflows offsetting current account deficits, and tax revenue. *Drawbacks*: reliance on unskilled labor, political lobbying, tax avoidance, and environmental damage.",
+        "**Import Substitution Industrialization (ISI)**: Protecting domestic consumer-goods industries via tariffs and subsidies (adopted by Argentina, Brazil, Mexico, Chile in the 1950s–1960s). *Trade-offs*: shields infant firms and jobs, but causes severe resource misallocation, high prices, neglect of agriculture, and weak long-run growth.",
+        "**Export Promotion**: Outward-oriented growth via state support, subsidies, MNC requirements, and competitive exchange rates (adopted by the **Asian Tigers**—South Korea, Singapore, Japan, Thailand, Malaysia, Indonesia, China—from the late 1960s). *Trade-offs*: achieves economies of scale, diversification, and human capital gains, *but* risks overreliance on external demand, wage suppression, and foreign trade retaliation.",
+        "**Economic Integration**: Joining trading blocs expands export markets, boosts competition/efficiency, attracts FDI, and creates trade creation (HL), though less competitive domestic firms may shed jobs and governments lose policy sovereignty."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Sustainable Development",
+      "definition": "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs."
+    },
+    {
+      "term": "Purchasing Power Parity (PPP)",
+      "definition": "An exchange rate adjustment that equalizes the purchasing power of different currencies by accounting for differences in domestic price levels across countries."
+    },
+    {
+      "term": "Human Development Index (HDI)",
+      "definition": "A composite indicator (0 to 1) measuring a country's average achievements in three dimensions: a long and healthy life (life expectancy), knowledge (mean and expected years of schooling), and a decent standard of living (GNI per capita at PPP)."
+    },
+    {
+      "term": "Poverty Cycle (Poverty Trap)",
+      "definition": "A self-reinforcing mechanism whereby low incomes prevent savings and investment in physical, human, and natural capital, perpetuating low productivity and poverty across generations."
+    },
+    {
+      "term": "Official Development Assistance (ODA)",
+      "definition": "Concessional, non-commercial government aid (grants or low-interest, long-maturity loans) provided bilaterally or multilaterally to promote economic development and welfare in developing countries."
+    },
+    {
+      "term": "Corruption",
+      "definition": "The abuse of public office for private gain (e.g., bribery, embezzlement, nepotism), which distorts resource allocation, raises business costs, and deters investment."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "The Poverty Cycle (Poverty Trap) & Intervention Points",
+      "caption": "Low incomes leave no margin for savings, starving households and firms of physical and human capital investment, locking in low productivity. Breaking the trap requires external injections such as ODA, education/health investment, or microfinance.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">The Poverty Cycle (Poverty Trap)</text><defs><marker id=\"cyc\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#dc2626\"/></marker><marker id=\"brk\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#16a34a\"/></marker></defs><rect x=\"195\" y=\"45\" width=\"170\" height=\"46\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"280\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#991b1b\">Low Income</text><text x=\"280\" y=\"81\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#7f1d1d\">All income spent on necessities</text><rect x=\"370\" y=\"135\" width=\"165\" height=\"48\" rx=\"8\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"1.8\"/><text x=\"452\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#9a3412\">Low Savings</text><text x=\"452\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#7c2d12\">Minimal capital accumulation</text><rect x=\"195\" y=\"230\" width=\"170\" height=\"50\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/><text x=\"280\" y=\"251\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#92400e\">Low Investment</text><text x=\"280\" y=\"267\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#78350f\">Weak physical &amp; human capital</text><rect x=\"25\" y=\"135\" width=\"165\" height=\"48\" rx=\"8\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"107\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#991b1b\">Low Productivity</text><text x=\"107\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#7f1d1d\">Low output &amp; slow growth</text><path d=\"M 365 68 Q 452 68 452 130\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#cyc)\"/><path d=\"M 452 183 Q 452 255 370 255\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#cyc)\"/><path d=\"M 195 255 Q 107 255 107 188\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#cyc)\"/><path d=\"M 107 135 Q 107 68 190 68\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" marker-end=\"url(#cyc)\"/><rect x=\"205\" y=\"130\" width=\"150\" height=\"58\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"280\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#166534\">How to Break the Cycle</text><text x=\"280\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#15803d\">ODA, FDI, Microfinance,</text><text x=\"280\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#15803d\">Education &amp; Health Spending</text><line x1=\"280\" y1=\"188\" x2=\"280\" y2=\"225\" stroke=\"#16a34a\" stroke-width=\"2\" marker-end=\"url(#brk)\"/><text x=\"280\" y=\"306\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#475569\">Note: Environmental degradation (HL) also reinforces low productivity and low incomes.</text></svg>"
+    },
+    {
+      "title": "Primary Commodity Price Volatility (Barrier 4.9)",
+      "caption": "Because both demand and supply for primary commodities are price-inelastic, small shifts in supply (e.g., weather shocks) or demand cause sharp swings in export prices and developing-country revenues.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Why Primary Commodity Dependence Causes Revenue Volatility</text><defs><marker id=\"arrp\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3.5\" orient=\"auto\"><polygon points=\"0 0, 7 3.5, 0 7\" fill=\"#0f172a\"/></marker></defs><line x1=\"95\" y1=\"265\" x2=\"475\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"95\" y1=\"265\" x2=\"95\" y2=\"45\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"285\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Quantity of Primary Commodity</text><text x=\"36\" y=\"155\" text-anchor=\"middle\" transform=\"rotate(-90 36 155)\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">Price</text><line x1=\"215\" y1=\"55\" x2=\"320\" y2=\"255\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"326\" y=\"255\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">D (Inelastic)</text><line x1=\"200\" y1=\"255\" x2=\"295\" y2=\"60\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><text x=\"299\" y=\"63\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">S1</text><line x1=\"255\" y1=\"255\" x2=\"350\" y2=\"60\" stroke=\"#0284c7\" stroke-width=\"2.4\"/><text x=\"354\" y=\"63\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0284c7\">S2 (Bumper harvest)</text><line x1=\"95\" y1=\"130\" x2=\"258\" y2=\"130\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><line x1=\"95\" y1=\"190\" x2=\"286\" y2=\"190\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><line x1=\"258\" y1=\"130\" x2=\"258\" y2=\"265\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><line x1=\"286\" y1=\"190\" x2=\"286\" y2=\"265\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><text x=\"86\" y=\"134\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">P1</text><text x=\"86\" y=\"194\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\">P2</text><text x=\"258\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#0f172a\">Q1</text><text x=\"286\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#0f172a\">Q2</text><line x1=\"115\" y1=\"135\" x2=\"115\" y2=\"185\" stroke=\"#b91c1c\" stroke-width=\"2\" marker-end=\"url(#arrp)\"/><text x=\"124\" y=\"164\" font-family=\"system-ui, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#b91c1c\">Large price drop</text><line x1=\"298\" y1=\"95\" x2=\"328\" y2=\"95\" stroke=\"#0284c7\" stroke-width=\"1.6\" marker-end=\"url(#arrp)\"/><text x=\"280\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#475569\">Small rightward shift in inelastic supply causes a large fall in P and total export revenue (PED &lt; 1).</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Philippines Income vs. Purchasing Power Parity (PPP)",
+      "meta": "Philippines · 2023–2029",
+      "context": "While nominal Philippine GDP per capita stood at roughly $3,725.55, domestic price levels for non-traded goods and services are significantly lower than in the US.",
+      "impact": "Adjusted for PPP, Philippine GDP per capita rises to $11,326 (projected toward $12,191 by 2029), illustrating why PPP provides a far more accurate cross-country comparison of material living standards."
+    },
+    {
+      "title": "Import Substitution vs. Export Promotion",
+      "meta": "Latin America vs. Asian Tigers · 1950s–1990s",
+      "context": "Argentina, Brazil, Mexico, and Chile pursued Import Substitution Industrialization (ISI) in the 1950s–1960s via heavy tariffs, whereas South Korea, Singapore, and Taiwan pursued Export Promotion from the late 1960s.",
+      "impact": "ISI fostered inefficient, high-cost domestic industries and neglected agriculture, leading to its abandonment; Asian Tigers leveraged economies of scale, human capital investment, and global markets to achieve rapid structural transformation."
+    },
+    {
+      "title": "EU Common Agricultural Policy (CAP) & Developing-Country Access",
+      "meta": "European Union & Developing Exporters · Ongoing",
+      "context": "The EU's Common Agricultural Policy provides substantial production subsidies to European farmers.",
+      "impact": "Artificially depressed global agricultural prices make exports from developing nations less competitive, restricting their market access and trapping rural populations in low-income primary production."
+    }
+  ],
+  "examTips": [
+    "**Always separate Economic Growth from Economic Development**: In Paper 1/2 essays, explicitly define both and explain why higher GNI per capita does not automatically translate into lower poverty, better health/education, or environmental sustainability.",
+    "**Use PPP and composite indicators together**: Cite GNI per capita (PPP) to compare real purchasing power, then layer in HDI, IHDI, GII, or HPI to show inequality, gender gaps, and ecological sustainability.",
+    "**Link barriers directly to strategies**: Strong evaluation pairs a specific barrier (e.g., primary commodity volatility or collateral-poor farmers) with a targeted strategy (export diversification/promotion or microfinance), weighing both benefits and unintended drawbacks (e.g., tied aid, MNC tax avoidance, wage suppression)."
+  ]
+}

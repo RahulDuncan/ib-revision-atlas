@@ -1,0 +1,127 @@
+{
+  "id": "math-ai-hl-1-06-summation-notation",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-1-sequences",
+  "order": 5,
+  "syllabusCode": "1.06",
+  "title": "Summation Notation & Formative",
+  "sourceFile": "gslides:1Lwv5VxQN2Lx-kZp3zi0BMOU34dV4RvuyaSkXG5j-oUQ",
+  "summary": "Topic 1.06 consolidates sigma notation across both arithmetic and geometric series, including shifted indices, infinite geometric sums written with $\\infty$, and non-standard series evaluated via GDC. It trains students to recognize whether a $\\Sigma$ expression represents a linear (arithmetic) or exponential (geometric) sum and to solve for unknown upper limits or parameters.",
+  "sections": [
+    {
+      "heading": "Classifying Sums Written in Sigma Notation",
+      "bullets": [
+        "**Arithmetic $\\Sigma$ form**: $\\sum_{r=a}^{b} (mr + c)$ has a linear general term in $r$, so consecutive terms differ by $d = m$.",
+        "**Geometric $\\Sigma$ form**: $\\sum_{r=a}^{b} A \\cdot B^r$ has the index $r$ in the exponent, so consecutive terms have a constant ratio $r_{\\text{geom}} = B$.",
+        "**Infinite $\\Sigma$ form**: $\\sum_{r=1}^{\\infty} A \\cdot B^{r-1}$ converges to $\\frac{A}{1 - B}$ if and only if $|B| < 1$.",
+        "**Shifted lower limits**: For $\\sum_{r=k}^{n} u_r$, either treat $u_k$ as the first term of a $(n - k + 1)$-term series, or compute $S_n - S_{k-1}$."
+      ],
+      "table": {
+        "headers": ["Sigma Expression", "Series Type", "First Term", "Step / Ratio", "Term Count"],
+        "rows": [
+          ["$\\sum_{r=1}^{10} (3r + 2)$", "Arithmetic", "$u_1 = 5$", "$d = 3$", "$10$"],
+          ["$\\sum_{r=0}^{8} 4(0.5)^r$", "Geometric (finite)", "$u_0 = 4$", "$r = 0.5$", "$9$"],
+          ["$\\sum_{r=2}^{\\infty} 5\\left(\\frac{1}{3}\\right)^r$", "Geometric (infinite)", "$u_2 = \\frac{5}{9}$", "$r = \\frac{1}{3}$", "$\\infty$"],
+          ["$\\sum_{r=1}^{6} (r^2 + 1)$", "Neither (use GDC/expand)", "$2$", "Non-constant", "$6$"]
+        ]
+      }
+    },
+    {
+      "heading": "GDC Verification & Formative Problem-Solving",
+      "bullets": [
+        "**TI-84+ shortcuts**: `MATH -> 0: summation(` or `ALPHA -> WINDOW -> 2` opens the $\\Sigma$ template directly on the home screen.",
+        "**Solving for upper limit $n$**: When $\\sum_{r=1}^{n} u_r = K$ cannot be solved trivially, rewrite using $S_n$ and solve via GDC Graph intersection ($Y_1 = S_x$, $Y_2 = K$) or Numeric Solver, or inspect `2nd GRAPH` (Table) for integer $x$.",
+        "**Splitting combined sums**: Use $\\sum_{r=1}^{n} (2r + 3^r) = \\sum_{r=1}^{n} 2r + \\sum_{r=1}^{n} 3^r$ to separate an arithmetic part from a geometric part."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Arithmetic-Geometric Split",
+      "definition": "Using linearity of summation to decompose a mixed series into an arithmetic sum plus a geometric sum.",
+      "formula": "\\sum_{r=1}^{n} (ar + b + c\\cdot k^r) = \\sum_{r=1}^{n} (ar + b) + c\\sum_{r=1}^{n} k^r"
+    },
+    {
+      "term": "Infinite Sigma Convergence",
+      "definition": "An infinite geometric sum in sigma notation starting at $r = k$ converges to its first term $u_k$ divided by $1 - B$ whenever $|B| < 1$.",
+      "formula": "\\sum_{r=k}^{\\infty} A \\cdot B^r = \\frac{A \\cdot B^k}{1 - B}, \\quad |B| < 1"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Decomposing a Mixed Sigma Sum into Arithmetic + Geometric Parts",
+      "caption": "Visualizing how ∑_{r=1}^4 (2r + 2^r) splits into an arithmetic component ∑ 2r = 20 and a geometric component ∑ 2^r = 30, totaling 50.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><line x1=\"70\" y1=\"265\" x2=\"505\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"265\" x2=\"70\" y2=\"35\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><rect x=\"105\" y=\"245\" width=\"64\" height=\"20\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.2\"/><rect x=\"105\" y=\"225\" width=\"64\" height=\"20\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.2\"/><text x=\"137\" y=\"217\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">2 + 2 = 4</text><text x=\"137\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">r = 1</text><rect x=\"205\" y=\"225\" width=\"64\" height=\"40\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.2\"/><rect x=\"205\" y=\"185\" width=\"64\" height=\"40\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.2\"/><text x=\"237\" y=\"177\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">4 + 4 = 8</text><text x=\"237\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">r = 2</text><rect x=\"305\" y=\"205\" width=\"64\" height=\"60\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.2\"/><rect x=\"305\" y=\"125\" width=\"64\" height=\"80\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.2\"/><text x=\"337\" y=\"117\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">6 + 8 = 14</text><text x=\"337\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">r = 3</text><rect x=\"405\" y=\"185\" width=\"64\" height=\"80\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.2\"/><rect x=\"405\" y=\"25\" width=\"64\" height=\"160\" fill=\"#fde68a\" stroke=\"#d97706\" stroke-width=\"1.2\"/><text x=\"437\" y=\"20\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">8 + 16 = 24</text><text x=\"437\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">r = 4</text><rect x=\"88\" y=\"34\" width=\"218\" height=\"56\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" rx=\"6\"/><rect x=\"100\" y=\"44\" width=\"12\" height=\"12\" fill=\"#bae6fd\" stroke=\"#0284c7\"/><text x=\"120\" y=\"54\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Arithmetic: 2r (sum = 20)</text><rect x=\"100\" y=\"64\" width=\"12\" height=\"12\" fill=\"#fde68a\" stroke=\"#d97706\"/><text x=\"120\" y=\"74\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Geometric: 2ʳ (sum = 30)</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Evaluating a Geometric Sigma Sum with Lower Limit r = 0",
+      "meta": "Topic 1.06 · Slide 7",
+      "context": "Evaluate $\\sum_{r=0}^{6} 3(2)^r$ by formula and check on GDC.",
+      "impact": "At $r = 0$, $u_0 = 3(2^0) = 3$. There are $6 - 0 + 1 = 7$ terms with $r_{\\text{geom}} = 2$. Thus $S = \\frac{3(2^7 - 1)}{2 - 1} = 3(127) = 381$. Checking `ALPHA -> WINDOW -> 2` on TI-84+ confirms $381$."
+    },
+    {
+      "title": "Splitting a Mixed Arithmetic-Geometric Sigma Expression",
+      "meta": "Topic 1.06 · Formative Template",
+      "context": "Find the exact value of $\\sum_{r=1}^{8} (4r + 3^r)$.",
+      "impact": "Split into $\\sum_{r=1}^{8} 4r + \\sum_{r=1}^{8} 3^r$. The arithmetic part is $\\frac{8}{2}(4 + 32) = 144$. The geometric part has $u_1 = 3, r = 3, n = 8$: $\\frac{3(3^8 - 1)}{3 - 1} = \\frac{3(6560)}{2} = 9840$. Total $= 144 + 9840 = 9984$."
+    }
+  ],
+  "examTips": [
+    "Before applying any formula to a $\\Sigma$ problem, identify whether the general term is linear in $r$ (arithmetic), exponential in $r$ (geometric), or a sum of both.",
+    "Watch out for lower limits of $r = 0$ or $r = 2$: always compute the actual first term by plugging in the lower limit, and count terms as $(\\text{upper} - \\text{lower} + 1)$.",
+    "For infinite sums like $\\sum_{r=2}^\\infty A \\cdot B^r$, the numerator of $S_\\infty$ is $A \\cdot B^2$ (the actual first term), NOT $A$."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "Topic 1.06 Formative",
+      "marks": 4,
+      "commandTerm": "Find",
+      "prompt": "Find the exact value of:\n(a) $\\sum_{r=0}^{5} 2 \\cdot 3^r$ [2 marks]\n(b) $\\sum_{r=1}^{\\infty} 10\\left(\\frac{1}{5}\\right)^{r-1}$ [2 marks]",
+      "workedSolution": "**(a)** First term at $r = 0$ is $2(3^0) = 2$, common ratio is $3$, and there are $5 - 0 + 1 = 6$ terms:\n$$S = \\frac{2(3^6 - 1)}{3 - 1} = 729 - 1 = 728$$\n\n**(b)** First term at $r = 1$ is $10(1/5)^0 = 10$, common ratio is $\\frac{1}{5}$ with $|\\frac{1}{5}| < 1$:\n$$S_\\infty = \\frac{10}{1 - \\frac{1}{5}} = \\frac{10}{\\frac{4}{5}} = 12.5$$",
+      "markscheme": [
+        "(M1) Identifying $u_1 = 2$, $r = 3$, and $n = 6$ terms.",
+        "(A1) $728$.",
+        "(M1) Substituting $u_1 = 10$ and $r = \\frac{1}{5}$ into $S_\\infty$.",
+        "(A1) $12.5$ (or $\\frac{25}{2}$)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "Topic 1.06 Formative",
+      "marks": 5,
+      "commandTerm": "Find",
+      "prompt": "Given that $\\sum_{r=1}^{n} (3r + 1) = 424$, find the value of $n$.",
+      "workedSolution": "The series is arithmetic with $u_1 = 4$ and $d = 3$. Using $S_n = 424$:\n$$\\frac{n}{2}\\bigl(2(4) + (n-1)(3)\\bigr) = 424$$\n$$n(3n + 5) = 848 \\implies 3n^2 + 5n - 848 = 0$$\nFactoring $(3n + 53)(n - 16) = 0$ (or using the GDC Polynomial Root Finder) gives $n = 16$ or $n = -\\frac{53}{3}$.\nSince $n \\in \\mathbb{Z}^+$, $n = 16$.",
+      "markscheme": [
+        "(M1) Identifying $u_1 = 4$ and $d = 3$.",
+        "(M1) Setting up $\\frac{n}{2}(8 + 3(n-1)) = 424$.",
+        "(A1) Forming $3n^2 + 5n - 848 = 0$.",
+        "(M1) Solving the quadratic via GDC or factoring.",
+        "(A1) $n = 16$."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "IB Math AI HL Paper 1 Style",
+      "marks": 6,
+      "commandTerm": "Find",
+      "prompt": "Find the value of $k$ such that $\\sum_{r=2}^{\\infty} k\\left(\\frac{1}{4}\\right)^r + \\sum_{r=1}^{5} (2r + k) = 36$.",
+      "workedSolution": "Evaluate each summation separately.\nFor the infinite geometric series starting at $r = 2$: the first term is $k\\left(\\frac{1}{4}\\right)^2 = \\frac{k}{16}$ and common ratio is $\\frac{1}{4}$:\n$$\\sum_{r=2}^{\\infty} k\\left(\\frac{1}{4}\\right)^r = \\frac{\\frac{k}{16}}{1 - \\frac{1}{4}} = \\frac{\\frac{k}{16}}{\\frac{3}{4}} = \\frac{k}{12}$$\nFor the finite arithmetic-plus-constant sum:\n$$\\sum_{r=1}^{5} (2r + k) = 2\\sum_{r=1}^{5} r + \\sum_{r=1}^{5} k = 2(1 + 2 + 3 + 4 + 5) + 5k = 30 + 5k$$\nSubstitute both into the equation:\n$$\\frac{k}{12} + 30 + 5k = 36 \\implies \\frac{61k}{12} = 6 \\implies k = \\frac{72}{61} \\approx 1.18$$",
+      "markscheme": [
+        "(M1) Identifying first term $\\frac{k}{16}$ and $r = \\frac{1}{4}$ for the infinite sum.",
+        "(A1) Infinite sum equals $\\frac{k}{12}$.",
+        "(M1) Splitting $\\sum_{r=1}^5 (2r + k) = 2\\sum r + 5k$.",
+        "(A1) Finite sum equals $30 + 5k$.",
+        "(M1) Setting $\\frac{k}{12} + 30 + 5k = 36$.",
+        "(A1) $k = \\frac{72}{61}$ ($1.18$ to 3 s.f.)."
+      ]
+    }
+  ]
+}

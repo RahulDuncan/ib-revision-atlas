@@ -1,0 +1,295 @@
+{
+  "unitId": "econ-hl-unit-3-macro",
+  "subject": "econ-hl",
+  "title": "Unit 3: Macroeconomics — Practice Question Bank",
+  "description": "16 IB Economics HL exam-style questions covering 3.1–3.7.",
+  "questions": [
+    {
+      "number": 1,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "3.1–3.2 AD/AS & Equilibrium",
+        "3.2 New Classical Self-Correction"
+      ],
+      "prompt": "Using a New Classical AD/AS diagram, explain how an economy experiencing a deflationary (recessionary) gap automatically adjusts back to long-run full-employment equilibrium without government intervention.",
+      "markscheme": [
+        "Define **deflationary (recessionary) gap** (equilibrium real GDP $Y_1$ below full-employment output $Y_f$, creating cyclical unemployment).",
+        "Include a fully labeled New Classical AD/AS diagram (APL vs. rGDP) showing $LRAS$ at $Y_f$, initial leftward shift $AD_1 \\rightarrow AD_2$ lowering output to $Y_1$ and APL from $P_1$ to $P_2$, followed by a rightward shift $SRAS_1 \\rightarrow SRAS_2$ restoring $Y_f$ at a lower APL $P_3$.",
+        "Explain the **New Classical assumptions**: wages, prices, and interest rates are **flexible downward**.",
+        "Explain the adjustment mechanism: high unemployment and idle capital at $Y_1$ put downward pressure on nominal wages and resource costs, lowering firms' production costs and shifting $SRAS$ rightward until $Y_f$ is restored."
+      ],
+      "modelAnswer": "A **deflationary (recessionary) gap** occurs when short-run macroeconomic equilibrium output ($Y_1$) falls below full-employment potential output ($Y_f$), leaving spare capacity and cyclical unemployment.\n\nIn the **New Classical model**, $LRAS$ is vertical at $Y_f$ and wages, prices, and interest rates are **fully flexible** in both directions. Suppose a fall in consumer or business confidence shifts aggregate demand leftward from $AD_1$ to $AD_2$. In the short run, the economy moves along $SRAS_1$ to $(P_2, Y_1)$, creating a deflationary gap ($Y_f - Y_1$).\n\nBecause labor and capital are underutilized at $Y_1$, unemployed workers compete for scarce jobs by accepting **lower nominal wages**, while input suppliers cut resource prices. As factor costs fall, firms' profitability recovers, shifting short-run aggregate supply rightward from $SRAS_1$ to $SRAS_2$. Equilibrium automatically returns to full-employment output $Y_f$ at a lower average price level $P_3$, without requiring fiscal or monetary stimulus."
+    },
+    {
+      "number": 2,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "3.3 Inflation & Unemployment",
+        "3.3 Phillips Curve (HL)"
+      ],
+      "prompt": "Using a Phillips curve diagram and an AD/AS diagram, explain why an economy can experience both rising inflation and rising unemployment simultaneously (stagflation).",
+      "markscheme": [
+        "Define **stagflation** (combination of stagnant/falling real GDP, high unemployment, and high inflation) and **cost-push inflation**.",
+        "Include two linked diagrams: (1) a New Classical AD/AS diagram showing a **leftward shift of SRAS** ($SRAS_1 \\rightarrow SRAS_2$), raising APL ($P_1 \\rightarrow P_2$) and lowering real GDP ($Y_f \\rightarrow Y_1$); and (2) an HL Phillips curve diagram showing **SRPC shifting outward** ($SRPC_1 \\rightarrow SRPC_2$), moving to higher inflation and higher unemployment.",
+        "Explain why **AD shifts** move *along* a single SRPC (trade-off), whereas **supply shocks** (e.g., oil/energy price spikes, rising wages) raise production costs and shift SRPC outward, breaking the short-run trade-off."
+      ],
+      "modelAnswer": "**Stagflation** occurs when an economy experiences stagnant or falling real GDP alongside rising unemployment and accelerating inflation. Unlike demand-pull inflation—which moves an economy upward along a single **Short-Run Phillips Curve (SRPC)** in a trade-off between lower unemployment and higher inflation—stagflation is driven by **cost-push supply shocks**.\n\nIn the New Classical **AD/AS diagram**, a sharp rise in energy, raw material, or wage costs shifts $SRAS_1$ leftward to $SRAS_2$. This raises the average price level from $P_1$ to $P_2$ (cost-push inflation) while simultaneously reducing real GDP from $Y_f$ to $Y_1$, forcing firms to lay off workers and raising unemployment.\n\nOn the **HL Phillips curve diagram**, because both the inflation rate and the unemployment rate increase simultaneously, the economy cannot stay on $SRPC_1$. Instead, the **short-run Phillips curve shifts outward** from $SRPC_1$ to $SRPC_2$, illustrating a worsened macroeconomic trade-off."
+    },
+    {
+      "number": 3,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "3.5 Fiscal Policy",
+        "3.5 Crowding Out (HL)"
+      ],
+      "prompt": "Explain how expansionary fiscal policy financed by government borrowing may lead to 'crowding out' in an open economy.",
+      "markscheme": [
+        "Define **expansionary fiscal policy** ($G \\uparrow$ or $T \\downarrow$ to shift $AD$ right) and **crowding out** (HL: government deficit borrowing raises interest rates, reducing private $I$ and $C$).",
+        "Include a **loanable funds market diagram** (Real Interest Rate vs. Quantity of Loanable Funds) showing $D_{LF1} \\rightarrow D_{LF2}$ as the government borrows, raising interest rates from $r_1$ to $r_2$ and reducing private investment from $I_1$ to $I_2$.",
+        "Explain the **domestic channel**: higher real interest rates raise borrowing costs for firms and households, reducing private $I$ and $C$.",
+        "Explain the **open-economy channel**: higher domestic interest rates attract foreign financial capital inflows, appreciating the exchange rate, making exports costlier and imports cheaper, thereby reducing net exports ($X - M$) and partially offsetting the initial $G$ stimulus."
+      ],
+      "modelAnswer": "**Expansionary fiscal policy** involves increasing government spending ($G$) or cutting taxes ($T$) to shift Aggregate Demand rightward and close a recessionary gap. When increased $G$ creates a budget deficit, the government must borrow by issuing bonds.\n\nIn the **loanable funds market**, heavy government borrowing shifts the demand for loanable funds rightward from $D_{LF1}$ to $D_{LF2}$, driving up the real interest rate from $r_1$ to $r_2$. Higher interest rates increase the cost of borrowing for private firms and households, **crowding out** private investment (falling from $I_1$ to $I_2$) and interest-sensitive consumption ($C$).\n\nIn an open economy, higher domestic interest rates also attract foreign capital inflows, increasing demand for the domestic currency and causing an **exchange rate appreciation**. A stronger currency makes exports more expensive and imports cheaper, reducing **net exports ($X - M$)**. Consequently, falling $I$, $C$, and $(X - M)$ partially—or in a New Classical full-employment limit, fully—offset the initial fiscal stimulus."
+    },
+    {
+      "number": 4,
+      "paper": "Paper 1 Part (b)",
+      "marks": 15,
+      "commandTerm": "Evaluate",
+      "topicsCovered": [
+        "3.6 Monetary Policy",
+        "3.5 Fiscal Policy",
+        "3.3 Inflation"
+      ],
+      "prompt": "Using real-world examples, evaluate the view that contractionary monetary policy is the most effective way to reduce high inflation.",
+      "markscheme": [
+        "Define **monetary policy** (central bank control of money supply/base interest rates) and **contractionary monetary policy** (raising interest rates to reduce $AD$).",
+        "Include both an **HL Money Market diagram** ($MS_1 \\rightarrow MS_2$ raising nominal interest rate $i_1 \\rightarrow i_2$) and an **AD/AS diagram** ($AD_1 \\rightarrow AD_2$ lowering APL from $P_1$ to $P_2$).",
+        "Analyze **strengths** of monetary policy: rapid implementation, central bank political independence (can take unpopular anti-inflation action), incremental fine-tuning (25 bps steps), and no fiscal crowding out (e.g., **Federal Reserve and ECB rate hikes in 2022–2023**).",
+        "Analyze **limitations**: 6–18 month transmission **time lags**; **ineffective against cost-push inflation** (tightening $AD$ further worsens unemployment/recession during stagflation); distributional harm to mortgage holders/borrowers; and risk of over-tightening into recession.",
+        "Compare briefly with **contractionary fiscal policy** and **supply-side policies** (which lower cost-push inflation without sacrificing output), concluding that monetary policy is best for **demand-pull** inflation, whereas supply-side reforms are needed for **cost-push** pressures."
+      ],
+      "modelAnswer": "**Contractionary monetary policy** occurs when a central bank reduces the money supply (e.g., selling bonds via Open Market Operations) to raise the benchmark interest rate ($i_1 \\rightarrow i_2$ in the money market). Higher borrowing costs and greater saving incentives reduce consumption ($C$) and investment ($I$), shifting $AD_1$ leftward to $AD_2$ and easing inflationary pressure ($P_1 \\rightarrow P_2$).\n\nMonetary policy has major strengths against **demand-pull inflation**. Central banks are typically **politically independent**, allowing them to raise rates quickly without legislative gridlock—as seen when the **U.S. Federal Reserve raised rates from near 0% to 5.25–5.50% in 2022–2023**, helping bring CPI inflation down from 9.1% toward ~3%. Interest rates can also be fine-tuned in 25-basis-point increments without fiscal crowding out.\n\nHowever, monetary policy faces severe constraints. First, **time lags** (6–18 months) risk over-tightening and triggering a recession. Second, if inflation is **cost-push** (e.g., from energy supply shocks), contractionary monetary policy cannot lower production costs—instead, shifting $AD$ left deepens unemployment and output loss. Third, higher interest rates disproportionately burden indebted households and slow long-run capital investment.\n\n**Evaluation**: Contractionary monetary policy is the most agile and effective primary tool for **demand-pull inflation**, outperforming politically slow contractionary fiscal policy. However, when inflation stems from **cost-push shocks**, monetary tightening must be paired with **supply-side policies** (e.g., energy diversification, infrastructure, and skills training) to shift $SRAS$ and $LRAS$ rightward."
+    },
+    {
+      "number": 5,
+      "paper": "Paper 1 Part (b)",
+      "marks": 15,
+      "commandTerm": "Discuss",
+      "topicsCovered": [
+        "3.4 Inequality & Poverty",
+        "3.7 Supply-Side Policies"
+      ],
+      "prompt": "Using real-world examples, discuss the view that progressive taxation and transfer payments are more effective than market-based supply-side policies at reducing income inequality and poverty.",
+      "markscheme": [
+        "Define **progressive taxation**, **transfer payments**, and **market-based supply-side policies**; distinguish **income inequality** (Lorenz curve / Gini coefficient) from **absolute/relative poverty**.",
+        "Include a **Lorenz curve diagram** showing redistribution shifting the curve inward toward the $45^\\circ$ line of perfect equality (reducing Area $A$ and Gini).",
+        "Analyze **progressive taxation & transfers**: directly narrows post-tax-and-transfer income gaps, funds human capital/welfare (e.g., **Nordic tax-and-transfer model**, **Brazil's Bolsa Família**); **limitations** include work/investment disincentives at high marginal rates, tax evasion, and fiscal deficits.",
+        "Analyze **market-based supply-side policies** (cutting marginal/corporate taxes, labor deregulation, privatization): may spur job creation and long-run growth ($LRAS$ right), lifting absolute incomes; **limitations** include directly **widening inequality** (higher after-tax pay for top earners, weaker union/minimum-wage protections for low-skilled workers).",
+        "Conclude with a synthesis: progressive taxes/transfers are far more effective at reducing **inequality**, while **interventionist supply-side policies** (education, healthcare) complement them to break the long-run **poverty cycle**."
+      ],
+      "modelAnswer": "Governments seeking to reduce income inequality (measured by the **Lorenz curve** and **Gini coefficient**) and poverty must choose between direct redistribution and growth-oriented supply-side reforms.\n\n**Progressive taxation and transfer payments** directly compress post-tax-and-transfer income disparities, shifting the Lorenz curve inward toward the $45^\\circ$ line of perfect equality. For example, **Nordic economies** combine progressive income taxes with universal social safety nets to achieve post-transfer Gini coefficients below 0.28, while **Brazil's Bolsa Família** conditional cash transfers lifted millions out of extreme poverty. However, New Classical economists warn that excessive marginal tax rates can disincentivize labor supply, entrepreneurship, and saving, or encourage tax evasion.\n\nConversely, **market-based supply-side policies**—such as cutting top marginal and corporate tax rates, weakening trade unions, or removing minimum wages—aim to shift $LRAS$ rightward and create jobs. While faster economic growth can reduce **absolute poverty**, market-based reforms typically **widen relative income inequality** by lowering wages for low-skilled workers and boosting after-tax returns for capital owners.\n\n**Evaluation**: Progressive taxation and targeted transfers are unequivocally more effective at reducing **income inequality** and immediate **poverty**. For durable long-run poverty alleviation without eroding work incentives, governments should pair moderate progressive taxation with **interventionist supply-side policies**—investing in public education, healthcare, and vocational training to break the intergenerational poverty cycle."
+    },
+    {
+      "number": 6,
+      "paper": "Paper 2",
+      "marks": 15,
+      "commandTerm": "Analyze and Evaluate",
+      "topicsCovered": [
+        "3.1 Measuring GDP & Well-Being",
+        "3.4 Inequality & Poverty"
+      ],
+      "stimulus": "Extract: Country M's real GDP per capita grew by 5.8% annually between 2019 and 2024, driven by capital-intensive mining exports and urban construction. However, over the same period, Country M's Gini coefficient rose from 0.41 to 0.48, air pollution in mining provinces worsened, and rural households lacking clean water and secondary schooling saw little improvement in their Multidimensional Poverty Index (MPI). Policymakers are debating whether GDP per capita remains a sufficient guide for national economic performance.",
+      "prompt": "Using the stimulus:\n(a) Explain two reasons why Country M's rising real GDP per capita may overstate improvements in economic well-being. [6 marks]\n(b) Evaluate the use of alternative indicators (such as the MPI, Gini coefficient, and OECD Better Life Index) alongside GDP per capita to guide Country M's macroeconomic policy. [9 marks]",
+      "markscheme": [
+        "**Part (a) [6 marks]**: Define **real GDP per capita** ($\\text{Real GDP} / \\text{Population}$); explain two limitations directly linked to the stimulus: (1) ignores **income distribution** (Gini rose from 0.41 to 0.48, so mining gains went to capital owners/urban elites rather than rural households); (2) ignores **negative externalities and resource depletion** (worsened air pollution in mining provinces reduces true welfare without deducting from GDP); also valid: ignores non-marketed output, health/education composition.",
+        "**Part (b) [9 marks]**: Explain how **Gini/Lorenz** captures inequality, **MPI** captures overlapping health/education/living-standard deprivations (clean water, schooling), and **OECD Better Life / Happy Planet Index** captures sustainability and quality of life. Evaluate strengths (holistic policy targeting—e.g., directing fiscal spending to rural water/schools rather than just mining) vs. limitations (data collection lags, subjective weighting in composite indices, still need GDP to track fiscal tax base and employment). Conclude that GDP per capita should remain a core output metric, but must be paired with MPI and Gini."
+      ],
+      "modelAnswer": "**(a)** **Real GDP per capita** measures inflation-adjusted total domestic output per person. In Country M, a 5.8% annual rise overstates true economic well-being for at least two reasons shown in the stimulus. First, GDP per capita is a **mean average** that ignores **income distribution**: Country M's Gini coefficient worsened from 0.41 to 0.48, indicating that capital-intensive mining and urban construction gains accrued disproportionately to wealthy asset owners while rural households saw little benefit. Second, GDP ignores **negative externalities and environmental degradation**: worsening air pollution from mining imposes health and ecological costs on third parties, yet GDP counts mining output—and even pollution cleanup—as positive economic activity.\n\n**(b)** Pairing GDP per capita with alternative indicators gives policymakers a far clearer picture of human welfare. The **Gini coefficient** reveals rising inequality, justifying progressive tax or transfer reforms. The **Multidimensional Poverty Index (MPI)** identifies specific non-income deprivations—such as Country M's lack of rural clean water and secondary schooling—enabling targeted interventionist supply-side spending. Broader frameworks like the **OECD Better Life Index** or **Happy Planet Index** incorporate environmental sustainability and work-life quality.\n\nHowever, alternative indicators have limitations: composite indices rely on **normative weightings** (e.g., how much weight to give schooling vs. environment), suffer from **survey/data lags**, and cannot replace GDP for tracking short-run business cycles, tax capacity, or debt-to-GDP ratios. Therefore, Country M should retain real GDP per capita as a vital measure of productive capacity while using **MPI, Gini, and environmental metrics** as co-equal policy targets."
+    },
+    {
+      "number": 7,
+      "paper": "Paper 2",
+      "marks": 15,
+      "commandTerm": "Analyze and Evaluate",
+      "topicsCovered": [
+        "3.5 Fiscal Policy",
+        "3.6 Monetary Policy",
+        "3.7 Supply-Side Policies"
+      ],
+      "stimulus": "Extract: After a sharp banking downturn, Country J entered a prolonged deflationary gap with -0.5% annual inflation, stagnant household consumption, and 6.5% unemployment. Despite the central bank cutting its base interest rate to 0.1% and launching Quantitative Easing (QE), commercial bank lending remained sluggish as households prioritized paying down debt and firms delayed investment. Economists now urge the government to launch a $40 billion public green-infrastructure and worker-retraining package.",
+      "prompt": "Using the stimulus and appropriate diagrams:\n(a) Explain why Country J's central bank has struggled to stimulate Aggregate Demand despite cutting interest rates to 0.1%. [6 marks]\n(b) Evaluate the economists' proposal to use a $40 billion green-infrastructure and worker-retraining package to pull Country J out of its deflationary gap. [9 marks]",
+      "markscheme": [
+        "**Part (a) [6 marks]**: Define **deflation** and **liquidity trap**; explain how at near-zero interest rates (0.1%) and negative inflation (-0.5%, meaning positive real interest rates), households/firms **defer consumption** expecting lower future prices, hold cash rather than borrowing, and prioritize debt repayment amid **low confidence**, rendering monetary policy and QE ineffective.",
+        "**Part (b) [9 marks]**: Draw a **Keynesian AS/AD diagram** (or New Classical AD/LRAS) showing the $40bn package shifting $AD_1 \\rightarrow AD_2$ in the short run (closing the deflationary gap without inflation in the spare-capacity zone) AND shifting $LRAS_1 \\rightarrow LRAS_2$ in the long run (via green infrastructure and human capital retraining). Evaluate **strengths** (bypasses liquidity trap, high Keynesian multiplier in recession, reduces structural unemployment via retraining, boosts long-run potential growth) vs. **constraints** (time lags in infrastructure planning, rising public debt-to-GDP, opportunity cost of $40bn, risk of crowding out if confidence recovers). Conclude with a justified judgment."
+      ],
+      "modelAnswer": "**(a)** Country J is experiencing **bad deflation** (-0.5%) alongside a **liquidity trap**. Although the central bank cut the nominal base rate to 0.1%, negative inflation keeps the *real* interest rate positive (+0.6%) and increases the real burden of existing household debt. Expecting prices to fall further, consumers **defer consumption** and prioritize paying down debt, while pessimistic firms delay investment regardless of cheap credit. Because households and banks prefer holding cash over borrowing/lending, further rate cuts or Quantitative Easing fail to boost $C$ and $I$, leaving $AD$ stagnant.\n\n**(b)** A $40 billion **green-infrastructure and worker-retraining package** combines **expansionary fiscal policy** with **interventionist supply-side policy**. In a Keynesian AD/AS diagram, direct government spending ($G$) bypasses the liquidity trap, shifting $AD_1$ rightward into the spare-capacity zone to raise real GDP and reduce cyclical unemployment without triggering inflation, amplified by the **Keynesian multiplier**. Over the long run, upgraded green infrastructure and retrained workers expand the quantity and quality of factors of production, shifting **$LRAS$ rightward** and reducing structural unemployment.\n\nNonetheless, the package faces constraints: large infrastructure projects suffer from **implementation time lags**, **opportunity costs** ($40bn could fund healthcare or debt reduction), and higher **public debt**, while any future surge in borrowing could cause **crowding out** once private confidence returns. Given that monetary policy has hit the zero lower bound, however, targeted fiscal-plus-supply-side investment is the most effective policy to break Country J's deflationary spiral."
+    },
+    {
+      "number": 8,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate and Explain",
+      "topicsCovered": [
+        "3.1 Real GDP & Growth",
+        "3.3 Weighted CPI & Inflation (HL)"
+      ],
+      "stimulus": "An economy's Nominal GDP rose from $400 billion in 2022 to $441 billion in 2023. Its consumer price basket consists of three categories with weights and price indices as follows: Housing (weight 50%, 2022 index = 100, 2023 index = 108); Food (weight 30%, 2022 index = 100, 2023 index = 110); Transport (weight 20%, 2022 index = 100, 2023 index = 95).",
+      "prompt": "(a) Calculate the weighted Consumer Price Index (CPI) for 2023 and the annual inflation rate between 2022 and 2023. [4 marks]\n(b) Using the 2023 CPI as the price deflator (with 2022 = 100), calculate Real GDP in 2023 and the real economic growth rate between 2022 and 2023. [4 marks]\n(c) Explain one reason why the CPI may overstate or understate the true inflation experienced by low-income households in this economy. [2 marks]",
+      "markscheme": [
+        "**(a)** $\\text{CPI}_{2023} = (0.50 \\times 108) + (0.30 \\times 110) + (0.20 \\times 95) = 54 + 33 + 19 = 106$. $\\text{CPI}_{2022} = 100$. Inflation rate $= \\frac{106 - 100}{100} \\times 100 = 6.0\\%$ [4 marks].",
+        "**(b)** $\\text{Real GDP}_{2023} = \\frac{441}{106} \\times 100 = \\$416.04\\text{ billion}$. Real growth rate $= \\frac{416.04 - 400}{400} \\times 100 = 4.01\\%$ [4 marks].",
+        "**(c)** Low-income households spend a much larger share of income on **Food** (which rose 10%, faster than the 6% headline CPI) and less on **Transport** (which fell 5%), so the typical-household CPI **understates** their experienced inflation [2 marks]."
+      ],
+      "modelAnswer": "**(a) Weighted CPI and Inflation Rate:**\n$$\\text{CPI}_{2022} = (0.50 \\times 100) + (0.30 \\times 100) + (0.20 \\times 100) = 100$$\n$$\\text{CPI}_{2023} = (0.50 \\times 108) + (0.30 \\times 110) + (0.20 \\times 95) = 54 + 33 + 19 = 106$$\n$$\\text{Inflation Rate}_{2022\\text{–}2023} = \\frac{106 - 100}{100} \\times 100 = 6.0\\%$$\n\n**(b) Real GDP and Real Growth Rate:**\nSince 2022 is the base year ($\\text{CPI} = 100$), $\\text{Real GDP}_{2022} = \\$400\\text{ billion}$.\n$$\\text{Real GDP}_{2023} = \\frac{\\text{Nominal GDP}_{2023}}{\\text{Price Deflator}_{2023}} \\times 100 = \\frac{441}{106} \\times 100 = \\$416.04\\text{ billion}$$\n$$\\text{Real GDP Growth Rate} = \\frac{416.04 - 400}{400} \\times 100 = 4.01\\%$$\n\n**(c) CPI Limitation for Low-Income Households:**\nBecause the CPI uses fixed weights for an *average* household (30% food, 20% transport), it **understates** inflation for low-income households, who devote a much larger share of their budget to **food** (up 10%) and a smaller share to transport (down 5%)."
+    },
+    {
+      "number": 9,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate and Recommend",
+      "topicsCovered": [
+        "3.4 Progressive & Indirect Tax Calculations (HL)"
+      ],
+      "stimulus": "Country K uses the following annual personal income tax brackets: $0–$15,000 at 0%; $15,001–$45,000 at 20%; above $45,000 at 35%. Additionally, Country K levies a 15% Value Added Tax (VAT) on all consumer goods.",
+      "prompt": "(a) Calculate the total income tax paid and the average income tax rate (ATR) for a worker earning $65,000 per year. [4 marks]\n(b) Suppose the worker spends 80% of their disposable (after-income-tax) income on VAT-taxed goods. Calculate the amount of VAT (indirect tax) paid and the total combined average tax rate (income tax + VAT) as a percentage of gross income. [4 marks]\n(c) Recommend a tax adjustment if Country K aims to reduce income inequality. [2 marks]",
+      "markscheme": [
+        "**(a)** Bracket 1 ($0–$15k): $\\$0$; Bracket 2 ($15k–$45k): $0.20 \\times 30,000 = \\$6,000$; Bracket 3 ($45k–$65k): $0.35 \\times 20,000 = \\$7,000$. Total income tax $= \\$13,000$; $ATR = \\frac{13,000}{65,000} \\times 100 = 20.0\\%$ [4 marks].",
+        "**(b)** Disposable income $= 65,000 - 13,000 = \\$52,000$. Spending $= 0.80 \\times 52,000 = \\$41,600$. VAT paid $= 41,600 \\times \\frac{15}{100 + 15} = \\$5,426.09$. Total tax $= 13,000 + 5,426.09 = \\$18,426.09$; Combined ATR $= \\frac{18,426.09}{65,000} \\times 100 = 28.35\\%$ [4 marks].",
+        "**(c)** Recommend lowering the **regressive VAT** (or exempting basic food/necessities from VAT) while raising the top marginal income tax rate or expanding the 0% tax-free threshold [2 marks]."
+      ],
+      "modelAnswer": "**(a) Income Tax and Average Tax Rate:**\n- Bracket 1 ($\\$0\\text{–}\\$15,000$ at $0\\%$): $\\$0$\n- Bracket 2 ($\\$15,001\\text{–}\\$45,000$ at $20\\%$): $0.20 \\times (45,000 - 15,000) = \\$6,000$\n- Bracket 3 ($\\$45,001\\text{–}\\$65,000$ at $35\\%$): $0.35 \\times (65,000 - 45,000) = \\$7,000$\n$$\\text{Total Income Tax} = 0 + 6,000 + 7,000 = \\$13,000$$\n$$\\text{Average Income Tax Rate (ATR)} = \\frac{13,000}{65,000} \\times 100 = 20.0\\%$$\n\n**(b) VAT Paid and Combined Average Tax Rate:**\n$$\\text{Disposable Income} = \\$65,000 - \\$13,000 = \\$52,000$$\n$$\\text{Tax-Inclusive Expenditure} = 0.80 \\times \\$52,000 = \\$41,600$$\n$$\\text{VAT Paid} = \\$41,600 \\times \\frac{15}{100 + 15} = \\$5,426.09$$\n$$\\text{Total Tax Paid} = \\$13,000 + \\$5,426.09 = \\$18,426.09$$\n$$\\text{Combined ATR} = \\frac{18,426.09}{65,000} \\times 100 = 28.35\\%$$\n\n**(c) Policy Recommendation:**\nTo reduce inequality, Country K should **zero-rate essential goods (food, medicine) from the regressive 15% VAT**—which disproportionately burdens low-income households—and offset the revenue loss by raising the top marginal income tax rate or introducing targeted wealth taxes."
+    },
+    {
+      "number": 10,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate and Recommend",
+      "topicsCovered": [
+        "3.5 Keynesian Multiplier (HL)",
+        "3.6 Money Multiplier (HL)"
+      ],
+      "stimulus": "Country P is in a recessionary gap with actual real GDP at $180 billion and full-employment output (Yf) at $200 billion. Households have a marginal propensity to save (MPS) of 0.15, a marginal propensity to tax (MPT) of 0.25, and a marginal propensity to import (MPM) of 0.10. Meanwhile, Country P's commercial banks hold a minimum reserve requirement of 20%.",
+      "prompt": "(a) Calculate the Keynesian spending multiplier ($k$) for Country P, and determine the initial government spending injection ($\\Delta G$) required to close the $20 billion recessionary gap. [4 marks]\n(b) Calculate the commercial banking money multiplier. If the central bank injects $1.5 billion in new reserves via Open Market Operations, calculate the maximum potential increase in the money supply. [4 marks]\n(c) Recommend whether Country P should rely primarily on the fiscal spending injection or the monetary reserve expansion, justifying your choice. [2 marks]",
+      "markscheme": [
+        "**(a)** $k = \\frac{1}{MPS + MPT + MPM} = \\frac{1}{0.15 + 0.25 + 0.10} = \\frac{1}{0.50} = 2.0$. Required $\\Delta G = \\frac{\\Delta Y}{k} = \\frac{20}{2.0} = \\$10\\text{ billion}$ [4 marks].",
+        "**(b)** $\\text{Money Multiplier} = \\frac{1}{r} = \\frac{1}{0.20} = 5.0$. Maximum increase in money supply $= 5.0 \\times \\$1.5\\text{ billion} = \\$7.5\\text{ billion}$ [4 marks].",
+        "**(c)** Recommend **combining or prioritizing the $10bn fiscal stimulus** if business/consumer confidence is weak (as banks may hold excess reserves rather than lending the full $7.5bn), while noting fiscal crowding-out and debt trade-offs [2 marks]."
+      ],
+      "modelAnswer": "**(a) Keynesian Spending Multiplier and Required $\\Delta G$:**\n$$k = \\frac{1}{MPS + MPT + MPM} = \\frac{1}{0.15 + 0.25 + 0.10} = \\frac{1}{0.50} = 2.0$$\nTo raise real GDP by $\\Delta Y = \\$200\\text{ bn} - \\$180\\text{ bn} = \\$20\\text{ bn}$:\n$$\\Delta G = \\frac{\\Delta Y}{k} = \\frac{\\$20\\text{ bn}}{2.0} = \\$10\\text{ billion}$$\n\n**(b) Money Multiplier and Maximum Money Supply Expansion:**\n$$\\text{Money Multiplier} = \\frac{1}{\\text{Minimum Reserve Requirement } (r)} = \\frac{1}{0.20} = 5.0$$\n$$\\text{Max } \\Delta MS = 5.0 \\times \\$1.5\\text{ billion} = \\$7.5\\text{ billion}$$\n\n**(c) Policy Recommendation:**\nCountry P should **prioritize the $\\$10$ billion fiscal spending injection** (ideally on productive infrastructure) if private confidence is depressed, because commercial banks often hold excess reserves during recessions rather than lending out the full $\\$7.5$ billion money-multiplier potential—though monetary easing should accompany it to prevent fiscal **crowding out**."
+    },
+    {
+      "number": 11,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "3.1–3.2 National Income, AD/AS & Equilibrium",
+        "3.5 Keynesian Multiplier (HL)"
+      ],
+      "prompt": "Explain how an initial increase in autonomous investment leads to a multiplied increase in real GDP, and explain why the size of the Keynesian multiplier depends on leakages from the circular flow of income.",
+      "markscheme": [
+        "Define the **Keynesian multiplier** ($k = \\frac{1}{1 - MPC} = \\frac{1}{MPS + MPT + MPM}$) and **autonomous investment**.",
+        "Explain the **circular flow mechanism**: an initial injection ($\\Delta I$) becomes income for factor owners, who spend a fraction ($MPC$) on domestic consumption, creating secondary rounds of income and spending ($\\Delta Y = \\Delta I \\times k$).",
+        "Explain how **leakages** (savings $MPS$, taxes $MPT$, and imports $MPM$) reduce the fraction of income passed on in each round ($MPW = MPS + MPT + MPM$).",
+        "Conclude with a numerical illustration (e.g., if $MPC = 0.75$ and $MPW = 0.25$, $k = 4$, whereas higher leakages $MPW = 0.50$ halve the multiplier to $k = 2$) and note the AD/AS shift."
+      ],
+      "modelAnswer": "The **Keynesian multiplier** ($k$) measures the ratio of the final change in real GDP ($\\Delta Y$) to an initial autonomous change in aggregate expenditure (such as investment $\\Delta I$), given by:\n$$k = \\frac{1}{1 - MPC} = \\frac{1}{MPS + MPT + MPM}$$\n\nIn the **circular flow of income**, one person's spending becomes another person's income. When firms undertake new autonomous investment (e.g., $\\$100\\text{ million}$ on factory construction), construction workers and suppliers receive $\\$100\\text{ million}$ in factor income. They spend a fraction equal to the **marginal propensity to consume domestic goods ($MPC$)**, generating a second wave of income and consumption, which in turn creates a third wave, and so on. Because each successive round is smaller, the geometric series converges to $\\Delta Y = k \\times \\Delta I > \\Delta I$, shifting $AD$ rightward by more than the initial injection.\n\nThe size of $k$ depends inversely on the **marginal propensity to withdraw ($MPW = MPS + MPT + MPM$)**—the proportion of each extra dollar of income that leaks out into **savings ($MPS$)**, **net taxes ($MPT$)**, or **imports ($MPM$)**. Higher leakages leave less income circulating domestically in each round, shrinking the multiplier. For instance, if $MPW = 0.25$, $k = 1/0.25 = 4$; if high import dependence raises $MPW$ to $0.50$, $k$ falls to $2$."
+    },
+    {
+      "number": 12,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "3.3 Inflation & Unemployment",
+        "3.1–3.2 AD/AS & Equilibrium"
+      ],
+      "prompt": "Using AD/AS diagrams, distinguish between demand-pull inflation and cost-push inflation, and explain why cost-push inflation creates a policy dilemma for a central bank.",
+      "markscheme": [
+        "Define **inflation** (sustained increase in the general price level), **demand-pull inflation** (excessive $AD$ growth near/beyond full employment), and **cost-push inflation** (rising production costs shifting $SRAS$ leftward).",
+        "Draw **Diagram 1 (Demand-pull)**: $AD_1 \\rightarrow AD_2$ along upward-sloping $SRAS$/$AS$, raising price level $PL_1 \\rightarrow PL_2$ and real GDP $Y_1 \\rightarrow Y_2$ (inflationary gap).",
+        "Draw **Diagram 2 (Cost-push)**: $SRAS_1 \\rightarrow SRAS_2$ leftward due to higher oil/wage costs, raising $PL_1 \\rightarrow PL_2$ while reducing real GDP $Y_1 \\rightarrow Y_2$ (**stagflation**).",
+        "Explain the **central bank policy dilemma**: tightening monetary policy (higher interest rates) lowers $AD$ to curb inflation but worsens recession and unemployment; loosening policy (lower interest rates) supports output/jobs but fuels even higher inflation."
+      ],
+      "modelAnswer": "**Demand-pull inflation** occurs when aggregate demand ($AD = C + I + G + X - M$) grows faster than the economy's productive capacity. On an AD/AS diagram, a rightward shift from $AD_1$ to $AD_2$ raises the general price level from $PL_1$ to $PL_2$ while increasing real output from $Y_1$ to $Y_2$ (creating an inflationary gap and lower unemployment).\n\nBy contrast, **cost-push inflation** arises from supply-side shocks—such as surging energy prices, supply-chain disruptions, or rising unit labor costs—that increase firms' costs of production. This shifts the short-run aggregate supply curve leftward from $SRAS_1$ to $SRAS_2$, raising the price level ($PL_1 \\rightarrow PL_2$) while simultaneously reducing real GDP ($Y_1 \\rightarrow Y_2$) and increasing unemployment—a combination known as **stagflation**.\n\nCost-push inflation creates a severe **policy dilemma** for central banks because monetary policy operates primarily through $AD$. If the central bank raises interest rates (contractionary monetary policy) to tame inflation, $AD$ shifts leftward, further depressing real GDP and worsening unemployment. Conversely, if it cuts interest rates (expansionary monetary policy) to rescue output and jobs, $AD$ shifts rightward and accelerates inflation further. Consequently, cost-push inflation is best addressed over time by supply-side policies rather than demand management alone."
+    },
+    {
+      "number": 13,
+      "paper": "Paper 1 Part (b)",
+      "marks": 15,
+      "commandTerm": "Evaluate",
+      "topicsCovered": [
+        "3.7 Supply-Side Policies",
+        "3.3 Inflation & Unemployment"
+      ],
+      "prompt": "Using real-world examples, evaluate the effectiveness of market-based supply-side policies compared to interventionist supply-side policies in achieving long-term economic growth.",
+      "markscheme": [
+        "Define **long-term economic growth** (outward shift of $LRAS$ / potential output $Y_p$) and distinguish **market-based** (deregulation, privatization, tax cuts, labor market flexibility) from **interventionist** (public education, healthcare, R&D subsidies, infrastructure) supply-side policies.",
+        "Include an **AD/AS diagram** showing $LRAS_1 \\rightarrow LRAS_2$ (and $SRAS_1 \\rightarrow SRAS_2$), increasing potential output $Y_{p1} \\rightarrow Y_{p2}$ while lowering or stabilizing the price level.",
+        "Evaluate **market-based policies**: strengthen private incentives, reduce red tape, and avoid direct public spending, but can widen income inequality (e.g., top-rate tax cuts, weaker union protections) and create natural monopoly/environmental risks if deregulation goes too far (e.g., 1980s UK/US deregulation).",
+        "Evaluate **interventionist policies**: build human and physical capital, fix positive externalities in education/R&D, and promote inclusive growth (e.g., Singapore's SkillsFuture or South Korea's R&D/infrastructure investment), but face long time lags, high fiscal opportunity costs, and risk of government failure.",
+        "Provide a balanced synthesis: market-based and interventionist policies are often complementary."
+      ],
+      "modelAnswer": "**Supply-side policies** aim to shift the economy's long-run aggregate supply ($LRAS$) curve rightward from $LRAS_1$ to $LRAS_2$, expanding potential output ($Y_{p1} \\rightarrow Y_{p2}$) without generating demand-pull inflation.\n\n**Market-based supply-side policies** rely on competitive market incentives—such as cutting corporate/income tax rates, deregulating industries, privatizing state enterprises, and increasing labor market flexibility (e.g., reducing minimum wage floors or union bargaining power). In the 1980s, reforms in the UK and US boosted entrepreneurship and labor flexibility. However, market-based policies often **widen income inequality** (regressive effects of top tax cuts and weaker worker protections), risk underinvesting in public goods, and may cause financial instability if deregulation is excessive.\n\n**Interventionist supply-side policies** use targeted government investment to correct market failures in human capital, infrastructure, and innovation. For example, **Singapore's SkillsFuture** retraining subsidies and **South Korea's** state-backed R&D and broadband infrastructure significantly raised total factor productivity. Unlike tax cuts, these policies can reduce structural unemployment and improve equity. Yet they carry **substantial fiscal costs** (opportunity cost of higher taxes or debt), suffer from **long time lags** before schools or railways boost $LRAS$, and risk **government failure** when picking winning industries.\n\n**Evaluation:** Neither approach is universally superior. Interventionist policies are essential for foundational public goods (education, green grid infrastructure) that private markets underprovide, while market-based policies ensure competitive efficiency and private investment incentives. Combining both—with strong institutional governance—yields the most sustainable long-run growth."
+    },
+    {
+      "number": 14,
+      "paper": "Paper 2",
+      "marks": 15,
+      "commandTerm": "Discuss",
+      "topicsCovered": [
+        "3.4 Inequality & Poverty",
+        "3.5 Fiscal Policy"
+      ],
+      "stimulus": "**Extract:** Country R has a Gini coefficient of $0.48$, up from $0.41$ ten years ago. To close a budget deficit, the government recently raised its Value Added Tax (VAT) from $10\\%$ to $15\\%$ on all consumer goods, while freezing cash transfers to low-income households. Meanwhile, $18\\%$ of the population lives below the national poverty line.",
+      "prompt": "Using the stimulus and economic theory:\n(a) Explain what a Gini coefficient of $0.48$ indicates, and illustrate the rise in inequality using a Lorenz curve diagram. [4 marks]\n(b) Explain why raising VAT is considered regressive and how it affects income inequality. [4 marks]\n(c) Discuss two policies Country R's government could adopt to reduce absolute poverty without severely worsening its fiscal deficit. [7 marks]",
+      "markscheme": [
+        "[4] (a) Define Gini coefficient ($0$ = perfect equality, $1$ = complete inequality; $0.48$ indicates relatively high income inequality). Draw Lorenz curve shifting outward away from the $45^\\circ$ line of equality.",
+        "[4] (b) Explain **regressive tax**: average tax rate falls as income rises because low-income households spend a higher proportion of their income on taxed essentials, reducing their post-tax disposable income share and widening inequality.",
+        "[7] (c) Discuss two targeted policies (e.g., **zero-rating/exempting basic food and medicine from VAT** while taxing luxury goods; **targeted conditional cash transfers** or **subsidized job training/education**). Evaluate fiscal cost, administrative targeting, leakage/incentive effects, and short- vs. long-run trade-offs."
+      ],
+      "modelAnswer": "**(a)** The **Gini coefficient** ($0$ to $1$) measures income inequality as the ratio of the area between the $45^\\circ$ line of perfect equality and the Lorenz curve to the total area under the $45^\\circ$ line. A rise from $0.41$ to $0.48$ indicates a **significant widening of income inequality**, illustrated by the Lorenz curve bowing further outward away from the $45^\\circ$ equality line.\n\n**(b)** A **Value Added Tax (VAT)** is an indirect tax on consumption. It is **regressive** because low-income households spend nearly $100\\%$ of their income on basic consumption, whereas high-income households save a large share. Consequently, the **average tax rate** (VAT paid divided by total income) is much higher for poor households than for wealthy ones. Raising VAT from $10\\%$ to $15\\%$ while freezing transfers lowers real disposable incomes at the bottom, increasing poverty and pushing the Gini coefficient higher.\n\n**(c)** To reduce absolute poverty while respecting fiscal constraints, Country R could:\n1. **Zero-rate basic necessities (food, utilities, medicine) under VAT and raise progressive income/luxury taxes:** This protects low-income purchasing power immediately while offsetting lost revenue by taxing higher earners and luxury consumption. *Limitation:* Rich households also buy food, creating some revenue leakage unless paired with targeted transfers.\n2. **Targeted Conditional Cash Transfers (CCTs) or vocational training:** Providing cash only to households below the poverty line—conditional on school attendance or health checkups (like Brazil's *Bolsa Família*)—costs far less than universal subsidies while breaking intergenerational poverty. *Limitation:* Requires reliable means-testing infrastructure to avoid administrative costs and exclusion errors.\n\nOverall, pairing a **progressive tax mix** with **means-tested CCTs** tackles both immediate deprivation and long-run human capital without destabilizing the budget."
+    },
+    {
+      "number": 15,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "3.1–3.2 National Income, AD/AS & Equilibrium"
+      ],
+      "prompt": "The table below shows macroeconomic data for Country Z (in billions of dollars):\n- Nominal GDP (2024): $\\$500\\text{ bn}$\n- Nominal GDP (2025): $\\$561\\text{ bn}$\n- GDP Deflator (2024, base year): $100.0$\n- GDP Deflator (2025): $110.0$\n- Net factor income from abroad (2025): $-\\$22\\text{ bn}$\n\n(a) Calculate Real GDP in 2025 (in 2024 prices). [2 marks]\n(b) Calculate the real GDP growth rate between 2024 and 2025. [2 marks]\n(c) Calculate Country Z's Nominal GNI in 2025, and explain why Nominal GNI is lower than Nominal GDP. [3 marks]\n(d) Explain one limitation of using real GDP per capita alone to measure living standards in Country Z. [3 marks]",
+      "markscheme": [
+        "[2] (a) $\\text{Real GDP}_{2025} = \\frac{561}{110.0} \\times 100 = \\$510\\text{ bn}$.",
+        "[2] (b) $\\text{Growth rate} = \\frac{510 - 500}{500} \\times 100\\% = 2.0\\%$.",
+        "[3] (c) $\\text{Nominal GNI}_{2025} = 561 + (-22) = \\$539\\text{ bn}$. Lower because income remitted abroad by foreign-owned firms/workers exceeds income earned abroad by Country Z's residents.",
+        "[3] (d) Valid limitation explained (e.g., ignores income distribution, non-market/informal activity, environmental degradation, leisure hours, or health/education outcomes)."
+      ],
+      "modelAnswer": "**(a)**\n$$\\text{Real GDP}_{2025} = \\frac{\\text{Nominal GDP}_{2025}}{\\text{GDP Deflator}_{2025}} \\times 100 = \\frac{561}{110.0} \\times 100 = \\$510\\text{ billion}$$\n\n**(b)** Since 2024 is the base year, $\\text{Real GDP}_{2024} = \\$500\\text{ billion}$:\n$$\\text{Real GDP Growth Rate} = \\frac{510 - 500}{500} \\times 100\\% = 2.0\\%$$\n\n**(c)**\n$$\\text{Nominal GNI}_{2025} = \\text{Nominal GDP}_{2025} + \\text{Net Factor Income from Abroad} = 561 - 22 = \\$539\\text{ billion}$$\nGNI is lower than GDP because profits, dividends, and wages repatriated abroad by foreign multinational firms and workers operating inside Country Z exceed the factor income earned overseas by Country Z's citizens.\n\n**(d)** Real GDP per capita is only an arithmetic average and **ignores income distribution**. If the $2.0\\%$ growth accrued mostly to high-income earners or foreign capital owners, median household living standards may have stagnated even as average output rose."
+    },
+    {
+      "number": 16,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "3.3 Inflation & Unemployment"
+      ],
+      "prompt": "Country T reports the following labor market and price data for 2025:\n- Working-age population: $40\\text{ million}$\n- Employed workers: $27.0\\text{ million}$\n- Unemployed (actively seeking work): $3.0\\text{ million}$\n- Discouraged workers (stopped looking): $1.5\\text{ million}$\n- Nominal average wage growth: $+4.5\\%$, while CPI inflation: $+6.0\\%$\n\n(a) Calculate Country T's labor force and labor force participation rate (LFPR). [3 marks]\n(b) Calculate the official unemployment rate. [2 marks]\n(c) Calculate the approximate change in real wages, and explain the impact on household purchasing power. [3 marks]\n(d) Explain how the existence of $1.5\\text{ million}$ discouraged workers affects the accuracy of the official unemployment rate. [2 marks]",
+      "markscheme": [
+        "[3] (a) Labor force $= 27.0 + 3.0 = 30.0\\text{ million}$. $\\text{LFPR} = \\frac{30.0}{40.0} \\times 100\\% = 75.0\\%$.",
+        "[2] (b) $\\text{Unemployment rate} = \\frac{3.0}{30.0} \\times 100\\% = 10.0\\%$.",
+        "[3] (c) $\\text{Real wage growth} \\approx 4.5\\% - 6.0\\% = -1.5\\%$ (exact: $\\frac{1.045}{1.06} - 1 = -1.42\\%$). Purchasing power falls because prices rose faster than nominal pay.",
+        "[2] (d) Discouraged workers are excluded from the labor force; therefore, the official $10.0\\%$ rate **understates** true labor market slack/hidden unemployment."
+      ],
+      "modelAnswer": "**(a)** Discouraged workers are not actively seeking work and are excluded from the labor force:\n$$\\text{Labor Force} = 27.0 + 3.0 = 30.0\\text{ million}$$\n$$\\text{LFPR} = \\frac{30.0}{40.0} \\times 100\\% = 75.0\\%$$\n\n**(b)**\n$$\\text{Unemployment Rate} = \\frac{3.0}{30.0} \\times 100\\% = 10.0\\%$$\n\n**(c)**\n$$\\text{Real Wage Change} \\approx 4.5\\% - 6.0\\% = -1.5\\% \\quad \\left(\\text{exact: } \\frac{1.045}{1.06} - 1 = -1.42\\%\\right)$$\nBecause CPI inflation ($6.0\\%$) exceeded nominal wage growth ($4.5\\%$), workers' **purchasing power fell**—each paycheck buys roughly $1.5\\%$ fewer goods and services.\n\n**(d)** Because the $1.5\\text{ million}$ discouraged workers are classified as outside the labor force rather than unemployed, the official $10.0\\%$ figure **understates** the true extent of joblessness and underutilized labor."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "business-hl-4-5-2-price",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-4-marketing",
+  "order": 6,
+  "syllabusCode": "4.5.2",
+  "title": "The Seven Ps: Price",
+  "sourceFile": "Business Management /Unit 4 - Marketing/Unit 4.5.2 - Price.txt",
+  "summary": "Unit 4.5.2 examines the nine IB Business Management pricing methods (AO3): Cost-plus (mark-up), Penetration, Loss leader, Predatory, and Premium pricing at SL/HL, plus Dynamic, Competitive, Contribution, and Price Elasticity of Demand (PED) pricing at HL. It evaluates appropriateness, profit/contribution impact, and legal/ethical boundaries across industries.",
+  "sections": [
+    {
+      "heading": "Core Pricing Methods: Cost-Plus, Penetration, Loss Leader, Predatory & Premium (AO3)",
+      "bullets": [
+        "**Cost-Plus (Mark-Up) Pricing**: Adds a percentage mark-up to average unit production cost (e.g., cost USD 15 with 90% mark-up = USD 28.50 selling price). Simple and guarantees positive unit contribution, especially when raw-material costs rise—but ignores competitor prices, demand elasticity, and cost-efficiency incentives.",
+        "**Penetration Pricing**: Sets a low initial price to enter a market, win rapid market share, discourage entrants, and spark word-of-mouth. Unsustainable long-term if costs rise, and risks signaling 'cheap' low quality, making later price hikes difficult.",
+        "**Loss Leader Pricing**: Prices a product *below* production cost to attract shoppers who buy higher-margin complementary items (e.g., printers/ink, supermarkets). Effective for clearing stock and brand switching, but fails if customers buy *only* the loss leader (unsuitable for single-product firms like airlines).",
+        "**Predatory Pricing**: Temporarily charging very low (even below-cost) prices to drive rivals out of the market or deter new entrants. Illegal under competition laws in many jurisdictions (e.g., EU), risks destructive price wars, and erodes quality perception.",
+        "**Premium Pricing**: Permanently charging high prices backed by luxury brand image, exclusivity, and superior quality. Delivers high margins and lower supply strain, but requires flawless quality and risks alienating price-sensitive buyers."
+      ],
+      "table": {
+        "headers": ["Pricing Method", "Core Mechanism", "Key Advantage", "Key Limitation / Risk"],
+        "rows": [
+          ["Cost-Plus (Mark-Up)", "Unit Cost $\\times (1 + \\text{mark-up})$", "Simple; guarantees margin over cost", "Ignores demand & rival pricing"],
+          ["Penetration", "Low entry price", "Rapid market share & trial", "Low margins; 'cheap' image risk"],
+          ["Loss Leader", "Below-cost anchor item", "Drives footfall to high-margin goods", "No guarantee of basket add-ons; liquidity strain"],
+          ["Predatory", "Below-cost to eliminate rivals", "Forces weaker competitors out", "Illegal in many regions; triggers price wars"],
+          ["Premium", "Permanently high price", "High unit margins; prestige signaling", "High expectations; narrow addressable market"]
+        ]
+      }
+    },
+    {
+      "heading": "HL Pricing Methods: Dynamic, Competitive, Contribution & PED (AO3, AO4)",
+      "bullets": [
+        "**Dynamic Pricing [HL]**: Flexible, real-time pricing driven by live demand, capacity, and timing (e.g., airlines, ride-hailing surge pricing, Super Bowl tickets ranging from USD 4,000 to USD 20,000). Maximizes revenue across fluctuating PED, though consumers may perceive surge pricing as unfair.",
+        "**Competitive Pricing [HL]**: Setting prices above, similar to (going-rate), or below direct rivals. Essential in oligopolies/homogeneous markets, though price matching can squeeze margins.",
+        "**Contribution Pricing [HL]**: Sets price above **variable cost** so each unit earns positive **unit contribution** ($P - VC$) toward fixed costs and break-even, enabling informed special-order or off-peak pricing decisions.",
+        "**Price Elasticity of Demand (PED) Pricing [HL]**: Measures responsiveness of quantity demanded to price changes—governed by **substitutes**, **income proportion**, **time**, **durability**, **habit/fashion**, and **necessity**. If $|\\text{PED}| < 1$ (**inelastic**), raising price increases total revenue; if $|\\text{PED}| > 1$ (**elastic**), lowering price increases total revenue."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Unit Contribution & Break-Even",
+      "definition": "Unit contribution is selling price minus variable cost per unit; break-even output equals fixed costs divided by unit contribution.",
+      "formula": "\\text{Unit Contribution} = P - VC \\qquad \\text{Break-Even} = \\frac{\\text{Fixed Costs}}{P - VC}"
+    },
+    {
+      "term": "Price Elasticity of Demand (PED)",
+      "definition": "A measure of how responsive quantity demanded is to a change in price ($|\\text{PED}| > 1$ elastic; $|\\text{PED}| < 1$ inelastic).",
+      "formula": "\\text{PED} = \\frac{\\%\\Delta Q_d}{\\%\\Delta P}"
+    },
+    {
+      "term": "Predatory vs. Loss Leader Pricing",
+      "definition": "Loss leader pricing sells one item below cost to boost profits on complementary items; predatory pricing sells below cost specifically to eliminate competitors and is often illegal."
+    },
+    {
+      "term": "Dynamic Pricing [HL]",
+      "definition": "Adjusting prices flexibly in real time based on demand surges, remaining capacity, customer willingness to pay, or time of purchase."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Pricing Strategy Selection & PED Revenue Rule",
+      "caption": "Mapping the 9 pricing methods by strategic objective alongside the HL Price Elasticity of Demand (PED) revenue decision rule.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"260\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Pricing Methods &amp; HL Elasticity Rule</text><rect x=\"20\" y=\"42\" width=\"175\" height=\"118\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"107\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e40af\">Cost-Based</text><text x=\"107\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Cost-Plus (Mark-up)</text><text x=\"107\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Contribution [HL]</text><text x=\"107\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Ensures P &gt; VC or ATC</text><rect x=\"212\" y=\"42\" width=\"175\" height=\"118\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"299\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#92400e\">Competition / Entry</text><text x=\"299\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Penetration</text><text x=\"299\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Loss Leader</text><text x=\"299\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Predatory (Often Illegal)</text><text x=\"299\" y=\"138\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Competitive [HL]</text><rect x=\"405\" y=\"42\" width=\"175\" height=\"118\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"492\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#166534\">Market / Value-Based</text><text x=\"492\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Premium (Prestige)</text><text x=\"492\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Dynamic / Surge [HL]</text><text x=\"492\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• PED Pricing [HL]</text><rect x=\"20\" y=\"176\" width=\"560\" height=\"66\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" rx=\"6\"/><text x=\"300\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">HL Price Elasticity of Demand (PED) Revenue Rule</text><text x=\"165\" y=\"222\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#1e40af\">Inelastic (0 &lt; |PED| &lt; 1): Raise Price → Revenue ↑</text><text x=\"435\" y=\"222\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#166534\">Elastic (|PED| &gt; 1): Lower Price → Revenue ↑</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Airlines: Dynamic Pricing vs. Loss Leader Pricing",
+      "meta": "Aviation Industry | AO3 Appropriateness",
+      "context": "Airlines adjust ticket prices daily based on booking window, seasonality, and remaining seats (dynamic pricing), whereas they avoid loss leader pricing.",
+      "impact": "Dynamic pricing captures high willingness-to-pay from last-minute business travelers while filling off-peak seats; loss leader pricing fails because airlines essentially sell one core service (air travel) with relatively inelastic demand."
+    },
+    {
+      "title": "Tokyo Shibaura Electric Co. & Elastic Flash Memory",
+      "meta": "Semiconductors | PED Application [HL]",
+      "context": "Despite a 60% fall in flash memory chip prices amid intense competition from Samsung, Sony, Intel, and Fujitsu, Tokyo Shibaura's profits surged by nearly 76%.",
+      "impact": "Demonstrates price-elastic demand ($|\\text{PED}| > 1$): lower prices drove a more-than-proportionate increase in unit volume and revenue."
+    }
+  ],
+  "examTips": [
+    "Never write 'raising price increases profit'—always qualify with **PED** (if demand is elastic, raising price cuts total revenue) and **costs**.",
+    "Distinguish **Cost-Plus** (adds mark-up to *average total cost*) from **Contribution Pricing** (sets price above *variable cost* to cover fixed costs toward break-even).",
+    "For **Predatory Pricing**, explicitly mention its **anti-competitive/illegal status** (e.g., EU competition law) and the risk of retaliatory **price wars**."
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "econ-hl-3-3-inflation-unemployment",
+  "subject": "econ-hl",
+  "unitId": "econ-hl-unit-3-macro",
+  "order": 2,
+  "syllabusCode": "3.3",
+  "title": "Macroeconomic Objectives: Inflation, Unemployment & Growth",
+  "sourceFile": "extracted/econ-hl__macro__inflation-unemployment-3-3.txt",
+  "summary": "Low and steady inflation (typically 2–3%), low unemployment, and sustainable economic growth are central macroeconomic objectives. Inflation is measured via weighted Consumer Price Indices (CPI) and driven by demand-pull (excess AD) or cost-push (leftward SRAS shocks) pressures, whereas 'bad' deflation from falling AD triggers deferred consumption and debt-deflation spirals. Unemployment comprises the natural rate of unemployment (structural, frictional, and seasonal) plus cyclical (demand-deficient) unemployment. At HL, the Short-Run Phillips Curve (SRPC) captures the AD-driven trade-off between inflation and unemployment, while the vertical Long-Run Phillips Curve (LRPC) anchors the economy at the Natural Rate of Unemployment (NRU).",
+  "sections": [
+    {
+      "heading": "1. Inflation, CPI & Deflation",
+      "bullets": [
+        "**Inflation**: A persistent increase in the average price level over time (distinct from a one-off price rise). **Disinflation** is a falling *rate* of inflation (e.g., 4% to 2%); **hyperinflation** exceeds 50% per month.",
+        "**Measuring CPI & Limitations**: The **Consumer Price Index (CPI)** tracks a weighted basket of typical household goods. Limitations include: ignores substitution bias, varies across income groups (food inflation hits the poor harder), omits quality improvements, has poor cross-country comparability, and excludes volatile energy/food in **core inflation**.",
+        "**[HL] Weighted Price Index**: $\\text{CPI}_t = \\sum (\\text{Weight}_i \\times \\text{Index}_{i,t})$, and $\\text{Inflation Rate} = \\frac{\\text{CPI}_2 - \\text{CPI}_1}{\\text{CPI}_1} \\times 100$.",
+        "**Causes of Inflation**: **Demand-pull inflation** arises from rightward $AD$ shifts creating an inflationary gap ($Y > Y_f$). **Cost-push inflation** arises from rising production costs (wages, oil, imported inputs) shifting $SRAS$ leftward—producing **stagflation** (higher APL + lower rGDP + higher unemployment). Together they can trigger an **inflationary spiral**.",
+        "**Winners & Losers**: **Winners** include borrowers (lower real debt burden), asset owners (housing/gold), and workers with strong bargaining power or index-linked pay. **Losers** include pensioners/fixed-income earners, savers (negative real interest rates), cash holders, and exporters (reduced international competitiveness).",
+        "**'Good' vs. 'Bad' Deflation**: **Good deflation** stems from supply-side productivity gains shifting $LRAS$ right (lower APL, higher rGDP). **Bad deflation** stems from falling $AD$ (lower APL, lower rGDP, higher unemployment), raising the real value of debt, encouraging **deferred consumption**, and risking a **deflationary spiral** where monetary policy loses traction."
+      ]
+    },
+    {
+      "heading": "2. Unemployment: Measurement, Costs & Types",
+      "bullets": [
+        "**Definition & Formula**: The **labor force** includes all employed workers plus working-age people actively seeking work. $\\text{Unemployment Rate} = \\frac{\\text{Number Unemployed}}{\\text{Labor Force}} \\times 100$.",
+        "**Hidden Unemployment & Disparities**: Official statistics understate joblessness by excluding **discouraged workers**, **underemployed** part-time workers wanting full-time hours, overqualified workers, and informal-sector workers. Aggregates also mask regional, gender, ethnic, and youth ($<25$) disparities.",
+        "**Costs of High Unemployment**: **Economic** (lost rGDP, lower tax revenue, higher benefit outlays/budget deficits, wider inequality); **Social** (crime, homelessness, unrest); **Personal** (indebtedness, mental health, family stress).",
+        "**Natural Rate of Unemployment (NRU)**: $NRU = \\text{Structural} + \\text{Frictional} + \\text{Seasonal}$ unemployment. **Structural** arises from skills mismatches (automation/deindustrialization), geographic immobility, or **labor market rigidities** (minimum wages, strong unions, employment protection). **Frictional** occurs as workers transition between jobs; **seasonal** reflects predictable seasonal demand shifts (tourism, agriculture).",
+        "**Cyclical (Demand-Deficient) Unemployment**: Caused by a recessionary downturn ($AD$ falling). Because wages are **sticky downward** at $W_e$, firms lay off workers ($Q_e - Q_1$) rather than cutting wages."
+      ],
+      "table": {
+        "headers": ["Type of Unemployment", "Root Cause", "Part of NRU?", "Appropriate Policy"],
+        "rows": [
+          ["**Cyclical**", "Deficient Aggregate Demand (recession)", "No", "Expansionary fiscal/monetary policy ($AD \\uparrow$)"],
+          ["**Structural**", "Skills/geographic mismatch or labor rigidities", "Yes", "Retraining, education, labor market deregulation"],
+          ["**Frictional**", "Imperfect information during job search", "Yes", "Job portals, reducing search frictions"],
+          ["**Seasonal**", "Periodic/weather-dependent industry demand", "Yes", "Off-season retraining, income support"]
+        ]
+      }
+    },
+    {
+      "heading": "3. [HL] The Phillips Curve: Short-Run Trade-Off vs. Long-Run NRU",
+      "bullets": [
+        "**Short-Run Phillips Curve (SRPC)**: Shows an **inverse trade-off** between inflation and unemployment when $AD$ fluctuates. Rising $AD$ moves the economy up/left along $SRPC$ (lower unemployment, higher inflation); falling $AD$ moves it down/right (higher unemployment, lower inflation).",
+        "**Stagflation & SRPC Shifts**: Adverse supply shocks (cost-push inflation) shift $SRPC$ **outward/right**, causing **both** higher inflation and higher unemployment simultaneously.",
+        "**Long-Run Phillips Curve (LRPC)**: New Classical economists argue there is **no long-run trade-off** between inflation and unemployment. As workers adjust inflation expectations upward, $SRPC$ shifts back to the vertical **LRPC** at the **Natural Rate of Unemployment (NRU)**."
+      ]
+    },
+    {
+      "heading": "4. Economic Growth: Short-Term vs. Long-Term",
+      "bullets": [
+        "**Formula**: $\\text{Economic Growth Rate} = \\frac{\\text{Real GDP}_2 - \\text{Real GDP}_1}{\\text{Real GDP}_1} \\times 100$.",
+        "**Actual vs. Potential Growth**: **Short-term (actual) growth** moves an economy from inside its PPC closer to the boundary via higher $AD$ or $SRAS$. **Long-term (potential) growth** shifts the PPC and $LRAS$ outward via more/better factors of production (human capital, technology, infrastructure).",
+        "**Evaluation**: Benefits include higher incomes, lower cyclical unemployment, higher tax revenues, and technological progress; costs include potential income inequality, structural unemployment, environmental degradation, and reduced leisure/quality of life."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Inflation & Disinflation",
+      "definition": "Inflation is a persistent increase in the average price level over time. Disinflation is a decrease in the rate of inflation (prices still rise, but more slowly).",
+      "formula": "\\text{Inflation Rate} = \\frac{\\text{CPI}_2 - \\text{CPI}_1}{\\text{CPI}_1} \\times 100"
+    },
+    {
+      "term": "Stagflation",
+      "definition": "A macroeconomic condition combining stagnant/falling real GDP, high unemployment, and high inflation, typically caused by a negative supply shock (leftward SRAS shift)."
+    },
+    {
+      "term": "Natural Rate of Unemployment (NRU)",
+      "definition": "The equilibrium unemployment rate when the economy operates at full-employment potential output (Yf), consisting of structural, frictional, and seasonal unemployment."
+    },
+    {
+      "term": "Short-Run Phillips Curve (SRPC) (HL)",
+      "definition": "A curve illustrating the inverse short-run relationship between the inflation rate and the unemployment rate resulting from shifts in Aggregate Demand."
+    },
+    {
+      "term": "Long-Run Phillips Curve (LRPC) (HL)",
+      "definition": "A vertical line at the Natural Rate of Unemployment (NRU) showing no long-run trade-off between inflation and unemployment."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "HL: Short-Run & Long-Run Phillips Curve (Trade-Off vs. Stagflation)",
+      "caption": "AD shifts move the economy along SRPC1 (inverse trade-off between A and B). A supply shock (cost-push) shifts SRPC1 outward to SRPC2 (stagflation). LRPC is vertical at NRU.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Short-Run &amp; Long-Run Phillips Curve (HL)</text><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"280\" x2=\"500\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"80,40 76,50 84,50\" fill=\"#0f172a\"/><polygon points=\"506,280 496,276 496,284\" fill=\"#0f172a\"/><text x=\"68\" y=\"294\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"35\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,160)\" text-anchor=\"middle\">Inflation Rate (%)</text><text x=\"290\" y=\"306\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Unemployment Rate (%)</text><line x1=\"245\" y1=\"50\" x2=\"245\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2.6\"/><path d=\"M 125 85 Q 200 225 400 250\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><path d=\"M 190 65 Q 265 205 460 225\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><circle cx=\"245\" cy=\"208\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"165\" cy=\"145\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"315\" cy=\"238\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"245\" cy=\"145\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"275\" y1=\"165\" x2=\"320\" y2=\"145\" stroke=\"#dc2626\" stroke-width=\"2\"/><polygon points=\"325,143 316,142 319,150\" fill=\"#dc2626\"/><text x=\"245\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">LRPC</text><text x=\"245\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0f172a\">NRU</text><text x=\"405\" y=\"254\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">SRPC1</text><text x=\"465\" y=\"229\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">SRPC2</text><text x=\"152\" y=\"139\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">B</text><text x=\"255\" y=\"202\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">A</text><text x=\"318\" y=\"230\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">C</text><text x=\"254\" y=\"141\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#dc2626\">Stagflation</text></svg>"
+    },
+    {
+      "title": "Labor Market Diagrams: Cyclical vs. Structural Unemployment",
+      "caption": "Left: Falling labor demand (DL1 to DL2) with sticky wages (We) creates cyclical unemployment (Q1 - Qe). Right: A minimum wage (Wmin > We) creates structural unemployment (Qs - Qd).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"142\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Cyclical Unemployment (Sticky Wages)</text><line x1=\"45\" y1=\"45\" x2=\"45\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"45\" y1=\"275\" x2=\"260\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"24\" y=\"160\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 24,160)\" text-anchor=\"middle\">Wage Rate (W)</text><text x=\"152\" y=\"298\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Quantity of Labor</text><line x1=\"75\" y1=\"245\" x2=\"235\" y2=\"75\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"85\" y1=\"75\" x2=\"240\" y2=\"240\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"55\" y1=\"115\" x2=\"200\" y2=\"270\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"45\" y1=\"157\" x2=\"160\" y2=\"157\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"95\" y1=\"157\" x2=\"95\" y2=\"275\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"160\" y1=\"157\" x2=\"160\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"22\" y=\"161\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">We</text><text x=\"95\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">Q1</text><text x=\"160\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Qe</text><text x=\"128\" y=\"312\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#dc2626\">Cyclical Unemp. = Qe - Q1</text><text x=\"236\" y=\"76\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#16a34a\">SL</text><text x=\"240\" y=\"245\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#2563eb\">DL1</text><text x=\"202\" y=\"268\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#dc2626\">DL2</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"305\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"420\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Structural (Minimum Wage Rigidity)</text><line x1=\"320\" y1=\"45\" x2=\"320\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"275\" x2=\"535\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"299\" y=\"160\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 299,160)\" text-anchor=\"middle\">Wage Rate (W)</text><text x=\"428\" y=\"298\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Quantity of Labor</text><line x1=\"340\" y1=\"250\" x2=\"515\" y2=\"70\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"340\" y1=\"70\" x2=\"515\" y2=\"250\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"320\" y1=\"125\" x2=\"520\" y2=\"125\" stroke=\"#7c3aed\" stroke-width=\"2.2\"/><line x1=\"393\" y1=\"125\" x2=\"393\" y2=\"275\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"462\" y1=\"125\" x2=\"462\" y2=\"275\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"286\" y=\"129\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#7c3aed\">Wmin</text><text x=\"296\" y=\"164\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">We</text><text x=\"393\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Qd</text><text x=\"462\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Qs</text><text x=\"428\" y=\"312\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#7c3aed\">Structural Unemp. = Qs - Qd</text><text x=\"518\" y=\"75\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#16a34a\">SL</text><text x=\"518\" y=\"255\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#2563eb\">DL</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Venezuela's Hyperinflation Crisis",
+      "meta": "Venezuela · 2018–2021",
+      "context": "Collapsing oil revenues and central bank monetization of fiscal deficits caused Venezuela's money supply to explode, pushing monthly inflation far above the 50% hyperinflation threshold (annual inflation exceeded 1,000,000% in 2018).",
+      "impact": "Cash lost virtually all purchasing power, wiping out savings and forcing widespread informal dollarization."
+    },
+    {
+      "title": "Japan's 'Lost Decades' & Deflationary Psychology",
+      "meta": "Japan · 1995–2013",
+      "context": "Following an asset-price bubble collapse, weak domestic AD caused persistent mild deflation in Japan, encouraging households to defer consumption and firms to hoard cash.",
+      "impact": "Real GDP growth stagnated for nearly two decades even with near-zero interest rates, illustrating policy ineffectiveness during a deflationary spiral."
+    },
+    {
+      "title": "U.S. Post-Pandemic Inflation & Phillips Curve Dynamics",
+      "meta": "United States · 2021–2023",
+      "context": "Strong fiscal/monetary stimulus combined with tight labor markets (unemployment below 4%) and global supply bottlenecks pushed U.S. CPI inflation to 9.1% in June 2022 before disinflation brought it near 3% in 2023–2024.",
+      "impact": "Demonstrated both AD-driven movement up the SRPC and supply-shock outward shifts of the SRPC."
+    }
+  ],
+  "examTips": [
+    "Never confuse **disinflation** (inflation rate falling from 6% to 3%, meaning prices still rise) with **deflation** (a negative inflation rate, meaning average prices fall).",
+    "In **HL Paper 3** weighted CPI questions, multiply each category's index by its percentage weight (as a decimal), sum to get the aggregate CPI, and then compute percentage change.",
+    "Always pair a **Phillips Curve** diagram with an **AD/AS** diagram when explaining movements along vs. shifts of the SRPC—AD shifts move *along* SRPC, whereas SRAS shocks *shift* SRPC."
+  ]
+}

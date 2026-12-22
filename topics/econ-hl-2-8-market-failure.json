@@ -1,0 +1,135 @@
+{
+  "id": "econ-hl-2-8-market-failure",
+  "subject": "econ-hl",
+  "unitId": "econ-hl-unit-2-micro",
+  "order": 4,
+  "syllabusCode": "2.4, 2.8–2.10",
+  "title": "Market Failure, Externalities, Public Goods & Behavioral Economics",
+  "sourceFile": "extracted/econ-hl__micro__market-failure-2-4-2-8-2-10-1.txt",
+  "summary": "Market failure occurs when free markets fail to allocate resources efficiently (MSB ≠ MSC). Externalities create divergence between private and social costs or benefits, leading to overproduction/overconsumption of demerit goods and common pool resources or underproduction/underconsumption of merit goods. Public goods are non-rivalrous and non-excludable, causing complete market failure via the free-rider problem. At HL, asymmetric information (adverse selection and moral hazard) and behavioral economics (bounded rationality, cognitive biases, choice architecture, nudges, and non-profit-maximizing firm objectives) further explain real-world market inefficiencies.",
+  "sections": [
+    {
+      "heading": "1. Externalities: Negative & Positive (2.8)",
+      "bullets": [
+        "**Externality**: A spillover effect on an uninvolved third party resulting from production or consumption, creating a divergence between private and social costs or benefits.",
+        "**Negative Externality of Consumption (Demerit Goods)**: $MPB > MSB$ (e.g., cigarettes, alcohol, petrol cars). The free market overconsumes at $Q_m > Q^*$ where $MSB = MSC$, creating a **welfare loss** triangle pointing **left** toward $Q^*$ (representing healthcare burdens, pollution cleanup, and lost productivity).",
+        "**Negative Externality of Production**: $MSC > MPC$ (e.g., coal power, factory water pollution, overfishing). Producers ignore external costs, overproducing at $Q_m > Q^*$, creating a **welfare loss** triangle pointing **left** toward $Q^*$.",
+        "**Positive Externality of Consumption (Merit Goods)**: $MSB > MPB$ (e.g., education, vaccinations, public transit). The free market underconsumes at $Q_m < Q^*$, leaving a **potential welfare gain** triangle pointing **right** toward $Q^*$.",
+        "**Positive Externality of Production**: $MPC > MSC$ (e.g., bee-pollinating fruit orchards, open-source software, on-the-job worker training). The free market underproduces at $Q_m < Q^*$, leaving a **potential welfare gain** triangle pointing **right** toward $Q^*$."
+      ],
+      "table": {
+        "headers": ["Externality Type", "Curve Divergence", "Market Outcome ($Q_m$ vs. $Q^*$)", "Policy Tools"],
+        "rows": [
+          ["**Negative Consumption**", "$MPB > MSB$ ($MSC = MPC$)", "Overconsumption ($Q_m > Q^*$)", "Indirect taxes, regulation/bans, awareness campaigns, nudges (HL)"],
+          ["**Negative Production**", "$MSC > MPC$ ($MSB = MPB$)", "Overproduction ($Q_m > Q^*$)", "Carbon/Pigouvian taxes, tradable permits (cap-and-trade), command-and-control"],
+          ["**Positive Consumption**", "$MSB > MPB$ ($MSC = MPC$)", "Underconsumption ($Q_m < Q^*$)", "Subsidies, direct provision, compulsory legislation, awareness"],
+          ["**Positive Production**", "$MPC > MSC$ ($MSB = MPB$)", "Underproduction ($Q_m < Q^*$)", "Producer subsidies, state-funded R&D / training programs"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Common Pool Resources & Policy Evaluation (2.8)",
+      "bullets": [
+        "**Common Pool Resources (CPRs)**: Natural resources that are **rivalrous** (one user's extraction reduces availability for others) yet **non-excludable** (no private property rights to prevent access), such as ocean fisheries, forests, aquifers, and the atmosphere.",
+        "**Tragedy of the Commons**: Because no single user owns the resource, individuals face incentives to extract as much as possible before others do, causing rapid depletion and sustainability failure.",
+        "**Carbon Taxes vs. Tradable Permits**: **Producer taxes** internalize the external cost by shifting $MPC$ up toward $MSC$, raising revenue, though exact pollution reduction depends on elasticities. **Tradable permits (cap-and-trade)** fix the total pollution cap and allow low-abatement-cost firms to sell surplus permits to high-cost firms, creating market incentives to innovate—though over-allocation of permits can depress permit prices.",
+        "**Command-and-Control Regulation**: Laws, bans, and emissions standards directly restrict harmful behavior, but face high monitoring costs, potential parallel markets, and **regulatory capture** by industry lobbies."
+      ]
+    },
+    {
+      "heading": "3. Public Goods & The Free-Rider Problem (2.9)",
+      "bullets": [
+        "**Two Defining Characteristics**: Pure **public goods** are **non-rivalrous** (one person's consumption does not reduce another's) and **non-excludable** (impossible or prohibitively costly to prevent non-payers from benefiting)—e.g., national defense, street lighting, lighthouses, flood barriers.",
+        "**Free-Rider Problem**: Because individuals can benefit without paying, private firms cannot charge a price or earn profit, leading to **complete market failure** (zero private provision).",
+        "**Quasi-Public Goods**: Goods that exhibit partial rivalry or partial excludability (e.g., uncongested toll roads, park benches, public transit).",
+        "**Provision**: Financed via **taxation** and supplied through **direct government provision** or **public-private partnerships (PPPs)**."
+      ]
+    },
+    {
+      "heading": "4. [HL] Asymmetric Information (2.10)",
+      "bullets": [
+        "**Asymmetric Information**: Occurs when one party to a transaction possesses more or better information than the other, preventing markets from clearing efficiently.",
+        "**Adverse Selection (Pre-Transaction)**: Hidden information before a deal leads to poor market outcomes. In **Akerlof's 'Market for Lemons'**, buyers cannot distinguish good used cars from faulty ones, pushing average prices down and driving high-quality cars out of the market. In **health insurance**, high-risk individuals hide conditions, raising premiums and pricing out healthy buyers.",
+        "**Moral Hazard (Post-Transaction)**: Hidden action after a deal occurs when one party takes greater risks because another party bears the downside cost—e.g., reckless driving with full rental insurance, shirking by salaried employees, or **'too-big-to-fail' banks** issuing risky subprime mortgages in 2007–2008 expecting government bailouts."
+      ]
+    },
+    {
+      "heading": "5. [HL] Behavioral Economics: Consumer & Producer Behavior (2.4)",
+      "bullets": [
+        "**Critique of Neoclassical Rationality**: Classical theory (Adam Smith) assumes perfect information and utility maximization. Behavioral economists (Thaler & Sunstein) show consumers face **bounded rationality** (cognitive/information limits), **bounded self-control** (giving in to temptation), and **bounded selfishness** (altruism, fairness).",
+        "**Cognitive Biases**: **Rule of thumb (heuristics)**, **anchoring** (relying on an initial reference price like 'was P700, now P400'), **framing** ('90% fat-free' vs. '10% fat'), **availability bias**, **herd behavior / FOMO**, **status quo / inertia**, **loss aversion** (pain of loss outweighs equal gain), and **hyperbolic discounting** (preferring immediate gratification over larger long-term rewards).",
+        "**Choice Architecture & Nudge Theory**: **Choice architecture** shapes decisions via how options are presented (e.g., default browser settings, supermarket checkout candy, mandated organ-donor choice). **Nudges** (*libertarian paternalism*) steer people toward better choices without banning options or imposing financial penalties (e.g., healthy cafeteria placement, opt-out pensions, graphic cigarette warnings).",
+        "**Alternative Producer Objectives**: Beyond pure **profit maximization**, real-world firms pursue **Corporate Social Responsibility (CSR)** (ethical/green sourcing), **satisficing** (pursuing 'good enough' profit alongside lifestyle/values, e.g., Chick-fil-A closing Sundays), and **market share / growth maximization** (e.g., Jollibee reinvesting early profits into rapid international expansion)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Market Failure",
+      "definition": "The inability of an unregulated free market to allocate resources efficiently, resulting in allocative inefficiency (MSB ≠ MSC) and a loss of community surplus."
+    },
+    {
+      "term": "Negative Externality",
+      "definition": "An external cost imposed on an uninvolved third party by production (MSC > MPC) or consumption (MPB > MSB), leading to overproduction or overconsumption."
+    },
+    {
+      "term": "Common Pool Resources (CPRs)",
+      "definition": "Natural resources that are rivalrous in consumption but non-excludable, making them vulnerable to overexploitation (Tragedy of the Commons)."
+    },
+    {
+      "term": "Public Good",
+      "definition": "A good that is both non-rivalrous and non-excludable, causing the free-rider problem and complete non-provision by the private market."
+    },
+    {
+      "term": "Adverse Selection (HL)",
+      "definition": "A pre-transaction form of asymmetric information where hidden characteristics cause high-risk or low-quality participants to dominate the market."
+    },
+    {
+      "term": "Moral Hazard (HL)",
+      "definition": "A post-transaction form of asymmetric information where an insulated party takes excessive risks because another party bears the cost of failure."
+    },
+    {
+      "term": "Nudge Theory (HL)",
+      "definition": "Designing choice architecture to gently steer individuals toward welfare-improving decisions without removing freedom of choice or imposing bans/fines."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Negative Externalities of Production & Consumption",
+      "caption": "In both negative production (MSC > MPC) and negative consumption (MPB > MSB) externalities, free-market output Qm exceeds socially optimal Q*, creating welfare loss pointing left.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"142\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Negative Production Externality</text><polygon points=\"148,158 182,126 182,188\" fill=\"#fca5a5\" opacity=\"0.85\"/><line x1=\"45\" y1=\"45\" x2=\"45\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"45\" y1=\"275\" x2=\"260\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"25\" y=\"160\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 25,160)\" text-anchor=\"middle\">Price / Cost</text><text x=\"152\" y=\"298\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Quantity</text><line x1=\"60\" y1=\"80\" x2=\"240\" y2=\"240\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"60\" y1=\"255\" x2=\"230\" y2=\"100\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"60\" y1=\"205\" x2=\"215\" y2=\"65\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"148\" y1=\"158\" x2=\"148\" y2=\"275\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"182\" y1=\"188\" x2=\"182\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"148\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">Q*</text><text x=\"182\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Qm</text><text x=\"170\" y=\"161\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#991b1b\">DWL</text><text x=\"236\" y=\"245\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#2563eb\">MPB=MSB</text><text x=\"232\" y=\"104\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#16a34a\">MPC</text><text x=\"216\" y=\"65\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">MSC</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"305\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"420\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Negative Consumption Externality</text><polygon points=\"420,162 454,132 454,192\" fill=\"#fca5a5\" opacity=\"0.85\"/><line x1=\"320\" y1=\"45\" x2=\"320\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"275\" x2=\"535\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"300\" y=\"160\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 300,160)\" text-anchor=\"middle\">Price / Benefit</text><text x=\"428\" y=\"298\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Quantity</text><line x1=\"335\" y1=\"245\" x2=\"515\" y2=\"80\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"345\" y1=\"65\" x2=\"515\" y2=\"220\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"335\" y1=\"115\" x2=\"490\" y2=\"255\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"420\" y1=\"162\" x2=\"420\" y2=\"275\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"454\" y1=\"132\" x2=\"454\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"420\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">Q*</text><text x=\"454\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Qm</text><text x=\"442\" y=\"165\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#991b1b\">DWL</text><text x=\"515\" y=\"76\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#16a34a\">MPC=MSC</text><text x=\"515\" y=\"225\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#2563eb\">MPB</text><text x=\"492\" y=\"258\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">MSB</text></svg>"
+    },
+    {
+      "title": "Positive Externalities of Consumption & Production",
+      "caption": "In both positive consumption (MSB > MPB) and positive production (MPC > MSC) externalities, free-market output Qm falls short of Q*, creating potential welfare gain pointing right.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"142\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Positive Consumption Externality</text><polygon points=\"146,188 146,126 182,158\" fill=\"#bbf7d0\" opacity=\"0.85\"/><line x1=\"45\" y1=\"45\" x2=\"45\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"45\" y1=\"275\" x2=\"260\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"25\" y=\"160\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 25,160)\" text-anchor=\"middle\">Price / Benefit</text><text x=\"152\" y=\"298\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Quantity</text><line x1=\"60\" y1=\"245\" x2=\"240\" y2=\"80\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"60\" y1=\"115\" x2=\"215\" y2=\"255\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"80\" y1=\"65\" x2=\"245\" y2=\"215\" stroke=\"#0d9488\" stroke-width=\"2.2\"/><line x1=\"146\" y1=\"188\" x2=\"146\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"182\" y1=\"158\" x2=\"182\" y2=\"275\" stroke=\"#0d9488\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"146\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Qm</text><text x=\"182\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0d9488\">Q*</text><text x=\"158\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" font-weight=\"bold\" fill=\"#14532d\">Gain</text><text x=\"236\" y=\"76\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#16a34a\">MPC=MSC</text><text x=\"216\" y=\"260\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#2563eb\">MPB</text><text x=\"246\" y=\"218\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0d9488\">MSB</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"305\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"420\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Positive Production Externality</text><polygon points=\"420,128 420,192 454,158\" fill=\"#bbf7d0\" opacity=\"0.85\"/><line x1=\"320\" y1=\"45\" x2=\"320\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"275\" x2=\"535\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"300\" y=\"160\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 300,160)\" text-anchor=\"middle\">Price / Cost</text><text x=\"428\" y=\"298\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Quantity</text><line x1=\"335\" y1=\"80\" x2=\"515\" y2=\"240\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"335\" y1=\"205\" x2=\"490\" y2=\"65\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"335\" y1=\"255\" x2=\"515\" y2=\"100\" stroke=\"#0d9488\" stroke-width=\"2.2\"/><line x1=\"420\" y1=\"128\" x2=\"420\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"454\" y1=\"158\" x2=\"454\" y2=\"275\" stroke=\"#0d9488\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"420\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Qm</text><text x=\"454\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0d9488\">Q*</text><text x=\"432\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" font-weight=\"bold\" fill=\"#14532d\">Gain</text><text x=\"512\" y=\"245\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#2563eb\">MPB=MSB</text><text x=\"492\" y=\"65\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#16a34a\">MPC</text><text x=\"516\" y=\"104\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0d9488\">MSC</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "EU Emissions Trading System (EU ETS) Cap-and-Trade",
+      "meta": "European Union · 2005–2024",
+      "context": "To address negative production externalities from industrial greenhouse gas emissions, the EU caps total emissions and auctions tradable carbon allowances, pushing permit prices above €60–€90/tonne in 2022–2024.",
+      "impact": "Power-sector emissions fell over 40% since 2005 as firms internalized carbon costs (MPC shifting toward MSC) and invested in renewables."
+    },
+    {
+      "title": "2008 Subprime Mortgage Crisis & Moral Hazard",
+      "meta": "United States · 2007–2009",
+      "context": "Commercial and investment banks issued high-risk subprime mortgages and securitized them to outside investors, taking excessive risk under the expectation of federal bailouts.",
+      "impact": "When housing prices fell, systemic defaults triggered the 2008 Global Financial Crisis and massive taxpayer-funded bailouts—a textbook illustration of asymmetric information and moral hazard."
+    },
+    {
+      "title": "Singapore & UK Opt-Out / Nudge Public Health & Pension Schemes",
+      "meta": "United Kingdom · 2012–2024",
+      "context": "The UK introduced automatic workplace pension enrollment (opt-out rather than opt-in), leveraging status quo bias and inertia via choice architecture without mandating participation.",
+      "impact": "Workplace pension participation surged from ~55% to over 88%, demonstrating how behavioral nudges can correct bounded self-control and hyperbolic discounting."
+    }
+  ],
+  "examTips": [
+    "Use the **arrow-direction rule** for externality triangles: negative externalities point **left** (from $Q_m$ back to $Q^*$, representing welfare loss); positive externalities point **right** (from $Q_m$ out to $Q^*$, representing potential welfare gain).",
+    "Always explain **what the welfare loss/gain means in real terms** (e.g., NHS healthcare costs for smoking, or higher productivity from education) rather than just naming the triangle.",
+    "For HL behavioral economics questions, link a specific **cognitive bias** (e.g., hyperbolic discounting or availability bias) to a concrete **nudge** or **choice architecture** intervention, and evaluate it against traditional taxes or bans."
+  ]
+}

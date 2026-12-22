@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#faf9f5" />
+  <title>IB Diploma Revision Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="triage.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-left">
+      <button id="sidebarToggle" class="pill-btn menu-btn" aria-label="Show or hide contents" aria-expanded="false">
+        <svg class="btn-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <path d="M2.5 4.5h11M2.5 8h8M2.5 11.5h11" />
+        </svg>
+        <span>Topics</span>
+      </button>
+      <button id="homeBtn" class="wordmark" title="Back to the start page">
+        <svg class="brand-mark" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 19c4-1 8-5 11-11 1.4-2.8 3-4 3-4s-3 .2-6 1.5C7 8 4 12.5 5 19Z" />
+          <path d="M5 19c2.5-2.5 5.5-5.5 9-9" />
+        </svg>
+        <span class="wordmark-main">IB Diploma</span>
+        <span class="wordmark-sub">Revision Atlas</span>
+      </button>
+    </div>
+
+    <div id="mobileSearchBar" class="masthead-search">
+      <label class="visually-hidden" for="searchInput">Search</label>
+      <svg class="search-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="4.8" /><path d="M10.8 10.8l3.2 3.2" /></svg>
+      <input id="searchInput" type="search" placeholder="Search topics and terms" autocomplete="off" />
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      <button id="mobileSearchClose" class="mobile-search-close" type="button" aria-label="Close search">Close</button>
+      <div id="searchResults" class="search-results hidden" role="listbox"></div>
+    </div>
+
+    <nav class="masthead-actions" aria-label="Page tools">
+      <button id="mobileSearchBtn" class="pill-btn icon-only mobile-search-btn" type="button" aria-label="Search topics and terms" aria-expanded="false">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="4.8" /><path d="M10.8 10.8l3.2 3.2" /></svg>
+      </button>
+      <button id="triageBtn" class="pill-btn" type="button" data-open-triage="true" title="Exam-Week Triage Scheduler">Triage</button>
+      <button id="themeToggle" class="pill-btn" type="button" title="Switch between day and night reading" aria-label="Switch to night reading">Night</button>
+      <button id="printBtn" class="pill-btn" type="button" title="Print this page">Print</button>
+    </nav>
+  </header>
+
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Contents">
+      <div id="sidebarContent" class="sidebar-content"></div>
+    </aside>
+    <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <main id="mainContent" class="main-content">
+      <p class="loading-state">Loading&hellip;</p>
+    </main>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js" crossorigin="anonymous"></script>
+  <script src="scene3d.js"></script>
+  <script src="data.js"></script>
+  <script src="econ-diagrams.js"></script>
+  <script src="calendar-exams.js"></script>
+  <script src="triage.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

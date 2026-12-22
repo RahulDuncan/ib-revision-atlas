@@ -1,0 +1,101 @@
+{
+  "id": "compsci-sl-a3-1-databases",
+  "subject": "compsci-sl",
+  "unitId": "compsci-sl-unit-a3-databases",
+  "order": 1,
+  "syllabusCode": "A3.1",
+  "title": "Database Fundamentals",
+  "sourceFile": "extracted/compsci-sl__a3__a-3-databases-a3-1.txt",
+  "summary": "Topic A3.1 introduces the relational database model: how entities, tuples (rows), and attributes (columns) organize structured data; how primary, foreign, and composite keys enforce referential integrity across 1:1, 1:M, and M:N relationships; and the core benefits (concurrency, transactions, reduced redundancy, role-based security) and limitations (rigid schema, horizontal scaling, object-relational impedance mismatch, unstructured data) of relational DBMSs.",
+  "sections": [
+    {
+      "heading": "A3.1.1 Relational Structure, Keys, and Relationships",
+      "bullets": [
+        "A **database** is an organized collection of structured electronic data; a **relational database** (dominant since 1980) stores data as tables of rows and columns.",
+        "**Table (Entity)**: Models a real-world object or concept (e.g., `AEROPLANE`, `FLIGHTS`, `PILOTS`). Each row (**tuple / record**) is one instance; each column (**field / attribute**) is a characteristic.",
+        "**Primary Key (PK)**: An attribute (e.g., `PlaneID`) that uniquely identifies every record in a table, preventing duplicates even when other fields repeat.",
+        "**Foreign Key (FK)**: An attribute in one table that references the Primary Key of another table to link related records.",
+        "**Composite Key**: Two or more attributes combined to form a unique Primary Key—common in junction tables like `PILOTFLIGHT(FlightID, PilotID)`.",
+        "**Relationships**: **One-to-One (1:1)** (rare: country ↔ capital city); **One-to-Many / Many-to-One (1:M / M:1)** (common: one teacher teaches many subjects); **Many-to-Many (M:N)** (e.g., customers ↔ products), which MUST be decomposed using a **linking (junction) entity** into two 1:M relationships."
+      ],
+      "table": {
+        "headers": ["Relationship Type", "Cardinality", "Implementation in RDBMS", "Example"],
+        "rows": [
+          ["One-to-One (1:1)", "1 record ↔ 1 record", "Unique FK on one side", "Staff member ↔ Staff ID card; Country ↔ Capital city"],
+          ["One-to-Many (1:M)", "1 record ↔ many records", "FK on the 'Many' side referencing 'One' PK", "1 Teacher → Many Subjects; 1 Person → Many Bank Accounts"],
+          ["Many-to-One (M:1)", "Many records → 1 record", "Same as 1:M viewed from the child side", "Many Students → 1 Course"],
+          ["Many-to-Many (M:N)", "Many records ↔ many records", "Linking table with Composite PK of both FKs", "Pilots ↔ Flights via PILOTFLIGHT(FlightID, PilotID)"]
+        ]
+      }
+    },
+    {
+      "heading": "Benefits of Relational Databases",
+      "bullets": [
+        "**Concurrency Control**: The DBMS coordinates simultaneous multi-user reads/writes to preserve isolation and consistency.",
+        "**Data Consistency & Integrity**: Storing each fact once avoids partial-update anomalies; **Referential Integrity** guarantees every non-null Foreign Key matches an existing parent Primary Key (blocking orphan inserts or unsafe parent deletes unless cascaded).",
+        "**Reduced Redundancy & Duplication**: Normalization separates entities into linked tables, saving storage.",
+        "**Flexible Retrieval & Atomic Transactions**: SQL (`SELECT`, `JOIN`, `WHERE`) enables ad-hoc queries without prebuilt reports; **transactions** execute as all-or-nothing logical units.",
+        "**Vertical Scalability & Security**: Easy to scale up (CPU/RAM/disk), with mature community support, role-based user permissions, and restricted table **views**."
+      ]
+    },
+    {
+      "heading": "Limitations of Relational Databases",
+      "bullets": [
+        "**Big Data & Horizontal Scaling**: Performance degrades on massive datasets with complex multi-table `JOIN`s, and distributing relational tables across many servers (horizontal scaling) is difficult.",
+        "**Rigid Predefined Schema & Design Complexity**: Schema blueprints must be planned upfront; altering table structures later is slow and error-prone.",
+        "**Hierarchical Data Handling**: Representing deep trees (e.g., org charts via adjacency lists with `ManagerID`) makes subtree queries and node reordering slow.",
+        "**Object-Relational Impedance Mismatch**: OOP languages use object references (pointers) and inheritance, which do not map cleanly to flat relational tables.",
+        "**Unstructured Data**: Data whose records lack uniform attributes (e.g., varied social-media posts or logs) cannot fit a fixed relational schema."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Entity / Tuple / Attribute",
+      "definition": "An entity is a modeled object represented by a table; a tuple is a single row (record) in that table; an attribute is a column (field) describing a property of the entity."
+    },
+    {
+      "term": "Primary, Foreign, and Composite Keys",
+      "definition": "A Primary Key uniquely identifies each row; a Foreign Key references a Primary Key in another table; a Composite Key combines multiple attributes to uniquely identify a row."
+    },
+    {
+      "term": "Referential Integrity",
+      "definition": "A relational constraint ensuring that every non-null Foreign Key value matches an existing Primary Key in the referenced parent table, preventing orphan records."
+    },
+    {
+      "term": "Transaction",
+      "definition": "An independent, all-or-nothing logical unit of database work (insert, update, delete) that either completes in full or rolls back completely."
+    },
+    {
+      "term": "Object-Relational Impedance Mismatch",
+      "definition": "The structural and type friction between object-oriented programming concepts (pointers, inheritance, nested objects) and flat relational tables."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Resolving Many-to-Many (M:N) Relationships with a Linking Entity",
+      "caption": "PILOTS and FLIGHTS (M:N) decomposed into two 1:M relationships via the PILOTFLIGHT junction table using a Composite Key (FlightID, PilotID).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"280\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Relational Keys &amp; Resolving Many-to-Many (M:N)</text><rect x=\"24\" y=\"70\" width=\"140\" height=\"135\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\" rx=\"6\"/><rect x=\"24\" y=\"70\" width=\"140\" height=\"28\" fill=\"#dbeafe\" rx=\"5\"/><text x=\"94\" y=\"89\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e40af\">PILOTS</text><text x=\"36\" y=\"118\" font-family=\"monospace\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">PK PilotID</text><text x=\"36\" y=\"138\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">   FullName</text><text x=\"36\" y=\"156\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">   LicenseNo</text><text x=\"36\" y=\"174\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">   FlightHours</text><rect x=\"205\" y=\"70\" width=\"150\" height=\"135\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\" rx=\"6\"/><rect x=\"205\" y=\"70\" width=\"150\" height=\"28\" fill=\"#fef3c7\" rx=\"5\"/><text x=\"280\" y=\"89\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#92400e\">PILOTFLIGHT</text><text x=\"215\" y=\"118\" font-family=\"monospace\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\">PK,FK PilotID</text><text x=\"215\" y=\"138\" font-family=\"monospace\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\">PK,FK FlightID</text><text x=\"215\" y=\"160\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">      Role</text><text x=\"280\" y=\"188\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#92400e\">(Composite Key)</text><rect x=\"396\" y=\"70\" width=\"140\" height=\"135\" fill=\"#ffffff\" stroke=\"#059669\" stroke-width=\"2\" rx=\"6\"/><rect x=\"396\" y=\"70\" width=\"140\" height=\"28\" fill=\"#dcfce7\" rx=\"5\"/><text x=\"466\" y=\"89\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#166534\">FLIGHTS</text><text x=\"408\" y=\"118\" font-family=\"monospace\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">PK FlightID</text><text x=\"408\" y=\"138\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">FK PlaneID</text><text x=\"408\" y=\"156\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">   Origin</text><text x=\"408\" y=\"174\" font-family=\"monospace\" font-size=\"10\" fill=\"#334155\">   Destination</text><line x1=\"164\" y1=\"115\" x2=\"205\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"174\" y=\"107\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#2563eb\">1</text><text x=\"193\" y=\"107\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#d97706\">M</text><line x1=\"355\" y1=\"135\" x2=\"396\" y2=\"135\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"362\" y=\"127\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#d97706\">M</text><text x=\"385\" y=\"127\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#059669\">1</text><rect x=\"36\" y=\"232\" width=\"488\" height=\"58\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" rx=\"6\"/><text x=\"280\" y=\"255\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">Referential Integrity Rule:</text><text x=\"280\" y=\"275\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\">Every PilotID &amp; FlightID in PILOTFLIGHT must exist in PILOTS &amp; FLIGHTS respectively.</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Airline Fleet & Crew Assignment (AEROPLANE / FLIGHTS / PILOTFLIGHT)",
+      "meta": "Relational Modeling | Composite & Foreign Keys",
+      "context": "Multiple aircraft share the same model and engine type, so `PlaneID` is added as a Primary Key; `FLIGHTS` references `PlaneID` as a Foreign Key, and `PILOTFLIGHT` uses a Composite Key `(FlightID, PilotID)` to assign pilots to flights.",
+      "impact": "Eliminates duplicate pilot/plane records and enforces referential integrity across bookings and crew schedules."
+    },
+    {
+      "title": "Employee Adjacency List Hierarchy Limitation",
+      "meta": "Hierarchical Data | RDBMS Trade-Off",
+      "context": "An `EMPLOYEES` table stores a self-referencing `ManagerID` foreign key to model reporting trees.",
+      "impact": "Traversing deep subtrees or reordering departments requires recursive queries that perform poorly compared to graph/document stores."
+    }
+  ],
+  "examTips": [
+    "Always explain **Many-to-Many (M:N)** resolution by naming the **linking (junction) table**, its **two 1:M relationships**, and its **Composite Primary Key** formed from both Foreign Keys.",
+    "When defining **Referential Integrity**, state BOTH directions: you cannot insert an FK that has no matching parent PK, and you cannot delete/modify a parent PK with existing child rows (unless `CASCADE` is specified).",
+    "For **limitations of relational databases**, cite specific technical causes: **rigid schema**, **slow horizontal scaling**, **hierarchical tree traversal overhead**, and **object-relational impedance mismatch**."
+  ]
+}

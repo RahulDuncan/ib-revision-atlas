@@ -1,0 +1,154 @@
+{
+  "id": "compsci-sl-a1-2-fundamentals",
+  "subject": "compsci-sl",
+  "unitId": "compsci-sl-unit-a1-fundamentals",
+  "order": 2,
+  "syllabusCode": "A1.2",
+  "title": "Data Representation and Computer Logic",
+  "sourceFile": "extracted/compsci-sl__a1__a-1-computer-fundamentals-a1-2.txt",
+  "summary": "Topic A1.2 explores how computers represent all data—integers, real numbers, text, images, audio, and video—in binary (base-2) and hexadecimal (base-16), and how transistor-based logic gates (AND, OR, NOT, NAND, NOR, XOR, XNOR), truth tables, Boolean algebra, Karnaugh maps, and logic circuit diagrams implement digital decision-making.",
+  "sections": [
+    {
+      "heading": "A1.2.1 Number Systems, Prefixes, and Base Conversions",
+      "bullets": [
+        "While early machines explored decimal (Babbage's Analytical Engine) and ternary (Setun), modern computing uses **binary (base-2)** where each **bit** is $0$ or $1$ and $8\\text{ bits} = 1\\text{ byte}$ (representing $256$ values: $0$ to $255$).",
+        "**IEC Binary Prefixes** use powers of $2$: $\\text{KiB} = 2^{10} = 1{,}024$, $\\text{MiB} = 2^{20}$, $\\text{GiB} = 2^{30}$, $\\text{TiB} = 2^{40}$, whereas **SI Decimal Prefixes** use powers of $10$: $\\text{KB} = 10^3 = 1{,}000$, $\\text{MB} = 10^6$, $\\text{GB} = 10^9$, $\\text{TB} = 10^{12}$.",
+        "**Binary → Decimal**: Sum place values ($128, 64, 32, 16, 8, 4, 2, 1$) with a `1` bit, or use the **Doubling Method** (start at MSB, double total and add next bit). Example: $10111011_2 = 128+32+16+8+2+1 = 187_{10}$.",
+        "**Decimal → Binary**: Repeatedly divide by $2$ and read remainders bottom-to-top (first remainder = LSB), or subtract the largest fitting power of $2$. Example: $42_{10} = 00101010_2$.",
+        "**Hexadecimal (base-16)** uses digits `0–9` and `A–F` ($10\\text{–}15$). Each hex digit maps cleanly to a **4-bit nibble**, making $1\\text{ byte} = 2\\text{ hex digits}$ (e.g., $01101011_2 = \\text{6B}_{16}$; $254_{10} = \\text{FE}_{16}$; $\\text{2F}_{16} = 2\\times 16^1 + 15\\times 16^0 = 47_{10}$)."
+      ],
+      "table": {
+        "headers": ["Decimal", "4-bit Binary", "Hex", "Decimal", "4-bit Binary", "Hex"],
+        "rows": [
+          ["0", "0000", "0", "8", "1000", "8"],
+          ["1", "0001", "1", "9", "1001", "9"],
+          ["2", "0010", "2", "10", "1010", "A"],
+          ["3", "0011", "3", "11", "1011", "B"],
+          ["4", "0100", "4", "12", "1100", "C"],
+          ["5", "0101", "5", "13", "1101", "D"],
+          ["6", "0110", "6", "14", "1110", "E"],
+          ["7", "0111", "7", "15", "1111", "F"]
+        ]
+      }
+    },
+    {
+      "heading": "A1.2.2 Binary Representation of Characters, Signed Integers, Reals, and Media",
+      "bullets": [
+        "**Text**: **ASCII** maps English characters to 7/8-bit codes; **Unicode** assigns a unique code point to every character and punctuation mark across all world languages and platforms.",
+        "**Signed Integers (8-bit)**: **Sign-magnitude** ($-127$ to $+127$) and **One's complement** ($-127$ to $+127$) both suffer from two zeros ($+0$ and $-0$). **Two's complement** (invert all bits, add $1$) has a single zero and range $-128$ to $+127$ (e.g., $+5 = 00000101_2 \\rightarrow -5 = 11111011_2$).",
+        "**Binary-Coded Decimal (BCD)**: Encodes each decimal digit separately in 4 bits (e.g., $45_{10} = 0100\\;0101_{\\text{BCD}}$); less space-efficient and complex for general arithmetic.",
+        "**Fixed-Point Real Numbers**: Fixes the binary point at a predetermined position (e.g., 4 integer bits + 4 fractional bits: $5.25_{10} = 0101.0100_2$).",
+        "**IEEE 754 Single-Precision Floating-Point (32-bit)**: Stores **1 sign bit**, **8-bit biased exponent** (Excess-127: $\\text{exponent} + 127$), and **23-bit normalized mantissa** ($1.\\text{xxxxx} \\times 2^n$). Example: $-5.75 = -101.11_2 = -1.0111_2 \\times 2^2 \\rightarrow \\text{Sign } 1,\\; \\text{Exp } 129 (10000001_2),\\; \\text{Mantissa } 01110\\dots 0$.",
+        "**Images, Audio & Video**: **RGB images** store 3 bytes (24 bits) per pixel ($0\\text{–}255$ per channel). **Audio** uses **sampling** at a rate in Hz and quantization of amplitude. **Video** combines bitmap frames at a frame rate (fps) with sampled audio: a 10 s Full HD ($1920\\times 1080$) 24-bit clip at 30 fps requires $2{,}073{,}600 \\times 3\\text{ B} \\times 30 \\times 10 \\approx 1.86\\text{ GB}$ uncompressed."
+      ],
+      "codeBlocks": [
+        {
+          "label": "Two's Complement & Binary Conversion Helper in Python",
+          "language": "python",
+          "code": "def to_twos_complement_8bit(n: int) -> str:\n    if not -128 <= n <= 127:\n        raise ValueError(\"Out of 8-bit two's complement range\")\n    return format(n & 0xFF, \"08b\")\n\nprint(to_twos_complement_8bit(5))    # 00000101\nprint(to_twos_complement_8bit(-5))   # 11111011\nprint(to_twos_complement_8bit(-64))  # 11000000"
+        }
+      ]
+    },
+    {
+      "heading": "A1.2.3 & A1.2.4 Logic Gates, Truth Tables, and Boolean Algebra",
+      "bullets": [
+        "**Logic gates** are transistor-based electronic circuits implementing Boolean functions on binary inputs ($0/1$) to control digital displays, safety alarms, timing circuits, and conditional branching (`if-else`, `switch-case`).",
+        "A **truth table** lists all $2^n$ input combinations for $n$ inputs, intermediate columns, and the final output $Q$.",
+        "**Boolean Operator Precedence** (without parentheses): **NOT** $\\rightarrow$ **AND / NAND** $\\rightarrow$ **OR / NOR / XOR**.",
+        "**Key Boolean Laws**: **Commutative** ($A\\cdot B = B\\cdot A$, $A+B = B+A$), **Idempotent** ($B\\cdot B = B$, $B+B = B$), and **Involution** ($\\overline{\\overline{A}} = A$).",
+        "**Example (Baby Alarm)**: Alarm $X$ sounds if switched on ($A$) AND (baby crying ($B$) OR room too cold ($C$)): $X = A \\cdot (B + C)$."
+      ],
+      "table": {
+        "headers": ["Gate", "Boolean Notation", "Output Rule (for inputs A, B)", "1-row Example (A=1, B=0)"],
+        "rows": [
+          ["NOT", "$X = \\overline{A}$", "Inverts single input ($0 \\to 1, 1 \\to 0$)", "0"],
+          ["AND", "$X = A \\cdot B$", "1 only if both A and B are 1", "0"],
+          ["OR", "$X = A + B$", "1 if at least one of A or B is 1", "1"],
+          ["NAND", "$X = \\overline{A \\cdot B}$", "0 only if both A and B are 1", "1"],
+          ["NOR", "$X = \\overline{A + B}$", "1 only if both A and B are 0", "0"],
+          ["XOR", "$X = A \\oplus B$", "1 if A and B are different", "1"],
+          ["XNOR", "$X = \\overline{A \\oplus B}$", "1 if A and B are identical", "0"]
+        ]
+      }
+    },
+    {
+      "heading": "A1.2.5 Karnaugh Maps (K-Maps) and Logic Diagram Construction",
+      "bullets": [
+        "**Karnaugh Maps (K-maps)** arrange truth-table outputs into a grid so adjacent `1`s can be grouped to simplify Boolean expressions, reducing gate count, space, cost, and power consumption.",
+        "Multi-variable K-map headers MUST use **Gray code** (`00, 01, 11, 10`) so only one bit changes between adjacent cells (including wrap-around between leftmost and rightmost columns).",
+        "**Grouping Rules**: Group sizes must be powers of 2 ($1, 2, 4, 8, 16$); groups must be horizontal/vertical rectangles or squares (never diagonal); make groups as large as possible; groups may overlap; minimize total number of groups.",
+        "**Constructing Logic Diagrams**: Work from innermost parentheses outward—for $(A \\cdot B) + (\\overline{A} \\cdot \\overline{B})$, feed $A, B$ into an `AND` gate, feed $\\overline{A}, \\overline{B}$ (via `NOT` gates) into a second `AND` gate, and combine both outputs in an `OR` gate."
+      ],
+      "table": {
+        "headers": ["A \\ BC (Gray Code)", "00", "01", "11", "10"],
+        "rows": [
+          ["A = 0", "0", "1", "1", "0"],
+          ["A = 1", "0", "1", "1", "0"]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Two's Complement",
+      "definition": "The standard signed binary integer representation where the MSB has negative weight ($-2^{n-1}$); a number is negated by inverting all bits and adding 1, yielding a unique zero and range $-128$ to $+127$ for 8 bits."
+    },
+    {
+      "term": "IEEE 754 Single-Precision Float",
+      "definition": "A 32-bit floating-point format comprising 1 sign bit, an 8-bit Excess-127 biased exponent, and a 23-bit normalized mantissa representing real numbers as $(-1)^s \\times 1.\\text{mantissa} \\times 2^{\\text{exp}-127}$."
+    },
+    {
+      "term": "Truth Table Row Count",
+      "definition": "The number of unique input combinations in a truth table with $n$ binary inputs.",
+      "formula": "$$\\text{Rows} = 2^n$$"
+    },
+    {
+      "term": "Karnaugh Map (K-Map)",
+      "definition": "A Gray-coded grid representation of a truth table used to visually group adjacent 1s in powers of 2 and derive minimal sum-of-products Boolean expressions."
+    },
+    {
+      "term": "Sampling Rate",
+      "definition": "The frequency (measured in Hz) at which an analogue audio signal's amplitude is measured to produce discrete digital samples."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Baby Alarm Logic Circuit: X = A · (B + C)",
+      "caption": "Logic diagram combining an OR gate (B + C) and an AND gate (A · (B + C)) to trigger the alarm only when armed AND either crying or cold.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"280\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Logic Circuit Diagram: X = A · (B + C)</text><rect x=\"30\" y=\"65\" width=\"95\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" rx=\"5\"/><text x=\"77\" y=\"85\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">A (Switch On)</text><rect x=\"30\" y=\"145\" width=\"95\" height=\"32\" fill=\"#dcfce7\" stroke=\"#16a34a\" rx=\"5\"/><text x=\"77\" y=\"165\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">B (Crying)</text><rect x=\"30\" y=\"205\" width=\"95\" height=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" rx=\"5\"/><text x=\"77\" y=\"225\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">C (Too Cold)</text><line x1=\"125\" y1=\"161\" x2=\"195\" y2=\"161\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"125\" y1=\"221\" x2=\"195\" y2=\"221\" stroke=\"#334155\" stroke-width=\"2.2\"/><path d=\"M190,145 Q215,191 190,237 Q245,237 270,191 Q245,145 190,145 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><text x=\"226\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">OR</text><line x1=\"270\" y1=\"191\" x2=\"305\" y2=\"191\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"305\" y1=\"191\" x2=\"305\" y2=\"145\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"305\" y1=\"145\" x2=\"345\" y2=\"145\" stroke=\"#334155\" stroke-width=\"2.2\"/><text x=\"295\" y=\"208\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">P = B+C</text><line x1=\"125\" y1=\"81\" x2=\"305\" y2=\"81\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"305\" y1=\"81\" x2=\"305\" y2=\"115\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"305\" y1=\"115\" x2=\"345\" y2=\"115\" stroke=\"#334155\" stroke-width=\"2.2\"/><path d=\"M345,92 L385,92 A38,38 0 0,1 385,168 L345,168 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><text x=\"378\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">AND</text><line x1=\"423\" y1=\"130\" x2=\"462\" y2=\"130\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><polygon points=\"468,130 458,125 458,135\" fill=\"#dc2626\"/><rect x=\"468\" y=\"112\" width=\"72\" height=\"36\" fill=\"#fee2e2\" stroke=\"#dc2626\" rx=\"5\"/><text x=\"504\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#991b1b\">X (Alarm)</text><text x=\"280\" y=\"285\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#475569\">If A = 0, X is always 0. If A = 1 and (B = 1 or C = 1), X = 1.</text></svg>"
+    },
+    {
+      "title": "IEEE 754 Single-Precision (32-bit) & 3-Input K-Map Gray Code",
+      "caption": "Bit layout for -5.75 in IEEE 754 single-precision and Gray-coded K-map simplification of F(A,B,C) = A'B'C + A'BC + AB'C + ABC = C.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">IEEE 754 (32-bit) Layout for -5.75</text><rect x=\"30\" y=\"42\" width=\"44\" height=\"42\" fill=\"#fee2e2\" stroke=\"#dc2626\" rx=\"4\"/><text x=\"52\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#991b1b\">Sign</text><text x=\"52\" y=\"76\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#0f172a\">1</text><rect x=\"78\" y=\"42\" width=\"150\" height=\"42\" fill=\"#dbeafe\" stroke=\"#2563eb\" rx=\"4\"/><text x=\"153\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e40af\">Exponent (8 bits, +127)</text><text x=\"153\" y=\"76\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#0f172a\">10000001 (129)</text><rect x=\"232\" y=\"42\" width=\"298\" height=\"42\" fill=\"#dcfce7\" stroke=\"#16a34a\" rx=\"4\"/><text x=\"381\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#166534\">Mantissa (23 bits)</text><text x=\"381\" y=\"76\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#0f172a\">01110000000000000000000</text><text x=\"280\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">3-Variable Karnaugh Map (Gray Code: 00, 01, 11, 10)</text><rect x=\"115\" y=\"140\" width=\"330\" height=\"120\" fill=\"#ffffff\" stroke=\"#64748b\" rx=\"4\"/><line x1=\"185\" y1=\"140\" x2=\"185\" y2=\"260\" stroke=\"#64748b\"/><line x1=\"250\" y1=\"140\" x2=\"250\" y2=\"260\" stroke=\"#64748b\"/><line x1=\"315\" y1=\"140\" x2=\"315\" y2=\"260\" stroke=\"#64748b\"/><line x1=\"380\" y1=\"140\" x2=\"380\" y2=\"260\" stroke=\"#64748b\"/><line x1=\"115\" y1=\"180\" x2=\"445\" y2=\"180\" stroke=\"#64748b\"/><line x1=\"115\" y1=\"220\" x2=\"445\" y2=\"220\" stroke=\"#64748b\"/><text x=\"150\" y=\"165\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">A \\ BC</text><text x=\"217\" y=\"165\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">00</text><text x=\"282\" y=\"165\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">01</text><text x=\"347\" y=\"165\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">11</text><text x=\"412\" y=\"165\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">10</text><text x=\"150\" y=\"205\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">A = 0</text><text x=\"150\" y=\"245\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">A = 1</text><rect x=\"256\" y=\"185\" width=\"118\" height=\"70\" fill=\"#dbeafe\" fill-opacity=\"0.6\" stroke=\"#2563eb\" stroke-width=\"2\" rx=\"8\"/><text x=\"217\" y=\"205\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#64748b\">0</text><text x=\"282\" y=\"205\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">1</text><text x=\"347\" y=\"205\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">1</text><text x=\"412\" y=\"205\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#64748b\">0</text><text x=\"217\" y=\"245\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#64748b\">0</text><text x=\"282\" y=\"245\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">1</text><text x=\"347\" y=\"245\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">1</text><text x=\"412\" y=\"245\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\" fill=\"#64748b\">0</text><text x=\"280\" y=\"292\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Group of four 1s (A and B both change; only C = 1 stays constant) → F = C</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Setun Ternary Computer vs. Binary Standard",
+      "meta": "Moscow State University | 1958",
+      "context": "While Charles Babbage's Analytical Engine used decimal and the Soviet Setun computer experimented with balanced ternary (base-3), electronic transistor switching naturally favored two voltage states (off/on).",
+      "impact": "Binary (base-2) became the universal foundation for digital hardware, Boolean logic gates, and modern computing."
+    },
+    {
+      "title": "Full HD Uncompressed Video Storage Calculation",
+      "meta": "Digital Media Engineering | 1920×1080 @ 30 fps",
+      "context": "A 10-second uncompressed 1080p video at 30 fps with 24-bit RGB color depth contains 2,073,600 pixels per frame (6.22 MB/frame), totaling ~1.86 GB.",
+      "impact": "Demonstrates why binary media representation depends on compression (A1.1.8) for practical streaming and storage."
+    },
+    {
+      "title": "Automated Safety & Override Control Circuits",
+      "meta": "Embedded Systems | Lighting & Plant Watering",
+      "context": "An automatic lighting system activates if either darkness sensor triggers unless a manual override switch is active: $Q = (S_1 + S_2) \\cdot \\overline{M}$.",
+      "impact": "Shows how truth tables and logic gates directly translate English safety specifications into reliable hardware circuits."
+    }
+  ],
+  "examTips": [
+    "Always check whether a question specifies **IEC binary prefixes** (KiB = $1024$) or **SI decimal prefixes** (KB = $1000$).",
+    "When converting negative decimals to **8-bit Two's Complement**, write the positive binary first, **invert all 8 bits**, and **add 1**—verify that the MSB is `1` and the range is $-128$ to $+127$.",
+    "In **truth tables**, always verify you have all $2^n$ rows in standard binary counting order (`000` to `111`) and include intermediate columns (e.g., $P = B + C$) to avoid careless errors.",
+    "In **Karnaugh Maps**, never forget **Gray code** (`00, 01, 11, 10`) and edge **wrap-around** grouping; group sizes must strictly be $1, 2, 4, 8, \\dots$."
+  ]
+}

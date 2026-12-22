@@ -1,0 +1,154 @@
+{
+  "id": "math-ai-hl-3-01-functions-straight-lines",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-3-functions",
+  "order": 1,
+  "syllabusCode": "3.01",
+  "title": "Functions & Straight Lines Review",
+  "sourceFile": "gslides:1K_CqNj_QCnE-3wC7V5J39Gu6Midln4GTWt_UYwzID7U",
+  "summary": "This topic reviews coordinate geometry of straight lines—gradient, distance, midpoint, perpendicular bisectors, and the three standard forms of linear equations—alongside foundational function concepts. Students formalize relations versus functions using the vertical line test, express domains and ranges in interval and set-builder notation, and analyze piecewise-defined functions.",
+  "sections": [
+    {
+      "heading": "1. Coordinate Geometry & Straight Line Equations",
+      "bullets": [
+        "**Gradient (Slope)**: Between two points $(x_1, y_1)$ and $(x_2, y_2)$ with $x_1 \\neq x_2$, $m = \\frac{y_2 - y_1}{x_2 - x_1}$. Vertical lines ($x = a$) have undefined slope; horizontal lines ($y = b$) have slope $0$.",
+        "**Distance & Midpoint**: The distance between $(x_1, y_1)$ and $(x_2, y_2)$ is $d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$, and the midpoint is $M = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)$.",
+        "**Parallel & Perpendicular Lines**: Parallel lines have equal gradients ($m_1 = m_2$) and different $y$-intercepts. Non-vertical perpendicular lines satisfy $m_1 m_2 = -1$ (negative reciprocals, $m_2 = -\\frac{1}{m_1}$).",
+        "**Perpendicular Bisector**: The line passing through the midpoint $M$ of segment $[AB]$ at a $90^\\circ$ angle to $[AB]$. Every point on the perpendicular bisector is equidistant from $A$ and $B$ (essential for Voronoi diagrams in Unit 4)."
+      ],
+      "table": {
+        "headers": ["Line Form", "Equation", "Best Used For"],
+        "rows": [
+          ["Slope-Intercept", "$y = mx + c$", "Reading gradient $m$ and $y$-intercept $(0, c)$ directly; GDC graphing"],
+          ["Point-Slope", "$y - y_1 = m(x - x_1)$", "Quickly writing a line given gradient $m$ and any point $(x_1, y_1)$"],
+          ["Standard / General", "$ax + by + d = 0$ ($a,b,d \\in \\mathbb{Z}$)", "IB exam answers requiring integer coefficients; finding intercepts"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Sets, Relations, Functions & Vertical Line Test",
+      "bullets": [
+        "**Set & Relation**: A **set** is a well-defined collection of distinct elements (e.g., $A = \\{1, 3, 5, 7\\}$). A **relation** is any set of ordered pairs $(x, y)$ linking inputs to outputs.",
+        "**Function**: A special relation in which **each input $x$ maps to exactly one output $y$** (many-to-one or one-to-one, never one-to-many).",
+        "**Vertical Line Test (VLT)**: A graph represents a function if and only if every vertical line $x = k$ intersects the graph **at most once**.",
+        "**Intercepts**: Find the $x$-intercept by setting $y = 0$ and solving for $x$; find the $y$-intercept by setting $x = 0$ and evaluating $y$."
+      ]
+    },
+    {
+      "heading": "3. Domain, Range, Interval Notation & Piecewise Functions",
+      "bullets": [
+        "**Domain**: The complete set of valid input values ($x$) for which the function is defined. Watch for restrictions: denominators $\\neq 0$, even roots $\\geq 0$, and logarithms $> 0$.",
+        "**Range**: The complete set of resulting output values ($y$ or $f(x)$) produced across the domain.",
+        "**Interval Notation**: Square brackets $[\\ ]$ denote inclusive endpoints ($\\leq, \\geq$); parentheses $(\\ )$ denote exclusive endpoints ($<, >$) and are always used with $\\pm\\infty$. Disjoint intervals are joined with union $\\cup$ (e.g., $x \\in (-\\infty, -1) \\cup [5, \\infty)$).",
+        "**Piecewise Functions**: Defined by different algebraic rules over non-overlapping sub-domains. Check boundary inequalities carefully (open circle for $<$ or $>$, closed dot for $\\leq$ or $\\geq$) when graphing or solving $f(x) = k$."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Gradient (Slope)",
+      "definition": "The rate of change of y with respect to x along a straight line.",
+      "formula": "m = \\frac{y_2 - y_1}{x_2 - x_1}"
+    },
+    {
+      "term": "Distance Formula",
+      "definition": "The Euclidean length of the line segment joining two points in the Cartesian plane.",
+      "formula": "d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}"
+    },
+    {
+      "term": "Midpoint Formula",
+      "definition": "The coordinates of the point halfway between two endpoints of a line segment.",
+      "formula": "M = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)"
+    },
+    {
+      "term": "Perpendicular Gradients",
+      "definition": "Two non-vertical lines are perpendicular if and only if the product of their gradients is -1.",
+      "formula": "m_1 \\cdot m_2 = -1"
+    },
+    {
+      "term": "Function",
+      "definition": "A relation in which every element in the domain (input x) is paired with a unique element in the range (output y), passing the vertical line test."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Perpendicular Bisector & Coordinate Geometry of [AB]",
+      "caption": "Segment [AB] joining A(1, 7) and B(5, 5) has midpoint M(3, 6), gradient m = -1/2, and perpendicular bisector y = 2x (gradient m_perp = 2).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Segment [AB], Midpoint M, and Perpendicular Bisector</text><line x1=\"60\" y1=\"270\" x2=\"500\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"295\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"506,270 496,266 496,274\" fill=\"#0f172a\"/><polygon points=\"120,34 116,44 124,44\" fill=\"#0f172a\"/><text x=\"512\" y=\"274\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">x</text><text x=\"128\" y=\"42\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">y</text><text x=\"106\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">0</text><line x1=\"80\" y1=\"98\" x2=\"440\" y2=\"188\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"170\" y1=\"120.5\" x2=\"370\" y2=\"170.5\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"100\" y1=\"295\" x2=\"350\" y2=\"45\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><circle cx=\"170\" cy=\"120.5\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"370\" cy=\"170.5\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"270\" cy=\"145.5\" r=\"5\" fill=\"#0f172a\"/><path d=\"M 278 137.5 L 285 144.5 L 277 152.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"176\" y=\"108\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">A(1, 7)</text><text x=\"376\" y=\"166\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">B(5, 5)</text><text x=\"282\" y=\"162\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">M(3, 6)</text><text x=\"355\" y=\"56\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">l₂: y = 2x (m⊥ = 2)</text><text x=\"385\" y=\"202\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#2563eb\">l₁: y = -0.5x + 7.5</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: Intersection & Linear Systems",
+      "meta": "TI-84+ CE / TI-Nspire CX II",
+      "context": "To find the intersection of $2x + 3y - 6 = 0$ and $y = x - \\frac{1}{2}$ graphically, rearrange the first equation into slope-intercept form: $y = -\\frac{2}{3}x + 2$.",
+      "impact": "Enter $Y_1 = (-2/3)X + 2$ and $Y_2 = X - 0.5$, press `GRAPH`, then `2nd` -> `CALC` -> `5: intersect` (TI-Nspire: `Menu` -> `6: Analyze Graph` -> `4: Intersection`). This yields $(1.5, 1)$."
+    },
+    {
+      "title": "Electricity Tariff Break-Even Model",
+      "meta": "Linear Modelling · IB Style",
+      "context": "Company A charges a fixed fee of $\\$25$/month plus $\\$0.20$/kWh ($y = 0.20x + 25$), while Company B charges $\\$10$/month plus $\\$0.22$/kWh ($y = 0.22x + 10$).",
+      "impact": "Equating costs gives $0.20x + 25 = 0.22x + 10 \\implies 0.02x = 15 \\implies x = 750\\text{ kWh}$. Below $750\\text{ kWh}$, Company B is cheaper; above $750\\text{ kWh}$, Company A is cheaper."
+    }
+  ],
+  "examTips": [
+    "When asked for $ax + by + d = 0$ with $a, b, d \\in \\mathbb{Z}$, clear all fractions by multiplying through by the least common denominator and ensure $a > 0$ by convention.",
+    "Always verify whether a perpendicular bisector must pass through the **midpoint** $M$—a common error is using one of the endpoints $A$ or $B$ instead.",
+    "For piecewise functions, check which sub-domain each algebraic solution actually belongs to; discard extraneous roots that fall outside the piece's interval."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "Functions and Lines Review (Q2)",
+      "marks": 7,
+      "commandTerm": "Find",
+      "prompt": "The line $l_1$ intersects the $y$-axis at $A(0, 10)$ and the $x$-axis at $B(5, 0)$.\n(a) Find the equation of $l_1$ in the form $y = mx + c$. [2 marks]\n(b) Find the distance $AB$. [2 marks]\n(c) A second line, $l_2$, is parallel to $l_1$ and intersects the $x$-axis at $C(8, 0)$. Find the equation of $l_2$ in the form $ax + by + d = 0$, where $a, b, d \\in \\mathbb{Z}$. [2 marks]\n(d) Find the coordinates of the point where $l_2$ intersects the $y$-axis. [1 mark]",
+      "workedSolution": "**(a)** Gradient of $l_1$: $m = \\frac{0 - 10}{5 - 0} = -2$. Since the $y$-intercept is $(0, 10)$, $c = 10$.\n$$y = -2x + 10$$\n\n**(b)** Distance $AB$:\n$$AB = \\sqrt{(5 - 0)^2 + (0 - 10)^2} = \\sqrt{25 + 100} = \\sqrt{125} = 5\\sqrt{5} \\approx 11.2$$\n\n**(c)** Since $l_2 \\parallel l_1$, $m = -2$. Passing through $C(8, 0)$:\n$$y - 0 = -2(x - 8) \\implies y = -2x + 16 \\implies 2x + y - 16 = 0$$\n\n**(d)** Set $x = 0$ in $2x + y - 16 = 0$: $y = 16$. The $y$-intercept is $(0, 16)$.",
+      "markscheme": [
+        "(M1) Gradient $m = \\frac{0-10}{5-0} = -2$.",
+        "(A1) $y = -2x + 10$.",
+        "(M1) Correct substitution into distance formula $\\sqrt{5^2 + (-10)^2}$.",
+        "(A1) $5\\sqrt{5}$ (or $\\sqrt{125}$ or $11.2$).",
+        "(M1) Using $m = -2$ with point $(8, 0)$.",
+        "(A1) $2x + y - 16 = 0$ (accept $-2x - y + 16 = 0$).",
+        "(A1) $(0, 16)$."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "Functions and Lines Review (Q15)",
+      "marks": 7,
+      "commandTerm": "Find",
+      "prompt": "Consider the piecewise function:\n$$f(x) = \\begin{cases} -x + 5, & -2 \\leq x < 2 \\\\ -4x + 11, & 2 \\leq x < 3 \\\\ 2x - 7, & 3 \\leq x \\leq 6 \\end{cases}$$\n(a) State the endpoints of each linear segment (with open or closed status) needed to sketch $y = f(x)$ for $-2 \\leq x \\leq 6$. [4 marks]\n(b) Find all values of $x$ when $f(x) = 0$. [3 marks]",
+      "workedSolution": "**(a)** Evaluate each piece at its domain boundaries:\n- Segment 1 ($-2 \\leq x < 2$): starts at $(-2, 7)$ (closed dot) and approaches $(2, 3)$ (open circle).\n- Segment 2 ($2 \\leq x < 3$): starts at $(2, 3)$ (closed dot, connecting continuously) and approaches $(3, -1)$ (open circle).\n- Segment 3 ($3 \\leq x \\leq 6$): starts at $(3, -1)$ (closed dot, connecting continuously) and ends at $(6, 5)$ (closed dot).\n\n**(b)** Set each piece equal to $0$ and check its sub-domain:\n- Piece 1: $-x + 5 = 0 \\implies x = 5$, which is **not** in $[-2, 2)$ (reject).\n- Piece 2: $-4x + 11 = 0 \\implies x = \\frac{11}{4} = 2.75$, which **is** in $[2, 3)$.\n- Piece 3: $2x - 7 = 0 \\implies x = \\frac{7}{2} = 3.5$, which **is** in $[3, 6]$.\n\nSolutions: $x = 2.75$ and $x = 3.5$.",
+      "markscheme": [
+        "(A1) Segment 1 endpoints $(-2, 7)$ closed to $(2, 3)$ open.",
+        "(A1) Segment 2 endpoints $(2, 3)$ closed to $(3, -1)$ open.",
+        "(A1) Segment 3 endpoints $(3, -1)$ closed to $(6, 5)$ closed.",
+        "(A1) Correct continuity at $x = 2$ and $x = 3$ noted.",
+        "(M1) Setting each piece to $0$ and checking domain validity.",
+        "(A1) $x = 2.75$ (or $\\frac{11}{4}$).",
+        "(A1) $x = 3.5$ (or $\\frac{7}{2}$)."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "Functions and Lines Review (Q5)",
+      "marks": 6,
+      "commandTerm": "Find",
+      "prompt": "The point $F(-2, 4)$ lies on the line $l_1$. $l_1$ crosses the $y$-axis at the point $G$. Another line, $l_2$, is perpendicular to $l_1$ at the point $F$ and crosses the $y$-axis at the point $H(0, -3)$. Find the area of triangle $GFH$.",
+      "workedSolution": "1. **Find the gradient of $l_2$** using $F(-2, 4)$ and $H(0, -3)$:\n$$m_{l_2} = \\frac{-3 - 4}{0 - (-2)} = -\\frac{7}{2}$$\n\n2. **Find the gradient and equation of $l_1$** (perpendicular to $l_2$ at $F$):\n$$m_{l_1} = -\\frac{1}{m_{l_2}} = \\frac{2}{7}$$\n$$y - 4 = \\frac{2}{7}(x + 2) \\implies y = \\frac{2}{7}x + \\frac{32}{7}$$\n\n3. **Find the coordinates of $G$** ($y$-intercept of $l_1$): set $x = 0 \\implies G = \\left(0, \\frac{32}{7}\\right)$.\n\n4. **Compute the area of $\\triangle GFH$**:\nTake $GH$ along the $y$-axis as the base:\n$$\\text{Base } GH = \\frac{32}{7} - (-3) = \\frac{32}{7} + \\frac{21}{7} = \\frac{53}{7}$$\nThe perpendicular height from $F(-2, 4)$ to the $y$-axis ($x = 0$) is $|-2| = 2$.\n$$\\text{Area} = \\frac{1}{2} \\times \\frac{53}{7} \\times 2 = \\frac{53}{7} \\approx 7.57\\text{ square units}$$",
+      "markscheme": [
+        "(M1)(A1) Gradient of $l_2$: $m_{l_2} = \\frac{-3-4}{0-(-2)} = -\\frac{7}{2}$.",
+        "(M1) Perpendicular gradient $m_{l_1} = \\frac{2}{7}$ and substitution of $F(-2, 4)$.",
+        "(A1) $y$-intercept $G\\left(0, \\frac{32}{7}\\right)$.",
+        "(M1) Base $GH = \\frac{32}{7} - (-3) = \\frac{53}{7}$ and height $= 2$.",
+        "(A1) Area $= \\frac{53}{7}$ (or $7.57$)."
+      ]
+    }
+  ]
+}

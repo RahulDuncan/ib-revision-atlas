@@ -1,0 +1,63 @@
+{
+  "id": "business-hl-4-5-5-extended-ps",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-4-marketing",
+  "order": 9,
+  "syllabusCode": "4.5.5",
+  "title": "The Seven Ps: People, Processes & Physical Evidence",
+  "sourceFile": "Business Management /Unit 4 - Marketing/Unit 4.5.5 -  People, Processes & Physical Evidence.txt",
+  "summary": "Unit 4.5.5 examines the three extended Ps of the marketing mix—People, Processes, and Physical Evidence—which are critical for marketing intangible services (AO3). It evaluates employee–customer relationships and cultural variation (People), service delivery workflows and digitalization (Processes), and tangible quality cues (Physical Evidence).",
+  "sections": [
+    {
+      "heading": "Why Services Require the Extended Three Ps (AO3)",
+      "bullets": [
+        "**Intangibility & Perishability of Services**: Unlike physical goods, services (e.g., airlines, hotels, banking, education, healthcare) cannot be inspected before purchase or stored as inventory. Customers evaluate quality through staff interactions, delivery smoothness, and tangible surroundings.",
+        "**People**: The employees who deliver the service and manage **employee–customer relationships**. Well-trained, motivated, empathetic staff create trust, repeat business, and word-of-mouth; poor customer service immediately damages brand equity. **Cultural variation** matters—expectations around formality, tipping, personal space, and greeting etiquette differ across global markets.",
+        "**Processes**: The systems, procedures, and workflows used to deliver a service (e.g., online booking, mobile check-in, queuing systems, payment speed, after-sales support). Streamlining or automating processes cuts waiting times and human error, though overly rigid or impersonal self-service can frustrate customers needing human assistance.",
+        "**Physical Evidence**: The tangible cues customers observe to judge service quality—store/hotel interior ambience, staff uniforms, cleanliness, signage, receipts, website/app UX, and packaging. Strong physical evidence reduces perceived purchase risk and justifies premium pricing."
+      ],
+      "table": {
+        "headers": ["Extended P", "Core Focus", "Examples", "Strategic Impact (AO3)"],
+        "rows": [
+          ["People", "Employee–customer interaction & cultural fit", "Trained baristas, hotel concierge, flight crew", "Builds loyalty & trust; high training/payroll cost"],
+          ["Processes", "Service delivery speed & reliability", "QR ordering, 1-click checkout, airline self-check-in", "Lowers wait times & cost; risks losing personal touch"],
+          ["Physical Evidence", "Tangible quality & brand cues", "Clean clinic, luxury lobby, sleek app UI, branded bags", "Signals professionalism & reduces perceived risk"]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "People (Marketing Mix)",
+      "definition": "The staff interacting with customers during service delivery, whose training, attitude, and cultural awareness shape perceived service quality."
+    },
+    {
+      "term": "Processes (Marketing Mix)",
+      "definition": "The operational procedures, workflows, and digital or physical systems through which a service is delivered to customers."
+    },
+    {
+      "term": "Physical Evidence (Marketing Mix)",
+      "definition": "The tangible environment, appearance, facilities, and artifacts surrounding an intangible service that customers use to judge its quality."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "The Extended 3 Ps of Service Marketing",
+      "caption": "How People, Processes, and Physical Evidence work together to make an intangible service tangible, reliable, and differentiated.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"240\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Extended Marketing Mix for Services (3 Ps)</text><rect x=\"24\" y=\"48\" width=\"170\" height=\"160\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"109\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e40af\">People</text><text x=\"109\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Staff Training &amp; Empathy</text><text x=\"109\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Customer Relationships</text><text x=\"109\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Cultural Adaptation</text><text x=\"109\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" font-style=\"italic\" fill=\"#475569\">Humanizes the brand</text><rect x=\"215\" y=\"48\" width=\"170\" height=\"160\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"300\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#166534\">Processes</text><text x=\"300\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Booking &amp; Payment Flow</text><text x=\"300\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Wait-Time Reduction</text><text x=\"300\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Digital Self-Service</text><text x=\"300\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" font-style=\"italic\" fill=\"#475569\">Delivers consistency</text><rect x=\"406\" y=\"48\" width=\"170\" height=\"160\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"491\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#92400e\">Physical Evidence</text><text x=\"491\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Interior Ambience &amp; Cleanliness</text><text x=\"491\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Staff Uniforms &amp; Signage</text><text x=\"491\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Website / App UI &amp; Packaging</text><text x=\"491\" y=\"178\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" font-style=\"italic\" fill=\"#475569\">Makes quality tangible</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Hospitality & Airline Service Differentiation",
+      "meta": "Service Sector | People, Processes & Physical Evidence",
+      "context": "Singapore Airlines pairs culturally attentive cabin crew (People) with mobile boarding/bag-drop (Processes) and signature cabin lighting/scents and batik uniforms (Physical Evidence).",
+      "impact": "Allows the airline to justify premium fares over budget carriers despite flying identical aircraft models."
+    }
+  ],
+  "examTips": [
+    "Always apply the **Extended 3 Ps** specifically to **service-sector** cases (hospitality, banking, healthcare, retail experiences, airlines)—and link **People** to HR training/motivation and **cultural variation**.",
+    "When discussing **Processes**, evaluate the trade-off between **automation/speed** (lower costs, shorter queues) and **loss of personal human touch**."
+  ]
+}

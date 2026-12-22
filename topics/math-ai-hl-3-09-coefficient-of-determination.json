@@ -1,0 +1,140 @@
+{
+  "id": "math-ai-hl-3-09-coefficient-of-determination",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-3-functions",
+  "order": 8,
+  "syllabusCode": "3.09",
+  "title": "Coefficient of Determination (R²)",
+  "sourceFile": "gslides:19t-WZywq8YmbPSQ6RgyB9Qf59r5iIjicDF45gFzcHlo",
+  "summary": "The coefficient of determination, $R^2$, quantifies the predictive power of any regression model—linear or non-linear—by measuring the proportion of total variation in the response variable $y$ that is successfully explained by the model. Computed from the ratio of the residual sum of squares ($SS_{\\text{res}}$) to the total sum of squares ($SS_{\\text{tot}}$), $R^2$ ranges from $0$ to $1$, though high $R^2$ alone does not justify a model if overfitting or poor context occurs.",
+  "sections": [
+    {
+      "heading": "1. Decomposing Variation: SS_tot, SS_res, and R²",
+      "bullets": [
+        "**Total Sum of Squares ($SS_{\\text{tot}}$)**: Measures the total variation of observed $y$-values around their mean $\\bar{y}$: $SS_{\\text{tot}} = \\sum (y_i - \\bar{y})^2$.",
+        "**Residuals & $SS_{\\text{res}}$**: Each **residual** is $e_i = y_i - \\hat{y}_i$ (Observed $-$ Predicted). The **Residual Sum of Squares** is $SS_{\\text{res}} = \\sum (y_i - \\hat{y}_i)^2$, representing the *unexplained* variation left over after fitting the model.",
+        "**Formula for $R^2$**: $\\frac{SS_{\\text{res}}}{SS_{\\text{tot}}}$ is the fraction of variation *unexplained*, so the fraction *explained* is $R^2 = 1 - \\frac{SS_{\\text{res}}}{SS_{\\text{tot}}}$.",
+        "**r² vs. R²**: For **linear regression only**, $R^2 = r^2$ (the square of Pearson's $r$). For non-linear models (quadratic, cubic, exponential, power), $r$ is not defined, so we use $R^2$ directly."
+      ],
+      "table": {
+        "headers": ["Temperature $x$ ($^\\circ\\text{C}$)", "Observed Sales $y$", "Deviation $y - \\bar{y}$ ($\\bar{y}=45$)", "$(y - \\bar{y})^2$", "Predicted $\\hat{y} = 2x + 15$", "Residual $y - \\hat{y}$", "$(y - \\hat{y})^2$"],
+        "rows": [
+          ["$0$", "$10$", "$-35$", "$1225$", "$15$", "$-5$", "$25$"],
+          ["$10$", "$45$", "$0$", "$0$", "$35$", "$+10$", "$100$"],
+          ["$20$", "$50$", "$+5$", "$25$", "$55$", "$-5$", "$25$"],
+          ["$30$", "$75$", "$+30$", "$900$", "$75$", "$0$", "$0$"],
+          ["**Total**", "$\\bar{y} = 45$", "$\\sum = 0$", "$SS_{\\text{tot}} = 2150$", "—", "$\\sum = 0$", "$SS_{\\text{res}} = 150$"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Interpreting R² & Avoiding Overfitting",
+      "bullets": [
+        "**Standard Interpretation Template**: *\"$R^2 \\times 100\\%$ of the variation in [output variable $y$] can be explained by the model using [input variable $x$].\"* For the ice cream example, $R^2 = 1 - \\frac{150}{2150} \\approx 0.9302$, meaning **$93.0\\%$ of the variation in ice cream sales is explained by temperature** (leaving $6.98\\%$ unexplained by other factors).",
+        "**Range**: $0 \\leq R^2 \\leq 1$. $R^2 = 1$ means $SS_{\\text{res}} = 0$ (every data point lies exactly on the curve). $R^2$ near $0$ means the model predicts no better than the horizontal mean line $y = \\bar{y}$.",
+        "**Overfitting Warning**: Adding more polynomial terms (e.g., fitting a cubic to 4 points) can force $R^2 = 1.00$ even when the extra wiggles are just random noise! Always balance $R^2$ against **contextual understanding**, **residual plots**, and **out-of-sample plausibility**."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Residual",
+      "definition": "The vertical difference between an observed data value and the value predicted by a regression model.",
+      "formula": "e_i = y_i - \\hat{y}_i"
+    },
+    {
+      "term": "Total Sum of Squares (SS_tot)",
+      "definition": "The sum of squared deviations of all observed y-values from the sample mean y-bar.",
+      "formula": "SS_{\\text{tot}} = \\sum_{i=1}^{n} (y_i - \\bar{y})^2"
+    },
+    {
+      "term": "Residual Sum of Squares (SS_res)",
+      "definition": "The sum of squared residuals, measuring the total variation in y left unexplained by the model.",
+      "formula": "SS_{\\text{res}} = \\sum_{i=1}^{n} (y_i - \\hat{y}_i)^2"
+    },
+    {
+      "term": "Coefficient of Determination (R²)",
+      "definition": "The proportion of total variation in the dependent variable y that is successfully explained by the regression model.",
+      "formula": "R^2 = 1 - \\frac{SS_{\\text{res}}}{SS_{\\text{tot}}}"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Visualizing SS_tot vs. SS_res on the Ice Cream Sales Model",
+      "caption": "Total deviation from y-bar = 45 (dashed gray) splits into explained variation along y-hat = 2x + 15 (blue line) and unexplained residuals (red segments), giving R^2 = 1 - 150/2150 = 0.930.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Explained vs. Unexplained Variation: Ice Cream Sales</text><line x1=\"75\" y1=\"270\" x2=\"495\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"75\" y1=\"45\" x2=\"75\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"285\" y=\"296\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Temperature (°C)</text><text x=\"35\" y=\"160\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,160)\">Sales (y)</text><line x1=\"75\" y1=\"158\" x2=\"475\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"6,4\"/><text x=\"480\" y=\"162\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#475569\">ȳ = 45</text><line x1=\"105\" y1=\"232.5\" x2=\"445\" y2=\"82.5\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"105\" y1=\"245\" x2=\"105\" y2=\"232.5\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><line x1=\"218\" y1=\"158\" x2=\"218\" y2=\"182.5\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><line x1=\"332\" y1=\"145\" x2=\"332\" y2=\"132.5\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><circle cx=\"105\" cy=\"245\" r=\"5\" fill=\"#0f172a\"/><circle cx=\"218\" cy=\"158\" r=\"5\" fill=\"#0f172a\"/><circle cx=\"332\" cy=\"145\" r=\"5\" fill=\"#0f172a\"/><circle cx=\"445\" cy=\"82.5\" r=\"5\" fill=\"#0f172a\"/><text x=\"105\" y=\"262\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">(0, 10)</text><text x=\"218\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">(10, 45)</text><text x=\"332\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">(20, 50)</text><text x=\"445\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">(30, 75)</text><text x=\"155\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">ŷ = 2x + 15</text><text x=\"155\" y=\"110\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">SS_res = 150, R² = 0.930</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: Displaying R² for Any Regression Model",
+      "meta": "TI-84+ CE / TI-Nspire CX II",
+      "context": "By default, a TI-84+ CE may hide $r$ and $R^2$ when running `LinReg`, `QuadReg`, or `CubicReg`.",
+      "impact": "Press `MODE` and set `STAT DIAGNOSTICS: ON` (or `2nd` -> `0: CATALOG` -> `DiagnosticOn`). Then run `STAT` -> `CALC` -> `4: LinReg(ax+b)`, `5: QuadReg`, or `6: CubicReg`. The screen will report $R^2$ directly."
+    },
+    {
+      "title": "Comparing Models Using R² and Context",
+      "meta": "Model Selection · IB AI HL",
+      "context": "A dataset of 5 points yields $R^2 = 0.912$ for a linear model, $R^2 = 0.945$ for a quadratic model, and $R^2 = 0.998$ for a quartic (degree-4) polynomial.",
+      "impact": "Do **not** blindly pick the quartic! A degree-4 polynomial has 5 parameters and will always achieve $R^2 = 1$ (or near $1$) on 5 points—this is **overfitting**. Choose the simpler model that matches the physical mechanism and shows no pattern in residuals."
+    }
+  ],
+  "examTips": [
+    "Always state $R^2$ as a **percentage** when interpreting it in context (e.g., *\"$93.0\\%$ of the variation in $y$ is explained by the model\"*).",
+    "Remember that $R^2$ measures **goodness of fit**, not **causation**! A high $R^2$ between ice cream sales and drownings does not mean ice cream causes drowning.",
+    "In Paper 1/2/3 questions that give $SS_{\\text{res}}$ and $SS_{\\text{tot}}$ (or ask you to compute them from a small table), use $R^2 = 1 - \\frac{SS_{\\text{res}}}{SS_{\\text{tot}}}$."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "3.09 Class Example — Interpreting R²",
+      "marks": 4,
+      "commandTerm": "Interpret",
+      "prompt": "A linear regression model relating daily study time $x$ (hours) to quiz score $y$ (out of 100) yields $y = 8.4x + 42.1$ with Pearson's correlation coefficient $r = 0.85$.\n(a) Calculate the coefficient of determination, $R^2$. [2 marks]\n(b) Interpret the value of $R^2$ in the context of the problem. [2 marks]",
+      "workedSolution": "**(a)** Since the model is linear, $R^2 = r^2 = (0.85)^2 = 0.7225$ (or $72.25\\%$, $0.723$ to 3 s.f.).\n\n**(b)** **$72.3\\%$ of the variation in quiz scores** is explained by the linear model using daily study time as the input variable (the remaining $27.7\\%$ is due to other factors such as prior knowledge or sleep).",
+      "markscheme": [
+        "(M1) Squaring $r$: $(0.85)^2$.",
+        "(A1) $R^2 = 0.7225$ (accept $0.723$ or $72.3\\%$).",
+        "(A1) States $72.3\\%$ of the variation in quiz scores.",
+        "(A1) Links to the linear model / daily study time."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "3.09 Class Investigation — Ice Cream Sales",
+      "marks": 7,
+      "commandTerm": "Calculate",
+      "prompt": "A shop records temperature $x$ ($^\\circ\\text{C}$) and ice cream sales $y$:\n\n| $x$ ($^\\circ\\text{C}$) | 0 | 10 | 20 | 30 |\n|---|---|---|---|---|\n| $y$ (sales) | 10 | 45 | 50 | 75 |\n\n(a) Find the mean $\\bar{y}$ and calculate $SS_{\\text{tot}}$. [3 marks]\n(b) Given the least-squares regression line $\\hat{y} = 2x + 15$, calculate $SS_{\\text{res}}$. [2 marks]\n(c) Hence calculate $R^2$ and state the percentage of variation left unexplained. [2 marks]",
+      "workedSolution": "**(a)** $\\bar{y} = \\frac{10 + 45 + 50 + 75}{4} = \\frac{180}{4} = 45$.\n$$SS_{\\text{tot}} = (10 - 45)^2 + (45 - 45)^2 + (50 - 45)^2 + (75 - 45)^2 = 1225 + 0 + 25 + 900 = 2150$$\n\n**(b)** Predicted values: $\\hat{y}(0) = 15$, $\\hat{y}(10) = 35$, $\\hat{y}(20) = 55$, $\\hat{y}(30) = 75$.\nResiduals: $-5, +10, -5, 0$.\n$$SS_{\\text{res}} = (-5)^2 + 10^2 + (-5)^2 + 0^2 = 25 + 100 + 25 + 0 = 150$$\n\n**(c)**\n$$R^2 = 1 - \\frac{150}{2150} = 1 - 0.06977 = 0.9302 \\approx 0.930$$\nUnexplained variation $= \\frac{150}{2150} \\approx 6.98\\%$.",
+      "markscheme": [
+        "(A1) $\\bar{y} = 45$.",
+        "(M1) Computing squared deviations from $\\bar{y}$.",
+        "(A1) $SS_{\\text{tot}} = 2150$.",
+        "(M1) Computing residuals $y_i - \\hat{y}_i$ and squaring.",
+        "(A1) $SS_{\\text{res}} = 150$.",
+        "(A1) $R^2 = 0.930$ (or $0.9302$).",
+        "(A1) $6.98\\%$ unexplained."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "IB AI HL Style — Non-Linear Model Comparison & Overfitting",
+      "marks": 6,
+      "commandTerm": "Evaluate",
+      "prompt": "A researcher tests three models on a 6-point dataset of battery temperature ($x$) vs. capacity retention ($y$, in $\\%$). She obtains:\n- Linear model: $SS_{\\text{res}} = 148$, $R^2 = 0.753$\n- Quadratic model: $SS_{\\text{res}} = 24$, $R^2 = 0.960$\n- Degree-5 polynomial: $SS_{\\text{res}} = 0$, $R^2 = 1.000$\n\n(a) Use the linear model values to find $SS_{\\text{tot}}$ for this dataset. [2 marks]\n(b) Verify the $R^2$ value for the quadratic model using $SS_{\\text{tot}}$ from part (a). [2 marks]\n(c) Explain why the researcher should choose the **quadratic** model rather than the degree-5 polynomial, even though the degree-5 polynomial has $R^2 = 1.000$. [2 marks]",
+      "workedSolution": "**(a)** From $R^2 = 1 - \\frac{SS_{\\text{res}}}{SS_{\\text{tot}}}$:\n$$0.753 = 1 - \\frac{148}{SS_{\\text{tot}}} \\implies \\frac{148}{SS_{\\text{tot}}} = 0.247 \\implies SS_{\\text{tot}} = \\frac{148}{0.247} \\approx 599.2 \\approx 600$$\n\n**(b)** Using $SS_{\\text{tot}} = 600$ and $SS_{\\text{res}} = 24$:\n$$R^2 = 1 - \\frac{24}{600} = 1 - 0.04 = 0.960$$\n\n**(c)** A degree-5 polynomial has 6 parameters, so it will pass *exactly* through any 6 data points ($SS_{\\text{res}} = 0, R^2 = 1$), capturing random measurement noise rather than the true physical trend (**overfitting**). It will oscillate wildly when predicting new values, whereas the quadratic model achieves a very high $R^2 = 0.960$ with far fewer parameters and better generalization.",
+      "markscheme": [
+        "(M1) Rearranging $R^2 = 1 - \\frac{SS_{\\text{res}}}{SS_{\\text{tot}}}$ for $SS_{\\text{tot}}$.",
+        "(A1) $SS_{\\text{tot}} \\approx 600$ (accept $599$).",
+        "(M1) Substituting $SS_{\\text{res}} = 24$ and $SS_{\\text{tot}} = 600$.",
+        "(A1) $R^2 = 0.960$.",
+        "(R1) Degree-5 polynomial with 6 points causes overfitting (fits noise exactly).",
+        "(R1) Quadratic model generalizes better / avoids extreme oscillation while explaining $96\\%$ of variation."
+      ]
+    }
+  ]
+}

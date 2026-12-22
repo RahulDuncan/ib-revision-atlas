@@ -1,0 +1,79 @@
+{
+  "id": "business-hl-4-4-market-research",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-4-marketing",
+  "order": 4,
+  "syllabusCode": "4.4",
+  "title": "Market Research",
+  "sourceFile": "Business Management /Unit 4 - Marketing/Unit 4.4 - Market Research.txt",
+  "summary": "Unit 4.4 explores why and how organizations conduct market research to reduce launch risk and inform marketing decisions (AO3). It compares primary research methods (surveys, interviews, focus groups, observations) and secondary sources (market analyses, academic journals, government publications, media articles, online content), contrasts qualitative and quantitative data, and evaluates quota, random, and convenience sampling.",
+  "sections": [
+    {
+      "heading": "Why & How Organizations Carry Out Market Research (AO3)",
+      "bullets": [
+        "**Purpose of Market Research**: Collecting, analyzing, and interpreting data about customers, competitors, and market trends to reduce the financial risk of new launches, identify unmet needs, refine the 7 Ps, and support strategic decisions.",
+        "**Research Design Trade-Offs**: Closed questions yield easy-to-tabulate quantitative statistics, whereas open questions capture rich qualitative motivations. Effective research balances budget, time constraints, and sample representativeness."
+      ]
+    },
+    {
+      "heading": "Primary vs. Secondary Market Research (AO2)",
+      "bullets": [
+        "**Primary (Field) Research**: Gathering *new, first-hand* data directly for the firm's specific purpose via **Surveys** (questionnaires—scalable and quantitative, but risk low response rates and poorly worded questions), **Interviews** (one-to-one depth, but time-consuming and prone to interviewer bias), **Focus Groups** (moderated small-group discussions uncovering attitudes, though dominant voices can skew results), and **Observations** (watching real behavior without self-reporting bias, though it cannot explain *why*).",
+        "**Secondary (Desk) Research**: Using *existing* data already published by others—**Market Analyses** (industry reports like Mintel/Euromonitor), **Academic Journals** (peer-reviewed rigor), **Government Publications** (census/economic statistics—free and reliable), **Media Articles**, and **Online Content** (company reports, social trends). Fast and low-cost, though potentially outdated, broad, or biased."
+      ],
+      "table": {
+        "headers": ["Method", "Type", "Key Strengths", "Key Limitations"],
+        "rows": [
+          ["Surveys", "Primary", "Low cost per respondent; easy quantitative analysis", "Low response rates; shallow insights; question bias"],
+          ["Interviews", "Primary", "Rich qualitative depth; clarifying follow-ups", "Expensive, slow; interviewer bias"],
+          ["Focus Groups", "Primary", "Interactive idea generation & emotional feedback", "Groupthink / dominant participants; small sample"],
+          ["Observations", "Primary", "Captures actual behavior (no self-report bias)", "Does not reveal underlying motives ('why')"],
+          ["Market Analyses / Gov. Data", "Secondary", "Immediate availability; large-scale reliability", "May be outdated, expensive (reports), or too generic"]
+        ]
+      }
+    },
+    {
+      "heading": "Qualitative vs. Quantitative Research & Sampling Methods (AO2)",
+      "bullets": [
+        "**Quantitative Research**: Collects **numerical data** that can be counted, charted, and statistically tested (e.g., market share, survey ratings)—answers *'what'* and *'how many'*. **Qualitative Research**: Collects **non-numerical insights** (opinions, motivations, perceptions)—answers *'why'*.",
+        "**Sampling**: Surveying the entire target **population** is usually infeasible, so researchers select a representative **sample**. Every sampling method carries some **sampling error**; the optimal choice depends on organizational size, budget, and research purpose.",
+        "**Three Core Sampling Methods**: **Quota sampling** selects a specific number of respondents matching target segment proportions (fast and representative of key traits, but non-random selection within quotas risks bias); **Random sampling** gives every population member an equal chance of selection (minimizes selection bias, but requires a complete sampling frame and can be costly); **Convenience sampling** selects whoever is easiest to reach (fastest and cheapest, but highly unrepresentative)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Primary vs. Secondary Research",
+      "definition": "Primary research gathers original, first-hand data tailored to a specific business problem; secondary research analyzes pre-existing published data."
+    },
+    {
+      "term": "Quantitative vs. Qualitative Data",
+      "definition": "Quantitative data is numerical and measurable (statistical patterns); qualitative data is non-numerical and descriptive (consumer attitudes, beliefs, and motivations)."
+    },
+    {
+      "term": "Quota, Random & Convenience Sampling",
+      "definition": "Quota sampling fills fixed subgroup counts; random sampling gives every member an equal selection probability; convenience sampling selects the most easily accessible respondents."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Market Research Taxonomy & Sampling Trade-Offs",
+      "caption": "Hierarchy of primary vs. secondary sources, quantitative vs. qualitative outputs, and the three core IB sampling methods.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"260\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Market Research &amp; Sampling Framework</text><rect x=\"24\" y=\"44\" width=\"264\" height=\"104\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"156\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">Primary (Field) Research — New Data</text><text x=\"156\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Surveys (Quant, scalable)</text><text x=\"156\" y=\"101\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Interviews (Qual, deep)</text><text x=\"156\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Focus Groups (Qual, interactive)</text><text x=\"156\" y=\"135\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Observations (Actual behavior)</text><rect x=\"312\" y=\"44\" width=\"264\" height=\"104\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"444\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">Secondary (Desk) Research — Existing Data</text><text x=\"444\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Market Analyses (Mintel, Euromonitor)</text><text x=\"444\" y=\"101\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Government Publications &amp; Census</text><text x=\"444\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Academic Journals</text><text x=\"444\" y=\"135\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Media Articles &amp; Online Content</text><rect x=\"24\" y=\"166\" width=\"552\" height=\"76\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"300\" y=\"186\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400e\">Sampling Methods (Balancing Cost vs. Representativeness)</text><text x=\"115\" y=\"210\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#0f172a\">Random Sampling</text><text x=\"115\" y=\"226\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#334155\">Equal chance · Low bias</text><text x=\"300\" y=\"210\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#0f172a\">Quota Sampling</text><text x=\"300\" y=\"226\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#334155\">Fixed segment counts · Fast</text><text x=\"485\" y=\"210\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#0f172a\">Convenience Sampling</text><text x=\"485\" y=\"226\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#334155\">Easiest access · High bias risk</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Combining Desk & Field Research for a Start-Up Café",
+      "meta": "SME Decision-Making | Mixed Methods",
+      "context": "A local café owner checks free government census foot-traffic and income data (secondary, quantitative), then runs a 10-person focus group (primary, qualitative) to test seasonal drink flavors.",
+      "impact": "Using secondary data first saves budget, while targeted primary research validates local taste preferences before committing to inventory."
+    }
+  ],
+  "examTips": [
+    "Never recommend **primary research** or **secondary research** blindly—justify the choice using the business's **budget, urgency, and decision scale** (e.g., cash-strapped start-ups start with secondary desk research).",
+    "When evaluating **sampling**, note that even random sampling carries **margin of error**, and **convenience sampling** is only acceptable for low-stakes exploratory checks.",
+    "Explain why **qualitative and quantitative** methods work best **together**: numbers reveal *what* is happening, while focus groups/interviews explain *why*."
+  ]
+}

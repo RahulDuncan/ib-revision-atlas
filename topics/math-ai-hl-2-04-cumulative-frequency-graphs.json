@@ -1,0 +1,127 @@
+{
+  "id": "math-ai-hl-2-04-cumulative-frequency-graphs",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-2-statistics",
+  "order": 4,
+  "syllabusCode": "2.04",
+  "title": "Cumulative Frequency Graphs",
+  "sourceFile": "gslides:13TiZkjXOZQ8bJGQqm0goj_UwdzyRF10sVmDrzP-Z1fc",
+  "summary": "A cumulative frequency graph (ogive) plots the running total of frequencies against the upper boundary of each class interval, forming a non-decreasing S-shaped curve. It is the standard IB tool for estimating the median, quartiles, interquartile range, and arbitrary percentiles of grouped continuous data, as well as constructing box-and-whisker diagrams from grouped tables.",
+  "sections": [
+    {
+      "heading": "1. Constructing a Cumulative Frequency Graph (Ogive)",
+      "bullets": [
+        "**Cumulative Frequency**: The running total of frequencies up to and including each upper class boundary.",
+        "**Plotting Rule**: Always plot each cumulative frequency against the **upper boundary** of its class interval (e.g., for $40 \\le x < 80$ with cumulative frequency $30$, plot the point $(80, 30)$). Start the curve at the **lower boundary** of the first class with cumulative frequency $0$.",
+        "**Connecting Points**: Join consecutive plotted points with a **smooth, increasing S-shaped curve** (or straight line segments if linear interpolation is specified). Never let the curve decrease.",
+        "**IB Exam Graph Rule**: Always draw horizontal and vertical **projection lines with a ruler** on the graph to show how you read quartiles or percentiles."
+      ]
+    },
+    {
+      "heading": "2. Estimating Quartiles, IQR & Percentiles",
+      "bullets": [
+        "**Total Sample Size ($n$)**: Read from the maximum $y$-value at the top right of the curve.",
+        "**Median ($Q_2$, 50th percentile)**: Locate $0.5n$ on the vertical axis, move horizontally to the curve, and drop vertically to the $x$-axis.",
+        "**Lower & Upper Quartiles ($Q_1, Q_3$)**: Locate $0.25n$ for $Q_1$ (25th percentile) and $0.75n$ for $Q_3$ (75th percentile); compute $\\text{IQR} = Q_3 - Q_1$.",
+        "**General $p$-th Percentile**: A percentile is the value at or below which $p\\%$ of the data lies. Locate $\\frac{p}{100} \\times n$ on the vertical axis and read the corresponding $x$-value.",
+        "**Reverse Reading (Above/Below a Threshold)**: To find how many items exceed a threshold $x_0$, read the cumulative frequency $CF(x_0)$ at $x_0$, then compute **$n - CF(x_0)$**."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Cumulative Frequency",
+      "definition": "The running sum of frequencies of all classes up to the upper boundary of a given class interval."
+    },
+    {
+      "term": "Percentile",
+      "definition": "The data value below which a specified percentage p% of observations in a distribution fall, estimated on an ogive at cumulative frequency (p/100) × n.",
+      "formula": "CF_p = \\frac{p}{100} \\times n"
+    },
+    {
+      "term": "Count Above a Threshold",
+      "definition": "The estimated number of observations greater than a given value x0, found by subtracting the cumulative frequency at x0 from the total sample size n.",
+      "formula": "N(X > x_0) = n - CF(x_0)"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Cumulative Frequency Curve (Ogive) with Quartile Projections",
+      "caption": "S-shaped ogive for n = 160 concert attendees showing ruler projection lines for Q1 (40), Median (80), Q3 (120), and 80th percentile (128).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Cumulative Frequency Graph (n = 160)</text><line x1=\"75\" y1=\"45\" x2=\"75\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"75\" y1=\"265\" x2=\"505\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"75\" y1=\"215\" x2=\"505\" y2=\"215\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"75\" y1=\"165\" x2=\"505\" y2=\"165\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"75\" y1=\"115\" x2=\"505\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"75\" y1=\"65\" x2=\"505\" y2=\"65\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"65\" y=\"269\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">0</text><text x=\"65\" y=\"219\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">40</text><text x=\"65\" y=\"169\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">80</text><text x=\"65\" y=\"119\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">120</text><text x=\"65\" y=\"69\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">160</text><text x=\"32\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 32,155)\">Cumulative Frequency</text><text x=\"95\" y=\"281\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">15</text><text x=\"175\" y=\"281\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">19</text><text x=\"255\" y=\"281\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">23</text><text x=\"335\" y=\"281\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">27</text><text x=\"415\" y=\"281\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">31</text><text x=\"495\" y=\"281\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">35</text><text x=\"290\" y=\"302\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Age (years, Upper Class Boundaries)</text><path d=\"M 95,265 C 145,258 160,252 175,247.5 C 210,235 235,222 255,215 C 295,190 315,165 335,150 C 375,115 395,95 415,85 C 445,70 470,66 495,65\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><circle cx=\"95\" cy=\"265\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"175\" cy=\"247.5\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"255\" cy=\"215\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"335\" cy=\"150\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"415\" cy=\"85\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"495\" cy=\"65\" r=\"3.5\" fill=\"#2563eb\"/><line x1=\"75\" y1=\"215\" x2=\"255\" y2=\"215\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"255\" y1=\"215\" x2=\"255\" y2=\"265\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"255\" y=\"294\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#16a34a\">Q1=23</text><line x1=\"75\" y1=\"165\" x2=\"315\" y2=\"165\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"315\" y1=\"165\" x2=\"315\" y2=\"265\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"315\" y=\"294\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">Med≈26</text><line x1=\"75\" y1=\"115\" x2=\"375\" y2=\"115\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"375\" y1=\"115\" x2=\"375\" y2=\"265\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"375\" y=\"294\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#16a34a\">Q3=29</text><rect x=\"100\" y=\"52\" width=\"150\" height=\"52\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"110\" y=\"69\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\">Quartile Heights (n=160):</text><text x=\"110\" y=\"84\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#16a34a\">Q1 = 0.25(160) = 40</text><text x=\"110\" y=\"98\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#dc2626\">Med = 0.50(160) = 80</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Finding the 'Top 20%' Award Cutoff Mark",
+      "meta": "Percentile Template · Reverse Logic",
+      "context": "Out of $n = 200$ students, the top $20\\%$ receive an award for excellence.",
+      "impact": "The top $20\\%$ corresponds to the **80th percentile** (since $80\\%$ of students scored at or below this mark). Locate $0.80 \\times 200 = 160$ on the cumulative frequency axis, project horizontally to the ogive, and read down to find the minimum qualifying score."
+    },
+    {
+      "title": "Translating Between Ogives and Box Plots",
+      "meta": "Exam Skill · Shape Matching",
+      "context": "Matching a symmetric box plot (equal box halves and whiskers) to one of four cumulative frequency curves.",
+      "impact": "A **symmetric** distribution has its steepest slope near the middle ($0.5n$) and symmetric curvature at the bottom and top. A **steep initial rise** followed by a long flat upper tail indicates **positive skew** (long right whisker)."
+    }
+  ],
+  "examTips": [
+    "Always plot cumulative frequencies at the **upper class boundary**, NOT the class midpoint! (Midpoints are for estimating the mean; upper boundaries are for ogives.)",
+    "For 'how many scored **more than** $x_0$?' or 'what **percentage passed** above $65\\%$?', always subtract from $n$: $n - CF(x_0)$, or $\\frac{n - CF(x_0)}{n} \\times 100\\%$.",
+    "On Paper 1/2, physically draw the dashed horizontal and vertical lines with a ruler on the printed cumulative frequency diagram—examiners often award an `(M1)` method mark for visible projection lines."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "2.04 Example 6 (School Math Exam)",
+      "marks": 3,
+      "commandTerm": "Write down / Find",
+      "stimulus": "In a school, $160$ students sat a mathematics examination (marks out of $90$). Their scores are summarized on a cumulative frequency diagram where the $80$th cumulative frequency corresponds to $54$ marks and the $120$th cumulative frequency corresponds to $68$ marks. The lower quartile is given as $40$ marks.",
+      "prompt": "(a) Write down the median score. [1]\n(b) Find the interquartile range. [2]",
+      "workedSolution": "**(a)** The median is at cumulative frequency $\\frac{160}{2} = 80$, which corresponds to **$54$ marks**.\n\n**(b)** $Q_3$ is at cumulative frequency $0.75 \\times 160 = 120$, giving $Q_3 = 68$ marks. Given $Q_1 = 40$:\n$$\\text{IQR} = Q_3 - Q_1 = 68 - 40 = 28\\text{ marks}$$",
+      "markscheme": [
+        "(A1) Median $= 54$.",
+        "(M1) Identify $Q_3 = 68$ at $CF = 120$.",
+        "(A1) $\\text{IQR} = 68 - 40 = 28$."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "2.04 Example 7 (Exam Grades & Distinction)",
+      "marks": 5,
+      "commandTerm": "Find / Estimate",
+      "stimulus": "A cumulative frequency diagram summarizes exam percentage scores for $n = 120$ students. Reading from the curve: at $65\\%$, $CF = 78$; at $CF = 96$, score $= 74\\%$; at $CF = 30$, score $= 48\\%$; at $CF = 60$, score $= 59\\%$; at $CF = 90$, score $= 71\\%$.",
+      "prompt": "(a) A passing mark is set at $65\\%$. How many students passed the exam? [2]\n(b) The top $20\\%$ of students earn an award for excellence. Estimate the minimum mark needed to earn this distinction. [3]",
+      "workedSolution": "**(a)** At a score of $65\\%$, $78$ students scored $65\\%$ or less. Therefore, the number of students who passed (scored above $65\\%$) is:\n$$120 - 78 = 42\\text{ students}$$\n\n**(b)** The top $20\\%$ corresponds to the $80$th percentile:\n$$CF = 0.80 \\times 120 = 96$$\nReading across from $CF = 96$ on the vertical axis to the curve and down gives **$74\\%$**.",
+      "markscheme": [
+        "(M1) Read $CF(65) = 78$ and subtract from $120$.",
+        "(A1) $42$ students.",
+        "(M1) Calculate $0.80 \\times 120 = 96$ (or $120 - 24 = 96$).",
+        "(M1) Project horizontally from $CF = 96$ to the curve.",
+        "(A1) $74\\%$."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "Unit 2 Assessment (Q4)",
+      "marks": 7,
+      "commandTerm": "Find / Estimate / Determine",
+      "stimulus": "The ages of people attending a music concert are given below:\n\n| Age ($x$) | $15 \\le x < 19$ | $19 \\le x < 23$ | $23 \\le x < 27$ | $27 \\le x < 31$ | $31 \\le x < 35$ |\n|---|---|---|---|---|---|\n| Frequency | $14$ | $26$ | $52$ | $52$ | $16$ |\n| Cumulative Frequency | $14$ | $40$ | $92$ | $p$ | $160$ |",
+      "prompt": "(a) Find the value of $p$. [1]\n(b) Using linear interpolation on the cumulative frequency table (or ogive), estimate:\n(i) the $80$th percentile; [2]\n(ii) the interquartile range. [2]\n(c) Determine whether an age of $34$ is considered an outlier. [2]",
+      "workedSolution": "**(a)** $p = 92 + 52 = 144$ (check: $144 + 16 = 160$).\n\n**(b)(i)** The $80$th percentile is at $CF = 0.80 \\times 160 = 128$, which lies in the interval $27 \\le x < 31$ (where $CF$ goes from $92$ to $144$):\n$$P_{80} \\approx 27 + \\frac{128 - 92}{144 - 92} \\times 4 = 27 + \\frac{36}{52} \\times 4 \\approx 29.8\\text{ years}$$\n\n**(b)(ii)**\n- $Q_1$ is at $CF = 0.25 \\times 160 = 40$, which is exactly the upper boundary of $19 \\le x < 23$, so $Q_1 = 23$.\n- $Q_3$ is at $CF = 0.75 \\times 160 = 120$, in $27 \\le x < 31$:\n$$Q_3 \\approx 27 + \\frac{120 - 92}{52} \\times 4 = 27 + \\frac{28}{52} \\times 4 \\approx 29.15\\text{ years}$$\n$$\\text{IQR} = Q_3 - Q_1 \\approx 29.15 - 23 = 6.15\\text{ years}$$\n\n**(c)** Upper outlier fence:\n$$Q_3 + 1.5(\\text{IQR}) = 29.15 + 1.5(6.15) = 29.15 + 9.225 = 38.375$$\nSince $34 < 38.375$, an age of $34$ is **not** an outlier.",
+      "markscheme": [
+        "(A1) $p = 144$.",
+        "(M1) Locate $0.80 \\times 160 = 128$.",
+        "(A1) $P_{80} \\approx 29.8$ (accept $29.5\\text{–}30.0$ from ogive reading).",
+        "(A1) $Q_1 = 23$ and $Q_3 \\approx 29.2$.",
+        "(A1) $\\text{IQR} \\approx 6.15$ (or $6.2$).",
+        "(M1) Compute upper fence $Q_3 + 1.5(\\text{IQR}) \\approx 38.4$.",
+        "(R1) Since $34 < 38.4$, $34$ is not an outlier."
+      ]
+    }
+  ]
+}

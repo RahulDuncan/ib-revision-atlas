@@ -1,0 +1,85 @@
+{
+  "id": "compsci-sl-a4-4-ethics",
+  "subject": "compsci-sl",
+  "unitId": "compsci-sl-unit-a4-ml",
+  "order": 4,
+  "syllabusCode": "A4.4",
+  "title": "Ethical Considerations in Machine Learning",
+  "sourceFile": "Comp Sci /Unit 4 - Machine Learning /A.4 Ethical Considerations.txt",
+  "summary": "Topic A4.4 examines the ethical implications of deploying machine learning in real-world systems and daily life. It explores algorithmic and dataset bias, data privacy and mass surveillance, black-box transparency and explainability, accountability, automation and job displacement, synthetic media/deepfakes, and governance frameworks such as the NIST AI Risk Management Framework.",
+  "sections": [
+    {
+      "heading": "A4.4.1 Ethical Implications in Real-World ML Scenarios",
+      "bullets": [
+        "**Algorithmic & Dataset Bias**: Machine learning models learn statistical patterns from historical training data. If datasets are unrepresentative or reflect historical societal prejudice, models reproduce and amplify discrimination—for example, hiring tools favoring certain demographics, facial recognition systems misidentifying minority groups, or loan-approval models penalizing specific communities.",
+        "**Privacy, Consent & Surveillance**: ML systems require vast personal datasets collected by smart devices, social platforms, and public cameras. This creates risks of **erosion of privacy**, **non-consensual data harvesting**, **predictive policing**, and **mass surveillance** when biometric or behavioral tracking is deployed without strict legal safeguards.",
+        "**Transparency & the Black-Box Problem**: Complex models (especially deep neural networks) often act as **black boxes**, making it difficult to explain *how* a decision was reached or *which* features drove an outcome. Lack of explainability undermines user trust, prevents auditing for hidden bias, and blocks individuals from contesting unfair automated decisions (e.g., credit denial or medical triage).",
+        "**Accountability & Liability**: When an autonomous or ML-assisted system causes harm (such as a misdiagnosis or autonomous-vehicle collision), responsibility is diffused across data curators, model developers, deploying organizations, and end users—requiring clear legal accountability chains."
+      ],
+      "table": {
+        "headers": ["Ethical Issue", "Root Technical / Data Cause", "Real-World Harm", "Mitigation Strategy"],
+        "rows": [
+          ["Algorithmic Bias", "Skewed, incomplete, or historically biased training data", "Unfair hiring, lending, or facial recognition errors", "Balanced dataset curation, fairness audits, bias testing"],
+          ["Privacy Erosion", "Continuous collection of personal/biometric data", "Surveillance, unauthorized profiling, data breaches", "Informed consent, data minimization, differential privacy"],
+          ["Black-Box Opacity", "High-dimensional non-linear weights in deep networks", "Inability to contest or debug high-stakes decisions", "Explainable AI (XAI) tools, interpretable models, disclosure"],
+          ["Accountability Gap", "Autonomous decisions without human-in-the-loop", "Unclear legal liability after errors or accidents", "Human oversight, audit logs, regulatory governance"]
+        ]
+      }
+    },
+    {
+      "heading": "A4.4.2 Ethics as ML Integrates into Daily Life",
+      "bullets": [
+        "**Societal Benefits vs. Risks**: Daily integration across healthcare, education, finance, security, and social media delivers faster decision-making, personalized services, and automation of hazardous or repetitive tasks—but must be balanced against job displacement, inequality, and loss of human agency.",
+        "**Automation & Value of Human Skill**: As AI drafts essays, generates artwork, and assists clinical diagnosis, society faces structural **job displacement** alongside philosophical questions about whether human creativity, empathy, and craftsmanship retain intrinsic value.",
+        "**Generative AI, Deepfakes & Misinformation**: Modern generative models can synthesize photorealistic images, voice clones, and realistic 'human flaws', eroding public trust in news, social media, and historical evidence if synthetic content cannot be reliably distinguished from authentic records.",
+        "**Mitigating Ethical Risks**: Effective governance rests on three pillars: (1) **Proactive regulation** setting enforceable safety and fairness boundaries; (2) **Transparency requirements** mandating explainability and model documentation; and (3) **Public AI literacy** so citizens understand both capabilities and risks.",
+        "**NIST AI Risk Management Framework (AI RMF 1.0)**: Published in January 2023 by the U.S. National Institute of Standards and Technology, this voluntary framework structures trustworthy AI governance around four core functions—**Govern, Map, Measure, and Manage**—supplemented by the July 2024 **Generative AI Profile** addressing synthetic content and fine-tuning risks."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Algorithmic Bias",
+      "definition": "Systematic and repeatable unfairness in an ML model's outputs caused by unrepresentative training data, historical societal inequities, or flawed feature/objective design."
+    },
+    {
+      "term": "Black-Box Model & Explainability (XAI)",
+      "definition": "A black-box model is one whose internal decision logic is opaque to humans; explainability refers to methods that make model reasoning interpretable, auditable, and contestable."
+    },
+    {
+      "term": "Predictive Policing / Surveillance Risk",
+      "definition": "Using historical behavioral, social, or biometric data to forecast future rule-breaking or monitor public spaces, raising severe due-process, consent, and civil-liberty concerns."
+    },
+    {
+      "term": "NIST AI Risk Management Framework",
+      "definition": "A voluntary framework released by NIST (2023) organizing trustworthy AI development and deployment around four core functions: Govern, Map, Measure, and Manage."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "The Algorithmic Bias Feedback Loop & Mitigation Points",
+      "caption": "How historical inequity enters training data, propagates through black-box models into real-world decisions, and reinforces biased future data unless broken by governance.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"280\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Algorithmic Bias Feedback Loop &amp; Ethical Safeguards</text><rect x=\"30\" y=\"56\" width=\"150\" height=\"68\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#991b1b\">1. Historical / Data Bias</text><text x=\"105\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">Unrepresentative samples</text><text x=\"105\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">&amp; past societal inequities</text><line x1=\"180\" y1=\"90\" x2=\"220\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"218,86 226,90 218,94\" fill=\"#0f172a\"/><rect x=\"226\" y=\"56\" width=\"150\" height=\"68\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"301\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#92400e\">2. Model Training</text><text x=\"301\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">Learns &amp; amplifies</text><text x=\"301\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">correlated proxy features</text><line x1=\"376\" y1=\"90\" x2=\"416\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"414,86 422,90 414,94\" fill=\"#0f172a\"/><rect x=\"422\" y=\"56\" width=\"148\" height=\"68\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"496\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e40af\">3. Real-World Action</text><text x=\"496\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">Skewed hiring, lending,</text><text x=\"496\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">or policing outcomes</text><path d=\"M 496 124 L 496 156 L 105 156 L 105 130\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"5,4\"/><polygon points=\"101,132 105,124 109,132\" fill=\"#dc2626\"/><text x=\"300\" y=\"149\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#991b1b\">Feedback Loop: Biased outcomes become future training data</text><rect x=\"30\" y=\"182\" width=\"540\" height=\"76\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"300\" y=\"203\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">Breaking the Loop: Ethical Safeguards (NIST AI RMF: Govern • Map • Measure • Manage)</text><text x=\"125\" y=\"226\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Representative Datasets</text><text x=\"125\" y=\"243\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Data Consent &amp; Privacy</text><text x=\"305\" y=\"226\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Explainable AI (XAI)</text><text x=\"305\" y=\"243\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Regular Bias Audits</text><text x=\"480\" y=\"226\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Proactive Regulation</text><text x=\"480\" y=\"243\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Human-in-the-Loop</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Facial Recognition Accuracy Disparities",
+      "meta": "Computer Vision | Algorithmic Bias & Privacy",
+      "context": "Commercial facial recognition models trained predominantly on lighter-skinned male faces exhibited dramatically higher error rates when classifying darker-skinned female faces in public-sector trials.",
+      "impact": "Demonstrates how unrepresentative training data creates real-world civil-liberty risks (false arrests, wrongful exclusion) and sparked regulatory bans on unverified public facial surveillance."
+    },
+    {
+      "title": "Generative AI & Synthetic News Verification",
+      "meta": "Daily Life Integration | Misinformation Risk",
+      "context": "Modern diffusion and audio-synthesis models can replicate realistic lighting, skin imperfections, and human voice cadences without obvious visual glitches.",
+      "impact": "Shifts verification away from manual visual inspection toward cryptographic provenance (watermarking/metadata standards) and public media literacy."
+    }
+  ],
+  "examTips": [
+    "In **Evaluate / Discuss** questions on ML ethics, present a balanced argument weighing **concrete benefits** (efficiency, medical accuracy, personalization) against **specific risks** (bias, opacity, privacy erosion, job displacement) before reaching a reasoned conclusion.",
+    "Always trace **algorithmic bias** back to its source: unrepresentative sampling, historical human bias encoded in labels, or proxy variables—not 'malicious code'.",
+    "Cite **transparency/explainability** and **human-in-the-loop oversight** as technical and organizational safeguards rather than vague calls to 'make AI fair'."
+  ]
+}

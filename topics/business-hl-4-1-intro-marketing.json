@@ -1,0 +1,92 @@
+{
+  "id": "business-hl-4-1-intro-marketing",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-4-marketing",
+  "order": 1,
+  "syllabusCode": "4.1",
+  "title": "Introduction to Marketing",
+  "sourceFile": "Business Management /Unit 4 - Marketing/Unit 4.1 - Introduction to Marketing.txt",
+  "summary": "Unit 4.1 introduces marketing as the management process of identifying, anticipating, and satisfying customer requirements profitably. It contrasts market orientation (outward-looking) with product orientation (inward-looking), covers quantitative market share and market growth calculations (AO4), and evaluates the strategic importance and trade-offs of market share and market leadership for HL students (AO3).",
+  "sections": [
+    {
+      "heading": "The Role of Marketing & Orientation Approaches (AO2)",
+      "bullets": [
+        "**Marketing Defined**: According to the Chartered Institute of Marketing, marketing is *the management process involved in identifying, anticipating, and satisfying customer requirements profitably*—delivering the right product, at the right price, to the right place, at the right time.",
+        "**Market Orientation (Outward-Looking)**: Focuses on researching and responding to customer needs and wants *before* designing or producing goods and services. Reduces the risk of product failure and adapts well to changing tastes, though ongoing market research can be costly and slow.",
+        "**Product Orientation (Inward-Looking)**: Focuses on developing innovative, high-quality products based on internal R&D and technical expertise, then persuading customers to buy them (e.g., Steve Jobs's philosophy that customers often do not know what they want until shown). Suits breakthrough technology or luxury craftsmanship, but risks commercial failure if customer demand is misjudged."
+      ],
+      "table": {
+        "headers": ["Dimension", "Market Orientation (Outward-Looking)", "Product Orientation (Inward-Looking)"],
+        "rows": [
+          ["Starting Point", "Customer needs, wants, and market research", "Internal R&D, technical capability, and product quality"],
+          ["Core Advantage", "Lower risk of market rejection; stronger customer loyalty", "Breakthrough innovation; strong USP and engineering quality"],
+          ["Core Risk", "High research costs; incremental rather than radical innovation", "Producing goods customers do not want or cannot afford"],
+          ["Best Context", "Fast-moving consumer goods, competitive retail, services", "Tech disruptors, pharmaceuticals, artisanal luxury"]
+        ]
+      }
+    },
+    {
+      "heading": "Market Size, Market Share & Market Growth (AO2, AO4)",
+      "bullets": [
+        "**Market Size**: Measured either by **volume** (total units/passengers sold) or **value** (total industry sales revenue) over a given period.",
+        "**Market Share**: A firm's percentage of total industry sales (by value or volume). Higher share strengthens bargaining power with suppliers/retailers and signals brand credibility.",
+        "**Market Growth**: The percentage increase in total market size (value or volume) from one period to the next. Rapid market growth attracts new entrants and investment; slow or negative growth intensifies price competition."
+      ]
+    },
+    {
+      "heading": "Importance of Market Share & Market Leadership [HL Only] (AO3)",
+      "bullets": [
+        "**Market Leadership & Concentration**: **Market leadership** belongs to the firm holding the largest market share in an industry. **Market concentration** measures competitiveness, often expressed via the **concentration ratio** (sum of market shares of the top 3 or 4 firms).",
+        "**Strategic Benefits of Market Leadership**: Enables **economies of scale** and supplier bargaining power; reinforces **brand loyalty** and shelf-space leverage over retailers; sets industry pricing/quality benchmarks; and attracts lower-risk investor capital.",
+        "**Trade-Offs & Limitations**: Market leaders face intense **regulatory and anti-trust scrutiny**, **complacency risk** (slow response to nimble rivals), **high R&D and advertising costs** to defend share, and **market saturation** where growth risks cannibalizing existing product lines."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Market Share",
+      "definition": "An organization's portion of total sales revenue (or unit volume) in a specific industry, expressed as a percentage.",
+      "formula": "\\text{Market Share (\\%)} = \\frac{\\text{Firm Sales Revenue}}{\\text{Total Industry Sales Revenue}} \\times 100"
+    },
+    {
+      "term": "Market Growth",
+      "definition": "The percentage change in the total size of a market (by value or volume) over a specified time period.",
+      "formula": "\\text{Market Growth (\\%)} = \\frac{\\text{Market Size}_{t} - \\text{Market Size}_{t-1}}{\\text{Market Size}_{t-1}} \\times 100"
+    },
+    {
+      "term": "Market Orientation vs. Product Orientation",
+      "definition": "Market orientation is an outward-looking approach driven by customer research; product orientation is an inward-looking approach driven by internal R&D and product innovation."
+    },
+    {
+      "term": "Market Leadership & Concentration Ratio",
+      "definition": "Market leadership is holding the largest market share in an industry; the concentration ratio sums the market shares of the top 3 or 4 firms to gauge market competitiveness."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Market Orientation vs. Product Orientation & Market Share Metrics",
+      "caption": "Comparison of outward-looking (market-oriented) and inward-looking (product-oriented) flows alongside key AO4 market formulas.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"260\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Marketing Orientations &amp; Core Metrics</text><rect x=\"20\" y=\"42\" width=\"560\" height=\"78\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"100\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e40af\">Market Orientation</text><text x=\"100\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">(Outward-Looking)</text><rect x=\"190\" y=\"54\" width=\"110\" height=\"52\" fill=\"#ffffff\" stroke=\"#60a5fa\" rx=\"4\"/><text x=\"245\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#0f172a\">1. Research Needs</text><text x=\"245\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Surveys &amp; Trends</text><line x1=\"300\" y1=\"80\" x2=\"322\" y2=\"80\" stroke=\"#1e40af\" stroke-width=\"1.5\"/><rect x=\"322\" y=\"54\" width=\"110\" height=\"52\" fill=\"#ffffff\" stroke=\"#60a5fa\" rx=\"4\"/><text x=\"377\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#0f172a\">2. Design Product</text><text x=\"377\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Fit Customer Wants</text><line x1=\"432\" y1=\"80\" x2=\"454\" y2=\"80\" stroke=\"#1e40af\" stroke-width=\"1.5\"/><rect x=\"454\" y=\"54\" width=\"110\" height=\"52\" fill=\"#ffffff\" stroke=\"#60a5fa\" rx=\"4\"/><text x=\"509\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#0f172a\">3. Satisfy &amp; Profit</text><text x=\"509\" y=\"92\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Lower Failure Risk</text><rect x=\"20\" y=\"132\" width=\"560\" height=\"78\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"100\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#92400e\">Product Orientation</text><text x=\"100\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">(Inward-Looking)</text><rect x=\"190\" y=\"144\" width=\"110\" height=\"52\" fill=\"#ffffff\" stroke=\"#fbbf24\" rx=\"4\"/><text x=\"245\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#0f172a\">1. R&amp;D Innovation</text><text x=\"245\" y=\"182\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Internal Expertise</text><line x1=\"300\" y1=\"170\" x2=\"322\" y2=\"170\" stroke=\"#92400e\" stroke-width=\"1.5\"/><rect x=\"322\" y=\"144\" width=\"110\" height=\"52\" fill=\"#ffffff\" stroke=\"#fbbf24\" rx=\"4\"/><text x=\"377\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#0f172a\">2. Build Product</text><text x=\"377\" y=\"182\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Quality / Breakthrough</text><line x1=\"432\" y1=\"170\" x2=\"454\" y2=\"170\" stroke=\"#92400e\" stroke-width=\"1.5\"/><rect x=\"454\" y=\"144\" width=\"110\" height=\"52\" fill=\"#ffffff\" stroke=\"#fbbf24\" rx=\"4\"/><text x=\"509\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#0f172a\">3. Persuade Market</text><text x=\"509\" y=\"182\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Higher Commercial Risk</text><text x=\"300\" y=\"238\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#166534\">HL Leadership Trade-Off: Economies of Scale &amp; Power vs. Regulatory Scrutiny &amp; Complacency</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Coca-Cola's Global Market Leadership & Ad Spend",
+      "meta": "Coca-Cola · Global Beverages (200+ Countries)",
+      "context": "Coca-Cola maintains global beverage leadership through multi-channel distribution, market research into healthier low-sugar options, and massive promotional investment (USD 5.01 billion in advertising in 2023, up 16% from USD 4.32 billion in 2022).",
+      "impact": "Scale grants Coca-Cola bargaining leverage with retailers and strong brand loyalty, though mature carbonated drink markets force heavy R&D/marketing spend to avoid complacency against PepsiCo and cannibalizing Sprite/Fanta."
+    },
+    {
+      "title": "US Domestic Airlines Market Share (2017)",
+      "meta": "AO4 Calculation | Airline Industry",
+      "context": "In 2017 US domestic air travel, passenger volumes were American (300M), United (220M), Delta (200M), Southwest (175M), and All Other (250M), totaling 1,145M passengers.",
+      "impact": "American Airlines held $300 / 1{,}145 \\approx 26.2\\%$ volume share, giving it route-pricing leadership, hub slot leverage, and loyalty-program scale."
+    }
+  ],
+  "examTips": [
+    "In **AO4 Market Share** questions, always check whether the prompt asks for share **by value** (revenue) or **by volume** (units/passengers) and show full working with units/percentages.",
+    "Never treat **Market Orientation** as universally superior to **Product Orientation**—evaluate industry context (e.g., fast-changing consumer goods favor market orientation; pioneering tech/pharma often relies on product orientation).",
+    "For **10-mark HL Market Leadership** questions, balance scale/pricing/brand benefits against **anti-trust scrutiny, complacency, saturation, and high defensive ad spend**."
+  ]
+}

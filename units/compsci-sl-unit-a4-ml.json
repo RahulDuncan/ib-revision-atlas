@@ -1,0 +1,219 @@
+{
+  "unitId": "compsci-sl-unit-a4-ml",
+  "subject": "compsci-sl",
+  "title": "A.4: Machine Learning — Practice Question Bank",
+  "description": "16 IB Computer Science SL exam-style questions covering A4.1–A4.4.",
+  "questions": [
+    {
+      "number": 1,
+      "commandTerm": "Distinguish",
+      "marks": 4,
+      "syllabusRef": "A4.1.1",
+      "question": "Distinguish between supervised learning and unsupervised learning, giving one real-world application for each.",
+      "markscheme": [
+        "Award [1 mark] for supervised learning: trained on labeled input–output pairs $(X, y)$ to predict known targets (regression or classification).",
+        "Award [1 mark] for valid supervised application (e.g., email spam classification, house price regression).",
+        "Award [1 mark] for unsupervised learning: trained on unlabeled data $X$ with no target outputs to discover hidden patterns or groupings.",
+        "Award [1 mark] for valid unsupervised application (e.g., customer segmentation via clustering, market basket association rules)."
+      ],
+      "modelAnswer": "**Supervised learning** trains on labeled datasets containing paired inputs and known ground-truth outputs, enabling the model to learn a mapping for predicting continuous values (regression) or discrete categories (classification)—for example, classifying incoming emails as spam or not spam. **Unsupervised learning** operates on unlabeled datasets with no predefined answers, discovering hidden structure independently—for example, clustering retail customers into behavioral segments or uncovering co-purchased items via association rules."
+    },
+    {
+      "number": 2,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A4.1.2",
+      "question": "A research lab is training a large deep convolutional neural network on 500,000 high-resolution medical images, while a mobile app runs inference offline on a smartphone. Explain the most suitable hardware for each scenario.",
+      "markscheme": [
+        "Award [1 mark] for identifying dedicated GPUs or cloud TPUs for training.",
+        "Award [1 mark] for explaining why: thousands of parallel cores / tensor units accelerate massive matrix and vector operations.",
+        "Award [1 mark] for identifying an on-device NPU (or mobile SoC) for smartphone inference.",
+        "Award [1 mark] for explaining why: optimized for low-power, low-latency local inference without cloud connectivity or privacy exposure."
+      ],
+      "modelAnswer": "For **training** on 500,000 high-resolution images, **cloud-based GPUs or TPUs** are most suitable because they provide thousands of parallel cores (or specialized tensor units) and high memory bandwidth to accelerate matrix multiplications and backpropagation across huge batches. For **offline mobile inference**, the smartphone's built-in **NPU (Neural Processing Unit)** is ideal because it executes pre-trained model weights with low latency and minimal battery consumption while keeping sensitive medical data on the device."
+    },
+    {
+      "number": 3,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A4.2.1",
+      "question": "Explain why data cleaning and feature scaling (normalization or standardization) are essential before training a $k$-Nearest Neighbours ($k$-NN) classifier.",
+      "markscheme": [
+        "Award [1 mark] for GIGO / data cleaning: removing duplicates, imputing missing values, and handling outliers prevents errors and biased predictions.",
+        "Award [1 mark] for explaining how $k$-NN works: classifies points based on distance (e.g., Euclidean) to nearest neighbors.",
+        "Award [1 mark] for explaining scale dominance: without scaling, features with large numerical ranges dominate distance calculations.",
+        "Award [1 mark] for stating that normalization ($[0,1]$) or standardization ($z$-score) ensures all features contribute fairly."
+      ],
+      "modelAnswer": "Under the **Garbage In, Garbage Out (GIGO)** principle, **data cleaning** (removing duplicates, handling outliers, and imputing missing values) is vital so the model does not learn from corrupted or over-represented records. Furthermore, because **$k$-NN** relies on distance metrics such as Euclidean distance, a feature with a large numerical range (e.g., income in thousands) would completely overwhelm a small-range feature (e.g., age or bedrooms). Applying **Min–Max normalization** or **$z$-score standardization** puts all features on a comparable scale so each contributes fairly."
+    },
+    {
+      "number": 4,
+      "commandTerm": "Distinguish",
+      "marks": 4,
+      "syllabusRef": "A4.2.2, A4.2.3",
+      "question": "Distinguish between feature selection and dimensionality reduction (such as PCA), and explain one reason why reducing feature count improves model performance.",
+      "markscheme": [
+        "Award [1 mark] for feature selection: retains a subset of the original features (via filter, wrapper, or embedded methods) without transforming them.",
+        "Award [1 mark] for dimensionality reduction: transforms/projects original features into a smaller set of new synthetic components (e.g., PCA principal components).",
+        "Award [2 marks] for explaining one benefit: mitigates the curse of dimensionality (data sparsity in high dimensions), reduces overfitting, or lowers training time/storage."
+      ],
+      "modelAnswer": "**Feature selection** keeps a subset of the original input variables (using filter, wrapper, or embedded methods) and discards irrelevant or redundant ones, preserving original interpretability. **Dimensionality reduction** (such as **PCA**) mathematically projects correlated features into a smaller number of new, uncorrelated synthetic variables (principal components). Reducing feature count mitigates the **curse of dimensionality**—preventing data sparsity in high-dimensional space, reducing overfitting to noise, and lowering training time."
+    },
+    {
+      "number": 5,
+      "commandTerm": "Calculate",
+      "marks": 4,
+      "syllabusRef": "A4.3.2",
+      "question": "A medical screening classifier produces the following test results: True Positives (TP) = 40, False Negatives (FN) = 10, False Positives (FP) = 5, True Negatives (TN) = 145. (a) Calculate Precision and Recall. [2] (b) Explain which metric is more critical in cancer screening. [2]",
+      "markscheme": [
+        "(a) Award [1 mark] for Precision = $40 / (40 + 5) = 40/45 \\approx 0.889$ ($88.9\\%$).",
+        "(a) Award [1 mark] for Recall = $40 / (40 + 10) = 40/50 = 0.80$ ($80\\%$).",
+        "(b) Award [1 mark] for identifying **Recall** as more critical.",
+        "(b) Award [1 mark] for justifying that False Negatives (missing an actual disease) carry life-threatening consequences compared to False Positives (follow-up testing)."
+      ],
+      "modelAnswer": "(a)\n- $\\text{Precision} = \\frac{TP}{TP + FP} = \\frac{40}{40 + 5} = \\frac{40}{45} \\approx 0.889$ ($88.9\\%$)\n- $\\text{Recall} = \\frac{TP}{TP + FN} = \\frac{40}{40 + 10} = \\frac{40}{50} = 0.80$ ($80.0\\%$)\n\n(b) **Recall** is more critical in cancer screening because a **False Negative** means telling a sick patient they are healthy, delaying life-saving treatment, whereas a False Positive only triggers a confirmatory follow-up test."
+    },
+    {
+      "number": 6,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A4.3.3",
+      "question": "Explain the difference between underfitting and overfitting, and describe how $k$-fold cross-validation helps during hyperparameter tuning.",
+      "markscheme": [
+        "Award [1 mark] for underfitting: model is too simple to capture underlying patterns (high bias), performing poorly on both training and test data.",
+        "Award [1 mark] for overfitting: model memorizes noise in training data (high variance), achieving high training accuracy but poor test generalization.",
+        "Award [1 mark] for $k$-fold cross-validation mechanics: divides training data into $k$ folds, iteratively trains on $k-1$ folds and validates on the remaining fold.",
+        "Award [1 mark] for tuning benefit: averages validation scores across all folds to select hyperparameters reliably without leaking the held-out test set."
+      ],
+      "modelAnswer": "**Underfitting** occurs when a model is too simple to learn the true relationship in the data, resulting in high error on both training and unseen test sets. **Overfitting** occurs when a model is overly complex and memorizes noise in the training set, yielding high training accuracy but poor generalization to new data. **$k$-fold cross-validation** splits the training data into $k$ equal subsets, trains on $k-1$ folds, validates on the held-out fold, and averages performance across all $k$ iterations—allowing hyperparameters to be tuned reliably without touching the final test set."
+    },
+    {
+      "number": 7,
+      "commandTerm": "Calculate",
+      "marks": 4,
+      "syllabusRef": "A4.3.5",
+      "question": "In a supermarket dataset of 1,000 transactions, 300 contain Bread, 200 contain Butter, and 120 contain both Bread and Butter. Calculate the Support, Confidence, and Lift of the association rule $\\text{Bread} \\Rightarrow \\text{Butter}$, and interpret the Lift value.",
+      "markscheme": [
+        "Award [1 mark] for $\\text{Support}(\\text{Bread} \\cap \\text{Butter}) = 120 / 1000 = 0.12$ ($12\\%$).",
+        "Award [1 mark] for $\\text{Confidence}(\\text{Bread} \\Rightarrow \\text{Butter}) = 120 / 300 = 0.40$ ($40\\%$).",
+        "Award [1 mark] for $\\text{Lift} = 0.40 / (200/1000) = 0.40 / 0.20 = 2.0$.",
+        "Award [1 mark] for interpreting Lift $= 2.0 > 1$: buying Bread doubles the likelihood of buying Butter compared to random independence (strong positive association)."
+      ],
+      "modelAnswer": "- $\\text{Support}(\\text{Bread}, \\text{Butter}) = \\frac{120}{1000} = 0.12$ ($12\\%$)\n- $\\text{Confidence}(\\text{Bread} \\Rightarrow \\text{Butter}) = \\frac{120}{300} = 0.40$ ($40\\%$)\n- $\\text{Support}(\\text{Butter}) = \\frac{200}{1000} = 0.20$\n- $\\text{Lift} = \\frac{0.40}{0.20} = 2.0$\n\nBecause $\\text{Lift} = 2.0 > 1$, there is a strong positive association: customers who buy Bread are **twice as likely** to buy Butter compared to the baseline probability across all transactions."
+    },
+    {
+      "number": 8,
+      "commandTerm": "Describe",
+      "marks": 4,
+      "syllabusRef": "A4.3.6",
+      "question": "Describe how a reinforcement learning agent learns an optimal policy, referencing states, actions, rewards, and the exploration–exploitation trade-off.",
+      "markscheme": [
+        "Award [1 mark] for agent–environment interaction: agent observes current state and selects an action.",
+        "Award [1 mark] for reward feedback: environment transitions to a new state and returns a positive or negative reward.",
+        "Award [1 mark] for policy update: agent updates its policy (or Q-values) to maximize cumulative long-term reward.",
+        "Award [1 mark] for exploration vs. exploitation: initially explores new actions to discover rewards, gradually shifting to exploiting the best-known policy."
+      ],
+      "modelAnswer": "In reinforcement learning, an **agent** observes the current **state** of its **environment** and chooses an **action** according to its **policy**. The environment transitions to a new state and returns a numerical **reward** (positive or penalty), which the agent uses to refine its policy (e.g., updating a Q-table) to maximize cumulative future reward. Initially, the agent emphasizes **exploration**—trying untried actions to discover high-reward paths—before gradually shifting toward **exploitation**, following its learned optimal policy."
+    },
+    {
+      "number": 9,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A4.3.8, A4.3.9",
+      "question": "Explain why Convolutional Neural Networks (CNNs) are preferred over standard dense Artificial Neural Networks (ANNs) for image classification, referencing kernels and pooling layers.",
+      "markscheme": [
+        "Award [1 mark] for dense ANN limitation: connecting every input pixel (e.g., $100\\times 100 = 10{,}000$ features) to every neuron causes massive parameter counts and loses spatial structure.",
+        "Award [1 mark] for convolutional kernels: small learnable filters slide across the image to extract local spatial features (edges, textures, shapes) with shared weights.",
+        "Award [1 mark] for pooling layers: downsample feature maps (e.g., max pooling), reducing spatial dimensions and parameter count.",
+        "Award [1 mark] for combined effect: faster computation, spatial hierarchy learning, and reduced overfitting."
+      ],
+      "modelAnswer": "In a standard dense **ANN**, every pixel in an image (e.g., $10{,}000$ inputs for a $100\\times 100$ image) connects to every neuron in the first hidden layer, exploding parameter counts and ignoring 2D spatial proximity. **CNNs** solve this by sliding small, learnable **kernels (filters)** across the pixel grid to produce **feature maps** that detect local edges, textures, and shapes using shared weights. **Pooling layers** (such as max pooling) then downsample feature maps to retain dominant features while cutting dimensions, parameters, and overfitting."
+    },
+    {
+      "number": 10,
+      "commandTerm": "Evaluate",
+      "marks": 6,
+      "syllabusRef": "A4.4.1, A4.4.2",
+      "question": "A city council proposes deploying an automated machine learning system to screen job applications and monitor public spaces with facial recognition. Evaluate the ethical implications of this proposal.",
+      "markscheme": [
+        "Award [1–2 marks] for identifying basic benefits (efficiency/security) or risks (bias/privacy) without depth.",
+        "Award [3–4 marks] for analyzing both algorithmic bias (historical hiring data, facial recognition error disparities) and privacy/transparency concerns (surveillance, black-box opacity).",
+        "Award [5–6 marks] for balanced evaluation weighing efficiency benefits against civil-liberty risks, recommending concrete safeguards (explainability, bias audits, human-in-the-loop, NIST-style governance)."
+      ],
+      "modelAnswer": "**Potential Benefits:** Automated screening can process thousands of applications rapidly and reduce overt human clerical bottlenecks, while public facial recognition may assist emergency response and threat detection.\n\n**Ethical Risks:** First, **algorithmic bias** poses severe fairness risks: hiring models trained on historical decisions reproduce past demographic discrimination, and facial recognition systems have repeatedly shown higher misidentification rates for minority groups. Second, continuous public facial scanning erodes **privacy and informed consent**, enabling mass surveillance. Third, **black-box opacity** prevents rejected applicants or flagged citizens from understanding or contesting automated decisions.\n\n**Evaluation & Conclusion:** While efficiency gains are attractive, deploying opaque ML in high-stakes public hiring and surveillance without safeguards risks systemic discrimination and civil-liberty erosion. The council should **reject** unrestrained public facial surveillance and permit hiring-support tools only as **human-in-the-loop** aids backed by regular bias audits, explainable scoring criteria, and formal governance (such as the NIST AI RMF)."
+    },
+    {
+      "number": 11,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A4.1.3",
+      "question": "Explain the purpose of splitting data into training, validation, and test sets, and explain why $k$-fold cross-validation is useful when a dataset is small.",
+      "markscheme": [
+        "[2] **Train / Validation / Test split**: **Training** fits model weights/parameters; **Validation** tunes hyperparameters and compares candidate models; **Test** is held out completely until the end to provide an unbiased estimate of generalization on unseen data.",
+        "[2] **$k$-fold cross-validation**: Splits training data into $k$ equal folds, training $k$ times (each fold serves once as validation and $k-1$ times for training) and averaging scores—maximizing data usage and reducing variance from a single lucky/unlucky split."
+      ],
+      "modelAnswer": "A three-way split prevents **overfitting to the evaluation set**:\n- **Training set:** Used by the learning algorithm to fit internal model parameters.\n- **Validation set:** Used repeatedly to tune hyperparameters (e.g., tree depth or learning rate) and select the best model architecture.\n- **Test set:** Held back strictly until final evaluation to measure true generalization performance on completely unseen data.\n\nWhen a dataset is **small**, holding out a fixed validation set reduces the already scarce training examples and makes validation scores noisy. **$k$-fold cross-validation** solves this by dividing the training data into $k$ equal folds, training the model $k$ times (each time holding out 1 fold for validation and training on the other $k-1$ folds), and averaging the $k$ validation scores for a far more reliable performance estimate."
+    },
+    {
+      "number": 12,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A4.2.1",
+      "question": "Explain two methods for handling missing numerical values in a dataset, and explain why categorical features (such as `City = {Manila, Tokyo, Seoul}`) should be one-hot encoded rather than integer-encoded as `{1, 2, 3}`.",
+      "markscheme": [
+        "[2] **Missing values**: (1) **Deletion** (row/column removal—simple, but loses sample size/information and risks bias if data is not missing at random); (2) **Imputation** (replacing with mean/median/mode or model-predicted value—preserves sample size, though reduces variance).",
+        "[2] **One-hot encoding**: Encoding nominal categories as `1, 2, 3` imposes a false **ordinal/numerical relationship** (implying Seoul > Tokyo > Manila or Tokyo is the average of Manila and Seoul); one-hot encoding creates separate binary indicator columns (`0`/`1`) so each category is equidistant."
+      ],
+      "modelAnswer": "Two common ways to handle missing numerical values are:\n1. **Row/column deletion:** Removing incomplete records or sparse columns. This is simple and avoids inventing data, but shrinks dataset size and introduces bias if missingness is systematic.\n2. **Imputation:** Replacing missing values with the feature's **median** (robust to outliers) or **mean** computed strictly from the training split. This preserves sample size, though it slightly underestimates feature variance.\n\nNominal categorical values like `{Manila, Tokyo, Seoul}` should **not** be mapped to `{1, 2, 3}` because ML algorithms interpret numbers mathematically—assuming `Seoul (3) > Manila (1)` or `(Manila + Seoul)/2 = Tokyo`. **One-hot encoding** creates a separate binary column per category (`[1,0,0]`, `[0,1,0]`, `[0,0,1]`), treating all categories as independent and equidistant."
+    },
+    {
+      "number": 13,
+      "commandTerm": "Compare",
+      "marks": 4,
+      "syllabusRef": "A4.3.1",
+      "question": "Compare Linear Regression and $k$-Nearest Neighbors ($k$-NN) in terms of model assumptions, sensitivity to feature scaling, and prediction-time computational cost.",
+      "markscheme": [
+        "[1] **Assumptions**: Linear regression assumes a global linear relationship between inputs and output (parametric); $k$-NN is non-parametric and makes no global shape assumption, relying on local similarity.",
+        "[1] **Feature scaling**: $k$-NN is highly sensitive to feature scaling because Euclidean distance is dominated by large-scale features; linear regression coefficients adjust for scale (though gradient descent/regularization still benefit from scaling).",
+        "[2] **Prediction-time cost**: Linear regression computes a fast dot product ($O(d)$ where $d$ is features) after training; $k$-NN is a lazy learner with near-zero training time but slow prediction ($O(N \\cdot d)$), since it must compute distances to all $N$ training points."
+      ],
+      "modelAnswer": "- **Model assumptions:** **Linear regression** is parametric and assumes a global linear relationship ($\\hat{y} = w^T x + b$), whereas **$k$-NN** is non-parametric and adapts to arbitrary local boundaries without assuming a functional form.\n- **Feature scaling:** **$k$-NN** relies on distance metrics (like Euclidean distance), so unscaled features (e.g., income in dollars vs. age in years) completely distort neighbor selection. Unregularized linear regression adjusts weights automatically to match units (though scaling still helps gradient descent and Ridge/Lasso).\n- **Prediction cost:** Linear regression takes $O(d)$ constant-time arithmetic per prediction once trained. $k$-NN is a **lazy learner** with virtually zero training cost, but each prediction requires scanning distances against all $N$ stored training examples ($O(N \\cdot d)$), making it slow on huge datasets."
+    },
+    {
+      "number": 14,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A4.3.4",
+      "question": "Outline the steps of the $k$-means clustering algorithm, and explain how the elbow method helps choose an appropriate value of $k$.",
+      "markscheme": [
+        "[2] **$k$-means steps**: (1) Initialize $k$ cluster centroids; (2) **Assignment step** — assign each data point to its nearest centroid (by Euclidean distance); (3) **Update step** — recompute each centroid as the mean of its assigned points; repeat (2)–(3) until centroids stabilize/converge.",
+        "[2] **Elbow method**: Plot Within-Cluster Sum of Squares (WCSS / inertia) against $k = 1, 2, 3, \\dots$; WCSS always decreases as $k$ grows, so choose $k$ at the 'elbow' bend where marginal WCSS reduction drops sharply, balancing cluster tightness against simplicity."
+      ],
+      "modelAnswer": "**$k$-means clustering** partitions unlabeled data into $k$ groups:\n1. **Initialize:** Choose $k$ initial centroids (e.g., via $k$-means++).\n2. **Assign:** Assign every data point to the cluster whose centroid is closest (typically Euclidean distance).\n3. **Update:** Recalculate each centroid as the arithmetic mean of all points currently assigned to that cluster.\n4. **Repeat:** Alternate steps 2 and 3 until cluster assignments stop changing or centroids move below a threshold.\n\nTo choose $k$, the **elbow method** plots **Within-Cluster Sum of Squares (WCSS / inertia)** across increasing values of $k$. While WCSS always decreases toward 0 as $k$ approaches $N$, the curve typically bends sharply at an 'elbow'—the point after which adding more clusters yields diminishing returns in compactness, indicating the natural cluster count."
+    },
+    {
+      "number": 15,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A4.3.7",
+      "question": "Explain the role of non-linear activation functions (such as ReLU) and backpropagation with gradient descent in training an Artificial Neural Network (ANN).",
+      "markscheme": [
+        "[2] **Non-linear activation (e.g., ReLU)**: Without non-linear activation functions, stacking multiple linear layers collapses mathematically into a single linear transformation; ReLU ($\\max(0, z)$) introduces non-linearity so the network can learn complex curves/boundaries while avoiding vanishing gradients for positive inputs.",
+        "[2] **Backpropagation + gradient descent**: Forward pass computes predictions and a loss value; **backpropagation** applies the chain rule backward from output to input to compute the gradient of the loss with respect to each weight; **gradient descent** updates each weight in the opposite direction of its gradient ($w \\leftarrow w - \\eta \\nabla L$) to minimize loss."
+      ],
+      "modelAnswer": "If a neural network used only linear combinations ($W x + b$), stacking any number of layers would collapse into a single linear function, unable to solve non-linear problems like XOR or image recognition. **Non-linear activation functions** such as **ReLU** ($f(z) = \\max(0, z)$) break linearity between layers, enabling deep networks to approximate complex, non-linear decision boundaries.\n\nDuring training, a **forward pass** computes predictions and evaluates a **loss function** against true labels. **Backpropagation** then uses the calculus chain rule to propagate error backward from the output layer to every weight, computing $\\frac{\\partial L}{\\partial w}$. Finally, **gradient descent** nudges each weight opposite its gradient ($w \\leftarrow w - \\eta \\frac{\\partial L}{\\partial w}$) to iteratively reduce prediction error."
+    },
+    {
+      "number": 16,
+      "commandTerm": "Evaluate",
+      "marks": 4,
+      "syllabusRef": "A4.4.1, A4.4.2",
+      "question": "Explain how proxy variables can reintroduce discrimination even after sensitive attributes (like race or gender) are removed from a training dataset, and evaluate one strategy to audit or mitigate this.",
+      "markscheme": [
+        "[2] **Proxy variables**: Removing explicit sensitive columns does not guarantee fairness if correlated features (e.g., postal code, school attended, shopping habits) act as **proxies** that encode the same demographic group, allowing the model to infer and perpetuate historical bias.",
+        "[2] **Mitigation/Audit evaluation**: e.g., **Disaggregated fairness auditing** (comparing False Positive / False Negative rates across demographic subgroups using held-out audit labels) or **Explainable AI (SHAP/LIME)** to inspect feature attributions. *Evaluation*: Audits reveal hidden disparate impact, though satisfying multiple fairness metrics simultaneously (e.g., equalized odds vs. demographic parity) can involve mathematical trade-offs."
+      ],
+      "modelAnswer": "Simply deleting sensitive columns ('fairness through unawareness') fails because **proxy variables**—such as postal/ZIP code, commute distance, or name—often correlate strongly with race, income, or gender. A high-capacity ML model can reconstruct the removed attribute from combinations of proxies and perpetuate historical inequities embedded in past labels.\n\nOne effective response is **disaggregated subgroup auditing** combined with **explainable AI (e.g., SHAP values)**. By evaluating error rates (such as False Positive and False Negative rates) separately across protected groups on an audit set and inspecting which proxy features drive decisions, teams can detect and reweight biased training samples or adjust decision thresholds. However, no single mathematical fairness metric satisfies all definitions simultaneously, so technical audits must be paired with human domain oversight."
+    }
+  ]
+}

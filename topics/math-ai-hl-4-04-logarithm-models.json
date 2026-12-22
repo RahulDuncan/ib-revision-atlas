@@ -1,0 +1,130 @@
+{
+  "id": "math-ai-hl-4-04-logarithm-models",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-4-exp-log",
+  "order": 4,
+  "syllabusCode": "4.04",
+  "title": "Logarithm Models",
+  "sourceFile": "gslides:1mm54bTuudXQ5VW8FBE7Z-VnCeyMyr0f-kQgwNMnbf2A",
+  "summary": "Logarithmic functions $g(x) = a + b \\ln(x + c)$ or $g(x) = a + b \\log(x + c)$ model phenomena that grow or decay rapidly at first and then flatten out, such as memory retention, sensory perception (decibels, pH, Richter magnitude), and diminishing returns. In IB Math AI HL, you must identify domain, range, vertical asymptotes, and intercepts, and fit or solve logarithmic models using your GDC.",
+  "sections": [
+    {
+      "heading": "1. Key Features of Logarithmic Functions",
+      "bullets": [
+        "**Domain & Vertical Asymptote**: For $y = a + b \\log_k(x - h)$, the argument must be strictly positive ($x - h > 0 \\implies x > h$). The line $x = h$ is a **vertical asymptote**.",
+        "**Range**: All real numbers ($y \\in \\mathbb{R}$), because $\\log_k$ maps $(0, \\infty)$ onto $(-\\infty, \\infty)$.",
+        "**Intercepts**: For the parent function $g(x) = \\log_b x$, there is no $y$-intercept ($x = 0$ is the vertical asymptote) and the $x$-intercept is $(1, 0)$. For shifted models like $s(t) = 90 - 20\\log(t + 1)$, the $y$-intercept exists at $(0, 90)$ because $0 + 1 = 1 > 0$.",
+        "**Concavity & Growth Rate**: For $b > 0$, $\\log(x)$ is strictly increasing and **concave down**—it grows ever more slowly as $x \\to \\infty$, representing diminishing marginal increases."
+      ],
+      "table": {
+        "headers": ["Feature", "$f(x) = 2^x$ (Exponential)", "$g(x) = \\log_2 x$ (Logarithmic)"],
+        "rows": [
+          ["Domain", "$x \\in \\mathbb{R}$", "$x > 0$ (i.e. $(0, \\infty)$)"],
+          ["Range", "$y > 0$ (i.e. $(0, \\infty)$)", "$y \\in \\mathbb{R}$"],
+          ["Asymptote", "Horizontal: $y = 0$", "Vertical: $x = 0$"],
+          ["Intercept(s)", "$y$-intercept $(0, 1)$; no $x$-int", "$x$-intercept $(1, 0)$; no $y$-int"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Real-World Logarithmic Scales & Modeling",
+      "bullets": [
+        "**Memory / Learning Curves**: Models like $s(t) = 90 - 20\\log(t + 1)$ capture rapid initial forgetting followed by a slower long-term decline.",
+        "**Logarithmic Scales (Base 10)**: Many physical quantities span orders of magnitude and are measured logarithmically: **pH** ($\\text{pH} = -\\log[\\text{H}^+]$), **Decibels** ($L = 10\\log(I/I_0)$), and **Richter Magnitude** ($M = \\log(A/A_0)$). Each $+1$ unit on a base-10 log scale corresponds to a $\\times 10$ factor in the underlying intensity.",
+        "**GDC Logarithmic Regression (`LnReg`)**: Fits $y = a + b \\ln x$ directly to bivariate data $(x_i, y_i)$ with $x_i > 0$."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Logarithmic Model",
+      "definition": "A function of the form $f(x) = a + b\\ln(x)$ (or base-10 $\\log(x)$) used to model quantities with rapid initial change followed by diminishing rates of change.",
+      "formula": "f(x) = a + b\\ln(x), \\quad x > 0"
+    },
+    {
+      "term": "Vertical Asymptote of a Log Function",
+      "definition": "The vertical line $x = h$ where the argument of $\\log(x - h)$ equals zero; the curve approaches $x = h$ without ever touching or crossing it.",
+      "formula": "x = h \\quad (\\text{Domain: } x > h)"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Memory Retention Curve: s(t) = 90 - 20 log(t + 1)",
+      "caption": "At t = 0 months, s(0) = 90. Scores drop fastest in the first few months and flatten out toward t = 24 months. Vertical asymptote is at t = -1.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Logarithmic Decay Model: s(t) = 90 - 20 log(t + 1)</text><line x1=\"90\" y1=\"265\" x2=\"505\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"45\" x2=\"90\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"510,265 501,261 501,269\" fill=\"#0f172a\"/><polygon points=\"90,40 86,49 94,49\" fill=\"#0f172a\"/><line x1=\"72\" y1=\"45\" x2=\"72\" y2=\"265\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"5,4\"/><text x=\"65\" y=\"280\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#dc2626\">t = -1</text><path d=\"M 90,65 Q 130,112 220,132 T 485,158\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><circle cx=\"90\" cy=\"65\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"98\" y=\"65\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">(0, 90)</text><circle cx=\"234\" cy=\"134\" r=\"4\" fill=\"#16a34a\"/><text x=\"240\" y=\"128\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#16a34a\">(9, 70)</text><circle cx=\"378\" cy=\"150\" r=\"4\" fill=\"#7c3aed\"/><text x=\"370\" y=\"142\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#7c3aed\">(18, 64.4)</text><text x=\"514\" y=\"269\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">t (months)</text><text x=\"38\" y=\"155\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 38,155)\" text-anchor=\"middle\">Average Score s(t)</text><text x=\"86\" y=\"280\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">0</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: Logarithmic Regression (LnReg)",
+      "meta": "TI-84 Plus CE & TI-Nspire CX II",
+      "context": "Fit $y = a + b \\ln x$ to data where $x > 0$ and the scatter plot rises steeply at first before flattening.",
+      "impact": "On TI-84+: enter data in `L1` and `L2`, then run `STAT > CALC > 9:LnReg`. On TI-Nspire: `Menu > 4:Statistics > 1:Stat Calculations > 9:Logarithmic Regression`. Note that if the problem asks for $\\log_{10}(x)$ instead of $\\ln(x)$, convert using $\\ln x = \\ln(10) \\cdot \\log x \\approx 2.302585\\log x$."
+    },
+    {
+      "title": "Decibel & Richter Scale Ratio Shortcut",
+      "meta": "Base-10 Logarithmic Scales",
+      "context": "Compare two earthquakes of Richter magnitudes $M_1 = 5.2$ and $M_2 = 7.2$.",
+      "impact": "Since $M_2 - M_1 = 2.0$ and $M = \\log(A/A_0)$, the ratio of wave amplitudes is $10^{7.2 - 5.2} = 10^2 = 100$ times greater."
+    }
+  ],
+  "examTips": [
+    "Check whether a model uses base-10 $\\log(x)$ or natural $\\ln(x)$ before entering it into your GDC—a mismatch is a very common avoidable error.",
+    "When solving $a + b\\log(x + c) = k$, isolate the $\\log(x+c)$ term FIRST before converting to exponential form $x + c = 10^{(k-a)/b}$.",
+    "Always verify that your final $t$ or $x$ lies within the stated model domain (e.g., $0 < t < 24$)."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "4.04 Slide 5 (Example 1)",
+      "marks": 6,
+      "commandTerm": "Find / Evaluate / Calculate",
+      "stimulus": "After working through Sequences and Series, HL Apps sat for a test on this unit. Over the following two years, the same students were re-tested on several occasions. The average score was modelled by $s(t) = 90 - 20\\log(t + 1)$, $0 \\le t \\le 24$, where $t$ is measured in months.",
+      "prompt": "(a) Find the average score on the first test ($t = 0$). [1]\n(b) Evaluate the score after $1.5$ years. [2]\n(c) Calculate when the test should be re-issued if the average score is to be $80$. [3]",
+      "workedSolution": "**(a)** At $t = 0$:\n$$s(0) = 90 - 20\\log(0 + 1) = 90 - 20(0) = 90$$\n\n**(b)** $1.5$ years $= 18$ months:\n$$s(18) = 90 - 20\\log(19) \\approx 90 - 20(1.27875) \\approx 64.4$$\n\n**(c)** Set $s(t) = 80$:\n$$90 - 20\\log(t + 1) = 80 \\implies -20\\log(t + 1) = -10 \\implies \\log(t + 1) = 0.5$$\nRewrite in base-10 exponential form:\n$$t + 1 = 10^{0.5} = \\sqrt{10} \\approx 3.1623 \\implies t \\approx 2.16\\text{ months}$$",
+      "markscheme": [
+        "(A1) $s(0) = 90$.",
+        "(M1) Converting $1.5$ years to $t = 18$ months and substituting.",
+        "(A1) $64.4$ (3 s.f.).",
+        "(M1) Setting $90 - 20\\log(t + 1) = 80 \\implies \\log(t + 1) = 0.5$.",
+        "(M1) $t + 1 = 10^{0.5}$.",
+        "(A1) $t = 2.16$ months."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "IB Math AI HL Paper 1 Style",
+      "marks": 5,
+      "commandTerm": "Find",
+      "prompt": "The sound intensity level $L$ (in decibels, dB) is given by $L = 10\\log\\left(\\frac{I}{I_0}\\right)$, where $I$ is the sound intensity in $\\text{W m}^{-2}$ and $I_0 = 10^{-12}\\text{ W m}^{-2}$.\n(a) A busy street has sound intensity $I = 3.5 \\times 10^{-5}\\text{ W m}^{-2}$. Find $L$ to $3$ significant figures. [2]\n(b) A rock concert measures $112\\text{ dB}$. Find the sound intensity $I$ of the concert. [3]",
+      "workedSolution": "**(a)** Substitute $I = 3.5 \\times 10^{-5}$ and $I_0 = 10^{-12}$:\n$$L = 10\\log\\left(\\frac{3.5 \\times 10^{-5}}{10^{-12}}\\right) = 10\\log(3.5 \\times 10^7) \\approx 75.4\\text{ dB}$$\n\n**(b)** Set $L = 112$:\n$$112 = 10\\log\\left(\\frac{I}{10^{-12}}\\right) \\implies 11.2 = \\log\\left(\\frac{I}{10^{-12}}\\right)$$\n$$\\frac{I}{10^{-12}} = 10^{11.2} \\implies I = 10^{11.2} \\cdot 10^{-12} = 10^{-0.8} \\approx 0.158\\text{ W m}^{-2}$$",
+      "markscheme": [
+        "(M1) Substituting $I$ and $I_0$ into $10\\log(I/I_0)$.",
+        "(A1) $75.4\\text{ dB}$.",
+        "(M1) Dividing by $10$ to get $\\log(I/10^{-12}) = 11.2$.",
+        "(M1) Converting to $I = 10^{-12} \\cdot 10^{11.2}$.",
+        "(A1) $I = 0.158\\text{ W m}^{-2}$."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "IB Math AI HL Paper 2 Style",
+      "marks": 6,
+      "commandTerm": "Find and Interpret",
+      "prompt": "A logarithmic function $f(x) = a + b\\ln(x - 2)$ has a vertical asymptote at $x = 2$, passes through $(3, 12)$, and passes through $(10, 28)$.\n(a) Find the exact values of $a$ and $b$, and write $b$ to $3$ significant figures. [4]\n(b) Find $x$ when $f(x) = 35$. [2]",
+      "workedSolution": "**(a)** Substitute $(3, 12)$:\n$$12 = a + b\\ln(3 - 2) = a + b\\ln(1) = a + 0 \\implies a = 12$$\nSubstitute $(10, 28)$ and $a = 12$:\n$$28 = 12 + b\\ln(10 - 2) \\implies 16 = b\\ln(8) \\implies b = \\frac{16}{\\ln 8} \\approx 7.69$$\n\n**(b)** Set $f(x) = 35$:\n$$12 + \\frac{16}{\\ln 8}\\ln(x - 2) = 35 \\implies \\ln(x - 2) = \\frac{23\\ln 8}{16} \\approx 2.9892$$\n$$x - 2 = e^{2.9892} \\approx 19.87 \\implies x \\approx 21.9$$",
+      "markscheme": [
+        "(M1) Substituting $(3, 12)$ and using $\\ln(1) = 0$.",
+        "(A1) $a = 12$.",
+        "(M1) Substituting $(10, 28)$ to get $16 = b\\ln 8$.",
+        "(A1) $b = \\frac{16}{\\ln 8} \\approx 7.69$.",
+        "(M1) Setting $f(x) = 35$ and isolating $\\ln(x - 2)$.",
+        "(A1) $x = 21.9$ (3 s.f.)."
+      ]
+    }
+  ]
+}

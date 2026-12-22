@@ -1,0 +1,145 @@
+{
+  "id": "spanish-ab-sl-1-3-descripcion-fisica-genero",
+  "subject": "spanish-ab-sl",
+  "unitId": "spanish-ab-sl-unit-1-identidades",
+  "order": 3,
+  "syllabusCode": "1.3",
+  "title": "La Descripción Física y el Género de los Sustantivos",
+  "sourceFile": "gslides:1Sz8nogpbPJAXXiyJcLNd88-eIvuStxj7kgB_ZKqfN2c",
+  "summary": "Topic 1.3 combines physical appearance vocabulary (**ser** for height/build, **tener** for hair/eyes/facial features, **llevar** for glasses/clothing) with Spanish noun gender rules (**el / la / los / las**), compound nouns, and adjective agreement and placement.",
+  "sections": [
+    {
+      "heading": "Describing Physical Appearance: Ser, Tener & Llevar",
+      "bullets": [
+        "**Use ser for height, build, age & overall looks**: *es alto/a, bajo/a, delgado/a, gordo/a, fuerte, de talla media, calvo/a, joven, guapo/a*.",
+        "**Use tener for hair, eyes & facial features**: Always include the definite article for hair and eyes: *tiene el pelo [color + length/texture]* and *tiene los ojos [color]*. Also *tiene barba* (beard), *bigote* (moustache), *pecas* (freckles), *cicatriz* (scar), *tatuaje* (tattoo).",
+        "**Use llevar for glasses & clothing**: *lleva gafas* (wears glasses), *lleva una camiseta roja*, *una chaqueta blanca*, *un pantalón*, *zapatillas negras*."
+      ],
+      "table": {
+        "headers": ["Verb", "Feature", "Spanish Vocabulary"],
+        "rows": [
+          ["*ser*", "Height & build", "*alto/a, bajo/a, delgado/a, gordo/a, fuerte, de talla media, calvo/a*"],
+          ["*tener el pelo...*", "Hair color & style", "*negro, castaño, marrón, rubio, gris/canoso; largo, corto, liso, ondulado, rizado, rapado*"],
+          ["*tener los ojos...*", "Eye color", "*azules, verdes, marrones, castaños, grises, negros*"],
+          ["*tener / llevar*", "Features & accessories", "*barba, bigote, pecas, cicatriz, tatuaje; llevar gafas*"]
+        ]
+      }
+    },
+    {
+      "heading": "Noun Gender & Definite Articles (El / La / Los / Las)",
+      "bullets": [
+        "**Standard endings**: Nouns ending in **-o** are usually masculine (*el pelo, el ojo, el abuelo*), and nouns ending in **-a** are usually feminine (*la barba, la camisa, la madre*). Nouns ending in **-ción, -sión, -dad, -tad** are feminine (*la descripción, la nacionalidad*).",
+        "**Key masculine exceptions & compound nouns**: Greek-origin nouns ending in **-ma, -pa, -ta** are often masculine (*el problema, el tema, el mapa*). **Compound nouns** (verb + plural noun) are masculine even when ending in *-s*: *el paraguas* (umbrella), *el parabrisas* (windshield).",
+        "**Four forms of 'the'**: Masculine singular **el**, feminine singular **la**, masculine plural **los**, feminine plural **las**."
+      ],
+      "table": {
+        "headers": ["The ('el/la')", "Singular", "Plural"],
+        "rows": [
+          ["Masculine", "**el** (*el pelo, el paraguas*)", "**los** (*los ojos, los hermanos*)"],
+          ["Feminine", "**la** (*la barba, la familia*)", "**las** (*las gafas, las primas*)"]
+        ]
+      }
+    },
+    {
+      "heading": "Adjective Agreement & Word Order",
+      "bullets": [
+        "**Post-nominal placement**: Descriptive adjectives normally follow the noun: *el pelo negro y rizado*, *una camiseta roja*, *los ojos azules*.",
+        "**Number & gender agreement**: Match the noun's gender and number: *los ojos castaño**s***, *el pelo rubio y liso*, *las chicas altas y delgadas*.",
+        "**Watch out for 'muy' vs. 'mucho'**: Use **muy** before adjectives/adverbs (*muy alto*, *muy guapa*), never *mucho alto*. Use **mucho** after verbs (*me ayuda mucho*)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Sustantivo compuesto",
+      "definition": "A compound noun formed from a verb + plural noun (e.g. *el paraguas*, *el parabrisas*). Always takes masculine singular article **el** even though it ends in *-s*."
+    },
+    {
+      "term": "Concordancia de adjetivos",
+      "definition": "Adjective agreement: adjectives must match the noun they describe in both gender (masculine/feminine) and number (singular/plural)."
+    },
+    {
+      "term": "De talla media",
+      "definition": "Set phrase meaning 'of medium build / average height', used with **ser**: *Mi hermana es de talla media*."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Spanish Noun Gender & Physical Description Decision Tree",
+      "caption": "Quick reference for choosing the right verb (ser/tener/llevar) and definite article (el/la/los/las).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"250\" rx=\"10\" fill=\"#faf8f5\"/><rect x=\"16\" y=\"14\" width=\"568\" height=\"36\" rx=\"6\" fill=\"#a64b3c\"/><text x=\"300\" y=\"37\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">Noun Gender &amp; Physical Description Quick Guide</text><rect x=\"20\" y=\"64\" width=\"270\" height=\"168\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"155\" y=\"86\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#a64b3c\" text-anchor=\"middle\">Verb Choice: Ser vs. Tener vs. Llevar</text><text x=\"34\" y=\"110\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e1e1e\">SER (Height / Build / Age):</text><text x=\"34\" y=\"127\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">Es alto, delgado, calvo, de talla media.</text><text x=\"34\" y=\"152\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e1e1e\">TENER (Hair / Eyes / Features):</text><text x=\"34\" y=\"169\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">Tiene el pelo rizado, los ojos verdes, pecas.</text><text x=\"34\" y=\"194\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e1e1e\">LLEVAR (Glasses / Clothes):</text><text x=\"34\" y=\"211\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">Lleva gafas, una chaqueta blanca.</text><rect x=\"310\" y=\"64\" width=\"270\" height=\"168\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"445\" y=\"86\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#a64b3c\" text-anchor=\"middle\">Gender Rules (el / la / los / las)</text><text x=\"324\" y=\"110\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e1e1e\">Masculine (el / los):</text><text x=\"324\" y=\"127\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">-o (el pelo), -ma/-pa (el problema),</text><text x=\"324\" y=\"142\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">compound nouns (el paraguas, el parabrisas)</text><text x=\"324\" y=\"168\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#1e1e1e\">Feminine (la / las):</text><text x=\"324\" y=\"185\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">-a (la barba), -ción/-sión (la descripción),</text><text x=\"324\" y=\"200\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">-dad/-tad (la nacionalidad)</text><text x=\"324\" y=\"220\" font-family=\"sans-serif\" font-size=\"10.5\" font-style=\"italic\" fill=\"#a64b3c\">Tip: Always check agreement on plural nouns!</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Describing a Sports Figure: Carlos Alcaraz",
+      "meta": "Doc: La Descripción Física",
+      "context": "*Mi celebridad se llama Carlos Alcaraz. Tiene veintitrés años y es muy atlético y famoso tenista. Lleva una camiseta roja, un pantalón blanco y zapatillas negras. Tiene el pelo negro y corto, tiene los ojos marrones y es de talla media.*",
+      "impact": "Combines *ser*, *tener*, and *llevar* cleanly. Note that *muy alto* (not *mucho alto*) is the grammatically accurate intensifier."
+    },
+    {
+      "title": "Describing Family Members Contrastively",
+      "meta": "Slides: La Descripción Física",
+      "context": "*Mi padre es alto y delgado, tiene el pelo negro y ondulado. También tiene barba. Mi abuelo tiene bigote y lleva gafas, es calvo y tiene los ojos grises.*",
+      "impact": "Shows correct placement of color + texture adjectives after the noun (*negro y ondulado*) and definite articles with *pelo* and *ojos*."
+    }
+  ],
+  "examTips": [
+    "**Writing**: Never write *mucho alto* — use **muy alto**. Include the definite article (*el pelo*, *los ojos*) after *tener*.",
+    "**Reading**: Expect synonym matching on descriptive adjectives (e.g., *simpático → amable*, *trabajador → aplicado*, *divertido → entretenido*, *cariñoso → afectuoso*).",
+    "**Speaking**: In photo descriptions, combine physical traits (*lleva gafas, tiene el pelo rizado*) with clothing colors to expand your 1–2 minute presentation.",
+    "**Listening**: Watch out for near-minimal pairs like *pelo* (hair) vs. *perro* (dog) and *bajo* (short) vs. *vago* (lazy)."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "skill": "Writing",
+      "source": "La Descripción Física (Spanglish Task)",
+      "marks": 4,
+      "commandTerm": "Translate",
+      "prompt": "Convert the following mixed sentences into full, accurate Spanish:\n(a) Mi mother tiene el pelo black y short. [2 marks]\n(b) Mi hermano menor es short y slim y lleva glasses. [2 marks]",
+      "workedSolution": "(a) *Mi madre tiene el pelo negro y corto.*\n(b) *Mi hermano menor es bajo y delgado y lleva gafas.*",
+      "markscheme": [
+        "[2] *Mi madre tiene el pelo negro y corto* (1 for *madre*, 1 for *negro y corto* agreeing with *pelo*).",
+        "[2] *Mi hermano menor es bajo y delgado y lleva gafas* (1 for *bajo y delgado*, 1 for *lleva gafas*)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "skill": "Reading",
+      "source": "IB Ab Initio Unit 1 Reading Exam",
+      "marks": 6,
+      "commandTerm": "Match",
+      "stimulus": "*Mi padre se llama Javier y tiene cuarenta y cinco años. Es alto, moreno y muy simpático. Mi madre se llama Elena... Es baja, rubia y muy trabajadora. Mi hermana se llama Lucía y solo tiene ocho años. Es muy divertida y habladora. Mi abuelo Antonio tiene setenta y tres años y es muy generoso. Mi abuela Rosa tiene setenta y un años y es simpática y cariñosa.*",
+      "prompt": "Match each adjective from the text with its closest Spanish synonym from the box (`afectuoso/a`, `amable`, `aplicado/a`, `conversador/a`, `desprendido/a`, `entretenido/a`):\n1. *simpático*  2. *trabajadora*  3. *divertida*  4. *generoso*  5. *cariñosa*  6. *habladora*",
+      "workedSolution": "1. *simpático* → **amable**\n2. *trabajadora* → **aplicada**\n3. *divertida* → **entretenida**\n4. *generoso* → **desprendido**\n5. *cariñosa* → **afectuosa**\n6. *habladora* → **conversadora**",
+      "markscheme": [
+        "[1] *simpático = amable*",
+        "[1] *trabajador/a = aplicado/a*",
+        "[1] *divertido/a = entretenido/a*",
+        "[1] *generoso/a = desprendido/a*",
+        "[1] *cariñoso/a = afectuoso/a*",
+        "[1] *hablador/a = conversador/a*"
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "skill": "Reading",
+      "source": "IB Ab Initio Unit 1 Reading Exam (Adapted)",
+      "marks": 6,
+      "commandTerm": "Justify",
+      "stimulus": "*¡Hola! Me llamo Sofía y tengo catorce años. Soy de España y vivo en Madrid con mi familia... Mi padre se llama Javier y tiene cuarenta y cinco años... Mi hermano se llama Pablo y tiene diecisiete años... Mi hermana se llama Lucía y solo tiene ocho años... Mi abuelo Antonio tiene setenta y tres años y mi abuela Rosa tiene setenta y un años.*",
+      "prompt": "Decide if each statement is **Verdadero** or **Falso**. If false, justify with the exact phrase from the text:\n(a) El padre de Sofía se llama Pablo. [2 marks]\n(b) Lucía tiene diecisiete años. [2 marks]\n(c) El abuelo Antonio tiene setenta y un años. [2 marks]",
+      "workedSolution": "(a) **Falso** — *\"Mi padre se llama Javier.\"* (Pablo is her older brother).\n(b) **Falso** — *\"Mi hermana se llama Lucía y solo tiene ocho años.\"* (17 is Pablo's age).\n(c) **Falso** — *\"Mi abuelo Antonio tiene setenta y tres años.\"* (71 is her grandmother Rosa's age).",
+      "markscheme": [
+        "[2] (a) **Falso** + quote *\"Mi padre se llama Javier.\"*",
+        "[2] (b) **Falso** + quote *\"(Mi hermana se llama Lucía y) solo tiene ocho años.\"*",
+        "[2] (c) **Falso** + quote *\"Mi abuelo Antonio tiene setenta y tres años.\"* (1 for Falso, 1 for exact quote)."
+      ]
+    }
+  ]
+}

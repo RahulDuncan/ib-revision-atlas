@@ -1,0 +1,112 @@
+{
+  "id": "econ-hl-2-5-elasticities",
+  "subject": "econ-hl",
+  "unitId": "econ-hl-unit-2-micro",
+  "order": 2,
+  "syllabusCode": "2.5–2.6",
+  "title": "Elasticities: PED, YED & PES",
+  "sourceFile": "extracted/econ-hl__micro__elasticities-2-5-2-6.txt",
+  "summary": "Elasticity measures the responsiveness of quantity demanded or supplied to changes in price or income. Price Elasticity of Demand (PED, governed by TINS) determines how price changes affect firm total revenue and government tax yields, and varies continuously along a linear demand curve (HL). Income Elasticity of Demand (YED) distinguishes necessities, luxuries, and inferior goods without taking absolute values, explaining structural shifts across primary, secondary, and tertiary sectors (HL). Price Elasticity of Supply (PES, governed by FACTS) explains why primary commodities experience sharper price volatility than manufactured goods.",
+  "sections": [
+    {
+      "heading": "1. Price Elasticity of Demand (PED) & Value Ranges (2.5)",
+      "bullets": [
+        "**Definition**: $PED = \\frac{\\%\\Delta Q_d}{\\%\\Delta P}$. Because of the Law of Demand, PED is mathematically negative, but economists conventionally express it as an **absolute value** (e.g., $-1.5 \\rightarrow 1.5$).",
+        "**Determinants of PED (TINS)**: (1) **T**ime period (more inelastic in the short run, more elastic in the long run as consumers adjust habits); (2) **I**ncome proportion (goods taking a tiny share of income, like salt or a daily coffee, are more inelastic); (3) **N**ecessity & addictiveness (necessities like petrol, staple food, and addictive goods have low PED); (4) **S**ubstitutes (more and closer substitutes yield higher PED, e.g., Heineken vs. regular beer).",
+        "**[HL] Varying PED Along a Linear Demand Curve**: Slope is **not** elasticity. Along a straight-line downward-sloping demand curve, PED falls from $\\infty$ at the y-intercept to $1$ at the midpoint, and down to $0$ at the x-intercept. At high prices/low quantities, $\\%\\Delta Q_d$ is large and $\\%\\Delta P$ is small (elastic); at low prices/high quantities, the reverse holds (inelastic).",
+        "**Applications for Firms (Total Revenue Test)**: When demand is **price elastic** ($PED > 1$), price and total revenue ($TR = P \\times Q$) move in **opposite** directions—lowering $P$ raises $TR$. When demand is **price inelastic** ($PED < 1$), $P$ and $TR$ move in the **same** direction—raising $P$ raises $TR$. At $PED = 1$, $TR$ is maximized.",
+        "**Applications for Governments**: Taxing inelastic goods (e.g., alcohol, tobacco, petrol) generates substantial tax revenue with modest quantity drops, whereas taxing elastic goods (e.g., a city-level soda tax where consumers can cross borders or substitute) yields lower revenue."
+      ],
+      "table": {
+        "headers": ["PED Range", "Classification", "Curve Shape & Interpretation"],
+        "rows": [
+          ["$PED = 0$", "Perfectly inelastic", "Vertical demand curve; $Q_d$ does not respond to any price change"],
+          ["$0 < PED < 1$", "Price inelastic", "Steep curve; $\\%\\Delta Q_d < \\%\\Delta P$ (e.g., petrol, insulin)"],
+          ["$PED = 1$", "Unit elastic", "Rectangular hyperbola; $\\%\\Delta Q_d = \\%\\Delta P$, total revenue constant"],
+          ["$1 < PED < \\infty$", "Price elastic", "Flatter curve; $\\%\\Delta Q_d > \\%\\Delta P$ (e.g., specific restaurant meals)"],
+          ["$PED = \\infty$", "Perfectly elastic", "Horizontal demand curve; any price rise drops $Q_d$ to zero"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Income Elasticity of Demand (YED) & Engel Curves (2.5)",
+      "bullets": [
+        "**Definition**: $YED = \\frac{\\%\\Delta Q_d}{\\%\\Delta Y}$. Unlike PED, **never take the absolute value of YED**—the sign ($+$ or $-$) reveals whether the good is normal or inferior.",
+        "**Normal Necessities ($0 < YED < 1$)**: Demand rises less than proportionately with income (e.g., rice, bread, milk).",
+        "**Normal Luxuries ($YED > 1$)**: Demand rises more than proportionately with income (e.g., foreign holidays, jewelry, luxury cars).",
+        "**Inferior Goods ($YED < 0$)**: Demand falls as income rises (e.g., used clothing, store-brand foods, bus travel).",
+        "**Engel Curve**: Plots income ($Y$) against quantity demanded ($Q_d$): upward-sloping for normal goods (flattening or bending back if the good becomes inferior at high incomes) and downward-sloping for inferior goods.",
+        "**[HL] Applications for Firms & Governments**: Firms target high-YED products in fast-growing economies (e.g., smartphones in emerging markets) and offer tiered product lines. Governments use YED to explain **sectoral transformation**: as GDP per capita grows, demand shifts away from low-YED **primary** commodities toward high-YED **secondary** (manufacturing) and **tertiary** (services) output."
+      ]
+    },
+    {
+      "heading": "3. Price Elasticity of Supply (PES) & Commodity Volatility (2.6)",
+      "bullets": [
+        "**Definition**: $PES = \\frac{\\%\\Delta Q_s}{\\%\\Delta P}$. Because of the Law of Supply, PES is always **positive** ($0$ to $\\infty$).",
+        "**Value Ranges**: $PES = 0$ (vertical, e.g., fixed stadium seats); $0 < PES < 1$ (inelastic); $PES = 1$ (**any straight-line supply curve passing through the origin**); $PES > 1$ (elastic); $PES = \\infty$ (horizontal, e.g., digital app downloads or small-country world import supply).",
+        "**Determinants of PES (FACTS)**: (1) **F**actor mobility (easy to switch resources, e.g., toilet paper vs. paper towels $\\rightarrow$ higher PES); (2) **A**bility to store stocks (non-perishable goods have higher PES than fresh milk/fruit); (3) **C**osts (if marginal costs rise slowly as output expands, PES is higher); (4) **T**ime (short-run supply is inelastic; long-run supply is more elastic); (5) **S**pare capacity (unused factory capacity enables rapid output expansion $\\rightarrow$ higher PES).",
+        "**[HL] Primary Commodities vs. Manufactured Goods**: Primary commodities (coffee, oil, wheat) have **inelastic PED** (necessities, few substitutes) AND **inelastic PES** (long growing cycles, weather shocks, biological lags). Consequently, small supply or demand shifts cause **large price fluctuations (volatility)** and unstable producer incomes. Manufactured goods have **elastic PED** (close substitutes) and **elastic PES** (adjustable factory shifts, inventory storage), resulting in much greater price stability."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Price Elasticity of Demand (PED)",
+      "definition": "A measure of the responsiveness of quantity demanded of a good or service to a change in its own price, ceteris paribus.",
+      "formula": "PED = \\frac{\\%\\Delta Q_d}{\\%\\Delta P}"
+    },
+    {
+      "term": "Income Elasticity of Demand (YED)",
+      "definition": "A measure of the responsiveness of quantity demanded of a good or service to a change in consumer income, ceteris paribus.",
+      "formula": "YED = \\frac{\\%\\Delta Q_d}{\\%\\Delta Y}"
+    },
+    {
+      "term": "Price Elasticity of Supply (PES)",
+      "definition": "A measure of the responsiveness of quantity supplied of a good or service to a change in its own price, ceteris paribus.",
+      "formula": "PES = \\frac{\\%\\Delta Q_s}{\\%\\Delta P}"
+    },
+    {
+      "term": "Engel Curve",
+      "definition": "A curve illustrating the relationship between consumer income and the quantity demanded of a good, distinguishing normal goods (positive slope) from inferior goods (negative slope)."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "HL: Varying PED Along a Linear Demand Curve",
+      "caption": "Along a straight-line demand curve, PED > 1 above the midpoint, PED = 1 at the midpoint (where Total Revenue is maximized), and PED < 1 below the midpoint.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Varying PED Along a Linear Demand Curve (HL)</text><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"280\" x2=\"500\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"80,40 76,50 84,50\" fill=\"#0f172a\"/><polygon points=\"506,280 496,276 496,284\" fill=\"#0f172a\"/><text x=\"68\" y=\"294\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"35\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,160)\" text-anchor=\"middle\">Price ($)</text><text x=\"290\" y=\"306\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Quantity</text><line x1=\"80\" y1=\"60\" x2=\"440\" y2=\"280\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><circle cx=\"260\" cy=\"170\" r=\"5\" fill=\"#dc2626\"/><line x1=\"80\" y1=\"170\" x2=\"260\" y2=\"170\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"260\" y1=\"170\" x2=\"260\" y2=\"280\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><text x=\"55\" y=\"64\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">PED = ∞</text><text x=\"55\" y=\"174\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">P*</text><text x=\"260\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Q*</text><text x=\"185\" y=\"105\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">PED &gt; 1 (Price Elastic)</text><text x=\"185\" y=\"120\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">↓P raises Total Revenue</text><text x=\"272\" y=\"164\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">PED = 1 (Midpoint, Max TR)</text><text x=\"325\" y=\"205\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#166534\">PED &lt; 1 (Inelastic)</text><text x=\"325\" y=\"220\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">↓P lowers Total Revenue</text><text x=\"444\" y=\"273\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">PED = 0</text></svg>"
+    },
+    {
+      "title": "HL: Primary Commodity vs. Manufactured Good Price Volatility",
+      "caption": "Because primary commodities have inelastic demand and supply, a supply shock (S1 to S2) triggers a sharp price spike (P1 to P2) compared to manufactured goods.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"145\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Primary Commodity (Inelastic D &amp; S)</text><line x1=\"45\" y1=\"45\" x2=\"45\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"45\" y1=\"275\" x2=\"260\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"25\" y=\"160\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 25,160)\" text-anchor=\"middle\">Price</text><text x=\"152\" y=\"298\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Quantity</text><line x1=\"115\" y1=\"55\" x2=\"195\" y2=\"265\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"125\" y1=\"265\" x2=\"215\" y2=\"60\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"85\" y1=\"265\" x2=\"175\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"45\" y1=\"168\" x2=\"158\" y2=\"168\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"45\" y1=\"115\" x2=\"138\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"22\" y=\"172\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">P1</text><text x=\"22\" y=\"119\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">P2</text><text x=\"198\" y=\"265\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">D</text><text x=\"218\" y=\"65\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#16a34a\">S1</text><text x=\"175\" y=\"56\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">S2</text><text x=\"152\" y=\"313\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#dc2626\">Large ΔP, small ΔQ</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"305\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"420\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Manufactured Good (Elastic D &amp; S)</text><line x1=\"320\" y1=\"45\" x2=\"320\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"275\" x2=\"535\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"300\" y=\"160\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 300,160)\" text-anchor=\"middle\">Price</text><text x=\"428\" y=\"298\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Quantity</text><line x1=\"340\" y1=\"125\" x2=\"515\" y2=\"205\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"340\" y1=\"215\" x2=\"515\" y2=\"135\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"330\" y1=\"185\" x2=\"485\" y2=\"115\" stroke=\"#dc2626\" stroke-width=\"2.2\"/><line x1=\"320\" y1=\"170\" x2=\"428\" y2=\"170\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"320\" y1=\"154\" x2=\"398\" y2=\"154\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"297\" y=\"174\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">P1</text><text x=\"297\" y=\"158\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">P2</text><text x=\"518\" y=\"208\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">D</text><text x=\"518\" y=\"138\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#16a34a\">S1</text><text x=\"488\" y=\"118\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">S2</text><text x=\"428\" y=\"313\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#166534\">Small ΔP, larger ΔQ</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Philadelphia Soda Tax & Elastic Beverage Demand",
+      "meta": "United States · 2017–2020",
+      "context": "Philadelphia introduced a 1.5-cent-per-ounce tax on sweetened beverages. Because consumers had close substitutes (untaxed water, juice, or buying soda in neighboring suburbs), city-level demand was price elastic.",
+      "impact": "Taxed beverage sales inside city limits fell by roughly 38–50%, with substantial cross-border shopping reducing net tax revenue below initial projections."
+    },
+    {
+      "title": "Global Lithium & Cocoa Price Volatility (Inelastic PES/PED)",
+      "meta": "Global / West Africa · 2023–2024",
+      "context": "Severe weather and swollen shoot disease in Côte d'Ivoire and Ghana reduced cocoa output, while new cocoa trees take 3–5 years to mature (highly inelastic short-run PES).",
+      "impact": "Cocoa futures tripled to over $10,000/tonne in 2024, illustrating how inelastic PES and PED generate extreme price volatility in primary commodities."
+    },
+    {
+      "title": "Rising Income & Smartphone/Service Sector Growth in India",
+      "meta": "India · 2018–2024",
+      "context": "Rapid GDP per capita growth in India shifted household consumption away from low-YED staple grains toward higher-YED tertiary services and consumer electronics.",
+      "impact": "Domestic smartphone and digital services demand expanded faster than income growth (YED > 1), accelerating structural transformation from primary agriculture to tertiary services."
+    }
+  ],
+  "examTips": [
+    "Never confuse **slope** with **elasticity**. A straight-line demand curve has constant slope but varying PED; any straight-line supply curve through the origin has $PES = 1$ regardless of steepness.",
+    "Always keep the **negative sign** for YED when identifying inferior goods ($YED < 0$), whereas PED is conventionally reported in absolute value.",
+    "When explaining commodity price volatility in HL Paper 1 or Paper 3, always mention **both** low PED and low PES so you explain why even modest supply shocks trigger massive price swings."
+  ]
+}

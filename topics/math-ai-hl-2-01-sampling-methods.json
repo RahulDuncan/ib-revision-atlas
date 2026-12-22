@@ -1,0 +1,145 @@
+{
+  "id": "math-ai-hl-2-01-sampling-methods",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-2-statistics",
+  "order": 1,
+  "syllabusCode": "2.01",
+  "title": "Sampling Methods, Validity & Reliability",
+  "sourceFile": "gslides:1iWCF0x4floESZ9gBug4RJ7L9vfcNjyw5M1q9WqXLbbA",
+  "summary": "Statistical investigations begin by classifying variables as qualitative or quantitative (discrete or continuous) and selecting a representative sample from a target population. IB Math AI HL requires mastery of five core sampling techniques—simple random, convenience, systematic, stratified, and quota—alongside evaluating sampling bias, coverage error, validity (content and criterion/predictive), and reliability (test-retest and parallel forms).",
+  "sections": [
+    {
+      "heading": "1. Data Types, Populations & Samples",
+      "bullets": [
+        "**Qualitative (Categorical) Data**: Non-numerical observations describing qualities or categories (e.g., favorite color, blood type, mode of transport).",
+        "**Quantitative (Numerical) Data**: Numerical measurements divided into **discrete data** (takes specific, countable values, e.g., number of siblings, shoe size) and **continuous data** (can take any value within a range, e.g., height, reaction time, mass).",
+        "**Population vs. Sample**: A **population** includes every member of a defined group, whereas a **sample** is a subset selected from that population to estimate population parameters ($\\mu, \\sigma$) using sample statistics ($\\bar{x}, s$) when a full census is too costly or impractical.",
+        "**Sampling Error & Bias**: A **biased sample** occurs when the selection method systematically favors certain members over others, is non-random, suffers from **coverage error** (excluding segments of the population), or has significant **missing/non-response data**."
+      ]
+    },
+    {
+      "heading": "2. Five Core Sampling Methods",
+      "bullets": [
+        "**Proportional Assumption in IB Exams**: For both **stratified** and **quota** sampling, assume subgroup sample sizes are **proportional** to their share of the overall population unless explicitly stated otherwise: $n_i = \\left(\\frac{N_i}{N}\\right) \\times n$.",
+        "**Choosing a Method**: Match the method to population structure—use **stratified** when distinct demographic strata exist (e.g., year levels, income brackets), **systematic** when a numbered list has no periodic pattern, and recognize that **convenience** sampling is fast/cheap but prone to severe bias."
+      ],
+      "table": {
+        "headers": ["Method", "Selection Procedure", "Key Advantages", "Key Limitations / Bias Risk"],
+        "rows": [
+          ["**Simple Random**", "Every member has an equal chance of selection (e.g., random number generator).", "Unbiased; fair representation if $n$ is large enough.", "Requires a complete sampling frame (list of all members); small samples may still miss subgroups."],
+          ["**Convenience**", "Selects individuals who are easiest or fastest to reach (e.g., surveying students in one hallway).", "Quick, inexpensive, readily available, minimal rules.", "High risk of selection/coverage bias; rarely representative of the full population."],
+          ["**Systematic**", "Order the population and select every $k$-th member from a random starting point.", "Simple to implement on a list; low risk of researcher manipulation; spreads across list.", "Biased if there is a hidden periodic pattern in the ordered list."],
+          ["**Stratified**", "Divide population into non-overlapping **strata**; take a **random** sample from each stratum (usually proportional).", "Guarantees representation of all key subgroups; reduces sampling variability.", "Requires prior knowledge of population strata sizes; more complex to organize."],
+          ["**Quota**", "Divide population into strata with fixed target quotas, then select members **non-randomly** (e.g., convenience) until quotas are filled.", "Ensures subgroup proportions without needing a complete sampling frame.", "Non-random selection within strata introduces interviewer/selection bias."]
+        ]
+      }
+    },
+    {
+      "heading": "3. Validity and Reliability",
+      "bullets": [
+        "**Validity**: Measures how **accurate** a process is at measuring the intended variable. If a process is invalid or unreliable, improve it by adjusting the data collection instrument, changing the sampling technique, or increasing sample size.",
+        "**Content-Related Validity**: Checks whether the instrument covers **all aspects** of the variable being measured (e.g., a calculus test covering differentiation, integration, and applications has content validity; judging a chef solely on cooking 10 medium steaks does not).",
+        "**Criterion (Predictive) Validity**: Measures how well one measure **predicts** an outcome on another criterion (e.g., SAT scores predicting university GPA; school mock exams predicting IB final grades).",
+        "**Reliability**: Measures how **consistent** a process is across repeated measurements. Requires a sufficiently large, representative sample.",
+        "**Test-Retest Reliability**: Apply the **same** process to the **same** sample at a later time; strong positive correlation indicates reliability (limitation: external factors during the time gap or participant familiarity/practice effects).",
+        "**Parallel-Forms (Alternate-Forms) Reliability**: Give the **same** sample two **different but equivalent** sets of questions; strong positive correlation indicates reliability (limitation: difficult and time-consuming to construct truly equivalent forms)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Population and Sample",
+      "definition": "The population is the complete set of all members of a defined group; a sample is a subset of the population selected for data collection and analysis."
+    },
+    {
+      "term": "Stratified Sampling",
+      "definition": "A probability sampling method where the population is partitioned into distinct, non-overlapping subgroups (strata) and a simple random sample is drawn from each stratum, typically in proportion to stratum size.",
+      "formula": "n_i = \\frac{N_i}{N} \\times n"
+    },
+    {
+      "term": "Validity",
+      "definition": "The extent to which a measurement process accurately measures the specific variable or construct it is intended to measure (encompassing content validity and criterion/predictive validity)."
+    },
+    {
+      "term": "Reliability",
+      "definition": "The consistency and repeatability of a measurement process when applied to the same sample over time (test-retest) or across equivalent instruments (parallel forms)."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Validity vs. Reliability & Sampling Frameworks",
+      "caption": "Target analogy contrasting accuracy (validity) with consistency (reliability), alongside proportional stratified sampling from a population.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Validity (Accuracy) vs. Reliability (Consistency)</text><g transform=\"translate(95,120)\"><circle cx=\"0\" cy=\"0\" r=\"58\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><circle cx=\"0\" cy=\"0\" r=\"38\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><circle cx=\"22\" cy=\"-24\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"27\" cy=\"-19\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"18\" cy=\"-18\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"25\" cy=\"-27\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"20\" cy=\"-29\" r=\"4\" fill=\"#2563eb\"/><text x=\"0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Reliable, Not Valid</text><text x=\"0\" y=\"93\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">Consistent bias (off-target)</text></g><g transform=\"translate(280,120)\"><circle cx=\"0\" cy=\"0\" r=\"58\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><circle cx=\"0\" cy=\"0\" r=\"38\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#fecaca\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><circle cx=\"-28\" cy=\"15\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"19\" cy=\"-30\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"31\" cy=\"22\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"-14\" cy=\"-35\" r=\"4\" fill=\"#ea580c\"/><circle cx=\"6\" cy=\"32\" r=\"4\" fill=\"#ea580c\"/><text x=\"0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Neither Valid nor Reliable</text><text x=\"0\" y=\"93\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">High random error &amp; spread</text></g><g transform=\"translate(465,120)\"><circle cx=\"0\" cy=\"0\" r=\"58\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><circle cx=\"0\" cy=\"0\" r=\"38\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#bbf7d0\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><circle cx=\"-3\" cy=\"2\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"4\" cy=\"-3\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"2\" cy=\"4\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"-4\" cy=\"-4\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"0\" cy=\"0\" r=\"4\" fill=\"#16a34a\"/><text x=\"0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">Both Valid &amp; Reliable</text><text x=\"0\" y=\"93\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">Accurate &amp; consistent</text></g><rect x=\"30\" y=\"236\" width=\"500\" height=\"68\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#bfdbfe\"/><text x=\"46\" y=\"256\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">Proportional Stratified Sampling Formula:</text><text x=\"46\" y=\"274\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Stratum Sample Size = (Stratum Population / Total Population) × Total Sample Size</text><text x=\"46\" y=\"292\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">Example: If 45 of 300 students are in Grade 12 and n = 40, select (45/300) × 40 = 6 Grade 12 students randomly.</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: Generating a Simple Random Sample (TI-84+ / TI-Nspire)",
+      "meta": "GDC Workflow · Probability Sampling",
+      "context": "To draw a simple random sample of $n = 15$ students from a numbered list of $N = 240$ students without bias.",
+      "impact": "On **TI-84+**: Press `MATH` → `PRB` → `8:randIntNoRep(1, 240, 15)` to generate 15 unique integers. On **TI-Nspire**: In a Calculator page, run `randSamp(seq(k,k,1,240), 15, 1)` (no replacement) to obtain an unbiased random sample."
+    },
+    {
+      "title": "Evaluating Reliability via Correlation (Test-Retest & Parallel Forms)",
+      "meta": "Reliability Template · Bivariate Check",
+      "context": "A researcher tests 8 dogs twice using the same agility rubric (test-retest) or gives students two equivalent math quizzes (parallel forms).",
+      "impact": "Enter Visit 1 scores in `L1` and Visit 2 scores in `L2`, then run `LinReg(ax+b)` with Diagnostics On to check Pearson's $r$. A strong positive correlation ($r > 0.7$) supports high consistency (reliability), though practice/memory effects remain a potential limitation."
+    }
+  ],
+  "examTips": [
+    "Whenever a question asks for **reliability**, check for **consistency** across repeated trials (test-retest) or equivalent instruments (parallel forms) via positive correlation—never confuse it with **validity** (accuracy/measuring the right construct).",
+    "In **stratified sampling** calculations, round each stratum's sample size to the nearest integer and verify that the rounded stratum sizes sum to the required total $n$.",
+    "When critiquing **convenience sampling** (e.g., surveying students in a math hallway at lunchtime), explicitly name **coverage error / selection bias** and explain *who* is excluded from the sample."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "Unit 2 Assessment (Q2a)",
+      "marks": 3,
+      "commandTerm": "Identify / State",
+      "stimulus": "A group of students in the math hallway were asked how long they spend practising mathematics during the week.",
+      "prompt": "(a) Identify the sampling method used to collect this data. [1]\n(b) State one advantage and one disadvantage of using this sampling method. [2]",
+      "workedSolution": "**(a)** **Convenience sampling** (selecting participants who are easiest to reach in the math hallway).\n\n**(b)** **Advantage**: Data can be collected quickly and inexpensively with minimal organization.\n\n**Disadvantage**: The sample is likely **biased** (not representative of the entire school population), as students hanging out in the math hallway may spend more time studying mathematics than the average student.",
+      "markscheme": [
+        "(A1) Convenience sampling.",
+        "(A1) Valid advantage (e.g., quick, inexpensive, easy to access participants).",
+        "(A1) Valid disadvantage in context (e.g., sampling/selection bias because students in the math hallway may not represent all students)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "2025 IB HL AI Descriptive Statistics Test (Q3)",
+      "marks": 4,
+      "commandTerm": "Explain",
+      "stimulus": "The management of a large shopping centre chain sent a survey to one of its suburban shopping centres. Between 10 am and 3 pm on a very busy Thursday, 100 people in the main mall were asked: 'At which type of shopping centre do you prefer to shop?' (A. Suburban, B. Central City, C. Equally preferred, D. Neither, E. No opinion). Results: Suburban 33%, Central City 8%, Equally preferred 51%, Neither 4%, No opinion 4%.",
+      "prompt": "(a) Give two reasons why this survey is likely to contain a coverage error. [2]\n(b) Management concluded that 'more than four times as many people prefer suburban shopping to the central city.' Explain why this conclusion is unreasonable. [2]",
+      "workedSolution": "**(a)** Two sources of **coverage error**:\n1. **Location bias**: Surveying only people already inside a *suburban* shopping centre excludes shoppers who exclusively visit central city centres or avoid suburban malls.\n2. **Time-of-day / weekday bias**: Surveying between 10 am and 3 pm on a Thursday excludes full-time workers and students who can only shop in the evenings or on weekends.\n\n**(b)** First, the sample itself is **biased** toward suburban shoppers (so 33% vs. 8% reflects where the survey was conducted, not the general population's preference). Second, **51%** of respondents chose 'equally preferred'—ignoring the majority who have no preference between the two misrepresents overall shopper sentiment.",
+      "markscheme": [
+        "(R1) Surveying only at one suburban mall excludes central-city-only shoppers.",
+        "(R1) Surveying only 10 am–3 pm on a Thursday excludes people who work/attend school during weekday business hours.",
+        "(R1) The 33% vs. 8% comparison comes from a biased suburban-only sample and cannot be generalized to all shoppers.",
+        "(R1) Over half (51%) preferred both equally, so claiming a 4:1 preference ignores the majority of respondents."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "Unit 2 Review (Q17)",
+      "marks": 5,
+      "commandTerm": "Determine / Evaluate",
+      "stimulus": "Jezebel is testing the accuracy and consistency of two new thermometers when measuring the temperature of an object. She heats an object to precise temperatures and records readings from both thermometers:\n\n| Actual Temperature (°C) | 5.0 | 15.0 | 25.0 | 35.0 | 45.0 | 55.0 | 65.0 |\n|---|---|---|---|---|---|---|---|\n| Thermometer 1 (°C) | 4.6 | 14.3 | 24.4 | 34.3 | 44.3 | 54.5 | 64.6 |\n| Thermometer 2 (°C) | 4.6 | 14.4 | 24.5 | 34.3 | 44.2 | 54.5 | 64.3 |",
+      "prompt": "(a) Determine whether the thermometers' readings are reliable by calculating Pearson's Product-Moment Correlation Coefficient between Thermometer 1 and Thermometer 2. [3]\n(b) Comment on the validity (accuracy) of Thermometer 1 despite its reliability. [2]",
+      "workedSolution": "**(a)** Enter Thermometer 1 readings into `L1` and Thermometer 2 readings into `L2` on a GDC (`LinReg(ax+b)`):\n$$r = 0.999990 \\approx 1.00 \\text{ (3 s.f.)}$$\nSince $r \\approx 1.00$ shows an almost perfect positive linear correlation between the two thermometers, the readings are **highly reliable (consistent)**.\n\n**(b)** Looking at the differences between Thermometer 1 and the Actual Temperature ($4.6 - 5.0 = -0.4$, $14.3 - 15.0 = -0.7$, $24.4 - 25.0 = -0.6$, etc.), Thermometer 1 consistently reads **approximately $0.4^\\circ\\text{C}$ to $0.7^\\circ\\text{C}$ below** the true temperature. Therefore, while it is **reliable** (consistent), it has **lower validity (systematic negative bias)** unless recalibrated.",
+      "markscheme": [
+        "(M1) Attempt to find PMCC $r$ between Thermometer 1 and Thermometer 2 (or between actual and each thermometer).",
+        "(A1) $r \\approx 1.00$ (or $0.99999$).",
+        "(R1) Since $r$ is very close to $1$, the thermometers show strong consistency and are reliable.",
+        "(A1) Identify systematic under-reading ($\\approx 0.4\\text{–}0.7^\\circ\\text{C}$ too low) relative to actual temperature.",
+        "(R1) Conclude that reliability is high, but validity/accuracy is compromised by systematic calibration bias."
+      ]
+    }
+  ]
+}

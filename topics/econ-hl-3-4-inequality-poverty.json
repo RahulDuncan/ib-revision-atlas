@@ -1,0 +1,119 @@
+{
+  "id": "econ-hl-3-4-inequality-poverty",
+  "subject": "econ-hl",
+  "unitId": "econ-hl-unit-3-macro",
+  "order": 3,
+  "syllabusCode": "3.4",
+  "title": "Economics of Inequality and Poverty",
+  "sourceFile": "extracted/econ-hl__macro__inequality-and-poverty-3-4.txt",
+  "summary": "Economic equity is a normative concept of fairness, whereas economic equality is a positive, measurable distribution of income and wealth. Inequality is visualized using the Lorenz curve and summarized by the Gini coefficient ($G = A/(A+B)$). Poverty encompasses absolute poverty (inability to meet basic needs below a poverty line), relative poverty (income below a share of national median income), and multidimensional deprivations (MPI). Governments reduce inequality and poverty via progressive direct taxation (distinguishing marginal and average tax rates at HL), transfer payments, human capital investment, minimum wages, and Universal Basic Income (UBI), balancing equity gains against work/investment disincentives.",
+  "sections": [
+    {
+      "heading": "1. Equity, Inequality, Lorenz Curve & Gini Coefficient",
+      "bullets": [
+        "**Equity vs. Equality**: **Equity** is a normative concept (subjective fairness); **equality** is a positive concept (identical shares, objectively measurable). **Income inequality** concerns flows of earnings, while **wealth inequality** concerns stocks of owned assets (property, equities).",
+        "**Lorenz Curve**: Plots cumulative % of population (x-axis, from poorest to richest quintiles) against cumulative % of national income (y-axis). The $45^\\circ$ diagonal is the **line of perfect equality**; the farther the Lorenz curve bows outward from the diagonal, the greater the inequality.",
+        "**Gini Coefficient**: Summarizes the Lorenz curve as $G = \\frac{\\text{Area } A}{\\text{Area } A + \\text{Area } B}$, ranging from $0$ (perfect equality) to $1$ (perfect inequality, or $0$ to $100$ as a Gini index)."
+      ]
+    },
+    {
+      "heading": "2. Poverty: Absolute, Relative & Multidimensional Measures",
+      "bullets": [
+        "**Absolute Poverty**: Inability to afford basic human necessities (food, shelter, clothing, healthcare), measured against a fixed **poverty line** (e.g., World Bank international extreme poverty threshold). **Poverty rate** is the % of population below the line.",
+        "**Relative Poverty**: Comparative deprivation measured against prevailing living standards (e.g., household income below 50% of national median income).",
+        "**Measurement Challenges**: Surveys suffer from underreporting and exclude unhoused populations; governments may manipulate definitions for political optics or foreign aid; headcount poverty lines ignore **depth** of poverty (how far below the line households fall).",
+        "**Alternative Measures**: **Minimum Income Standards (MIS)** cost out a socially acceptable basket of goods. The **Multidimensional Poverty Index (MPI)** ($0$ to $1$) captures overlapping deprivations across **health**, **education**, and **living standards** (e.g., clean water, sanitation, schooling)."
+      ]
+    },
+    {
+      "heading": "3. Causes & Consequences of Inequality and Poverty",
+      "bullets": [
+        "**Causes**: Inequality of opportunity (birthplace, parental education/wealth), low human capital/skills, labor market discrimination (gender, ethnicity, age), unequal ownership of wealth/capital, **globalization and automation** (displacing low-skilled jobs), and **market-based supply-side deregulation** (weakening unions or minimum wages).",
+        "**Consequences**: Lower long-run economic growth (underinvested human capital, limited credit access for the poor), lower living standards, social/political instability, higher crime, and resource misallocation (wasted talent in the **poverty cycle**)."
+      ]
+    },
+    {
+      "heading": "4. Taxation Systems & [HL] Tax Calculations",
+      "bullets": [
+        "**Direct vs. Indirect Taxes**: **Direct taxes** are levied on income/wealth (personal income tax, corporate tax, property/inheritance tax). **Indirect taxes** are levied on expenditure (VAT, GST, excise duties, tariffs).",
+        "**Progressive, Proportional & Regressive**: **Progressive** taxes take a rising % of income as income rises (e.g., bracketed income tax); **proportional (flat)** taxes take a constant %; **regressive** taxes take a falling % of income as income rises. Indirect taxes (like a 10% VAT) are **regressive** because lower-income households spend a higher fraction of their income on consumption.",
+        "**[HL] Marginal vs. Average Tax Rates**: **Marginal tax rate (MTR)** is the rate paid on the *next* dollar of income in a specific bracket. **Average tax rate (ATR)** $= \\frac{\\text{Total Tax Paid}}{\\text{Total Income}} \\times 100$. In a progressive system, $ATR$ rises with income and remains below the top $MTR$.",
+        "**[HL] Indirect Tax Paid from Expenditure**: Given tax-inclusive expenditure $E$ and indirect tax rate $r\\%$: $\\text{Indirect Tax Paid} = E \\times \\frac{r}{100 + r}$."
+      ],
+      "table": {
+        "headers": ["Policy Tool", "Mechanism for Reducing Inequality/Poverty", "Key Trade-Off / Evaluation"],
+        "rows": [
+          ["**Progressive Income Tax**", "Higher MTR on top brackets funds redistribution", "May disincentivize work/investment or spur tax evasion (New Classical critique)"],
+          ["**Transfer Payments**", "Direct cash/welfare (childcare, unemployment, pensions)", "High fiscal cost; potential welfare dependency if poorly designed"],
+          ["**Human Capital Investment**", "Public education, healthcare, vocational training", "Shifts $LRAS$ right and breaks poverty cycle, but involves long time lags"],
+          ["**Minimum Wage**", "Raises floor wage for low-skilled workers", "Can cause structural unemployment if set above equilibrium $W_e$"],
+          ["**Universal Basic Income (UBI)**", "Unconditional cash floor for all residents", "Reduces poverty/administrative friction, but very costly and potentially inflationary"]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Equity vs. Equality",
+      "definition": "Equity is a normative concept concerning fairness in distribution, whereas equality is a positive concept meaning identical shares of income or wealth."
+    },
+    {
+      "term": "Gini Coefficient",
+      "definition": "A summary measure of income inequality derived from the Lorenz curve, equal to the area between the line of perfect equality and the Lorenz curve divided by the total area under the line of perfect equality.",
+      "formula": "G = \\frac{A}{A + B} \\quad (0 \\le G \\le 1)"
+    },
+    {
+      "term": "Absolute vs. Relative Poverty",
+      "definition": "Absolute poverty is lacking sufficient income to meet basic physical needs (below a poverty line); relative poverty is having income significantly below the societal median."
+    },
+    {
+      "term": "Marginal vs. Average Tax Rate (HL)",
+      "definition": "The marginal tax rate is the percentage tax paid on an additional dollar of income; the average tax rate is total tax paid divided by total income.",
+      "formula": "\\text{ATR} = \\frac{\\text{Total Tax Paid}}{\\text{Total Income}} \\times 100"
+    },
+    {
+      "term": "Indirect Tax Paid Formula (HL)",
+      "definition": "Calculates the indirect tax embedded in tax-inclusive consumer expenditure.",
+      "formula": "\\text{Indirect Tax Paid} = \\text{Expenditure} \\times \\frac{\\text{Tax Rate}}{100 + \\text{Tax Rate}}"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Lorenz Curve & Gini Coefficient (Redistribution Effect)",
+      "caption": "Country X (red) has greater inequality than Country Y (blue). Progressive taxation and transfers shift a Lorenz curve inward toward the 45° line of perfect equality, reducing Area A and the Gini coefficient.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Lorenz Curve &amp; Gini Coefficient: A / (A + B)</text><polygon points=\"110,270 390,60 390,270\" fill=\"#f1f5f9\"/><path d=\"M 110 270 Q 290 250 390 60 L 110 270 Z\" fill=\"#fecaca\" opacity=\"0.55\"/><line x1=\"110\" y1=\"45\" x2=\"110\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"110\" y1=\"270\" x2=\"420\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"390\" y1=\"60\" x2=\"390\" y2=\"270\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"110\" y1=\"60\" x2=\"390\" y2=\"60\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"110\" y1=\"270\" x2=\"390\" y2=\"60\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><path d=\"M 110 270 Q 250 225 390 60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><path d=\"M 110 270 Q 290 250 390 60\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"92\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">0%</text><text x=\"390\" y=\"286\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">100%</text><text x=\"86\" y=\"64\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">100%</text><text x=\"55\" y=\"165\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 55,165)\" text-anchor=\"middle\">Cumulative % of Income</text><text x=\"250\" y=\"305\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0f172a\">Cumulative % of Population</text><text x=\"240\" y=\"135\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-37 240,135)\">Line of Perfect Equality</text><text x=\"245\" y=\"192\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#991b1b\">A</text><text x=\"325\" y=\"235\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">B</text><text x=\"402\" y=\"135\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">Country Y (Lower Gini)</text><text x=\"402\" y=\"158\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">Country X (Higher Gini)</text></svg>"
+    },
+    {
+      "title": "Progressive, Proportional & Regressive Tax Systems",
+      "caption": "As income rises, average tax rate increases under progressive taxation, stays flat under proportional taxation, and falls under regressive (indirect) taxation.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Average Tax Rate Across Income Levels</text><line x1=\"90\" y1=\"45\" x2=\"90\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90\" y1=\"275\" x2=\"495\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"90,40 86,50 94,50\" fill=\"#0f172a\"/><polygon points=\"501,275 491,271 491,279\" fill=\"#0f172a\"/><text x=\"76\" y=\"289\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"42\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 42,160)\" text-anchor=\"middle\">Average Tax Rate (%)</text><text x=\"290\" y=\"302\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Household Income ($)</text><path d=\"M 90 250 Q 250 185 450 75\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.8\"/><line x1=\"90\" y1=\"165\" x2=\"450\" y2=\"165\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><path d=\"M 110 80 Q 230 195 450 245\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><text x=\"456\" y=\"79\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#16a34a\">Progressive</text><text x=\"456\" y=\"169\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#2563eb\">Proportional</text><text x=\"456\" y=\"249\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#dc2626\">Regressive</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Brazil's Bolsa Família & Gini Reduction",
+      "meta": "Brazil · 2003–2023",
+      "context": "Brazil historically had one of the world's highest Gini coefficients (~0.58) with the poorest 20% receiving ~3.2% of income; conditional cash transfers under Bolsa Família targeted low-income households conditioned on school attendance and vaccinations.",
+      "impact": "Lifted millions out of extreme poverty and improved human capital accumulation, though structural wealth inequality remains elevated."
+    },
+    {
+      "title": "Nordic Progressive Tax-and-Transfer Model",
+      "meta": "Denmark / Sweden · 2015–2024",
+      "context": "Nordic economies combine high progressive personal income taxes with universal healthcare, free higher education, and targeted social safety nets.",
+      "impact": "Post-tax-and-transfer Gini coefficients fall below 0.28—among the lowest in the OECD—while maintaining high labor force participation."
+    },
+    {
+      "title": "Kenya's M-Pesa & Financial Inclusion vs. Regressive VAT",
+      "meta": "Kenya · 2018–2024",
+      "context": "While mobile money expanded credit access for low-income households, Kenya's reliance on indirect VAT (16%) on consumer goods disproportionately burdened poorer households.",
+      "impact": "Demonstrated the policy tension between raising broad indirect tax revenue and preserving equity for low-income earners."
+    }
+  ],
+  "examTips": [
+    "In **HL Paper 3** progressive tax bracket problems, apply each marginal tax rate **only to the income within that bracket**, sum all brackets for Total Tax Paid, and divide by Total Income for the Average Tax Rate.",
+    "For indirect tax paid from tax-inclusive spending, remember the denominator is **$100 + \\text{tax rate}$** (e.g., $\\times \\frac{15}{115}$), **not** $\\frac{15}{100}$!",
+    "When evaluating **indirect taxes** as a revenue tool, always note their **regressive** nature and how they conflict with the macroeconomic objective of **equitable income distribution**."
+  ]
+}

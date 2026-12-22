@@ -1,0 +1,138 @@
+{
+  "id": "math-ai-hl-2-06-correlation-linear-regression",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-2-statistics",
+  "order": 6,
+  "syllabusCode": "2.06",
+  "title": "Correlation and Linear Regression",
+  "sourceFile": "gslides:18AgpE4xbUuMl4bITkVC_BpA0Z6GJsSXvL2m5ApK8eTE",
+  "summary": "Bivariate analysis examines the linear association between an independent variable x and a dependent variable y using scatter diagrams, Pearson's product-moment correlation coefficient (r), and the coefficient of determination (r²). When a sufficiently strong linear relationship exists, the regression line y = ax + b passes through the mean point (x̄, ȳ) and supports reliable interpolation, whereas extrapolation and causal claims require caution.",
+  "sections": [
+    {
+      "heading": "1. Scatter Diagrams & Pearson's PMCC (r)",
+      "bullets": [
+        "**Pearson's Product-Moment Correlation Coefficient ($r$)**: Measures the **strength** and **direction** of a **linear** relationship between two numerical variables, with $-1 \\le r \\le 1$.",
+        "**Limitation of $r$**: $r$ tests for **linear** association only—a strong non-linear pattern (e.g., quadratic or sinusoidal) can still yield $r \\approx 0$.",
+        "**Coefficient of Determination ($r^2$)**: Represents the **proportion (or percentage) of the variation in $y$** that can be explained by the linear relationship with $x$ (e.g., $r^2 = 0.896$ means $89.6\\%$ of variation in $y$ is explained by $x$).",
+        "**Correlation vs. Causation**: A strong correlation ($|r|$ close to $1$) does **not** prove that $x$ causes $y$. Both variables may be driven by a **confounding (lurking) variable** (e.g., town population growth driving both the number of schools and restaurants)."
+      ],
+      "table": {
+        "headers": ["Value of $|r|$", "Strength of Linear Correlation", "Direction (Sign of $r$)"],
+        "rows": [
+          ["$0.75 \\le |r| \\le 1.0$", "Strong", "$r > 0$: Positive (as $x$ increases, $y$ increases)"],
+          ["$0.50 \\le |r| < 0.75$", "Moderate", "$r < 0$: Negative (as $x$ increases, $y$ decreases)"],
+          ["$0.25 \\le |r| < 0.50$", "Weak", "$r = 0$: No linear correlation"],
+          ["$0 \\le |r| < 0.25$", "Very weak / negligible", "Always check scatter plot for non-linear patterns"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Linear Regression, Mean Point & Predictions",
+      "bullets": [
+        "**Regression Equation**: $\\hat{y} = ax + b$ (or $y = mx + c$), where **$a$ (slope)** is the predicted change in $y$ for each $1$-unit increase in $x$, and **$b$ ($y$-intercept)** is the predicted value of $y$ when $x = 0$ (which may lack physical meaning if $x = 0$ is outside the data).",
+        "**The Mean Point $(\\bar{x}, \\bar{y})$**: Every least-squares regression line passes **exactly** through the mean point $(\\bar{x}, \\bar{y})$. When sketching a line of best fit by hand, always plot $(\\bar{x}, \\bar{y})$ first and pivot the line through it.",
+        "**Interpolation vs. Extrapolation**: **Interpolation** (predicting $y$ for an $x$-value **inside** the observed range $[x_{\\min}, x_{\\max}]$) is reliable when $|r|$ is moderate to strong. **Extrapolation** (predicting **outside** $[x_{\\min}, x_{\\max}]$) is unreliable even when $|r|$ is very strong, because the linear trend may not hold beyond the observed domain."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Pearson's Correlation Coefficient (r)",
+      "definition": "A dimensionless measure between -1 and 1 quantifying the strength and direction of the linear relationship between two quantitative variables.",
+      "formula": "r = \\frac{\\sum (x_i - \\bar{x})(y_i - \\bar{y})}{\\sqrt{\\sum (x_i - \\bar{x})^2 \\sum (y_i - \\bar{y})^2}}"
+    },
+    {
+      "term": "Coefficient of Determination (r²)",
+      "definition": "The square of Pearson's r, giving the proportion of total variance in the dependent variable y explained by the linear regression on x.",
+      "formula": "r^2 = \\frac{\\text{Explained Variation}}{\\text{Total Variation}}"
+    },
+    {
+      "term": "Regression Line of y on x",
+      "definition": "The linear model predicting y from x that passes through the mean point (x̄, ȳ) and minimizes the sum of squared vertical residuals.",
+      "formula": "\\hat{y} = ax + b, \\quad \\bar{y} = a\\bar{x} + b"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Scatter Plot, Mean Point (x̄, ȳ) & Interpolation vs. Extrapolation",
+      "caption": "Linear regression line passing through (x̄, ȳ), showing reliable interpolation within [xmin, xmax] and unreliable extrapolation beyond xmax.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Linear Regression: Mean Point, Interpolation &amp; Extrapolation</text><rect x=\"105\" y=\"50\" width=\"265\" height=\"210\" fill=\"#f0fdf4\" opacity=\"0.7\"/><rect x=\"370\" y=\"50\" width=\"130\" height=\"210\" fill=\"#fef2f2\" opacity=\"0.7\"/><line x1=\"70\" y1=\"45\" x2=\"70\" y2=\"260\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"70\" y1=\"260\" x2=\"510\" y2=\"260\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"32\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 32,155)\">Dependent Variable (y)</text><text x=\"290\" y=\"292\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Independent Variable (x)</text><line x1=\"105\" y1=\"50\" x2=\"105\" y2=\"260\" stroke=\"#16a34a\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"370\" y1=\"50\" x2=\"370\" y2=\"260\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><text x=\"105\" y=\"275\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#166534\">xmin</text><text x=\"370\" y=\"275\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#dc2626\">xmax</text><line x1=\"90\" y1=\"225\" x2=\"380\" y2=\"100\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><line x1=\"380\" y1=\"100\" x2=\"490\" y2=\"53\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\"/><circle cx=\"115\" cy=\"215\" r=\"4\" fill=\"#1e40af\"/><circle cx=\"145\" cy=\"196\" r=\"4\" fill=\"#1e40af\"/><circle cx=\"185\" cy=\"188\" r=\"4\" fill=\"#1e40af\"/><circle cx=\"215\" cy=\"164\" r=\"4\" fill=\"#1e40af\"/><circle cx=\"265\" cy=\"148\" r=\"4\" fill=\"#1e40af\"/><circle cx=\"305\" cy=\"135\" r=\"4\" fill=\"#1e40af\"/><circle cx=\"340\" cy=\"112\" r=\"4\" fill=\"#1e40af\"/><circle cx=\"365\" cy=\"110\" r=\"4\" fill=\"#1e40af\"/><circle cx=\"241\" cy=\"160\" r=\"6\" fill=\"#f59e0b\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"250\" y=\"178\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#b45309\">(x̄, ȳ) Mean Point</text><text x=\"237\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">Interpolation Zone</text><text x=\"237\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#166534\">(Reliable if |r| is strong)</text><text x=\"435\" y=\"135\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">Extrapolation</text><text x=\"435\" y=\"149\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#dc2626\">(Unreliable)</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: Turning On Stat Diagnostics & Running LinReg",
+      "meta": "GDC Workflow · TI-84+ / TI-Nspire",
+      "context": "Computing $r$, $r^2$, and $\\hat{y} = ax + b$ for Schools ($x$) vs. Restaurants ($y$) from 1980–2020.",
+      "impact": "On **TI-84+**: Press `MODE` → set `STAT DIAGNOSTICS: ON` (otherwise $r$ and $r^2$ will not display!). Enter $x$ in `L1`, $y$ in `L2`, then `STAT` → `CALC` → `4:LinReg(ax+b)`. Output: $y = 1.75x + 7.26$, $r = 0.987$, $r^2 = 0.974$."
+    },
+    {
+      "title": "Interpreting Slope (a), Intercept (b), and Extrapolation Risk",
+      "meta": "Interpretation Template · 2.06 Example 1",
+      "context": "In the Schools ($x \\in [12, 19]$) vs. Restaurants ($y$) regression $\\hat{y} = 1.75x + 7.26$ ($r = 0.987$):",
+      "impact": "**Slope ($1.75$)**: For each additional school, the model predicts an average increase of $1.75$ restaurants. **Prediction at $x=14$**: $\\hat{y} = 31.8$ (reliable **interpolation** since $12 \\le 14 \\le 19$ and $r = 0.987$ is very strong). **Prediction at $x=5$**: $\\hat{y} = 16.0$ (unreliable **extrapolation** since $5 < 12$). **Causation**: Schools do not cause restaurants; town population growth is a confounding variable."
+    }
+  ],
+  "examTips": [
+    "Always verify `STAT DIAGNOSTICS: ON` on your TI-84+ before the exam so `LinReg(ax+b)` displays $r$ and $r^2$.",
+    "When asked to **interpret the gradient ($a$)** in context, use the exact template: *'For every $1$ [unit of $x$] increase in [context of $x$], [context of $y$] increases/decreases by $|a|$ [units of $y$] on average.'*",
+    "When justifying whether a prediction is **reliable**, you MUST check **both** criteria: (1) is $x$ within the observed data range (**interpolation** vs. **extrapolation**), and (2) is the correlation $|r|$ **strong**?"
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "2.06 Example 1 (Schools & Restaurants)",
+      "marks": 5,
+      "commandTerm": "Find / Describe / State",
+      "stimulus": "The table shows the number of schools ($x$) and restaurants ($y$) in a town:\n\n| Schools ($x$) | 12 | 13 | 15 | 15 | 16 | 17 | 17 | 18 | 19 |\n|---|---|---|---|---|---|---|---|---|---|\n| Restaurants ($y$) | 28 | 30 | 33 | 34 | 36 | 36 | 38 | 39 | 40 |",
+      "prompt": "(a) Find the PMCC $r$ and describe what it tells you about the data. [2]\n(b) Write down the linear regression equation $\\hat{y} = ax + b$. [1]\n(c) State whether schools cause restaurants, and suggest a confounding reason why both increased. [2]",
+      "workedSolution": "**(a)** Using GDC `LinReg(ax+b)`:\n$$r = 0.9868\\dots \\approx 0.987\\text{ (3 s.f.)}$$\nThis indicates a **very strong, positive linear correlation** between the number of schools and the number of restaurants.\n\n**(b)** $a = 1.7513\\dots \\approx 1.75$, $b = 7.2566\\dots \\approx 7.26$:\n$$\\hat{y} = 1.75x + 7.26$$\n\n**(c)** **No**, correlation does not imply causation—more schools do not directly cause more restaurants. Both likely increased due to a **confounding variable**, such as overall **population growth** in the town over the 40-year period.",
+      "markscheme": [
+        "(A1) $r = 0.987$.",
+        "(A1) Very strong, positive linear correlation.",
+        "(A1) $\\hat{y} = 1.75x + 7.26$.",
+        "(A1) No, correlation does not imply causation.",
+        "(R1) Confounding factor such as town population growth."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "2025 IB HL AI Descriptive Statistics Test (Q4)",
+      "marks": 6,
+      "commandTerm": "Find / Interpret / Explain",
+      "stimulus": "A study records the ages ($x$, from $18$ to $35$ years) of contestants in a game and the times ($y$, in seconds) they took to complete a task. The GDC gives $r = -0.89$, $y = -1.42x + 78.5$.",
+      "prompt": "(a) Find the value of $r^2$ and explain what this value means in context. [2]\n(b) Interpret the coefficient $m = -1.42$ in the regression equation. [2]\n(c) A new $45$-year-old contestant plays the game. Can we reliably predict how long they took? Explain with reasoning. [2]",
+      "workedSolution": "**(a)** $r^2 = (-0.89)^2 = 0.7921 \\approx 0.792$ (3 s.f.). This means **$79.2\\%$ of the variation in completion time** can be explained by its linear relationship with contestant age.\n\n**(b)** For each **$1$-year increase** in a contestant's age, the predicted task completion time **decreases by $1.42$ seconds** on average.\n\n**(c)** **No**. Although the correlation is strong ($r = -0.89$), an age of $45$ lies **outside the observed data range** ($18$ to $35$), so predicting at $x = 45$ is **extrapolation** and is unreliable.",
+      "markscheme": [
+        "(A1) $r^2 = 0.792$ (accept $79.2\\%$).",
+        "(A1) $79.2\\%$ of the variation in completion time is explained by the linear relationship with age.",
+        "(A1) Per $1$-year increase in age.",
+        "(A1) Completion time decreases by $1.42$ seconds on average.",
+        "(A1) No, cannot reliably predict.",
+        "(R1) Extrapolation ($45$ is outside the observed range), even though $|r|$ is strong."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "Unit 2 Assessment (Q6)",
+      "marks": 8,
+      "commandTerm": "Find / Predict / Justify",
+      "stimulus": "The table shows the average hours per day spent watching television by seven mothers ($x$) and each mother's youngest child ($y$):\n\n| Mother ($x$) | 2.5 | 3.0 | 3.2 | 3.3 | 4.0 | 4.5 | 5.8 |\n|---|---|---|---|---|---|---|---|\n| Child ($y$) | 1.8 | 2.2 | 2.6 | 2.5 | 3.0 | 3.2 | 3.5 |",
+      "prompt": "(a) Find (i) Pearson's correlation coefficient $r$, and (ii) the regression line $y = ax + b$. [3]\n(b) Elizabeth watches television for $3.7$ hours per day. Predict the hours watched by her youngest child to 1 decimal place. [2]\n(c) Justify whether the prediction in (b) is reliable. [2]\n(d) Discuss one factor that could negatively affect the content validity of these self-reported figures. [1]",
+      "workedSolution": "**(a)** From GDC `LinReg(ax+b)`:\n(i) $r = 0.94659\\dots \\approx 0.947$ (3 s.f.), indicating a strong positive linear correlation.\n(ii) $a = 0.500958\\dots \\approx 0.501$, $b = 0.80354\\dots \\approx 0.804$, so **$y = 0.501x + 0.804$**.\n\n**(b)** Using unrounded coefficients:\n$$\\hat{y} = 0.500958(3.7) + 0.803544 = 2.6571\\dots \\approx 2.7\\text{ hours (1 d.p.)}$$\n\n**(c)** **Yes, the prediction is reliable** because (1) $x = 3.7$ lies within the observed domain $[2.5, 5.8]$ (**interpolation**), and (2) the linear correlation is **strong** ($r = 0.947$).\n\n**(d)** **Social desirability bias** (mothers may under-report television viewing to appear more conscientious) or **recall bias** (inaccurately estimating daily averages).",
+      "markscheme": [
+        "(A1) $r = 0.947$.",
+        "(A1) $a = 0.501$, (A1) $b = 0.804$.",
+        "(M1) Substitute $x = 3.7$ into regression equation.",
+        "(A1) $2.7$ hours (1 d.p.).",
+        "(R1) Reliable because $3.7 \\in [2.5, 5.8]$ (interpolation).",
+        "(R1) Strong linear correlation ($r = 0.947$).",
+        "(A1) Valid content-validity critique (e.g., social desirability bias / under-reporting / recall error)."
+      ]
+    }
+  ]
+}

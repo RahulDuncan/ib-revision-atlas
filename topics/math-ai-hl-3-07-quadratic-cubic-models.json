@@ -1,0 +1,136 @@
+{
+  "id": "math-ai-hl-3-07-quadratic-cubic-models",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-3-functions",
+  "order": 6,
+  "syllabusCode": "3.07",
+  "title": "Quadratic and Cubic Function Models",
+  "sourceFile": "gslides:1uGlV5bvzgcdtOP96r61-2B7FZmAGk6e049HF2-PzZnA",
+  "summary": "Quadratic and cubic functions allow IB Math AI HL students to model curved real-world phenomena such as projectile motion, revenue optimization, and 3D volume problems. This topic covers choosing between vertex, factored, and standard quadratic forms, fitting quadratic and cubic models via simultaneous equations or GDC regression (`QuadReg`, `CubicReg`), and critically evaluating domain restrictions and symmetry limitations.",
+  "sections": [
+    {
+      "heading": "1. Quadratic Models & Three Algebraic Forms",
+      "bullets": [
+        "**Standard Form**: $f(x) = ax^2 + bx + c$ ($a \\neq 0$). The $y$-intercept is $(0, c)$, and the **axis of symmetry** is $x = -\\frac{b}{2a}$.",
+        "**Vertex Form**: $f(x) = a(x - h)^2 + k$. Directly gives the vertex (maximum if $a < 0$, minimum if $a > 0$) at $(h, k)$.",
+        "**Factored (Intercept) Form**: $f(x) = a(x - p)(x - q)$. Directly gives the $x$-intercepts (roots) at $(p, 0)$ and $(q, 0)$, with axis of symmetry $x = \\frac{p + q}{2}$.",
+        "**When to Use a Quadratic Model**: Data forms a U-shape or $\\cap$-shape with a single maximum or minimum (e.g., projectile height, bridge arches, profit curves). **Weakness**: Real-world phenomena with a single peak are often *asymmetric*, whereas parabolas are strictly symmetric around $x = h$."
+      ],
+      "table": {
+        "headers": ["Form", "Formula", "Ideal Given Information"],
+        "rows": [
+          ["Standard", "$f(x) = ax^2 + bx + c$", "Three arbitrary points $(x_1, y_1), (x_2, y_2), (x_3, y_3)$ or GDC `QuadReg`"],
+          ["Vertex", "$f(x) = a(x - h)^2 + k$", "Vertex $(h, k)$ plus one other point"],
+          ["Factored", "$f(x) = a(x - p)(x - q)$", "Two $x$-intercepts $p, q$ plus one other point"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Cubic Models & Domain Restrictions",
+      "bullets": [
+        "**Cubic Function**: $f(x) = ax^3 + bx^2 + cx + d$ ($a \\neq 0$). Can have 0 or 2 turning points (one local maximum and one local minimum) and always has one point of inflection.",
+        "**When to Use a Cubic Model**: Data has an S-bend, two turning points, or arises naturally from 3D geometry (e.g., volume of an open box $V(x) = x(21 - 2x)(30 - 2x)$).",
+        "**Domain Restrictions**: Always restrict the mathematical model to physically meaningful inputs (e.g., $t \\geq 0$ and $h(t) \\geq 0$ for projectile height, or $0 < x < 10.5$ for box corner cuts).",
+        "**Solving via System vs. GDC**: Three points determine a unique quadratic (3-variable linear system); four points determine a unique cubic. For noisy data ($n > 3$ or $n > 4$), use GDC `QuadReg` or `CubicReg`."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Axis of Symmetry",
+      "definition": "The vertical line dividing a parabola into two mirror-image halves, passing through the vertex.",
+      "formula": "x = -\\frac{b}{2a}"
+    },
+    {
+      "term": "Quadratic Model",
+      "definition": "A degree-2 polynomial function used to model U-shaped or inverted-U data with a single extremum.",
+      "formula": "f(x) = ax^2 + bx + c,\\quad a \\neq 0"
+    },
+    {
+      "term": "Cubic Model",
+      "definition": "A degree-3 polynomial function capable of modeling data with an inflection point and up to two local extrema.",
+      "formula": "f(x) = ax^3 + bx^2 + cx + d,\\quad a \\neq 0"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Quadratic Projectile Model vs. Cubic Volume Model",
+      "caption": "Left: Symmetric parabola h(t) with vertex (h, k) and domain restriction h(t) >= 0. Right: Open-box cubic volume V(x) showing local maximum inside feasible domain 0 < x < 10.5.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Quadratic (Single Peak) vs. Cubic (Asymmetric Extrema)</text><line x1=\"45\" y1=\"260\" x2=\"255\" y2=\"260\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"55\" x2=\"55\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 55 240 Q 145 -20 235 260\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><line x1=\"145\" y1=\"105\" x2=\"145\" y2=\"260\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-dasharray=\"4,4\"/><circle cx=\"145\" cy=\"105\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"145\" y=\"94\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">Vertex (h, k)</text><text x=\"150\" y=\"284\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">Quadratic: Symmetric</text><line x1=\"310\" y1=\"260\" x2=\"525\" y2=\"260\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"55\" x2=\"320\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><path d=\"M 320 260 C 350 70, 395 90, 440 260 C 460 320, 495 290, 515 110\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.6\"/><circle cx=\"367\" cy=\"125\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"440\" cy=\"260\" r=\"4\" fill=\"#0f172a\"/><text x=\"367\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">Max Volume</text><text x=\"448\" y=\"250\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">x = 10.5</text><text x=\"420\" y=\"284\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">Cubic: V(x) on (0, 10.5)</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: QuadReg, CubicReg & Finding Extrema",
+      "meta": "TI-84+ CE / TI-Nspire CX II",
+      "context": "Given bivariate data in `L1` and `L2`, fit a quadratic or cubic model and locate its turning point.",
+      "impact": "Press `STAT` -> `CALC` -> `5: QuadReg` (or `6: CubicReg`), store the equation in `Y1` (`VARS` -> `Y-VARS` -> `1: Function` -> `Y1`). Then `GRAPH` and use `2nd` -> `CALC` -> `4: maximum` (or `3: minimum`) to find exact turning points."
+    },
+    {
+      "title": "GDC Workflow: Finding a Quadratic via Simultaneous Equations",
+      "meta": "TI-84+ CE PolySmlt2 App",
+      "context": "Given three exact points $(1, 4)$, $(2, 9)$, and $(4, 25)$ on $y = ax^2 + bx + c$, set up $a + b + c = 4$, $4a + 2b + c = 9$, and $16a + 4b + c = 25$.",
+      "impact": "Use `APPS` -> `PolySmlt2` -> `Simult Eq Solver` ($3$ equations, $3$ unknowns) or `QuadReg` on the 3 points to obtain $a = 1, b = 2, c = 1$, i.e., $y = x^2 + 2x + 1$."
+    }
+  ],
+  "examTips": [
+    "If a problem gives you the **vertex** $(h, k)$ and one point, start with $f(x) = a(x - h)^2 + k$—it requires solving for only **one** unknown ($a$) instead of three!",
+    "When asked for a *reasonable domain* for a geometric cubic model (like an open-top box), ensure **all three dimensions** (length, width, height) are strictly positive.",
+    "Always state the **weakness** of a quadratic model when appropriate: parabolas are symmetric and diverge to $\\pm\\infty$ outside the vertex, making extrapolation unreliable."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "3.07 Class Example — Vertex & Factored Form",
+      "marks": 5,
+      "commandTerm": "Find",
+      "prompt": "A parabolic arch has its vertex at $(4, 12)$ and passes through the ground-level point $(0, 0)$.\n(a) Find the equation of the arch in vertex form $y = a(x - h)^2 + k$. [3 marks]\n(b) Write down the other $x$-intercept of the arch and state a reasonable domain for the model. [2 marks]",
+      "workedSolution": "**(a)** Substitute vertex $(h, k) = (4, 12)$:\n$$y = a(x - 4)^2 + 12$$\nSubstitute $(0, 0)$:\n$$0 = a(0 - 4)^2 + 12 \\implies 16a = -12 \\implies a = -\\frac{3}{4} = -0.75$$\nEquation: $y = -0.75(x - 4)^2 + 12$.\n\n**(b)** By symmetry around $x = 4$, the other $x$-intercept is $(8, 0)$.\nReasonable domain (above ground): $0 \\leq x \\leq 8$.",
+      "markscheme": [
+        "(M1) Writing $y = a(x - 4)^2 + 12$.",
+        "(M1) Substituting $(0, 0)$ to solve for $a$.",
+        "(A1) $y = -0.75(x - 4)^2 + 12$.",
+        "(A1) Other $x$-intercept $(8, 0)$.",
+        "(A1) Domain $0 \\leq x \\leq 8$."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "3.08 Warm-up — Open-Box Cubic Optimization",
+      "marks": 7,
+      "commandTerm": "Calculate",
+      "prompt": "The dimensions of a piece of A4 paper are $21\\text{ cm}$ by $30\\text{ cm}$. An open-top box is formed by cutting out squares of side length $x\\text{ cm}$ from each corner and folding up the flaps.\n(a) Develop a model for the volume $V$ in the form $V(x) = ax^3 + bx^2 + cx + d$. [2 marks]\n(b) Determine a reasonable domain for your model and justify your answer. [2 marks]\n(c) Find the value of $x$ that maximizes the volume, and calculate the maximum volume. [3 marks]",
+      "workedSolution": "**(a)** Dimensions of the box: length $= 30 - 2x$, width $= 21 - 2x$, height $= x$.\n$$V(x) = x(30 - 2x)(21 - 2x) = x(630 - 102x + 4x^2) = 4x^3 - 102x^2 + 630x$$\n(So $a = 4,\\; b = -102,\\; c = 630,\\; d = 0$.)\n\n**(b)** All dimensions must be positive: $x > 0$, $30 - 2x > 0 \\implies x < 15$, and $21 - 2x > 0 \\implies x < 10.5$.\nReasonable domain: $0 < x < 10.5$.\n\n**(c)** Graphing $V(x)$ on GDC over $(0, 10.5)$ and using `CALC -> maximum`:\n- Optimal cut: $x \\approx 4.04\\text{ cm}$ (exact $\\frac{51 - \\sqrt{501}}{6}$).\n- Dimensions: $21.9\\text{ cm} \\times 12.9\\text{ cm} \\times 4.04\\text{ cm}$.\n- Maximum volume: $V_{\\max} \\approx 1140\\text{ cm}^3$ ($1144\\text{ cm}^3$).",
+      "markscheme": [
+        "(M1) $V(x) = x(30 - 2x)(21 - 2x)$.",
+        "(A1) $V(x) = 4x^3 - 102x^2 + 630x$.",
+        "(A1) Domain $0 < x < 10.5$.",
+        "(R1) Justification: all side lengths ($x, 21-2x, 30-2x$) must be positive.",
+        "(M1) Using GDC maximum (or $V'(x) = 0$) on $(0, 10.5)$.",
+        "(A1) $x \\approx 4.04\\text{ cm}$.",
+        "(A1) $V_{\\max} \\approx 1140\\text{ cm}^3$ (accept $1144\\text{ cm}^3$)."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "IB AI HL Style — Quadratic System & Critique",
+      "marks": 7,
+      "commandTerm": "Evaluate",
+      "prompt": "A drone's altitude $h$ (in metres) at time $t$ (in seconds) is recorded at three instants: $(1, 18)$, $(3, 34)$, and $(6, 28)$.\n(a) Set up a system of three linear equations to fit $h(t) = at^2 + bt + c$ and find $a, b, c$. [4 marks]\n(b) Predict the drone's maximum altitude and the time it occurs. [2 marks]\n(c) Explain one limitation of using this quadratic model to predict the drone's altitude at $t = 10\\text{ s}$. [1 mark]",
+      "workedSolution": "**(a)** Substitute each point into $h(t) = at^2 + bt + c$:\n- $t = 1$: $a + b + c = 18$\n- $t = 3$: $9a + 3b + c = 34$\n- $t = 6$: $36a + 6b + c = 28$\nSubtracting (1) from (2): $8a + 2b = 16 \\implies 4a + b = 8$.\nSubtracting (2) from (3): $27a + 3b = -6 \\implies 9a + b = -2$.\nSubtracting these two: $5a = -10 \\implies a = -2$.\nThen $b = 8 - 4(-2) = 16$, and $c = 18 - (-2) - 16 = 4$.\nModel: $h(t) = -2t^2 + 16t + 4$.\n\n**(b)** Axis of symmetry: $t = -\\frac{16}{2(-2)} = 4\\text{ s}$.\n$h(4) = -2(16) + 16(4) + 4 = -32 + 64 + 4 = 36\\text{ m}$.\n\n**(c)** At $t = 10\\text{ s}$, $h(10) = -200 + 160 + 4 = -36\\text{ m}$, which is physically impossible (negative altitude) and represents **extrapolation** beyond the observed data $[1, 6]$.",
+      "markscheme": [
+        "(M1) Setting up the 3 equations in $a, b, c$.",
+        "(M1) Eliminating $c$ correctly (or using GDC `Simult Eq Solver`).",
+        "(A1) $a = -2, b = 16, c = 4$.",
+        "(A1) $h(t) = -2t^2 + 16t + 4$.",
+        "(A1) $t = 4\\text{ s}$.",
+        "(A1) $h_{\\max} = 36\\text{ m}$.",
+        "(R1) Extrapolation gives negative altitude ($-36\\text{ m}$), which is physically invalid."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "business-hl-4-3-sales-forecasting",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-4-marketing",
+  "order": 3,
+  "syllabusCode": "4.3",
+  "title": "Sales Forecasting [HL]",
+  "sourceFile": "Business Management /Unit 4 - Marketing/Old - Unit 4.3 - Sales Forecasting [HL].txt",
+  "summary": "Unit 4.3 [HL] covers quantitative sales forecasting—predicting future sales revenue using time-series analysis. It explains trend, seasonal, cyclical, and random variations; demonstrates 3-point and 4-point moving averages, seasonal adjustments, and extrapolation; and evaluates the operational, financial, HR, and marketing benefits and limitations of sales forecasting (AO3).",
+  "sections": [
+    {
+      "heading": "Purpose & Cross-Functional Impact of Sales Forecasting",
+      "bullets": [
+        "**Sales Forecasting**: A quantitative technique used to predict a firm's future sales revenue over a defined period (month, quarter, or year) based on historical data and market trends.",
+        "**Cross-Functional Impact**: **Operations** uses forecasts to schedule production capacity and raw-material stock; **Finance** plans cash-flow budgets, working capital, and external loans; **HR** plans recruitment, shifts, and training; **Marketing** allocates promotional budgets and pricing campaigns."
+      ]
+    },
+    {
+      "heading": "Time-Series Analysis & Moving Averages (AO4)",
+      "bullets": [
+        "**Four Components of Time-Series Data**: **Trend** (long-term underlying direction), **Seasonal Variations** (regular, repeating fluctuations within 12 months, e.g., Q3 summer peaks), **Cyclical Variations** (multi-year fluctuations tied to the macroeconomic business cycle), and **Random Variations** (unpredictable shocks such as extreme weather or negative publicity).",
+        "**Moving Averages**: Smooth out short-term noise to reveal the underlying trend using an appropriate window—e.g., 4-period for quarterly data, 7-period for daily data, 12-period for monthly data, or 3-point moving averages centered on the middle period.",
+        "**Computing Seasonal & Random Variations**: $\\text{Seasonal Variation} = \\text{Actual Sales} - \\text{Moving Average}$. Averaging each quarter's seasonal variations across years yields the **Average Seasonal Variation**; subtracting that from the individual seasonal variation leaves the **Random Variation**.",
+        "**Extrapolation & Forecast Adjustment**: Plot the moving-average trend line, extrapolate it forward to the target future period, and add/subtract the **Average Seasonal Variation** for that quarter (e.g., $\\text{Trend } 208{,}000 - 4{,}600\\text{ Q2 seasonal adjustment} = 203{,}400$)."
+      ],
+      "table": {
+        "headers": ["Year / Qtr", "Actual Sales ('000)", "3-Qtr Moving Avg", "Seasonal Variation", "Avg Seasonal Var."],
+        "rows": [
+          ["2016 Q1", "120", "—", "—", "—"],
+          ["2016 Q2", "140", "$(120+140+190)/3 = 150.0$", "$140 - 150.0 = -10.0$", "$-10.0$"],
+          ["2016 Q3", "190", "$(140+190+130)/3 = 153.3$", "$190 - 153.3 = +36.7$", "$+38.35$"],
+          ["2016 Q4", "130", "$(190+130+130)/3 = 150.0$", "$130 - 150.0 = -20.0$", "$-16.65$"],
+          ["2017 Q1", "130", "$(130+130+160)/3 = 140.0$", "$130 - 140.0 = -10.0$", "—"],
+          ["2017 Q2", "160", "$(130+160+220)/3 = 170.0$", "$160 - 170.0 = -10.0$", "$-10.0$"],
+          ["2017 Q3", "220", "$(160+220+160)/3 = 180.0$", "$220 - 180.0 = +40.0$", "$+38.35$"],
+          ["2017 Q4", "160", "$(220+160+140)/3 = 173.3$", "$160 - 173.3 = -13.3$", "$-16.65$"]
+        ]
+      }
+    },
+    {
+      "heading": "Benefits & Limitations of Sales Forecasting (AO3)",
+      "bullets": [
+        "**Advantages**: Improves **working capital, cash-flow planning, and budgeting**; optimizes **stock control** (reducing holding costs and stockouts); raises **productive efficiency**; and provides credible projections to **secure external finance** from banks or investors.",
+        "**Limitations**: *Garbage in, garbage out*—forecasts are only as accurate as historical data; **extrapolation assumes past trends continue**, failing during sudden external shocks (pandemics, new competitors, regulatory shifts); **potential management bias** (over-optimistic targets); and **random variations** cannot be reliably predicted."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Time-Series Analysis",
+      "definition": "A quantitative forecasting method that decomposes historical sales data into trend, seasonal, cyclical, and random components to predict future sales."
+    },
+    {
+      "term": "Moving Average",
+      "definition": "A smoothed series calculated by averaging consecutive subsets of sales figures (e.g., 3-point or 4-point) to strip out short-term fluctuations and reveal the underlying trend."
+    },
+    {
+      "term": "Seasonal vs. Cyclical Variation",
+      "definition": "Seasonal variations are regular, repeating fluctuations within 12 months; cyclical variations span more than one year and reflect broader macroeconomic business cycles."
+    },
+    {
+      "term": "Extrapolation",
+      "definition": "Extending an established historical trend line into the future to estimate sales in upcoming periods, optionally adjusted by average seasonal variation."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Time-Series Sales Trend, Seasonal Peaks & Extrapolation",
+      "caption": "Actual quarterly sales oscillate seasonally around a rising moving-average trend line, which is extrapolated forward and seasonally adjusted.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"260\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Time-Series Analysis: Actual Sales vs. Moving-Average Trend</text><line x1=\"55\" y1=\"210\" x2=\"560\" y2=\"210\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"55\" y1=\"210\" x2=\"55\" y2=\"42\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"25\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#475569\" transform=\"rotate(-90 25 130)\">Sales Revenue</text><text x=\"305\" y=\"238\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#475569\">Time (Quarters →)</text><polyline points=\"75,180 125,162 175,96 225,168 275,168 325,142 375,72 425,142\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"125\" y1=\"154\" x2=\"425\" y2=\"126\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><line x1=\"425\" y1=\"126\" x2=\"540\" y2=\"115\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-dasharray=\"6,4\"/><circle cx=\"175\" cy=\"96\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"375\" cy=\"72\" r=\"4\" fill=\"#2563eb\"/><text x=\"175\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#1e40af\">Q3 Peak (+36.7)</text><text x=\"375\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#1e40af\">Q3 Peak (+40.0)</text><rect x=\"425\" y=\"46\" width=\"135\" height=\"46\" fill=\"#ffffff\" stroke=\"#cbd5e1\" rx=\"4\"/><text x=\"435\" y=\"63\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#2563eb\">— Actual Sales</text><text x=\"435\" y=\"76\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#16a34a\">— Moving Avg Trend</text><text x=\"435\" y=\"88\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#d97706\">-- Extrapolated Forecast</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Seasonal Retail / Tourism Q3 Peaks (2016–2017)",
+      "meta": "Worked Time-Series Example",
+      "context": "A seasonal business records Q3 sales spikes of 190k (2016) and 220k (2017) against Q1/Q4 troughs of 120k–160k, yielding an average Q3 seasonal variation of $+38.35\\text{k}$ and Q4 variation of $-16.65\\text{k}$.",
+      "impact": "Separating the rising trend (from 150k to 173.3k) from predictable Q3 summer peaks allows Operations to hire temporary summer staff and Finance to manage Q4 cash-flow buffers."
+    }
+  ],
+  "examTips": [
+    "In **moving average** calculations, always align the average with the **middle period** (e.g., Q2 for a 3-quarter average of Q1–Q3; 4-point averages require centering between periods).",
+    "To compute a final **forecast**, don't stop at the extrapolated trend—always **add or subtract the Average Seasonal Variation** for that specific quarter.",
+    "When evaluating sales forecasting **(AO3)**, link benefits directly to **cash flow, stock control, and HR scheduling**, and contrast them with **extrapolation's backward-looking limitation** in volatile markets."
+  ]
+}

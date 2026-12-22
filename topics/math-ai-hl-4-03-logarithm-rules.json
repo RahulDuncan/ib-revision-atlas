@@ -1,0 +1,140 @@
+{
+  "id": "math-ai-hl-4-03-logarithm-rules",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-4-exp-log",
+  "order": 3,
+  "syllabusCode": "4.03",
+  "title": "Logarithm Rules",
+  "sourceFile": "gslides:1fY7N8JQohWwNb7a62mBcNqwkKsiaN-RkEKFfE9g7Ing",
+  "summary": "A logarithm is the inverse operation of exponentiation: $y = b^N \\iff N = \\log_b y$ for $b, y > 0$ and $b \\neq 1$. Mastering the product, quotient, power, and change-of-base laws allows you to expand, condense, and solve logarithmic and exponential equations algebraically, while remembering to reject extraneous roots that make any log argument $\\le 0$.",
+  "sections": [
+    {
+      "heading": "1. Formal Definition & Notation",
+      "bullets": [
+        "**Equivalence**: $y = b^N \\iff N = \\log_b y$, where the base $b > 0, b \\neq 1$, and the argument $y > 0$.",
+        "**Why $y$ Cannot Be Negative or Zero**: Because $b > 0$, raising $b$ to any real exponent $N$ always yields a strictly positive result ($b^N > 0$). Thus $\\log_b(y)$ is undefined for $y \\le 0$.",
+        "**Common & Natural Logarithms**: $\\log_{10} x \\equiv \\log x$ (common log, used in pH, decibels, Richter scale, and base-10 log-log/semi-log plots) and $\\log_e x \\equiv \\ln x$ (natural log, inverse of $e^x$).",
+        "**Inverse Identities**: $\\log_b(b^x) = x$ for all $x \\in \\mathbb{R}$, and $b^{\\log_b x} = x$ for all $x > 0$. In particular, $\\log_b 1 = 0$ and $\\log_b b = 1$."
+      ]
+    },
+    {
+      "heading": "2. Laws of Logarithms & Change of Base",
+      "bullets": [
+        "**Product Law**: $\\log_b(MN) = \\log_b M + \\log_b N$ (logarithm of a product is the sum of logarithms).",
+        "**Quotient Law**: $\\log_b\\left(\\frac{M}{N}\\right) = \\log_b M - \\log_b N$ (logarithm of a quotient is the difference of logarithms).",
+        "**Power Law**: $\\log_b(M^k) = k \\log_b M$ (allows bringing unknown exponents down to solve $a^x = c$).",
+        "**Change of Base Formula**: $\\log_b a = \\frac{\\log_c a}{\\log_c b} = \\frac{\\ln a}{\\ln b} = \\frac{\\log a}{\\log b}$ (essential for older calculators or rewriting bases in proofs)."
+      ],
+      "table": {
+        "headers": ["Law / Identity", "Formula ($b, M, N > 0; \\; b \\neq 1$)", "Common Pitfall to Avoid"],
+        "rows": [
+          ["Product Law", "$\\log_b(MN) = \\log_b M + \\log_b N$", "NOT $\\log_b(M + N) = \\log_b M + \\log_b N$"],
+          ["Quotient Law", "$\\log_b(M/N) = \\log_b M - \\log_b N$", "NOT $\\frac{\\log_b M}{\\log_b N} = \\log_b M - \\log_b N$"],
+          ["Power Law", "$\\log_b(M^k) = k\\log_b M$", "$(\\log_b M)^k \\neq k\\log_b M$"],
+          ["Change of Base", "$\\log_b a = \\frac{\\ln a}{\\ln b}$", "Put the argument $a$ in the numerator, base $b$ in the denominator"]
+        ]
+      }
+    },
+    {
+      "heading": "3. Solving Logarithmic & Exponential Equations",
+      "bullets": [
+        "**Type 1 — Single Log Equation**: Condense to $\\log_b(\\text{expr}) = k$, then rewrite in exponential form $\\text{expr} = b^k$.",
+        "**Type 2 — Log-on-Both-Sides**: Condense both sides to $\\log_b(A) = \\log_b(B)$, then equate arguments $A = B$.",
+        "**Type 3 — Domain Check (Extraneous Roots)**: Always substitute solutions back into EVERY original $\\log(\\dots)$ argument; reject any solution making an argument $\\le 0$.",
+        "**Type 4 — Exponential Equations Without Common Base**: Take $\\ln$ or $\\log$ of both sides, apply the power law, and isolate $x$."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Logarithm",
+      "definition": "The exponent $N$ to which a positive base $b \\neq 1$ must be raised to produce $y$.",
+      "formula": "y = b^N \\iff N = \\log_b y \\quad (b, y > 0, \\; b \\neq 1)"
+    },
+    {
+      "term": "Natural Logarithm (ln)",
+      "definition": "A logarithm with base $e \\approx 2.71828$, denoted $\\ln x \\equiv \\log_e x$, which is the inverse function of $f(x) = e^x$.",
+      "formula": "\\ln(e^x) = x \\quad \\text{and} \\quad e^{\\ln x} = x \\; (x > 0)"
+    },
+    {
+      "term": "Change of Base Formula",
+      "definition": "An identity expressing a logarithm of base $b$ as a ratio of logarithms in any convenient base $c$ (typically $10$ or $e$).",
+      "formula": "\\log_b a = \\frac{\\log_c a}{\\log_c b}"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Inverse Symmetry: y = e^x and y = ln(x) Reflected Across y = x",
+      "caption": "Because y = ln(x) is the inverse of y = e^x, their graphs are reflections across y = x. Domain (x > 0) and vertical asymptote (x = 0) of ln(x) mirror the range (y > 0) and horizontal asymptote (y = 0) of e^x.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Inverse Relationship: y = e^x and y = ln(x)</text><line x1=\"80\" y1=\"240\" x2=\"500\" y2=\"240\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"295\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"505,240 496,236 496,244\" fill=\"#0f172a\"/><polygon points=\"180,35 176,44 184,44\" fill=\"#0f172a\"/><line x1=\"125\" y1=\"295\" x2=\"380\" y2=\"40\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"6,4\"/><text x=\"385\" y=\"48\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#64748b\">y = x</text><path d=\"M 85,237 Q 150,234 180,210 T 255,48\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><path d=\"M 183,295 Q 186,260 210,240 T 465,155\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.6\"/><circle cx=\"180\" cy=\"210\" r=\"4\" fill=\"#2563eb\"/><text x=\"142\" y=\"205\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">(0, 1)</text><circle cx=\"210\" cy=\"240\" r=\"4\" fill=\"#16a34a\"/><text x=\"205\" y=\"256\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#16a34a\">(1, 0)</text><text x=\"262\" y=\"56\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">y = e^x</text><text x=\"468\" y=\"158\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#16a34a\">y = ln(x)</text><text x=\"508\" y=\"244\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">x</text><text x=\"188\" y=\"44\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">y</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Evaluating Compound Logarithms Using Given Values",
+      "meta": "Slide 4.03 · Analytical Manipulation",
+      "context": "Given $\\log_a p = 0.7$ and $\\log_a q = 2$, evaluate $\\log_a(apq)$ and $\\log_a(p^3 q^2)$.",
+      "impact": "Apply product and power laws: $\\log_a(apq) = \\log_a a + \\log_a p + \\log_a q = 1 + 0.7 + 2 = 3.7$. Similarly, $\\log_a(p^3 q^2) = 3\\log_a p + 2\\log_a q = 3(0.7) + 2(2) = 6.1$."
+    },
+    {
+      "title": "GDC Workflow: Evaluating Arbitrary Base Logs",
+      "meta": "TI-84 Plus CE & TI-Nspire CX II",
+      "context": "Compute $\\log_3(42)$ to 3 significant figures.",
+      "impact": "On TI-84+: press `ALPHA > WINDOW > 5:logBASE(` and enter `log_3(42)`, or type `ln(42)/ln(3)` to get $3.40$. On TI-Nspire: use the `log` template (`ctrl + 10^x`) and fill in base $3$ and argument $42$."
+    }
+  ],
+  "examTips": [
+    "Always check for **extraneous solutions** when solving log equations: even if algebra gives $x = -2$ and $x = 5$, any root causing $\\log(\\le 0)$ MUST be explicitly rejected for the final mark.",
+    "To solve $a^{2x+1} = b^{x-3}$ without common bases, take $\\ln$ of both sides, use parentheses around $(2x+1)\\ln a = (x-3)\\ln b$, expand, and collect $x$-terms on one side.",
+    "Remember that $\\log_a(a) = 1$, NOT $0$; and $\\log_a(1) = 0$, NOT $1$."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "4.03 Slides & Review",
+      "marks": 4,
+      "commandTerm": "Evaluate",
+      "prompt": "Given that $\\log_a x = 0.2$ and $\\log_a y = 0.5$, find the exact value of:\n(a) $\\log_a(x^3 y^2)$ [2]\n(b) $\\log_a\\left(\\frac{a^2 \\sqrt{y}}{x}\\right)$ [2]",
+      "workedSolution": "**(a)** Using the product and power laws:\n$$\\log_a(x^3 y^2) = 3\\log_a x + 2\\log_a y = 3(0.2) + 2(0.5) = 0.6 + 1.0 = 1.6$$\n\n**(b)** Using quotient, product, and power laws ($\\sqrt{y} = y^{1/2}$):\n$$\\log_a\\left(\\frac{a^2 y^{1/2}}{x}\\right) = 2\\log_a a + \\frac{1}{2}\\log_a y - \\log_a x = 2(1) + \\frac{1}{2}(0.5) - 0.2 = 2 + 0.25 - 0.2 = 2.05$$",
+      "markscheme": [
+        "(M1) Expanding $\\log_a(x^3 y^2)$ as $3\\log_a x + 2\\log_a y$.",
+        "(A1) $1.6$.",
+        "(M1) Expanding as $2\\log_a a + \\frac{1}{2}\\log_a y - \\log_a x$.",
+        "(A1) $2.05$."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "4.03 Slide 12 (Example 4)",
+      "marks": 5,
+      "commandTerm": "Show that",
+      "prompt": "Show that the solutions to $3e^{2x} - 8e^x + 5 = 0$ are $x = 0$ or $x = \\ln\\left(\\frac{5}{3}\\right)$.",
+      "workedSolution": "Let $u = e^x$. Since $e^{2x} = (e^x)^2 = u^2$, the equation becomes:\n$$3u^2 - 8u + 5 = 0$$\nFactor the quadratic:\n$$(3u - 5)(u - 1) = 0$$\nThus $u = \\frac{5}{3}$ or $u = 1$.\n\nSubstitute back $u = e^x$:\n- If $e^x = 1$, taking natural logs gives $x = \\ln(1) = 0$.\n- If $e^x = \\frac{5}{3}$, taking natural logs gives $x = \\ln\\left(\\frac{5}{3}\\right)$.",
+      "markscheme": [
+        "(M1) Substituting $u = e^x$ to form $3u^2 - 8u + 5 = 0$.",
+        "(M1) Factoring as $(3u - 5)(u - 1) = 0$ (or using quadratic formula).",
+        "(A1) $e^x = 1$ and $e^x = \\frac{5}{3}$.",
+        "(M1)(A1) Applying $\\ln$ to both equations to show $x = 0$ and $x = \\ln\\left(\\frac{5}{3}\\right)$."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "2025 IB HL AI Test Style",
+      "marks": 6,
+      "commandTerm": "Solve",
+      "prompt": "Solve the logarithmic equation $\\log_2(x - 1) + \\log_2(x + 3) = 5$ algebraically.",
+      "workedSolution": "First note the domain restriction: $x - 1 > 0$ and $x + 3 > 0$, so $x > 1$.\n\nCombine the left-hand side using the product law:\n$$\\log_2\\big((x - 1)(x + 3)\\big) = 5$$\nRewrite in exponential form:\n$$(x - 1)(x + 3) = 2^5 = 32$$\nExpand and rearrange into standard quadratic form:\n$$x^2 + 2x - 3 = 32 \\implies x^2 + 2x - 35 = 0$$\nFactor:\n$$(x + 7)(x - 5) = 0 \\implies x = -7 \\text{ or } x = 5$$\nSince $x > 1$ is required for $\\log_2(x - 1)$ to be defined, reject $x = -7$.\n\nTherefore, the unique solution is $x = 5$.",
+      "markscheme": [
+        "(M1) Applying product law: $\\log_2((x-1)(x+3)) = 5$.",
+        "(M1) Converting to exponential form: $(x-1)(x+3) = 2^5 = 32$.",
+        "(A1) Forming quadratic $x^2 + 2x - 35 = 0$.",
+        "(A1) Finding roots $x = 5$ and $x = -7$.",
+        "(R1)(A1) Rejecting $x = -7$ (since $\\log_2(-8)$ is undefined) and stating $x = 5$."
+      ]
+    }
+  ]
+}

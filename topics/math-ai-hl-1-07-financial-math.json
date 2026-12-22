@@ -1,0 +1,137 @@
+{
+  "id": "math-ai-hl-1-07-financial-math",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-1-sequences",
+  "order": 6,
+  "syllabusCode": "1.07",
+  "title": "Financial Math: Compound Interest & Depreciation",
+  "sourceFile": "gslides:14I6fMlV93EhhTvSzdTN0Fb2YSSIIC7JfSqQco5eOeVE",
+  "summary": "Topic 1.07 applies geometric sequences to compound interest, depreciation, and inflation. It connects the IB formula booklet expression $FV = PV \\left(1 + \\frac{r}{100k}\\right)^{kn}$ to the GDC Finance App (TVM Solver) sign convention, and demonstrates how to adjust nominal returns for inflation to evaluate real purchasing power.",
+  "sections": [
+    {
+      "heading": "Compound Interest Formula & Compounding Frequency",
+      "bullets": [
+        "**Compound interest as a geometric sequence**: When principal $PV$ earns nominal annual interest $r\\%$ compounded $k$ times per year for $n$ years, each compounding period multiplies the balance by $1 + \\frac{r}{100k}$.",
+        "**Formula booklet**: $FV = PV\\left(1 + \\frac{r}{100k}\\right)^{kn}$, where $PV$ is present value, $FV$ is future value, $r\\%$ is the nominal annual interest rate, $k$ is compounding periods per year, and $n$ is the number of years.",
+        "**Common compounding frequencies ($k$)**: Annually ($k = 1$), semi-annually ($k = 2$), quarterly ($k = 4$), monthly ($k = 12$), weekly ($k = 52$), daily ($k = 365$).",
+        "**Depreciation**: Reducing-balance depreciation uses the same geometric structure with a negative rate: $V_n = V_0\\left(1 - \\frac{r}{100}\\right)^n$."
+      ],
+      "table": {
+        "headers": ["TVM Variable", "Meaning", "Sign Convention (Cash Flow)", "Example (Alexis)"],
+        "rows": [
+          ["$N$", "Total payment/compounding periods", "Always positive", "$6 \\times 4 = 24$ (or $6$ if $P/Y=1$)"],
+          ["$I\\%$", "Nominal annual interest rate", "Positive", "$3$"],
+          ["$PV$", "Present Value (initial principal)", "Negative if invested/deposited (outflow)", "$-80\\,000$"],
+          ["$PMT$", "Periodic payment/withdrawal", "$0$ for lump-sum; $+$ if received, $-$ if paid", "$0$"],
+          ["$FV$", "Future Value (final balance)", "Positive when withdrawn (inflow)", "$+95\\,713.08$"],
+          ["$P/Y, C/Y$", "Payments/year, Compoundings/year", "Positive integers", "$P/Y = 4, C/Y = 4$ (or $1, 4$)"]
+        ]
+      }
+    },
+    {
+      "heading": "Inflation & Real Purchasing Power",
+      "bullets": [
+        "**What is inflation?**: Inflation at $i\\%$ per year increases prices by a factor of $\\left(1 + \\frac{i}{100}\\right)^n$ over $n$ years, eroding purchasing power.",
+        "**Real vs. nominal growth**: An investment earning $r\\%$ while inflation is $i\\%$ has an approximate real growth rate of $(r - i)\\%$. More precisely, real purchasing power grows by $\\frac{1 + r/100}{1 + i/100} - 1$ per year.",
+        "**Comparing future goals**: To test whether an investment can afford a future purchase (such as a house in $5$ years), compute **both** the future investment value $FV_{\\text{inv}}$ and the inflation-adjusted future price $FV_{\\text{price}} = P_0\\left(1 + \\frac{i}{100}\\right)^n$, then compare $FV_{\\text{inv}} \\ge FV_{\\text{price}}$."
+      ]
+    },
+    {
+      "heading": "TI-84+ / TI-Nspire Finance App (TVM Solver)",
+      "bullets": [
+        "**Accessing TVM Solver**: On TI-84+, press `APPS -> 1: Finance -> 1: TVM Solver...`. On TI-Nspire, open a Calculator page and press `Menu -> 8: Finance -> 1: Finance Solver`.",
+        "**Cash-flow sign rule**: Money leaving your pocket (deposits, investments, loan repayments) is **negative**; money entering your pocket (borrowed loan principal, withdrawals, final payout) is **positive**.",
+        "**Solving**: Move the cursor to the unknown variable ($FV$, $N$, $I\\%$, etc.) and press `ALPHA -> ENTER` (`SOLVE`) on TI-84+ or `ENTER` on TI-Nspire."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Compound Interest Formula",
+      "definition": "Gives the future value $FV$ of a present investment $PV$ after $n$ years at nominal annual rate $r\\%$ compounded $k$ times per year.",
+      "formula": "FV = PV\\left(1 + \\frac{r}{100k}\\right)^{kn}"
+    },
+    {
+      "term": "Reducing-Balance Depreciation",
+      "definition": "Models the value $V_n$ of an asset losing $r\\%$ of its value each year over $n$ years.",
+      "formula": "V_n = V_0\\left(1 - \\frac{r}{100}\\right)^n"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Compound Growth vs. Price Inflation Over 5 Years",
+      "caption": "Comparing Kathryn's investment (€110,000 at 5.2% p.a.) overtaking the inflating average house price (€120,000 at 3.1% p.a.) before year 5.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><line x1=\"75\" y1=\"265\" x2=\"515\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"75\" y1=\"265\" x2=\"75\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"515,261 525,265 515,269\" fill=\"#0f172a\"/><polygon points=\"71,25 75,15 79,25\" fill=\"#0f172a\"/><line x1=\"75\" y1=\"210\" x2=\"505\" y2=\"210\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"75\" y1=\"150\" x2=\"505\" y2=\"150\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"75\" y1=\"90\" x2=\"505\" y2=\"90\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><path d=\"M 95 215 Q 290 155 485 75\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.6\"/><path d=\"M 95 180 Q 290 142 485 95\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\" stroke-dasharray=\"5,4\"/><circle cx=\"428\" cy=\"105\" r=\"5\" fill=\"#16a34a\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><text x=\"428\" y=\"130\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#15803d\" text-anchor=\"middle\">Overtakes (~4.3 yrs)</text><circle cx=\"485\" cy=\"75\" r=\"4.5\" fill=\"#0284c7\"/><text x=\"485\" y=\"63\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0369a1\" text-anchor=\"middle\">€141,733</text><circle cx=\"485\" cy=\"95\" r=\"4.5\" fill=\"#d97706\"/><text x=\"485\" y=\"113\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#b45309\" text-anchor=\"middle\">€139,790</text><text x=\"95\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">0</text><text x=\"173\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">1</text><text x=\"251\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">2</text><text x=\"329\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">3</text><text x=\"407\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">4</text><text x=\"485\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">5 yrs</text><text x=\"65\" y=\"214\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">€110k</text><text x=\"65\" y=\"154\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">€125k</text><text x=\"65\" y=\"94\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"end\">€140k</text><rect x=\"92\" y=\"30\" width=\"245\" height=\"52\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" rx=\"6\"/><line x1=\"104\" y1=\"47\" x2=\"126\" y2=\"47\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><text x=\"134\" y=\"51\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Investment: €110k @ 5.2% p.a.</text><line x1=\"104\" y1=\"68\" x2=\"126\" y2=\"68\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-dasharray=\"4,3\"/><text x=\"134\" y=\"72\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">House Price: €120k @ 3.1% inflation</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Compound Interest & Doubling Time (TVM Solver)",
+      "meta": "Topic 1.07 · Slide 8 & 10",
+      "context": "Alexis invests $\\text{RUB } 80\\,000$ at $3\\%$ p.a. compounded quarterly. Find the value after $6$ years and the time to double.",
+      "impact": "Using $FV = 80\\,000(1 + \\frac{3}{400})^{24} = \\text{RUB } 95\\,713.08$. In TVM Solver ($I\\%=3, PV=-80000, PMT=0, FV=160000, P/Y=4, C/Y=4$), solving for $N$ gives $N = 92.77$ quarters, i.e. $23.19$ years (or $23.25$ years if rounding up to the next full quarter)."
+    },
+    {
+      "title": "Purchasing Power Under Inflation",
+      "meta": "Topic 1.07 · Slide 13",
+      "context": "Kathryn has $€110\\,000$ earning $5.2\\%$ p.a. compounded yearly. Average house prices are $€120\\,000$ and inflate at $3.1\\%$ p.a. Can she afford an average house in $5$ years?",
+      "impact": "Her investment grows to $110\\,000(1.052)^5 = €141\\,733.13$, while the house price inflates to $120\\,000(1.031)^5 = €139\\,789.51$. Since $€141\\,733.13 > €139\\,789.51$, yes—she can afford it."
+    }
+  ],
+  "examTips": [
+    "Always write down your TVM Solver inputs ($N, I\\%, PV, PMT, FV, P/Y, C/Y$) clearly in your working—IB examiners award method marks for correct TVM setup even if a rounding error occurs.",
+    "Remember that $I\\%$ is always the **nominal annual** interest rate, even when compounding is monthly ($C/Y = 12$) or quarterly ($C/Y = 4$). Never divide $I\\%$ by $12$ or $4$ when entering it into the Finance App!",
+    "When a question asks for the 'real' value of an investment after inflation, deflate the nominal $FV$ by dividing by $(1 + i/100)^n$."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "Topic 1.07 Slide 8",
+      "marks": 5,
+      "commandTerm": "Calculate",
+      "prompt": "Alexis invests $\\text{RUB } 80\\,000$ in a bank that offers interest at $3\\%$ per annum compounded quarterly.\n(a) Calculate how much money Alexis has in the bank after $6$ years. [2 marks]\n(b) Calculate how long, in years, it takes for his original amount of money to double. [3 marks]",
+      "workedSolution": "**(a)** Using $FV = PV\\left(1 + \\frac{r}{100k}\\right)^{kn}$ with $PV = 80\\,000$, $r = 3$, $k = 4$, $n = 6$:\n$$FV = 80\\,000\\left(1 + \\frac{3}{400}\\right)^{24} = 80\\,000(1.0075)^{24} \\approx \\text{RUB } 95\\,713.08$$\n\n**(b)** Set $FV = 160\\,000$:\n$$80\\,000(1.0075)^{4n} = 160\\,000 \\implies 1.0075^{4n} = 2$$\n$$4n = \\frac{\\ln 2}{\\ln 1.0075} \\approx 92.766\\text{ quarters} \\implies n \\approx 23.19\\text{ years}$$\n(Or via TVM Solver: $I\\% = 3, PV = -80000, PMT = 0, FV = 160000, P/Y = 4, C/Y = 4 \\implies N = 92.77$ quarters $= 23.2$ years to 3 s.f.)",
+      "markscheme": [
+        "(M1) Correct substitution into compound interest formula or TVM Solver ($N=24, I\\%=3, PV=-80000, P/Y=4, C/Y=4$).",
+        "(A1) $\\text{RUB } 95\\,713$ (3 s.f.) or $\\text{RUB } 95\\,713.08$.",
+        "(M1) Setting $1.0075^{4n} = 2$ or $FV = 160\\,000$ in TVM Solver.",
+        "(A1) $92.77$ quarters.",
+        "(A1) $23.2$ years (3 s.f.)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "Topic 1.07 Slide 11",
+      "marks": 5,
+      "commandTerm": "Find",
+      "prompt": "Zoe deposits $€25\\,000$ in a bank offering a $2.4\\%$ nominal annual interest rate compounded quarterly. From this account she wishes to pay her rent of $€600$ at the end of every month. Find how long, in months, it will take until the account can no longer be used to pay the full rent.",
+      "workedSolution": "Use the TVM Solver with monthly payments ($P/Y = 12$) and quarterly compounding ($C/Y = 4$):\n- $I\\% = 2.4$\n- $PV = -25\\,000$ (deposited into bank)\n- $PMT = +600$ (withdrawn each month)\n- $FV = 0$\n- $P/Y = 12$, $C/Y = 4$, `END`\n\nSolving for $N$ gives $N \\approx 43.55$ months.\nThis means Zoe can make $43$ full monthly rent payments of $€600$, and on the $44^{\\text{th}}$ month the remaining balance is insufficient to pay $€600$. Thus it takes **$44$ months** (or $43$ full payments) until the account can no longer pay the rent.",
+      "markscheme": [
+        "(M1) Selecting TVM Solver with $P/Y = 12$ and $C/Y = 4$.",
+        "(A1) Correct signs: $PV = -25000$ and $PMT = 600$ (or vice versa) with $FV = 0, I\\% = 2.4$.",
+        "(A1) $N = 43.55$ ($43.545\\dots$).",
+        "(M1) Interpreting the fractional month in context.",
+        "(A1) $43$ full payments / $44$ months until the account cannot pay the full rent."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "IB Math AI HL Paper 1 Style",
+      "marks": 6,
+      "commandTerm": "Determine",
+      "prompt": "A company buys a specialized machine for $\\text{USD } 120\\,000$. The machine depreciates at a constant annual rate of $14\\%$ per year.\n(a) Find the value of the machine after $5$ years, to the nearest dollar. [2 marks]\n(b) Find the number of complete years after which the machine's value first falls below $\\text{USD } 40\\,000$. [4 marks]",
+      "workedSolution": "**(a)** Using $V_n = V_0\\left(1 - \\frac{r}{100}\\right)^n$ with $V_0 = 120\\,000$, $r = 14$, $n = 5$:\n$$V_5 = 120\\,000(0.86)^5 \\approx \\text{USD } 56\\,451$$\n\n**(b)** Solve $120\\,000(0.86)^n < 40\\,000$:\n$$(0.86)^n < \\frac{1}{3}$$\nTaking natural logarithms (remembering $\\ln(0.86) < 0$ reverses the inequality):\n$$n > \\frac{\\ln(1/3)}{\\ln(0.86)} \\approx 7.287$$\nTherefore, the machine's value first falls below $\\text{USD } 40\\,000$ after **$8$ complete years**.",
+      "markscheme": [
+        "(M1) Substituting $120\\,000(0.86)^5$.",
+        "(A1) $\\text{USD } 56\\,451$.",
+        "(M1) Setting up $120\\,000(0.86)^n < 40\\,000$.",
+        "(M1) Taking logs or using GDC graph/table to find $n \\approx 7.29$.",
+        "(A2) $8$ complete years (accept $7.29$ years if question asks 'how long', but 'complete years' requires $8$)."
+      ]
+    }
+  ]
+}

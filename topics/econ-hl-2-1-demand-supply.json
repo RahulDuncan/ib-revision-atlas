@@ -1,0 +1,140 @@
+{
+  "id": "econ-hl-2-1-demand-supply",
+  "subject": "econ-hl",
+  "unitId": "econ-hl-unit-2-micro",
+  "order": 1,
+  "syllabusCode": "2.1–2.3",
+  "title": "Demand, Supply & Market Equilibrium",
+  "sourceFile": "extracted/econ-hl__micro__demand-supply-market-equilibrium-2-1-2-3.txt",
+  "summary": "Competitive markets allocate scarce resources through the interaction of demand and supply. While changes in a good's own price cause movements along the demand or supply curves, non-price determinants (BITER for demand; STONERS for supply) shift the entire curves. Through the signalling, incentive, and rationing functions of the price mechanism, markets self-correct surpluses and shortages toward a market-clearing equilibrium where community surplus (consumer plus producer surplus) is maximized and allocative efficiency (MSB = MSC) is achieved.",
+  "sections": [
+    {
+      "heading": "1. Demand & HL Foundations of the Downward-Sloping Curve (2.1)",
+      "bullets": [
+        "**Effective demand** is the quantity of a good or service that consumers are both **willing and able** to buy at various prices in a given time period, *ceteris paribus*.",
+        "**Law of Demand**: As the price of a good falls, quantity demanded increases (*ceteris paribus*), producing an inverse relationship and a downward-sloping demand curve (Price with currency on the y-axis, Quantity on the x-axis).",
+        "**Movement along vs. Shift of Demand**: A change in the good's own price causes a **change in quantity demanded** (movement along $D$). A change in any non-price determinant causes a **change in demand** (rightward/outward shift for an increase; leftward/inward shift for a decrease).",
+        "**[HL] Three Reasons Why Demand Slopes Downward**: (1) **Income effect** — a lower price raises consumers' real purchasing power (e.g., $12 buys 4 coffees at $3 instead of 3 at $4); (2) **Substitution effect** — a higher price pushes consumers toward relatively cheaper substitutes; (3) **Law of diminishing marginal utility** — each additional unit consumed yields less extra satisfaction (utility), so price must fall to induce further consumption.",
+        "**Normal vs. Inferior Goods**: For **normal goods** (e.g., airline tickets, laptops, steaks), demand rises as income rises. For **inferior goods** (e.g., used cars, store-brand staples, thrift-shop clothing), demand falls as income rises."
+      ],
+      "table": {
+        "headers": ["BITER Determinant", "Mechanism", "Effect on Demand Curve"],
+        "rows": [
+          ["**B**uyers (Number of)", "Population growth, demographics, or tourism inflows", "More buyers shifts $D$ right; fewer buyers shifts $D$ left"],
+          ["**I**ncome", "Higher disposable income raises purchasing power", "Normal goods: $D$ shifts right; Inferior goods: $D$ shifts left"],
+          ["**T**astes & Preferences", "Advertising, endorsements, health studies, or viral trends", "Higher popularity shifts $D$ right; negative shocks shift $D$ left"],
+          ["**E**xpectations", "Expected future prices or job/recession outlook", "Expected higher future prices shifts $D$ right today; recession fears shift $D$ left"],
+          ["**R**elated Goods", "Price changes in **substitutes** (direct) or **complements** (inverse)", "Rise in $P_{\\text{substitute}}$ shifts $D$ right; rise in $P_{\\text{complement}}$ shifts $D$ left"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Supply & Non-Price Determinants (2.2)",
+      "bullets": [
+        "**Law of Supply**: As the price of a good rises, quantity supplied usually increases (*ceteris paribus*), because higher prices increase potential profitability and incentivize greater output.",
+        "**Movement along vs. Shift of Supply**: A change in the good's own price causes a **change in quantity supplied** (movement along $S$). Non-price determinants shift the entire supply curve right (increase) or left (decrease).",
+        "**Competitive vs. Joint Supply**: **Competitive supply** occurs when a firm can use the same factors of production to make alternative goods (e.g., corn vs. wheat; cattle vs. cannabis) — a higher price for one reduces supply of the other. **Joint supply** occurs when producing one good automatically yields a by-product (e.g., gasoline and diesel; beef and leather)."
+      ],
+      "table": {
+        "headers": ["STONERS Determinant", "Mechanism", "Effect on Supply Curve"],
+        "rows": [
+          ["**S**ubsidies & Taxes", "Subsidies lower unit production costs; indirect taxes raise them", "Subsidy shifts $S$ right; tax shifts $S$ left"],
+          ["**T**echnology", "Productivity-enhancing machinery, software, or methods", "Improves efficiency and shifts $S$ right"],
+          ["**O**ther Goods", "Competitive supply (alternative output) vs. Joint supply (by-product)", "Higher $P_{\\text{competitive}}$ shifts $S$ left; higher output of joint good shifts $S$ right"],
+          ["**N**umber of Sellers", "Entry of new firms or exit/bankruptcy of existing firms", "More sellers shifts $S$ right; fewer sellers shifts $S$ left"],
+          ["**E**xpectations", "Producers' expectations of future prices", "Expected higher future prices may lead firms to withhold current supply ($S$ left)"],
+          ["**R**esource Costs", "Changes in wages, raw materials (e.g., flour, nylon), or energy prices", "Higher factor costs shift $S$ left; lower factor costs shift $S$ right"],
+          ["**S**hocks", "Unexpected external events (typhoons, crop disease, wars)", "Adverse shocks shift $S$ left; favorable harvests shift $S$ right"]
+        ]
+      }
+    },
+    {
+      "heading": "3. Market Equilibrium, Disequilibrium & Double Shifts (2.3)",
+      "bullets": [
+        "**Market-Clearing Equilibrium**: Occurs where $Q_d = Q_s$ at equilibrium price $P_e$ and equilibrium quantity $Q_e$. The market has no tendency to change unless an external determinant shifts $D$ or $S$.",
+        "**Excess Supply (Surplus)**: At any price $P_1 > P_e$, $Q_s > Q_d$. Unsold inventories accumulate, pressuring producers to lower price. As $P$ falls, $Q_d$ extends and $Q_s$ contracts until equilibrium $(P_e, Q_e)$ is restored.",
+        "**Excess Demand (Shortage)**: At any price $P_2 < P_e$, $Q_d > Q_s$. Consumers bid up prices to secure scarce units. As $P$ rises, $Q_s$ extends and $Q_d$ contracts until equilibrium is restored.",
+        "**Double Shifts**: When both $D$ and $S$ shift simultaneously (indicated by phrasing like *'at the same time'*), one outcome ($P$ or $Q$) moves unambiguously while the other is **indeterminate** without knowing the relative magnitudes of the shifts. For example, if $D$ shifts right and $S$ shifts right, $Q$ definitely rises, while $P$ is indeterminate.",
+        "**IB Rule of 10 for Diagrams**: Always include (1) descriptive title (*Market for...*), (2) origin $0$, (3) arrows on both axes, (4) y-axis labeled *Price* with currency unit, (5) x-axis labeled *Quantity* with units/time, (6) $S$ label, (7) $D$ label, (8) $P_e$, (9) $Q_e$, and (10) dotted projection lines to axes."
+      ]
+    },
+    {
+      "heading": "4. The Price Mechanism & Allocative Efficiency (2.3)",
+      "bullets": [
+        "**Three Functions of the Price Mechanism**: (1) **Signalling function** — rising or falling prices transmit information to buyers and sellers about relative scarcity; (2) **Incentive function** — higher prices incentivize producers to expand output and consumers to economize (and vice versa); (3) **Rationing function** — price changes allocate scarce goods to those willing and able to pay, clearing surpluses or shortages.",
+        "**Consumer Surplus ($CS$)**: The difference between the maximum price consumers are willing to pay (represented by the demand curve) and the actual market price paid ($P_e$). Graphically, the triangle below $D$ and above $P_e$.",
+        "**Producer Surplus ($PS$)**: The difference between the minimum price producers are willing to accept (represented by the supply curve) and the actual market price received ($P_e$). Graphically, the triangle above $S$ and below $P_e$.",
+        "**Community (Social) Surplus & Allocative Efficiency**: Community surplus $= CS + PS$. Assuming no externalities, $D = MSB$ and $S = MSC$. At competitive equilibrium, $MSB = MSC$, meaning community surplus is maximized and **allocative efficiency** is achieved.",
+        "**[HL] Calculating Surplus**: Using the triangle area formula $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$, compute $CS = \\frac{1}{2} \\times Q_e \\times (P_{\\text{max}} - P_e)$ and $PS = \\frac{1}{2} \\times Q_e \\times (P_e - P_{\\text{min}})$."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Effective Demand",
+      "definition": "The quantity of a good or service that consumers are both willing and able to purchase at different prices over a given time period, ceteris paribus."
+    },
+    {
+      "term": "Law of Diminishing Marginal Utility (HL)",
+      "definition": "As a consumer consumes additional units of a good in a given time period, the extra satisfaction (marginal utility) derived from each successive unit eventually decreases, requiring a lower price to induce additional purchases."
+    },
+    {
+      "term": "Price Mechanism",
+      "definition": "The system in which the forces of demand and supply determine prices, performing signalling, incentive, and rationing functions to allocate scarce resources."
+    },
+    {
+      "term": "Consumer Surplus",
+      "definition": "The extra utility or monetary benefit gained by consumers who are willing to pay more for a good than the actual equilibrium price they pay.",
+      "formula": "CS = \\frac{1}{2} \\times Q_e \\times (P_{\\text{max}} - P_e)"
+    },
+    {
+      "term": "Producer Surplus",
+      "definition": "The extra revenue gained by producers who are willing to sell a good at a lower price than the actual equilibrium price they receive.",
+      "formula": "PS = \\frac{1}{2} \\times Q_e \\times (P_e - P_{\\text{min}})"
+    },
+    {
+      "term": "Allocative Efficiency",
+      "definition": "A state of resource allocation where society's welfare (community surplus) is maximized because marginal social benefit equals marginal social cost.",
+      "formula": "MSB = MSC"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Market Equilibrium, Consumer Surplus & Producer Surplus",
+      "caption": "At competitive equilibrium (Pe, Qe), community surplus (CS + PS) is maximized and MSB = MSC, achieving allocative efficiency.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Market for Coffee: Equilibrium &amp; Community Surplus</text><polygon points=\"80,60 280,165 80,165\" fill=\"#dbeafe\" opacity=\"0.85\"/><polygon points=\"80,165 280,165 80,270\" fill=\"#dcfce7\" opacity=\"0.85\"/><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"280\" x2=\"500\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"80,40 76,50 84,50\" fill=\"#0f172a\"/><polygon points=\"506,280 496,276 496,284\" fill=\"#0f172a\"/><text x=\"68\" y=\"294\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"35\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,160)\" text-anchor=\"middle\">Price ($/cup)</text><text x=\"290\" y=\"306\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Quantity (cups/week)</text><line x1=\"80\" y1=\"60\" x2=\"440\" y2=\"249\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"270\" x2=\"440\" y2=\"81\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"165\" x2=\"280\" y2=\"165\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"280\" y1=\"165\" x2=\"280\" y2=\"280\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><circle cx=\"280\" cy=\"165\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"55\" y=\"169\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Pe</text><text x=\"52\" y=\"64\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">Pmax</text><text x=\"52\" y=\"272\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">Pmin</text><text x=\"280\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Qe</text><text x=\"448\" y=\"253\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">D = MSB</text><text x=\"448\" y=\"85\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#16a34a\">S = MSC</text><text x=\"150\" y=\"135\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">Consumer Surplus</text><text x=\"150\" y=\"205\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#166534\">Producer Surplus</text></svg>"
+    },
+    {
+      "title": "Demand Shift & Price Mechanism Adjustment",
+      "caption": "An outward shift in demand (D1 to D2) creates excess demand (Q2 - Q1) at P1, signalling producers to raise price to P2 until Q3 clears the market.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Outward Demand Shift &amp; Price Mechanism</text><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"280\" x2=\"500\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"80,40 76,50 84,50\" fill=\"#0f172a\"/><polygon points=\"506,280 496,276 496,284\" fill=\"#0f172a\"/><text x=\"68\" y=\"294\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"35\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,160)\" text-anchor=\"middle\">Price ($)</text><text x=\"290\" y=\"306\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Quantity (units/week)</text><line x1=\"100\" y1=\"260\" x2=\"420\" y2=\"60\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><line x1=\"100\" y1=\"80\" x2=\"340\" y2=\"250\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"6,3\"/><line x1=\"180\" y1=\"60\" x2=\"440\" y2=\"244\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"178\" x2=\"348\" y2=\"178\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"231\" y1=\"178\" x2=\"231\" y2=\"280\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"348\" y1=\"178\" x2=\"348\" y2=\"280\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"80\" y1=\"145\" x2=\"284\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"284\" y1=\"145\" x2=\"284\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><circle cx=\"231\" cy=\"178\" r=\"4\" fill=\"#64748b\"/><circle cx=\"284\" cy=\"145\" r=\"4.5\" fill=\"#0f172a\"/><line x1=\"195\" y1=\"120\" x2=\"245\" y2=\"120\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"250,120 242,116 242,124\" fill=\"#2563eb\"/><text x=\"55\" y=\"182\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">P1</text><text x=\"55\" y=\"149\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">P2</text><text x=\"231\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Q1</text><text x=\"284\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Q3</text><text x=\"348\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#dc2626\">Q2</text><text x=\"290\" y=\"212\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">Shortage (Q2-Q1)</text><text x=\"428\" y=\"64\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#16a34a\">S</text><text x=\"345\" y=\"255\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#64748b\">D1</text><text x=\"445\" y=\"248\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">D2</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Iceland's Viral 'TikTok Cucumber' Shortage",
+      "meta": "Iceland · 2024",
+      "context": "In August 2024, a viral TikTok recipe for grated cucumber salad surged consumer tastes and preferences in Iceland, shifting demand for cucumbers sharply rightward.",
+      "impact": "At the pre-existing price, quantity demanded far exceeded domestic greenhouse supply, creating an acute shortage (excess demand) as supermarkets sold out and rationed purchases."
+    },
+    {
+      "title": "Vietnam Coffee Supply Shock & Global Price Surge",
+      "meta": "Vietnam · 2023–2024",
+      "context": "Severe El Niño drought and heatwaves hit Vietnam—the world's largest Robusta coffee producer—reducing crop yields and shifting global Robusta supply sharply leftward.",
+      "impact": "Robusta futures hit multi-decade highs above $4,000/tonne; higher prices signalled scarcity and incentivized roasters to substitute toward Arabica or raise retail coffee prices."
+    },
+    {
+      "title": "China's Electric Vehicle (EV) Producer Subsidies",
+      "meta": "China · 2010–2023",
+      "context": "Chinese industrial policy provided substantial production subsidies and tax exemptions to domestic EV manufacturers such as BYD, lowering marginal production costs and shifting EV supply rightward.",
+      "impact": "Equilibrium EV prices fell while equilibrium quantity surged, making China the world's largest EV producer and exporter while increasing consumer surplus for domestic buyers."
+    }
+  ],
+  "examTips": [
+    "Always distinguish between a **movement along a curve** (caused ONLY by a change in the good's own price) and a **shift of a curve** (caused by a non-price determinant from BITER or STONERS).",
+    "Follow the **3-step diagram explanation**: (1) state initial equilibrium $(P_1, Q_1)$, (2) identify the determinant and curve shift, and (3) explain how the price mechanism (signalling, incentive, rationing) eliminates the temporary shortage or surplus to reach $(P_2, Q_2)$.",
+    "In HL Paper 3 surplus calculations, verify the exact y-intercepts ($P_{\\text{max}}$ and $P_{\\text{min}}$) before applying $\\frac{1}{2} \\times b \\times h$, and always state monetary units."
+  ]
+}

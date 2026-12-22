@@ -1,0 +1,230 @@
+{
+  "unitId": "compsci-sl-unit-a3-databases",
+  "subject": "compsci-sl",
+  "title": "A.3: Databases — Practice Question Bank",
+  "description": "16 IB Computer Science SL exam-style questions covering A3.1–A3.4.",
+  "questions": [
+    {
+      "number": 1,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A3.1.1",
+      "question": "An airline database stores `PILOTS(PilotID, FullName)`, `FLIGHTS(FlightID, PlaneID, Origin)`, and a linking table `PILOTFLIGHT(FlightID, PilotID, Role)`. Explain the role of a Primary Key, Foreign Key, Composite Key, and Referential Integrity in this schema.",
+      "markscheme": [
+        "Award [1 mark] for Primary Key: uniquely identifies each record in a table (e.g., `PilotID` in `PILOTS`, `FlightID` in `FLIGHTS`), preventing duplicate records.",
+        "Award [1 mark] for Foreign Key: links one table to another's Primary Key (e.g., `PlaneID` in `FLIGHTS` referencing `AEROPLANE`, or `FlightID`/`PilotID` in `PILOTFLIGHT`).",
+        "Award [1 mark] for Composite Key: combines two or more attributes (`FlightID + PilotID` in `PILOTFLIGHT`) to form a unique Primary Key resolving the M:N relationship.",
+        "Award [1 mark] for Referential Integrity: ensures no orphan Foreign Keys exist—you cannot insert a `PilotID` into `PILOTFLIGHT` unless it exists in `PILOTS`, nor delete a parent pilot referenced by flights without cascade rules."
+      ],
+      "modelAnswer": "A **Primary Key** uniquely identifies every row in a table (such as `PilotID` in `PILOTS` and `FlightID` in `FLIGHTS`) so duplicate records cannot occur. A **Foreign Key** creates a logical link by referencing a Primary Key in another table (for example, `PlaneID` in `FLIGHTS` referencing `AEROPLANE`). Because many pilots can fly many flights (M:N), `PILOTFLIGHT` uses a **Composite Key** combining `(FlightID, PilotID)` as its unique Primary Key, where each attribute is also a Foreign Key. **Referential Integrity** enforces consistency across these links: the DBMS blocks inserting a `FlightID` or `PilotID` into `PILOTFLIGHT` that does not exist in `FLIGHTS` or `PILOTS`, and prevents deleting a parent record with active child rows unless cascade rules are defined."
+    },
+    {
+      "number": 2,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A3.1.1",
+      "question": "Explain two benefits and two limitations of using a relational database management system (RDBMS) for an organization.",
+      "markscheme": [
+        "Award [1 mark] for Benefit 1 (e.g., Reduced redundancy & data consistency): normalization stores each fact once, preventing partial-update anomalies and saving storage.",
+        "Award [1 mark] for Benefit 2 (e.g., Concurrency control / atomic transactions / role-based security): manages simultaneous users without conflicts and supports all-or-nothing transactions.",
+        "Award [1 mark] for Limitation 1 (e.g., Rigid predefined schema / big-data horizontal scaling): changing table structures later is complex and multi-table JOINs slow down at massive scale.",
+        "Award [1 mark] for Limitation 2 (e.g., Object-relational impedance mismatch or unstructured/hierarchical data): OOP pointers/inheritance and varied unstructured records do not map cleanly to flat tables."
+      ],
+      "modelAnswer": "Two key **benefits** of an RDBMS are: (1) **reduced data redundancy and higher consistency**, because normalization stores each data item in one place so updates apply uniformly without conflicting duplicates; and (2) **concurrency control and reliable transactions**, allowing multiple users to query and update data simultaneously while preserving isolation and all-or-nothing integrity. Two **limitations** are: (1) a **rigid predefined schema** and **horizontal scaling bottlenecks**, making schema changes time-consuming and complex multi-table JOINs slow on massive datasets; and (2) **object-relational impedance mismatch** and poor handling of **unstructured/hierarchical data**, since OOP inheritance/pointers and irregular records do not fit flat tables naturally."
+    },
+    {
+      "number": 3,
+      "commandTerm": "Describe",
+      "marks": 4,
+      "syllabusRef": "A3.2.1",
+      "question": "Describe the three levels of database schema—Conceptual, Logical, and Physical—and explain one overall advantage of designing a database schema.",
+      "markscheme": [
+        "Award [1 mark] for Conceptual Schema: high-level abstract model defining entities, attributes, and relationships without storage or DBMS details.",
+        "Award [1 mark] for Logical Schema: defines table structures, fields, data types, keys, and constraints independently of a specific DBMS.",
+        "Award [1 mark] for Physical Schema: translates the logical schema into a specific DBMS implementation, specifying disk storage, indexes, partitions, and views.",
+        "Award [1 mark] for overall advantage: supports data integrity (via constraints), security (views/permissions), or scalability without disrupting applications."
+      ],
+      "modelAnswer": "A **Conceptual Schema** is an abstract, high-level model that identifies the core entities, attributes, and relationships needed by stakeholders without technical storage details. A **Logical Schema** refines this into relational tables, columns, **data types**, primary/foreign keys, and constraints, remaining independent of any specific DBMS vendor. A **Physical Schema** implements the logical design on a chosen DBMS, specifying file storage, **indexes**, partitioning, and views. Designing a clear schema enforces **data integrity** through rules and constraints while enabling **security** (user permissions and views) and future scalability."
+    },
+    {
+      "number": 4,
+      "commandTerm": "Interpret",
+      "marks": 4,
+      "syllabusRef": "A3.2.2",
+      "question": "In a Crow's Foot ERD, `LOCATION` has a `||` symbol on its side of the relationship with `STUDENT`, and `STUDENT` has a `0<` (circle + crow's foot) symbol on its side. (a) Interpret both the modality and cardinality from each entity's perspective. [2] (b) Explain how a Many-to-Many (M:N) relationship between `CUSTOMER` and `PRODUCT` must be represented in an ERD. [2]",
+      "markscheme": [
+        "Award [1 mark] for `STUDENT -> LOCATION` (`||`): mandatory (modality 1) and maximum one (cardinality 1)—each student must be in exactly one location.",
+        "Award [1 mark] for `LOCATION -> STUDENT` (`0<`): optional (modality 0) and maximum many (cardinality M)—each location may have zero or many students.",
+        "Award [1 mark] for introducing a linking/junction entity (e.g., `ORDER` or `PURCHASE`).",
+        "Award [1 mark] for decomposing the M:N relationship into two 1:M relationships between `CUSTOMER` → `PURCHASE` and `PRODUCT` → `PURCHASE`."
+      ],
+      "modelAnswer": "(a) Reading toward `LOCATION` (`||`), the inner bar indicates **mandatory modality (1)** and the outer bar indicates **cardinality of one (1)**, meaning every student must belong to *exactly one* location. Reading toward `STUDENT` (`0<`), the inner circle indicates **optional modality (0)** and the crow's foot indicates **cardinality of many**, meaning a location may host *zero, one, or many* students. (b) A Many-to-Many (M:N) relationship between `CUSTOMER` and `PRODUCT` cannot be implemented directly in relational tables; it must be resolved by inserting a **linking entity** (such as `PURCHASE` or `ORDER_ITEM`), converting the M:N link into **two One-to-Many (1:M) relationships**."
+    },
+    {
+      "number": 5,
+      "commandTerm": "Construct",
+      "marks": 6,
+      "syllabusRef": "A3.2.5, A3.2.6",
+      "question": "Consider the unnormalized table `Enrollment(studentID, courseID, grade, studentFullName, courseFee, classID, classRoom)`, where `(studentID, courseID)` is the composite primary key, `studentID -> studentFullName, classID`, `courseID -> courseFee`, and `classID -> classRoom`. Normalize this design step-by-step to Third Normal Form (3NF).",
+      "markscheme": [
+        "Award [1 mark] for 1NF: split non-atomic `studentFullName` into atomic `FirstName` and `LastName` (ensuring single values per cell and unique rows).",
+        "Award [1 mark] for identifying 2NF partial dependencies: `studentFirstName, studentLastName, classID` depend only on `studentID`, and `courseFee` depends only on `courseID` (not the full composite key).",
+        "Award [1 mark] for decomposing to 2NF tables: `STUDENT(studentID, firstName, lastName, classID, classRoom)`, `COURSE(courseID, courseFee)`, and `ENROLLMENT(studentID, courseID, grade)`.",
+        "Award [1 mark] for identifying 3NF transitive dependency: in `STUDENT`, `studentID -> classID -> classRoom` (`classRoom` depends on non-key `classID`).",
+        "Award [2 marks] for final 3NF schema (1 mark for moving `classRoom` to `CLASS`, 1 mark for all PKs/FKs clearly labeled): `STUDENT(PK studentID, firstName, lastName, FK classID)`, `CLASS(PK classID, classRoom)`, `COURSE(PK courseID, courseFee)`, `ENROLLMENT(PK/FK studentID, PK/FK courseID, grade)`."
+      ],
+      "modelAnswer": "**Step 1 (1NF — Atomicity)**: Split `studentFullName` into atomic `firstName` and `lastName` fields so every cell holds a single indivisible value.\n\n**Step 2 (2NF — Remove Partial Dependencies)**: With composite key `(studentID, courseID)`, `firstName`, `lastName`, `classID`, and `classRoom` depend only on `studentID`, while `courseFee` depends only on `courseID`. Only `grade` depends on the whole key. Splitting gives:\n- `STUDENT(PK studentID, firstName, lastName, classID, classRoom)`\n- `COURSE(PK courseID, courseFee)`\n- `ENROLLMENT(PK/FK studentID, PK/FK courseID, grade)`\n\n**Step 3 (3NF — Remove Transitive Dependencies)**: In `STUDENT`, `classRoom` depends on `classID` rather than directly on `studentID` (`studentID -> classID -> classRoom`). Extracting `CLASS` yields the final **3NF** schema:\n- `CLASS(PK classID, classRoom)`\n- `STUDENT(PK studentID, firstName, lastName, FK classID)`\n- `COURSE(PK courseID, courseFee)`\n- `ENROLLMENT(PK/FK studentID, PK/FK courseID, grade)`"
+    },
+    {
+      "number": 6,
+      "commandTerm": "Evaluate",
+      "marks": 4,
+      "syllabusRef": "A3.2.7",
+      "question": "Evaluate the decision to deliberately denormalize a 3NF database for an organization's reporting and analytics platform.",
+      "markscheme": [
+        "Award [1 mark] for defining denormalization: intentionally introducing controlled redundancy/merging tables to optimize read performance.",
+        "Award [1 mark] for advantage (read-intensive performance): reduces the number of tables and expensive multi-table `JOIN`s, speeding up complex analytical reports and dashboards.",
+        "Award [1 mark] for disadvantage (update anomalies / consistency): redundant copies require synchronized updates, risking inconsistent data if one copy is missed.",
+        "Award [1 mark] for balanced conclusion: justified for read-heavy analytics/data warehouses where data is historical, but unsuitable for write-heavy transactional systems."
+      ],
+      "modelAnswer": "**Denormalization** intentionally reintroduces controlled data redundancy into a normalized database to accelerate query performance. In a **reporting and analytics platform**, denormalizing tables eliminates complex multi-table `JOIN`s, dramatically reducing disk I/O and query response time for large aggregations. However, the trade-off is higher storage usage and the return of **update anomalies**—if a duplicated value changes, every copy must be updated or the database becomes inconsistent. Therefore, denormalization is well justified for **read-intensive analytics and data warehouses**, whereas write-heavy transactional systems should remain in 3NF."
+    },
+    {
+      "number": 7,
+      "commandTerm": "Construct",
+      "marks": 4,
+      "syllabusRef": "A3.3.1",
+      "question": "(a) Distinguish between DDL and DML in SQL. [1] (b) Write SQL DDL statements to create an `Employees` table (`EmployeeID INT` primary key, `DepartmentID INT` foreign key referencing `Departments(DepartmentID)`, and `LastName VARCHAR(20)`), and create an index `idx_last_name` on `LastName`. State one trade-off of adding this index. [3]",
+      "markscheme": [
+        "Award [1 mark] for DDL vs. DML: DDL defines/alters/drops database structures (`CREATE`, `ALTER`, `DROP`), whereas DML queries/modifies row data (`SELECT`, `INSERT`, `UPDATE`, `DELETE`).",
+        "Award [1 mark] for valid `CREATE TABLE Employees` with `EmployeeID INT PRIMARY KEY`, `LastName VARCHAR(20)`, and `DepartmentID INT`.",
+        "Award [1 mark] for valid `FOREIGN KEY (DepartmentID) REFERENCES Departments(DepartmentID)` and `CREATE INDEX idx_last_name ON Employees(LastName);`.",
+        "Award [1 mark] for index trade-off: speeds up `WHERE`/`ORDER BY`/`JOIN` reads on `LastName`, but uses extra storage and slightly slows `INSERT`/`UPDATE`/`DELETE` writes."
+      ],
+      "modelAnswer": "(a) **DDL (Data Definition Language)** creates, modifies, and removes schema objects (`CREATE`, `ALTER`, `DROP`), whereas **DML (Data Manipulation Language)** retrieves and modifies stored rows (`SELECT`, `INSERT`, `UPDATE`, `DELETE`).\n\n(b)\n```sql\nCREATE TABLE Employees (\n    EmployeeID INT PRIMARY KEY,\n    DepartmentID INT,\n    LastName VARCHAR(20),\n    CONSTRAINT FK_DepartmentID FOREIGN KEY (DepartmentID)\n        REFERENCES Departments(DepartmentID)\n);\n\nCREATE INDEX idx_last_name ON Employees(LastName);\n```\nAdding `idx_last_name` speeds up searches, sorting, and joins on `LastName`, at the trade-off of consuming extra storage space and slightly slowing down `INSERT`, `UPDATE`, and `DELETE` operations because the index must also be updated."
+    },
+    {
+      "number": 8,
+      "commandTerm": "Construct",
+      "marks": 4,
+      "syllabusRef": "A3.3.2, A3.3.3, A3.3.4",
+      "question": "Using `Employees(EmployeeID, LastName, Salary, DepartmentID)` and `Departments(DepartmentID, DepartmentName)`: (a) Write an SQL query that joins both tables to display each `DepartmentName`, the number of employees, and the total `Salary` expense per department. [3] (b) Write an SQL statement to update the `Salary` of employee `105` to `65000`. [1]",
+      "markscheme": [
+        "Award [1 mark] for `SELECT d.DepartmentName, COUNT(e.EmployeeID), SUM(e.Salary)`.",
+        "Award [1 mark] for `FROM Employees e JOIN Departments d ON e.DepartmentID = d.DepartmentID`.",
+        "Award [1 mark] for `GROUP BY d.DepartmentName;`.",
+        "Award [1 mark] for `UPDATE Employees SET Salary = 65000 WHERE EmployeeID = 105;`."
+      ],
+      "modelAnswer": "(a)\n```sql\nSELECT d.DepartmentName, COUNT(e.EmployeeID) AS EmployeeCount, SUM(e.Salary) AS TotalSalary\nFROM Employees e\nJOIN Departments d ON e.DepartmentID = d.DepartmentID\nGROUP BY d.DepartmentName;\n```\n(b)\n```sql\nUPDATE Employees\nSET Salary = 65000\nWHERE EmployeeID = 105;\n```"
+    },
+    {
+      "number": 9,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A3.3.5, A3.3.6",
+      "question": "(a) Explain two benefits of creating a database View (`CREATE VIEW`). [2] (b) Explain how **Atomicity** and **Durability** in an ACID transaction protect a bank transfer between two accounts. [2]",
+      "markscheme": [
+        "Award [1 mark] for View benefit 1 (Security): restricts user access to only specific columns or rows without exposing sensitive fields like salaries.",
+        "Award [1 mark] for View benefit 2 (Complexity hiding / Data independence): encapsulates complex multi-table `JOIN`s into a reusable virtual table and shields user queries from underlying schema changes.",
+        "Award [1 mark] for Atomicity: treats debiting Account 1 and crediting Account 2 as an indivisible unit—if the credit fails, `ROLLBACK` undoes the debit so money is never lost.",
+        "Award [1 mark] for Durability: once `COMMIT` succeeds, the updated balances are permanently persisted even if the server crashes immediately afterward."
+      ],
+      "modelAnswer": "(a) First, a **database view** enhances **security** by exposing only approved columns or rows (for example, hiding employee salaries from general staff). Second, it provides **complexity hiding and data independence** by wrapping multi-table `JOIN`s into a single reusable virtual table that remains consistent even if underlying tables change. (b) In a bank transfer (`BEGIN; debit A1; credit A2; COMMIT;`), **Atomicity** guarantees all-or-nothing execution: if crediting Account 2 fails, `ROLLBACK` reverses the debit on Account 1 so funds cannot vanish. **Durability** guarantees that once `COMMIT` completes, the new balances are permanently written to non-volatile storage and survive any subsequent power or system failure."
+    },
+    {
+      "number": 10,
+      "commandTerm": "Compare",
+      "marks": 6,
+      "syllabusRef": "A3.4.1, A3.4.2, A3.4.3, A3.4.4",
+      "question": "A global retail company stores live shopping-cart sessions, product recommendations, and 10 years of historical sales data. (a) Recommend the most suitable NoSQL database type for (i) fast shopping-cart session storage and (ii) product recommendation relationships, justifying each choice. [2] (b) Explain three characteristics of a Data Warehouse used for the 10-year sales archive. [2] (c) Distinguish between OLAP and Data Mining when analyzing this warehouse. [2]",
+      "markscheme": [
+        "Award [1 mark] for (i) Key-Value database: stores session ID → cart data pairs in memory/fast store for ultra-fast reads/writes.",
+        "Award [1 mark] for (ii) Graph database: models users and products as nodes and purchases/views as edges for fast relationship traversal.",
+        "Award [1 mark] for naming & explaining any 2 Data Warehouse traits (e.g., Integrated via ETL, Subject-oriented, Time-variant, Append-only, Non-volatile).",
+        "Award [1 mark] for explaining a 3rd Data Warehouse trait accurately.",
+        "Award [1 mark] for OLAP: interactive multidimensional analysis (time/product/region) using pre-aggregated views for dashboards and YoY comparisons.",
+        "Award [1 mark] for Data Mining: applies statistical/ML/AI algorithms to discover hidden patterns, customer segments, fraud anomalies, or market-basket forecasts."
+      ],
+      "modelAnswer": "(a) (i) A **Key-Value database** is best for shopping-cart sessions because it maps a session key directly to cart data for ultra-fast, low-latency reads and writes. (ii) A **Graph database** is best for product recommendations because it stores customers and products as **nodes** and interactions as **edges**, enabling rapid relationship traversal. (b) A **Data Warehouse** is **integrated** (merging operational sources via **ETL**), **subject-oriented** (organized around sales/finance), **time-variant & append-only** (appending historical snapshots rather than overwriting rows), and **non-volatile** (rarely modified after loading). (c) **OLAP** lets analysts slice and dice pre-aggregated multidimensional data (by time, product, region) for dashboards and year-over-year comparisons, whereas **Data Mining** uses machine learning and statistical algorithms to uncover hidden patterns such as customer segmentation, fraud detection, and market-basket predictions."
+    },
+    {
+      "number": 11,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A3.1.2",
+      "question": "Explain the concept of referential integrity in a relational database, and contrast `ON DELETE RESTRICT` with `ON DELETE CASCADE` when deleting a parent record.",
+      "markscheme": [
+        "[2] **Referential integrity**: A constraint ensuring that every foreign key value in a child table must either match an existing primary key value in the referenced parent table or be `NULL` (preventing 'orphan' records).",
+        "[2] **Delete rules**: `ON DELETE RESTRICT` blocks the deletion of a parent row if any child rows still reference it; `ON DELETE CASCADE` automatically deletes all referencing child rows whenever the parent row is deleted."
+      ],
+      "modelAnswer": "**Referential integrity** ensures consistency between related tables: any **foreign key** value in a child table must correspond to a valid, existing **primary key** in the parent table (or be `NULL`), preventing dangling 'orphan' records.\n\nWhen a user attempts to delete a parent record (for example, deleting a `Customer` who has `Orders`):\n- **`ON DELETE RESTRICT`** rejects the deletion and raises an error as long as matching child `Orders` exist, protecting historical data from accidental loss.\n- **`ON DELETE CASCADE`** allows the parent deletion and automatically deletes all child `Orders` that reference that customer—useful for tightly coupled sub-items (like `OrderItems` belonging to a cancelled `Order`), but dangerous if applied carelessly."
+    },
+    {
+      "number": 12,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A3.2.3",
+      "question": "Explain why relational databases cannot directly implement a many-to-many ($M:N$) relationship between `STUDENTS` and `COURSES`, and show how it is resolved.",
+      "markscheme": [
+        "[2] **Why $M:N$ cannot be direct**: A single foreign key column can only store one atomic value per row (1NF), so `STUDENTS` cannot hold a list of course IDs and `COURSES` cannot hold a list of student IDs without violating 1NF and causing update anomalies.",
+        "[2] **Resolution**: Introduce an **associative (junction) table**, e.g. `ENROLLMENTS(StudentID, CourseID, Grade)`, breaking the $M:N$ into two $1:M$ relationships (`STUDENTS 1:M ENROLLMENTS` and `COURSES 1:M ENROLLMENTS`) with a composite primary key `(StudentID, CourseID)`."
+      ],
+      "modelAnswer": "A relational table in First Normal Form (1NF) requires every attribute cell to be **atomic** (single-valued). Storing multiple `CourseID` values inside one `STUDENTS` row—or multiple `StudentID` values inside one `COURSES` row—violates 1NF and makes querying, updating, and enforcing referential integrity impractical.\n\nTo resolve this, designers introduce a **junction (associative) table** such as `ENROLLMENTS(StudentID, CourseID, EnrollmentDate, Grade)`. This splits the single $M:N$ relationship into two clean **one-to-many ($1:M$)** relationships: one student can have many enrollment rows, and one course can have many enrollment rows. The composite primary key `(StudentID, CourseID)` uniquely identifies each enrollment while each column references its parent table via a foreign key."
+    },
+    {
+      "number": 13,
+      "commandTerm": "Distinguish",
+      "marks": 4,
+      "syllabusRef": "A3.2.4, A3.2.5",
+      "question": "Distinguish between First Normal Form (1NF), Second Normal Form (2NF), and Third Normal Form (3NF), stating the specific structural requirement added at each level.",
+      "markscheme": [
+        "[1] **1NF**: All attributes contain atomic (indivisible) values and there are no repeating groups, with a defined primary key.",
+        "[1] **2NF**: Must be in 1NF **and** have no **partial dependencies** (every non-key attribute must depend on the *entire* primary key, relevant when the PK is composite).",
+        "[1] **3NF**: Must be in 2NF **and** have no **transitive dependencies** (no non-key attribute may depend on another non-key attribute).",
+        "[1] **Benefit**: Eliminates data redundancy and prevents insertion, update, and deletion anomalies."
+      ],
+      "modelAnswer": "- **1NF (First Normal Form):** Every column holds only **atomic** (single, indivisible) values, there are no repeating groups/arrays, and every row is uniquely identified by a primary key.\n- **2NF (Second Normal Form):** The table is in 1NF and contains **no partial dependencies**—meaning every non-key attribute depends on the *entire* composite primary key rather than just part of it.\n- **3NF (Third Normal Form):** The table is in 2NF and contains **no transitive dependencies**—meaning non-key attributes depend *only* on the primary key and not on other non-key attributes.\n\nProgressing to 3NF removes redundant data duplication and eliminates **insertion, update, and deletion anomalies**."
+    },
+    {
+      "number": 14,
+      "commandTerm": "Construct",
+      "marks": 4,
+      "syllabusRef": "A3.3.2, A3.3.3",
+      "question": "Given `Customers(CustomerID, Name, City)` and `Orders(OrderID, CustomerID, TotalAmount)`, write an SQL query that displays each customer's `Name` and their total spending (`TotalSpent`) for customers whose total spending exceeds `500`, sorted from highest to lowest `TotalSpent`.",
+      "markscheme": [
+        "[1] `SELECT c.Name, SUM(o.TotalAmount) AS TotalSpent`",
+        "[1] `FROM Customers c INNER JOIN Orders o ON c.CustomerID = o.CustomerID`",
+        "[1] `GROUP BY c.CustomerID, c.Name` (grouping by `c.Name` accepted if unique, `c.CustomerID, c.Name` is best practice)",
+        "[1] `HAVING SUM(o.TotalAmount) > 500 ORDER BY TotalSpent DESC;`"
+      ],
+      "modelAnswer": "```sql\nSELECT c.Name, SUM(o.TotalAmount) AS TotalSpent\nFROM Customers c\nINNER JOIN Orders o ON c.CustomerID = o.CustomerID\nGROUP BY c.CustomerID, c.Name\nHAVING SUM(o.TotalAmount) > 500\nORDER BY TotalSpent DESC;\n```\n*(Note: `HAVING` is required rather than `WHERE` because it filters aggregated group totals after `GROUP BY`.)*"
+    },
+    {
+      "number": 15,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A3.3.5",
+      "question": "Explain the four ACID properties of database transactions using the example of transferring $200 from Account A to Account B.",
+      "markscheme": [
+        "[1] **Atomicity**: All-or-nothing—both debiting $200 from Account A and crediting $200 to Account B must succeed, or the entire transaction rolls back.",
+        "[1] **Consistency**: The transaction moves the database from one valid state to another, preserving constraints (e.g., total sum of balances remains unchanged and no negative balance if disallowed).",
+        "[1] **Isolation**: Concurrent transactions do not interfere or expose intermediate half-finished states (another user cannot read Account A after debit before Account B is credited).",
+        "[1] **Durability**: Once committed, the $200 transfer is permanently saved to non-volatile storage and survives a power failure or crash."
+      ],
+      "modelAnswer": "- **Atomicity (All-or-Nothing):** Debiting $200 from Account A and crediting $200 to Account B form one indivisible unit. If the credit fails, the debit is automatically **rolled back** so money never vanishes.\n- **Consistency:** The database must satisfy all integrity rules (data types, check constraints, total conservation of funds) both before and after the transaction.\n- **Isolation:** Concurrent transactions cannot see intermediate uncommitted states—another query running simultaneously will see either the state before the transfer or after both accounts are updated, never an inconsistent half-completed transfer.\n- **Durability:** Once the transaction commits, the updated balances are persisted to non-volatile storage (via write-ahead logs) and survive system crashes."
+    },
+    {
+      "number": 16,
+      "commandTerm": "Compare",
+      "marks": 4,
+      "syllabusRef": "A3.4.1, A3.4.3",
+      "question": "Compare an OLTP (Online Transaction Processing) database with an OLAP (Online Analytical Processing) data warehouse in terms of purpose, schema normalization, and query patterns.",
+      "markscheme": [
+        "[1] **Purpose**: OLTP supports day-to-day operational transactions (orders, banking); OLAP supports historical business intelligence, trend analysis, and decision-making.",
+        "[1] **Schema**: OLTP uses highly normalized schemas (3NF) to prevent update anomalies and keep writes fast; OLAP uses denormalized **star/snowflake schemas** (fact + dimension tables) to optimize complex analytical reads.",
+        "[2] **Query patterns**: OLTP runs many short, concurrent `INSERT`/`UPDATE`/`DELETE` and point-lookup queries on current data; OLAP runs fewer, long-running read-only `SELECT` aggregations (`SUM`, `GROUP BY`) across years of historical data."
+      ],
+      "modelAnswer": "- **Purpose:** **OLTP** systems power live daily operations (e.g., recording retail checkouts or airline bookings), whereas **OLAP** data warehouses consolidate historical data from multiple sources for executive reporting, forecasting, and trend analysis.\n- **Schema design:** OLTP databases are **normalized (3NF)** to eliminate redundancy and ensure fast, anomaly-free writes. OLAP warehouses are deliberately **denormalized** into **star or snowflake schemas** (central fact tables linked to dimension tables) to minimize costly joins during analytical queries.\n- **Query patterns:** OLTP handles thousands of short, concurrent read/write transactions (`INSERT`, `UPDATE`, single-row `SELECT`) on current data, while OLAP executes complex, read-heavy analytical aggregations across large historical datasets."
+    }
+  ]
+}

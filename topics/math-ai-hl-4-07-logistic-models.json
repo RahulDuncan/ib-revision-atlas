@@ -1,0 +1,133 @@
+{
+  "id": "math-ai-hl-4-07-logistic-models",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-4-exp-log",
+  "order": 7,
+  "syllabusCode": "4.07",
+  "title": "Logistic Models",
+  "sourceFile": "gslides:1AKLl3DKrs3E_NnLjvmZFaY0JnfxRe7M37gw9ww0Z1Ek",
+  "summary": "Logistic functions $f(x) = \\frac{L}{1 + C e^{-kx}}$ model S-shaped (sigmoidal) growth that begins nearly exponentially when small, accelerates to a maximum rate at the point of inflection ($y = L/2$), and then slows down as it approaches a carrying capacity $y = L$. In IB Math AI HL, you must interpret $L, C,$ and $k$, fit `Logistic` regressions on your GDC, and explain why logistic models outperform unbounded exponential models for saturated populations or markets.",
+  "sections": [
+    {
+      "heading": "1. The Logistic Equation & Key Features",
+      "bullets": [
+        "**Standard Form**: $f(x) = \\frac{L}{1 + C e^{-kx}}$ (or TI-84 `Logistic` output $y = \\frac{c}{1 + a e^{-bx}}$), where $L > 0$ is the **carrying capacity**, $k > 0$ is the growth rate constant, and $C > 0$ sets the initial value.",
+        "**Two Horizontal Asymptotes**: As $x \\to +\\infty$, $e^{-kx} \\to 0$ so $f(x) \\to L$ (upper asymptote / carrying capacity). As $x \\to -\\infty$, $e^{-kx} \\to \\infty$ so $f(x) \\to 0$ (lower asymptote).",
+        "**Initial Value ($y$-intercept)**: At $x = 0$, $f(0) = \\frac{L}{1 + C}$. Thus $C = \\frac{L - f(0)}{f(0)}$ is the ratio of remaining capacity to initial population.",
+        "**Point of Inflection (Maximum Growth Rate)**: Occurs at half the carrying capacity, $y = \\frac{L}{2}$, when $C e^{-kx} = 1 \\implies x = \\frac{\\ln C}{k}$. For $x < \\frac{\\ln C}{k}$, the curve is concave up (accelerating growth); for $x > \\frac{\\ln C}{k}$, it is concave down (decelerating growth)."
+      ],
+      "table": {
+        "headers": ["Feature", "Formula / Location", "Real-World Meaning"],
+        "rows": [
+          ["Upper Asymptote", "$y = L$", "Carrying capacity / market saturation limit"],
+          ["Lower Asymptote", "$y = 0$", "Baseline floor (zero population/adoption)"],
+          ["Initial Value", "$f(0) = \\frac{L}{1 + C}$", "Starting value at $t = 0$"],
+          ["Point of Inflection", "$\\left(\\frac{\\ln C}{k}, \\frac{L}{2}\\right)$", "Time of fastest growth rate (50% saturation)"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Exponential vs. Logistic Growth",
+      "bullets": [
+        "**Early-Stage Similarity**: When $f(x) \\ll L$, $C e^{-kx}$ is large and $f(x) \\approx \\frac{L}{C} e^{kx}$, which behaves almost identically to exponential growth.",
+        "**Long-Term Divergence**: Exponential models grow without bound ($\\to \\infty$), whereas real-world systems (smartphone adoption, epidemic infections, fish populations in a pond) face finite resources or market saturation, causing growth to level off toward $L$."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Logistic Function",
+      "definition": "A bounded S-shaped growth function $f(x) = \\frac{L}{1 + C e^{-kx}}$ ($L, C, k > 0$) whose growth rate is proportional to both current size $f(x)$ and remaining capacity $L - f(x)$.",
+      "formula": "f(x) = \\frac{L}{1 + C e^{-kx}}"
+    },
+    {
+      "term": "Carrying Capacity (L)",
+      "definition": "The upper horizontal asymptote $y = L$ representing the maximum sustainable population or saturation level as $x \\to \\infty$.",
+      "formula": "\\lim_{x \\to \\infty} f(x) = L"
+    },
+    {
+      "term": "Point of Inflection",
+      "definition": "The point on a logistic curve where concavity changes from concave up to concave down and the instantaneous rate of growth is maximized.",
+      "formula": "\\left(\\frac{\\ln C}{k}, \\; \\frac{L}{2}\\right)"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Logistic Growth Curve: Carrying Capacity L and Inflection Point (L/2)",
+      "caption": "The S-curve starts at f(0) = L/(1+C), grows fastest at the inflection point (ln(C)/k, L/2), and levels off at the carrying capacity y = L.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Logistic Model: f(x) = L / (1 + C·e^(-kx))</text><line x1=\"70\" y1=\"270\" x2=\"510\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"45\" x2=\"70\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"515,270 506,266 506,274\" fill=\"#0f172a\"/><polygon points=\"70,40 66,49 74,49\" fill=\"#0f172a\"/><line x1=\"70\" y1=\"70\" x2=\"500\" y2=\"70\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"6,4\"/><text x=\"330\" y=\"62\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">Carrying Capacity y = L</text><text x=\"50\" y=\"74\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">L</text><line x1=\"70\" y1=\"170\" x2=\"270\" y2=\"170\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"270\" y1=\"170\" x2=\"270\" y2=\"270\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><text x=\"42\" y=\"174\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">L/2</text><text x=\"270\" y=\"285\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">ln(C)/k</text><path d=\"M 70,254 C 165,248 220,220 270,170 C 320,120 375,80 495,72\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><circle cx=\"70\" cy=\"254\" r=\"4\" fill=\"#0f172a\"/><text x=\"78\" y=\"248\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\">(0, L/(1+C))</text><circle cx=\"270\" cy=\"170\" r=\"5\" fill=\"#16a34a\"/><text x=\"282\" y=\"168\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#16a34a\">Inflection Point (max rate)</text><text x=\"514\" y=\"274\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">x</text><text x=\"40\" y=\"155\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 40,155)\" text-anchor=\"middle\">f(x)</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Smartphone Sales: From Exponential to Logistic Saturation",
+      "meta": "Slide 4.07 · Warm-up (2007–2019)",
+      "context": "From 2007 to 2013 ($t = 0$ to $6$), smartphone sales $s$ (millions) grew from $122$ to $970$, fitting $s = 101 e^{0.372t}$ ($r = 0.989$). However, from 2014 to 2019 ($t = 7$ to $12$), sales slowed and plateaued: $1244, 1424, 1496, 1536, 1556, 1541$.",
+      "impact": "The exponential model fails after 2013 because global smartphone ownership approaches market saturation. Running `Logistic` regression on the full 2007–2019 dataset gives $s(t) \\approx \\frac{1560}{1 + 18.8 e^{-0.579t}}$, capturing the carrying capacity $L \\approx 1560$ million units/year."
+    },
+    {
+      "title": "GDC Workflow: Logistic Regression",
+      "meta": "TI-84 Plus CE & TI-Nspire CX II",
+      "context": "Fit $y = \\frac{c}{1 + a e^{-bx}}$ to S-shaped data.",
+      "impact": "TI-84+: Enter $x$ in `L1` and $y$ in `L2`, then run `STAT > CALC > B:Logistic`. Note carefully that TI-84 uses $c$ for the carrying capacity $L$, $a$ for $C$, and $b$ for $k$! TI-Nspire: `Menu > 4:Statistics > 1:Stat Calculations > D:Logistic (d=0)`."
+    }
+  ],
+  "examTips": [
+    "Always map TI-84 `Logistic` variables carefully: TI-84 outputs $y = \\frac{c}{1 + ae^{-bx}}$, whereas IB exam papers often write $f(x) = \\frac{L}{1 + Ce^{-kx}}$ or $\\frac{A}{1 + Be^{-kt}}$.",
+    "When asked for the **time of fastest growth**, do NOT take a derivative unless required—simply set $f(t) = \\frac{L}{2}$ (or use $t = \\frac{\\ln C}{k}$)!",
+    "Remember that $f(0) = \\frac{L}{1 + C}$, NOT $C$ and NOT $L$."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "4.07 Review",
+      "marks": 5,
+      "commandTerm": "Find",
+      "prompt": "The number of students $N$ at a school who have heard a rumour $t$ hours after $8\\text{:}00\\text{ am}$ is modelled by $N(t) = \\frac{900}{1 + 29 e^{-0.6t}}$.\n(a) State the carrying capacity of the model and interpret it in context. [2]\n(b) Find the number of students who initially knew the rumour at $8\\text{:}00\\text{ am}$. [1]\n(c) Find the number of students who have heard the rumour after $5$ hours. [2]",
+      "workedSolution": "**(a)** The carrying capacity is $L = 900$, meaning the maximum number of students at the school who can hear the rumour is $900$.\n\n**(b)** At $t = 0$:\n$$N(0) = \\frac{900}{1 + 29 e^0} = \\frac{900}{30} = 30\\text{ students}$$\n\n**(c)** At $t = 5$:\n$$N(5) = \\frac{900}{1 + 29 e^{-3}} \\approx \\frac{900}{1 + 29(0.049787)} \\approx \\frac{900}{2.4438} \\approx 368\\text{ students}$$",
+      "markscheme": [
+        "(A1) Carrying capacity $900$.",
+        "(A1) Interpretation: total/maximum student population is $900$.",
+        "(A1) $N(0) = 30$.",
+        "(M1) Substituting $t = 5$ into $N(t)$.",
+        "(A1) $368$ students (accept $368.3$)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "IB Math AI HL Paper 1 Style",
+      "marks": 6,
+      "commandTerm": "Calculate",
+      "prompt": "A fish population $P$ in a lake after $t$ years is modelled by $P(t) = \\frac{2400}{1 + C e^{-kt}}$. Initially, there are $200$ fish, and after $4$ years there are $800$ fish.\n(a) Find the exact value of $C$. [2]\n(b) Find the value of $k$ to $3$ significant figures. [2]\n(c) Find the time $t$ when the population is growing at its fastest rate. [2]",
+      "workedSolution": "**(a)** At $t = 0$, $P(0) = 200$:\n$$200 = \\frac{2400}{1 + C} \\implies 1 + C = 12 \\implies C = 11$$\n\n**(b)** At $t = 4$, $P(4) = 800$:\n$$800 = \\frac{2400}{1 + 11 e^{-4k}} \\implies 1 + 11 e^{-4k} = 3 \\implies 11 e^{-4k} = 2 \\implies e^{-4k} = \\frac{2}{11}$$\n$$-4k = \\ln\\left(\\frac{2}{11}\\right) \\implies k = -\\frac{1}{4}\\ln\\left(\\frac{2}{11}\\right) \\approx 0.426$$\n\n**(c)** Fastest growth occurs at the point of inflection ($P = L/2 = 1200$), i.e., $t = \\frac{\\ln C}{k}$:\n$$t = \\frac{\\ln(11)}{0.42619} \\approx 5.63\\text{ years}$$",
+      "markscheme": [
+        "(M1) Setting $200 = \\frac{2400}{1 + C}$.",
+        "(A1) $C = 11$.",
+        "(M1) Setting $800 = \\frac{2400}{1 + 11 e^{-4k}}$ and isolating $e^{-4k} = \\frac{2}{11}$.",
+        "(A1) $k = 0.426$ (3 s.f.).",
+        "(M1) Using $P = 1200$ or $t = \\frac{\\ln C}{k}$.",
+        "(A1) $t = 5.63$ years."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "IB Math AI HL Paper 2/3 Style",
+      "marks": 6,
+      "commandTerm": "Find and Explain",
+      "prompt": "A yeast culture mass $M$ (in grams) is modelled by $M(t) = \\frac{12.0}{1 + 15 e^{-0.45t}}$ for $t \\ge 0$ hours.\n(a) Find the time $t$ when the yeast mass reaches $10.0\\text{ g}$. [3]\n(b) Find the maximum rate of growth of the yeast mass (in $\\text{g hr}^{-1}$), using the fact that for a logistic model $\\frac{dM}{dt} = k M\\left(1 - \\frac{M}{L}\\right)$ (or GDC derivative at the inflection point). [3]",
+      "workedSolution": "**(a)** Set $M(t) = 10.0$:\n$$10.0 = \\frac{12.0}{1 + 15 e^{-0.45t}} \\implies 1 + 15 e^{-0.45t} = 1.2 \\implies 15 e^{-0.45t} = 0.2$$\n$$e^{-0.45t} = \\frac{0.2}{15} = \\frac{1}{75} \\implies -0.45t = \\ln\\left(\\frac{1}{75}\\right) \\implies t = \\frac{\\ln(75)}{0.45} \\approx 9.59\\text{ hours}$$\n\n**(b)** The maximum growth rate occurs at the inflection point $M = \\frac{L}{2} = 6.0\\text{ g}$:\n$$\\left.\\frac{dM}{dt}\\right|_{\\max} = k \\cdot \\frac{L}{2}\\left(1 - \\frac{1}{2}\\right) = \\frac{kL}{4} = \\frac{0.45 \\times 12.0}{4} = 1.35\\text{ g hr}^{-1}$$",
+      "markscheme": [
+        "(M1) Setting $10 = \\frac{12}{1 + 15e^{-0.45t}}$ and isolating $e^{-0.45t} = \\frac{1}{75}$.",
+        "(M1) Taking $\\ln$ to solve for $t$.",
+        "(A1) $t = 9.59$ hours.",
+        "(M1) Identifying maximum growth occurs at $M = L/2 = 6.0$ (or $t = \\frac{\\ln 15}{0.45} \\approx 6.02$ hours).",
+        "(M1) Evaluating $\\frac{kL}{4}$ or GDC `nDeriv` at $t = 6.018$.",
+        "(A1) $1.35\\text{ g hr}^{-1}$."
+      ]
+    }
+  ]
+}

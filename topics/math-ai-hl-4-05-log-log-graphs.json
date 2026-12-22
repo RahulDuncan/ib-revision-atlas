@@ -1,0 +1,125 @@
+{
+  "id": "math-ai-hl-4-05-log-log-graphs",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-4-exp-log",
+  "order": 5,
+  "syllabusCode": "4.05",
+  "title": "Log-Log Graphs (Power Law Linearization)",
+  "sourceFile": "gslides:14omtBDwc7rL47UuvcObGjTuMwh83aXp0hfTrNA1Q0TY",
+  "summary": "Log-log graphs linearize power law relationships $y = a \\cdot x^n$ ($n \\in \\mathbb{R}, n \\neq 0$) by taking logarithms of both variables. Plotting $\\log(y)$ against $\\log(x)$ (or $\\ln y$ against $\\ln x$) produces a straight line $\\log(y) = n\\log(x) + \\log(a)$ whose gradient is the power $n$ and whose vertical intercept determines the coefficient $a = 10^b$ (or $e^b$).",
+  "sections": [
+    {
+      "heading": "1. Algebraic Linearization of Power Models",
+      "bullets": [
+        "**Power Law Form**: $y = a \\cdot x^n$, where $a > 0$ and $n \\in \\mathbb{R}, n \\neq 0$ (e.g., inverse-square laws, allometric scaling, Kepler's third law, or fishing line thickness vs. spool length).",
+        "**3-Step Linearization Procedure**:\n  1. **Transform Both Axes**: Compute $X = \\log(x)$ and $Y = \\log(y)$ (or $\\ln x$ and $\\ln y$).\n  2. **Fit Linear Regression**: Run `LinReg` on $(X, Y)$ to obtain $Y = mX + b$ and $R^2$.\n  3. **Exponentiate Back**: Since $\\log(y) = m\\log(x) + b \\implies \\log(y) = \\log(x^m) + \\log(10^b)$, we obtain $y = 10^b \\cdot x^m$ (if using $\\ln$, $y = e^b \\cdot x^m$).",
+        "**Interpreting Slope & Intercept**: The **gradient $m$** of the log-log line is directly the exponent $n$ in $y = a x^n$. The **vertical intercept $b$** satisfies $a = 10^b$ (for $\\log_{10}$) or $a = e^b$ (for $\\ln$)."
+      ],
+      "table": {
+        "headers": ["Logarithm Base Used", "Linearized Equation", "Recovered Power Model", "Parameter Mapping"],
+        "rows": [
+          ["Base-10 ($\\log$)", "$\\log(y) = m\\log(x) + b$", "$y = 10^b \\cdot x^m$", "$a = 10^b, \\; n = m$"],
+          ["Natural ($\\ln$)", "$\\ln(y) = m\\ln(x) + b$", "$y = e^b \\cdot x^m$", "$a = e^b, \\; n = m$"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Rate of Change (Elasticity) Interpretation & Model Selection",
+      "bullets": [
+        "**Percentage Rate of Change**: In a power model $y = a x^n$, if $x$ increases by $1\\%$ (multiplied by $1.01$), then $y_{\\text{new}} = a(1.01x)^n = 1.01^n \\cdot y$. Thus $y$ changes by $(1.01^n - 1) \\times 100\\% \\approx n\\%$ (exact for small $n$, e.g. $1.01^{-0.801} - 1 \\approx -0.794\\% \\approx -0.80\\%$).",
+        "**Why Linearize Instead of Using `PwrReg` Directly?** Linearization transforms a curved scatter plot into a straight line so you can visually check **linearity**, compute Pearson's $r$ and $R^2$ on a linear scale, and read parameters from **log-log graph paper** where ticks are spaced logarithmically ($1, 2, \\dots, 10, 20, \\dots, 100$).",
+        "**Choosing Between Log-Log and Semi-Log**: Plot $\\log(y)$ vs. $\\log(x)$ AND $\\log(y)$ vs. $x$. Whichever plot is straighter (higher $R^2$, random residuals) identifies the true underlying model (Power vs. Exponential)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Power Law Model",
+      "definition": "A non-linear relationship $y = a \\cdot x^n$ where $y$ is proportional to a constant power $n$ of $x$.",
+      "formula": "y = a \\cdot x^n \\quad (a > 0, \\; n \\neq 0)"
+    },
+    {
+      "term": "Log-Log Linearization",
+      "definition": "Transforming both variables via logarithms so that a power law $y = a x^n$ becomes a linear equation in $\\log(x)$ and $\\log(y)$.",
+      "formula": "\\log(y) = n\\log(x) + \\log(a)"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Log-Log Linearization of Fishing Line Data: log(L) vs. log(S)",
+      "caption": "Plotting log10(Length) against log10(Strength) linearizes the inverse power relationship L = 4050 S^(-0.801) with R² = 0.891.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Log-Log Plot: log₁₀(L) vs. log₁₀(S)</text><line x1=\"80\" y1=\"265\" x2=\"505\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"510,265 501,261 501,269\" fill=\"#0f172a\"/><polygon points=\"80,40 76,49 84,49\" fill=\"#0f172a\"/><text x=\"515\" y=\"269\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">log(S)</text><text x=\"36\" y=\"155\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 36,155)\" text-anchor=\"middle\">log₁₀(Length L)</text><line x1=\"80\" y1=\"60\" x2=\"475\" y2=\"236\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"138\" cy=\"82\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"178\" cy=\"108\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"225\" cy=\"125\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"245\" cy=\"138\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"205\" cy=\"118\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"310\" cy=\"162\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"360\" cy=\"184\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"405\" cy=\"202\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"442\" cy=\"225\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"80\" cy=\"60\" r=\"4\" fill=\"#dc2626\"/><text x=\"90\" y=\"58\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">y-int b = 3.61 (a = 10^3.61 ≈ 4050)</text><text x=\"265\" y=\"118\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">log(L) = -0.801 log(S) + 3.61</text><text x=\"265\" y=\"135\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">Slope m = -0.801 | R² = 0.891</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: Fishing Line Strength vs. Spool Length",
+      "meta": "Slide 4.05 · TI-84 Plus CE / TI-Nspire",
+      "context": "Given $15$ pairs of breaking strength $S$ (kg) and spool length $L$ (m), linearize using $\\log_{10}$ on both axes.",
+      "impact": "Enter $S$ in `L1` and $L$ in `L2`. Define `L3 = log(L1)` and `L4 = log(L2)`. Run `LinReg(ax+b)` on `(L3, L4)` to get $\\log(L) = -0.801\\log(S) + 3.61$ ($R^2 = 0.891$), compared with semi-log $\\log(L)$ vs. $S$ ($R^2 = 0.779$). Exponentiating gives $L = 10^{3.6079} S^{-0.8014} \\approx 4050 S^{-0.801}$."
+    },
+    {
+      "title": "Warm-Up Algebraic Recovery",
+      "meta": "Slide 4.05 · Slide 4",
+      "context": "Solve $\\ln(y) = 3\\ln(x) + 1$ for $y$ and simplify.",
+      "impact": "$\\ln(y) = \\ln(x^3) + \\ln(e) = \\ln(e x^3) \\implies y = e x^3 \\approx 2.72 x^3$, which is a cubic power model."
+    }
+  ],
+  "examTips": [
+    "Always keep full calculator precision for the intercept $b$ before computing $a = 10^b$ or $e^b$—rounding $b$ early (e.g., $10^{3.61}$ vs $10^{3.6079}$) can shift $a$ by several percent.",
+    "Distinguish carefully between $\\log_{10}$ and $\\ln$: if the problem gives $\\ln(y) = 2.4\\ln(x) - 1.5$, then $a = e^{-1.5}$, NOT $10^{-1.5}$!",
+    "When asked to interpret the gradient $m$ in a log-log model, state that a $1\\%$ increase in $x$ results in approximately an $m\\%$ (more precisely $(1.01^m - 1)\\times 100\\%$) change in $y$."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "4.05 Slide 4 & Review",
+      "marks": 4,
+      "commandTerm": "Find",
+      "prompt": "A log-log graph of $\\log_{10}(y)$ against $\\log_{10}(x)$ is a straight line with gradient $-1.5$ and vertical intercept $2.301$. Express $y$ in terms of $x$ in the form $y = a \\cdot x^n$, giving $a$ to $3$ significant figures.",
+      "workedSolution": "The linear equation in log-log form is:\n$$\\log_{10}(y) = -1.5\\log_{10}(x) + 2.301$$\nExponentiate both sides with base $10$:\n$$y = 10^{-1.5\\log_{10}(x) + 2.301} = 10^{2.301} \\cdot x^{-1.5}$$\nCalculate $10^{2.301} \\approx 199.99 \\approx 200$.\n\nHence $y = 200 x^{-1.5}$.",
+      "markscheme": [
+        "(M1) Writing $\\log_{10}(y) = -1.5\\log_{10}(x) + 2.301$.",
+        "(M1) Exponentiating base $10$ to get $y = 10^{2.301} x^{-1.5}$.",
+        "(A1) $n = -1.5$.",
+        "(A1) $a = 200$ (3 s.f.)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "IB Math AI HL Paper 2 Style",
+      "marks": 6,
+      "commandTerm": "Find and Interpret",
+      "prompt": "In an astrophysics investigation, the orbital period $T$ (in days) and semi-major axis $r$ (in AU) of four exoplanets satisfy $\\ln(T) = 1.50\\ln(r) + 5.90$.\n(a) Express $T$ as a power function of $r$ in the form $T = a \\cdot r^n$, giving $a$ to $3$ significant figures. [3]\n(b) Predict the orbital period when $r = 2.5\\text{ AU}$. [1]\n(c) Use the model to find the percentage change in $T$ when $r$ increases by $1\\%$. [2]",
+      "workedSolution": "**(a)** Exponentiate with base $e$:\n$$T = e^{5.90} \\cdot r^{1.50}$$\nCompute $e^{5.90} \\approx 365.04 \\approx 365$.\nThus $T = 365 r^{1.50}$.\n\n**(b)** At $r = 2.5$:\n$$T(2.5) = 365.04(2.5)^{1.50} \\approx 1440\\text{ days}$$\n\n**(c)** Multiply $r$ by $1.01$:\n$$\\frac{T_{\\text{new}}}{T_{\\text{old}}} = 1.01^{1.50} \\approx 1.01504$$\nSo $T$ increases by **$1.50\\%$**.",
+      "markscheme": [
+        "(M1) Exponentiating base $e$: $T = e^{5.90} r^{1.50}$.",
+        "(A1) $a = 365$ (3 s.f.) and (A1) $n = 1.50$.",
+        "(A1) $T = 1440$ days (3 s.f.).",
+        "(M1) Computing $1.01^{1.50} - 1$.",
+        "(A1) $1.50\\%$ increase."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "4.05 Slide 6–11 (Fishing Line Investigation)",
+      "marks": 7,
+      "commandTerm": "Determine and Justify",
+      "stimulus": "A manufacturer tests $15$ spools of fishing line of equal price, recording breaking strength $S$ (kg) and spool length $L$ (m). Linearizing the data yields:\n- Semi-log ($\\log_{10} L$ vs. $S$): $\\log_{10}(L) = -0.0179 S + 3.03$, $R^2 = 0.779$\n- Log-log ($\\log_{10} L$ vs. $\\log_{10} S$): $\\log_{10}(L) = -0.8014\\log_{10}(S) + 3.6079$, $R^2 = 0.891$",
+      "prompt": "(a) State which linearization is more appropriate and justify your choice. [2]\n(b) Write the non-linear model for $L$ in terms of $S$ to $3$ significant figures. [3]\n(c) Estimate the spool length for a $20\\text{ kg}$ line, and interpret the exponent $-0.801$ in context. [2]",
+      "workedSolution": "**(a)** The **log-log** model ($\\log_{10} L$ vs. $\\log_{10} S$) is more appropriate because its coefficient of determination $R^2 = 0.891$ is higher than the semi-log $R^2 = 0.779$, explaining $89.1\\%$ of the variance in $\\log_{10}(L)$.\n\n**(b)** From $\\log_{10}(L) = -0.8014\\log_{10}(S) + 3.6079$:\n$$L = 10^{3.6079} \\cdot S^{-0.8014} \\approx 4050 S^{-0.801}$$\n\n**(c)** At $S = 20$:\n$$L(20) = 4054(20)^{-0.8014} \\approx 368\\text{ m}$$\n**Interpretation**: Every $1\\%$ increase in breaking strength reduces the spool length by approximately $0.80\\%$ (more precisely $1 - 1.01^{-0.8014} \\approx 0.794\\%$).",
+      "markscheme": [
+        "(A1) Selecting log-log model.",
+        "(R1) Justifying via higher $R^2$ ($0.891 > 0.779$).",
+        "(M1) Exponentiating: $L = 10^{3.6079} S^{-0.8014}$.",
+        "(A1) $a = 4050$ (3 s.f.) and (A1) $n = -0.801$.",
+        "(A1) $L(20) = 368\\text{ m}$ (accept $367\\text{ m}$ from rounded $4050$).",
+        "(A1) Interpreting $-0.801$ as $\\approx 0.80\\%$ decrease in length per $1\\%$ increase in strength."
+      ]
+    }
+  ]
+}

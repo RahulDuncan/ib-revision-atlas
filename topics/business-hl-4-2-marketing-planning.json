@@ -1,0 +1,91 @@
+{
+  "id": "business-hl-4-2-marketing-planning",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-4-marketing",
+  "order": 2,
+  "syllabusCode": "4.2",
+  "title": "Marketing Planning",
+  "sourceFile": "Business Management /Unit 4 - Marketing/Unit 4.2 - Marketing Planning.txt",
+  "summary": "Unit 4.2 examines how organizations design structured marketing plans to achieve marketing objectives. It covers the STP framework—Segmentation (demographic, geographic, psychographic, socio-economic + DAMAS criteria), Targeting, and Positioning (perceptual position maps and Porter's generic strategies)—alongside niche vs. mass marketing, Unique Selling Points (USPs), and product differentiation.",
+  "sections": [
+    {
+      "heading": "Role & Components of a Marketing Plan (AO2)",
+      "bullets": [
+        "**Marketing Planning**: A systematic process of setting marketing objectives and coordinating all **7 Ps of the marketing mix** (Product, Price, Promotion, Place, People, Processes, Physical Evidence) to achieve them.",
+        "**Core Contents of a Marketing Plan**: Executive summary, situational analysis (internal & external factors), market/competitor analysis, SMART marketing objectives, market research findings, target market/segments, marketing mix details, marketing strategies, and **marketing budgets** (resources required)."
+      ]
+    },
+    {
+      "heading": "Segmentation, Targeting & Positioning — STP (AO2, AO4)",
+      "bullets": [
+        "**Market Segmentation**: Dividing a broad market into distinct subgroups of customers with shared needs/wants and buying power.",
+        "**Four Segmentation Bases**: **Demographic** (age, gender, family size, religion, ethnicity), **Geographic** (location, population density, climate/weather), **Psychographic** (lifestyle, values, hobbies, beliefs such as organic/fair-trade preferences), and **Socio-Economic** (income level, profession, education).",
+        "**DAMAS Criteria**: Effective segments must be **D**ifferential (respond differently to mixes), **A**ctionable (suitable products can be offered), **M**easurable (size/purchasing power quantifiable), **A**ccessible (reachable cost-effectively), and **S**ubstantial (large enough for profit).",
+        "**Targeting & Positioning**: **Targeting** selects which segment(s) to serve; **Positioning** uses **Perceptual (Position) Maps**—2D visual grids (e.g., Price vs. Quality) showing how customers perceive brands relative to rivals, helping spot market gaps. Porter's positioning strategies are **Cost Leadership**, **Differentiation**, and **Focus**."
+      ],
+      "table": {
+        "headers": ["Segmentation Type", "Key Variables", "Example Application"],
+        "rows": [
+          ["Demographic", "Age, gender, marital status, family size, ethnicity", "Toys for under-10s vs. retirement financial planning"],
+          ["Geographic", "Region, urban/rural density, climate", "Winter coats in cold climates; localized fast-food menus"],
+          ["Psychographic", "Lifestyle, values, attitudes, hobbies", "Fair-trade organic coffee; eco-conscious outdoor gear"],
+          ["Socio-Economic", "Income bracket, occupation, education", "Luxury watches vs. budget supermarket own-labels"]
+        ]
+      }
+    },
+    {
+      "heading": "Niche vs. Mass Markets, USP & Differentiation (AO2, AO3)",
+      "bullets": [
+        "**Niche Marketing**: Focusing on a small, specialized segment with specific needs. Enables tailored marketing, lower direct competition initially, and potentially high profit margins—but limits total sales volume and risks attracting larger rivals if profitable.",
+        "**Mass Marketing**: Supplying standardized goods/services to a large, undifferentiated market (e.g., Coca-Cola serving 1.9 billion daily servings). Unlocks massive **economies of scale** and broad brand awareness via Above-the-Line (ATL) promotion, but faces intense competition and lower per-unit customization.",
+        "**Unique Selling Point (USP)**: Any exclusive feature of a product, brand, or service that distinguishes it from rivals (e.g., memorable slogans, patented tech, superior customer service). Sustaining a USP is difficult as competitors imitate innovations.",
+        "**Differentiation**: Distinguishing an organization's offering through product design, branding, **packaging** (protection, shelf visibility, sustainability), customer service, or convenience to reduce price sensitivity."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Market Segmentation",
+      "definition": "Dividing a total market into smaller, distinct groups of consumers with similar characteristics, needs, and wants so marketing mixes can be tailored effectively."
+    },
+    {
+      "term": "Perceptual (Position) Map",
+      "definition": "A visual 2D diagram plotting customer perceptions of competing products or brands across two attributes (such as price and quality) to identify positioning and market gaps."
+    },
+    {
+      "term": "Niche vs. Mass Market",
+      "definition": "A niche market targets a small, specialized customer segment with tailored offerings; a mass market targets a large, undifferentiated audience with standardized products."
+    },
+    {
+      "term": "Unique Selling Point (USP)",
+      "definition": "An exclusive feature or benefit of a business, product, or brand that differentiates it from competitors in the same industry."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Perceptual (Position) Map & STP Framework",
+      "caption": "2D Position Map plotting Price vs. Quality to visualize brand positioning, competitor clusters, and an unserved market gap.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"280\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Perceptual Position Map (Price vs. Quality)</text><line x1=\"100\" y1=\"145\" x2=\"500\" y2=\"145\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"300\" y1=\"42\" x2=\"300\" y2=\"248\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"300\" y=\"36\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#166534\">High Quality</text><text x=\"300\" y=\"266\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#991b1b\">Low Quality</text><text x=\"88\" y=\"149\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e40af\">Low Price</text><text x=\"512\" y=\"149\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#92400e\">High Price</text><circle cx=\"430\" cy=\"72\" r=\"18\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"430\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#92400e\">Luxury</text><circle cx=\"390\" cy=\"95\" r=\"16\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"390\" y=\"99\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#92400e\">Rival A</text><circle cx=\"175\" cy=\"205\" r=\"18\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"175\" y=\"209\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#991b1b\">Budget</text><circle cx=\"215\" cy=\"185\" r=\"15\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"215\" y=\"189\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#991b1b\">Rival B</text><circle cx=\"185\" cy=\"82\" r=\"24\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"185\" y=\"79\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#166534\">Market</text><text x=\"185\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#166534\">Gap</text><text x=\"440\" y=\"212\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#64748b\">Low Quality / High Price</text><text x=\"440\" y=\"226\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" font-style=\"italic\" fill=\"#94a3b8\">(Unsustainable 'Rip-off' Zone)</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Coca-Cola Mass Market Distribution",
+      "meta": "Coca-Cola · Mass Marketing",
+      "context": "Originally launched in 1886 as a medicinal tonic, Coca-Cola evolved into a global mass-market beverage selling 1.9 billion servings daily across supermarkets, vending machines, cinemas, restaurants, and e-commerce.",
+      "impact": "Universal availability and ATL branding unlock massive economies of scale, though evolving health preferences force portfolio adaptation (e.g., Coke Zero)."
+    },
+    {
+      "title": "Brand Slogans & Packaging Differentiation",
+      "meta": "Nike, BMW, Skittles, L'Oréal",
+      "context": "Iconic slogans ('Just Do It', 'The Ultimate Driving Machine', 'Taste the Rainbow', 'Because You're Worth It') paired with distinctive packaging reinforce instant brand recall.",
+      "impact": "Strengthens USP perception and reduces price elasticity of demand by shifting competition away from pure price."
+    }
+  ],
+  "examTips": [
+    "When drawing or analyzing a **Position Map (AO4)**, clearly label both axes with opposing extremes (e.g., High/Low Price, High/Low Quality) and identify where **market gaps** exist—while noting that gaps (like Low Quality / High Price) may reflect lack of demand rather than opportunity.",
+    "Use **DAMAS** (Differential, Actionable, Measurable, Accessible, Substantial) to evaluate whether a proposed market segment is commercially viable.",
+    "In **Niche vs. Mass Market** evaluations, weigh higher niche margins and lower initial competition against limited scale and vulnerability to large entrants."
+  ]
+}

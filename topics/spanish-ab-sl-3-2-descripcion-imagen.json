@@ -1,0 +1,125 @@
+{
+  "id": "spanish-ab-sl-3-2-descripcion-imagen",
+  "subject": "spanish-ab-sl",
+  "unitId": "spanish-ab-sl-unit-3-rutina-oral",
+  "order": 2,
+  "syllabusCode": "3.2",
+  "title": "Descripción de la Imagen y Presente Continuo",
+  "sourceFile": "gslides:16I5c59g3Zpqb-JWCIUHsFuM4dCB29vsx5x-B_niQ9KI",
+  "summary": "Topic 3.2 teaches the structured **IB Individual Oral (IO) photo description framework** — linking the image to an IB theme, naming and describing people in the foreground/background, forming the **present continuous** (**estar + gerundio**) for ongoing actions, and offering cultural context.",
+  "sections": [
+    {
+      "heading": "4-Step IB Photo Description Structure",
+      "bullets": [
+        "**Step 1 — Theme Link**: *En esta presentación hablaré sobre el área temática de [las identidades / las experiencias / ...] ya que la imagen está relacionada al tema de [la rutina diaria / la familia / ...].*",
+        "**Step 2 — Foreground & Identity**: *En el primer plano veo un hombre y una mujer / dos chicas, digamos que se llaman...* Then infer age & origin: *Yo diría que tiene... años. Pienso que son mexicanos y viven en Monterrey.*",
+        "**Step 3 — Physical Description & Ongoing Actions**: *Se ve que es de talla media, tiene el pelo...* Use **estar + gerundio** to describe what people are doing right now: *Pienso que la gente está hablando / comiendo / trabajando debido a que...*",
+        "**Step 4 — Cultural Context**: *Que yo sepa, la situación (no) es común en [país hispanohablante] ya que...*"
+      ],
+      "table": {
+        "headers": ["Phrase", "English Meaning", "Role in Presentation"],
+        "rows": [
+          ["*En el primer plano veo...*", "In the foreground I see...", "Anchor visual description"],
+          ["*Al fondo / A la izquierda / A la derecha*", "In the background / On the left / On the right", "Spatial organization"],
+          ["*Digamos que se llama(n)...*", "Let's say his/her/their name is...", "Natural storytelling"],
+          ["*Yo diría que... / Pienso que...*", "I would say that... / I think that...", "Speculation & inference"],
+          ["*Se ve que...*", "It can be seen that...", "Evidence-based observation"],
+          ["*Que yo sepa...*", "As far as I know...", "Cultural context opener"]
+        ]
+      }
+    },
+    {
+      "heading": "The Present Continuous (Estar + Gerundio)",
+      "bullets": [
+        "**Formation**: Conjugate **estar** (*estoy, estás, está, estamos, están*) + **gerundio** (drop *-ar/-er/-ir* and add **-ando** for *-ar* verbs, **-iendo** for *-er/-ir* verbs).",
+        "**Regular examples**: *hablar → hablando* (*Estoy hablando por teléfono*), *comer → comiendo* (*Está comiendo*), *escribir → escribiendo* (*Estoy escribiendo un correo*).",
+        "**Key irregulars (-yendo & stem-changers)**: *leer → leyendo*, *oír → oyendo*, *dormir → durmiendo* (*o→u*), *vestirse → vistiéndose* (*e→i*)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Presente continuo (estar + gerundio)",
+      "definition": "Tense describing actions happening right at the moment in a photo: *está trabajando*, *están desayunando*."
+    },
+    {
+      "term": "Primer plano / Al fondo",
+      "definition": "Spatial photography terms: *en el primer plano* (in the foreground) and *al fondo* (in the background)."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "IB Individual Oral: 4-Step Photo Description Blueprint",
+      "caption": "Structured template from Frank MacInnes's *Descripción de la imagen* presentation.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"240\" rx=\"10\" fill=\"#faf8f5\"/><rect x=\"16\" y=\"14\" width=\"568\" height=\"34\" rx=\"6\" fill=\"#2f4a6b\"/><text x=\"300\" y=\"36\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">Descripción de la Imagen: 4-Step IO Blueprint</text><rect x=\"20\" y=\"64\" width=\"130\" height=\"154\" rx=\"6\" fill=\"#ffffff\" stroke=\"#a64b3c\"/><text x=\"85\" y=\"86\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\" text-anchor=\"middle\">1. Tema</text><text x=\"30\" y=\"108\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">En esta presentación</text><text x=\"30\" y=\"124\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">hablaré sobre el área</text><text x=\"30\" y=\"140\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">temática de... ya que</text><text x=\"30\" y=\"156\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">está relacionada al</text><text x=\"30\" y=\"172\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">tema de...</text><rect x=\"163\" y=\"64\" width=\"130\" height=\"154\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2f4a6b\"/><text x=\"228\" y=\"86\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f4a6b\" text-anchor=\"middle\">2. Personas</text><text x=\"173\" y=\"108\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">En el primer plano</text><text x=\"173\" y=\"124\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">veo... digamos que</text><text x=\"173\" y=\"140\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">se llaman...</text><text x=\"173\" y=\"164\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#5c5853\">Yo diría que tiene...</text><text x=\"173\" y=\"180\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#5c5853\">Pienso que son...</text><rect x=\"306\" y=\"64\" width=\"130\" height=\"154\" rx=\"6\" fill=\"#ffffff\" stroke=\"#a64b3c\"/><text x=\"371\" y=\"86\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\" text-anchor=\"middle\">3. Acciones</text><text x=\"316\" y=\"108\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">Se ve que tiene el</text><text x=\"316\" y=\"124\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">pelo... y los ojos...</text><text x=\"316\" y=\"148\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#a64b3c\">estar + gerundio:</text><text x=\"316\" y=\"166\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">está hablando (-ando)</text><text x=\"316\" y=\"182\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">están comiendo (-iendo)</text><rect x=\"449\" y=\"64\" width=\"131\" height=\"154\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2f4a6b\"/><text x=\"514\" y=\"86\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f4a6b\" text-anchor=\"middle\">4. Cultura</text><text x=\"459\" y=\"108\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">Que yo sepa, la</text><text x=\"459\" y=\"124\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">situación (no) es</text><text x=\"459\" y=\"140\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">común en [país]</text><text x=\"459\" y=\"156\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#1e1e1e\">ya que...</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Model Opening for an IO Photo (Diego y Renata)",
+      "meta": "Slides: Rutina Diaria Oral Assessment Prep",
+      "context": "*En esta presentación hablaré sobre el área temática de las experiencias ya que la imagen está relacionada al tema de la rutina diaria. En el primer plano veo un hombre y una mujer, digamos que se llaman Diego y Renata. Yo diría que Diego tiene cuarenta y cinco años pero Renata es más joven y tiene treinta y nueve años.*",
+      "impact": "Hits all opening IO criteria in 30 seconds: theme link, foreground people, invented names, and speculative age comparison."
+    }
+  ],
+  "examTips": [
+    "**Speaking**: Never just list objects — use **estar + gerundio** (*están desayunando, está leyendo*) and speculation phrases (*Yo diría que..., Pienso que..., Que yo sepa...*).",
+    "**Writing**: When writing a diary or blog entry about a photo/event, distinguish habitual present (*siempre desayuno*) from ongoing action (*ahora estoy estudiando*).",
+    "**Reading**: Recognize *-ando / -iendo / -yendo* endings to understand what characters are doing at a specific moment in a narrative.",
+    "**Listening**: Listen for *estar + gerundio* to tell apart what someone is doing *right now* versus what they *usually* do."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "skill": "Writing",
+      "source": "Descripción de la Imagen (Present Continuous)",
+      "marks": 4,
+      "commandTerm": "Complete",
+      "prompt": "Form the present continuous (**estar + gerundio**) for each prompt:\n(a) Yo / estudiar español [1 mark]\n(b) Ellos / comer en el comedor [1 mark]\n(c) Tú / hablar por teléfono [1 mark]\n(d) Nosotros / escribir un correo electrónico [1 mark]",
+      "workedSolution": "(a) *Estoy estudiando español.*\n(b) *Están comiendo en el comedor.*\n(c) *Estás hablando por teléfono.*\n(d) *Estamos escribiendo un correo electrónico.*",
+      "markscheme": [
+        "[1] *Estoy estudiando*",
+        "[1] *Están comiendo*",
+        "[1] *Estás hablando*",
+        "[1] *Estamos escribiendo*"
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "skill": "Writing",
+      "source": "Rutina Diaria Presentación de Práctica (Cloze)",
+      "marks": 6,
+      "commandTerm": "Complete",
+      "prompt": "Fill in the 6 blanks in the IO presentation template:\n\"En esta (1) ______ hablaré sobre el área (2) ______ de las experiencias ya que la imagen (3) ______ relacionada al tema de la rutina diaria. En el (4) ______ plano veo un hombre y una mujer, digamos que se (5) ______ Diego y Renata. Yo (6) ______ que Diego tiene cuarenta y cinco años.\"",
+      "workedSolution": "(1) *presentación*  (2) *temática*  (3) *está*  (4) *primer*  (5) *llaman*  (6) *diría*",
+      "markscheme": [
+        "[1] *presentación*",
+        "[1] *temática*",
+        "[1] *está*",
+        "[1] *primer*",
+        "[1] *llaman*",
+        "[1] *diría*"
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "skill": "Speaking",
+      "source": "IB IO Photo Presentation Task",
+      "marks": 8,
+      "commandTerm": "Present",
+      "stimulus": "Photo stimulus: Two young women sitting at a café table in Santiago, Chile, with laptops, notebooks, and coffee cups. One is typing and the other is talking on the phone.",
+      "prompt": "Deliver a 60–90 second Spanish presentation following the 4-step IO framework (Theme link → Foreground people & physical description → Present continuous actions → Cultural connection).",
+      "workedSolution": "*En esta presentación hablaré sobre el área temática de las experiencias ya que la imagen está relacionada al tema de la rutina diaria y la vida estudiantil. En el primer plano veo dos chicas, digamos que se llaman Isabel y María. Las dos chicas son delgadas, tienen el pelo rubio y los ojos castaños. Yo diría que tienen diecinueve años, son chilenas y viven en Santiago. Se ve que están en una cafetería moderna. Isabel está escribiendo en su ordenador mientras María está hablando por teléfono. Que yo sepa, esta situación es muy común en Chile porque a los estudiantes universitarios les gusta estudiar y tomar café juntos por la tarde.*",
+      "markscheme": [
+        "[2] Theme link & structure: Clear opening linking to *las experiencias* / *la rutina diaria*.",
+        "[2] Physical & personal inference: *en el primer plano*, *digamos que*, *yo diría que*, accurate *tener* / *ser* agreement.",
+        "[2] Present continuous: Accurate use of *está escribiendo*, *está hablando*.",
+        "[2] Cultural connection: *Que yo sepa...* with reasoned explanation (*porque...*)."
+      ]
+    }
+  ]
+}

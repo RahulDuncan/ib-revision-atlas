@@ -1,0 +1,134 @@
+{
+  "id": "math-ai-hl-3-03-inverse-functions",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-3-functions",
+  "order": 3,
+  "syllabusCode": "3.03",
+  "title": "Inverse Functions Review",
+  "sourceFile": "gslides:14NLREr2ogYZw6SQsC_j2IWY6-FSV82SpIc95cImUVv4",
+  "summary": "An inverse function $f^{-1}$ reverses the mapping of $f$, undoing every operation in reverse order. A function possesses an inverse function if and only if it is one-to-one (passing the horizontal line test), which often requires restricting the domain of many-to-one polynomials. Graphically, $y = f^{-1}(x)$ is the reflection of $y = f(x)$ across the line $y = x$, swapping the domain and range.",
+  "sections": [
+    {
+      "heading": "1. One-to-One Functions & the Horizontal Line Test",
+      "bullets": [
+        "**One-to-One (Injective) Function**: Every input $x$ produces a unique output $y$, and no two distinct inputs share the same output ($f(a) = f(b) \\implies a = b$).",
+        "**Horizontal Line Test (HLT)**: A function $f$ has an inverse function $f^{-1}$ if and only if every horizontal line $y = k$ intersects the graph of $f$ **at most once**.",
+        "**Restricting the Domain**: Many-to-one functions (such as quadratics $y = x^2$ or quartics) fail the HLT on $\\mathbb{R}$. To define an inverse, restrict the domain to an interval on which $f$ is **strictly monotonic** (strictly increasing or strictly decreasing, bounded by local extrema)."
+      ]
+    },
+    {
+      "heading": "2. Algebraic Steps & Key Properties of Inverses",
+      "bullets": [
+        "**Three-Step Algebraic Method**: (1) Replace $f(x)$ with $y$; (2) Swap $x$ and $y$; (3) Solve for $y$ and rewrite as $f^{-1}(x)$.",
+        "**Formal Verification**: Two functions $f$ and $g$ are inverses if and only if $f(g(x)) = x$ for all $x \\in \\text{Dom}(g)$ AND $g(f(x)) = x$ for all $x \\in \\text{Dom}(f)$.",
+        "**Domain–Range Swap**: $\\text{Dom}(f^{-1}) = \\text{Range}(f)$ and $\\text{Range}(f^{-1}) = \\text{Dom}(f)$.",
+        "**Graphical Reflection**: The graph of $y = f^{-1}(x)$ is the reflection of $y = f(x)$ across the line $y = x$. If $(a, b)$ lies on $f$, then $(b, a)$ lies on $f^{-1}$. Any intersection of $f$ and $f^{-1}$ typically lies on $y = x$."
+      ],
+      "table": {
+        "headers": ["Property", "Original Function $f$", "Inverse Function $f^{-1}$"],
+        "rows": [
+          ["Point Coordinates", "$(a, b)$", "$(b, a)$"],
+          ["Domain", "$\\text{Dom}(f)$", "$\\text{Range}(f)$"],
+          ["Range", "$\\text{Range}(f)$", "$\\text{Dom}(f)$"],
+          ["Asymptotes", "Vertical $x = h$, Horizontal $y = k$", "Horizontal $y = h$, Vertical $x = k$"],
+          ["Evaluating $f^{-1}(k)$", "Solve $f(x) = k$ for $x$", "Direct output $f^{-1}(k) = x$"]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "One-to-One Function",
+      "definition": "A function in which each output value corresponds to at most one input value, passing the horizontal line test."
+    },
+    {
+      "term": "Inverse Function",
+      "definition": "A function f^(-1) that reverses the mapping of f, satisfying both f(f^(-1)(x)) = x and f^(-1)(f(x)) = x.",
+      "formula": "(f \\circ f^{-1})(x) = (f^{-1} \\circ f)(x) = x"
+    },
+    {
+      "term": "Horizontal Line Test",
+      "definition": "A graphical test stating that a function f has an inverse function if and only if no horizontal line intersects the graph of f more than once."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Reflection of y = f(x) Across y = x",
+      "caption": "Every point (a, b) on f(x) = 0.5x^2 + 1 (x >= 0) reflects across y = x to (b, a) on f^(-1)(x) = sqrt(2(x - 1)), swapping domain [0, inf) and range [1, inf).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Inverse Function as Reflection Across y = x</text><line x1=\"80\" y1=\"260\" x2=\"490\" y2=\"260\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"40\" x2=\"140\" y2=\"295\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"496,260 486,256 486,264\" fill=\"#0f172a\"/><polygon points=\"140,34 136,44 144,44\" fill=\"#0f172a\"/><text x=\"502\" y=\"264\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">x</text><text x=\"148\" y=\"42\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">y</text><text x=\"126\" y=\"275\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">0</text><line x1=\"105\" y1=\"295\" x2=\"365\" y2=\"35\" stroke=\"#64748b\" stroke-width=\"1.8\" stroke-dasharray=\"6,4\"/><text x=\"370\" y=\"48\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">y = x</text><path d=\"M 140 225 Q 200 220 250 110 T 275 45\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><path d=\"M 175 260 Q 180 200 290 150 T 385 125\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><circle cx=\"140\" cy=\"225\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"175\" cy=\"260\" r=\"4.5\" fill=\"#dc2626\"/><circle cx=\"210\" cy=\"155\" r=\"4.5\" fill=\"#2563eb\"/><circle cx=\"245\" cy=\"190\" r=\"4.5\" fill=\"#dc2626\"/><line x1=\"210\" y1=\"155\" x2=\"245\" y2=\"190\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"102\" y=\"222\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e40af\">(0, 1)</text><text x=\"162\" y=\"278\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#991b1b\">(1, 0)</text><text x=\"165\" y=\"148\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">(a, b)</text><text x=\"252\" y=\"196\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#991b1b\">(b, a)</text><text x=\"282\" y=\"65\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">f(x) = 0.5x² + 1 (x ≥ 0)</text><text x=\"390\" y=\"130\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">f⁻¹(x)</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Evaluating f^(-1)(k) Without Finding f^(-1)(x)",
+      "meta": "Exam Shortcut · Review Q7 & Q8",
+      "context": "Given $f(x) = 4 - \\frac{12}{5x + 9}$, find $f^{-1}(2)$.",
+      "impact": "Instead of inverting the entire rational function, set $f(x) = 2$: $4 - \\frac{12}{5x+9} = 2 \\implies \\frac{12}{5x+9} = 2 \\implies 5x + 9 = 6 \\implies x = -\\frac{3}{5}$. Thus $f^{-1}(2) = -0.6$."
+    },
+    {
+      "title": "GDC Workflow: Sketching Inverse & Finding Domain Restrictions",
+      "meta": "TI-84+ CE / TI-Nspire CX II",
+      "context": "For a quartic $f(x) = 2x^4 - 2x^3 - 4x^2 + x + 1$, you need restricted domains where $f$ is one-to-one.",
+      "impact": "Graph $Y_1 = f(X)$ and use `2nd` -> `CALC` -> `3: minimum` / `4: maximum` to locate turning points $(-0.89, -0.96)$, $(-0.12, 1.06)$, and $(1.26, -0.99)$. Any single monotonic branch (e.g., $x \\geq 1.26$ or $-0.12 \\leq x \\leq 1.26$) passes the HLT. On TI-84+, `2nd` -> `DRAW` -> `8: DrawInv Y1` visualizes $f^{-1}$."
+    }
+  ],
+  "examTips": [
+    "Remember that $f^{-1}(x)$ is **not** the reciprocal $\\frac{1}{f(x)}$! It is the inverse mapping.",
+    "Always state the domain of $f^{-1}(x)$ when $f$ has a restricted domain or asymptote—specifically, $\\text{Dom}(f^{-1}) = \\text{Range}(f)$.",
+    "When asked to find $f^{-1}(c)$ for a specific constant $c$, solving $f(x) = c$ is almost always faster and less error-prone than deriving the full formula for $f^{-1}(x)$."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "Functions and Lines Review (Q7)",
+      "marks": 6,
+      "commandTerm": "Find",
+      "prompt": "The function $f$ is defined by $f(x) = 54x - 13$, for $-2 < x < 20$.\n(a) Find $f\\left(\\frac{5}{2}\\right)$. [1 mark]\n(b) Find the range of $f$. [2 marks]\n(c) Find the value of $f^{-1}(122)$. [2 marks]\n(d) Write down the range of $f^{-1}$. [1 mark]",
+      "workedSolution": "**(a)** $f\\left(\\frac{5}{2}\\right) = 54(2.5) - 13 = 135 - 13 = 122$.\n\n**(b)** Since $f$ is strictly increasing linear:\n- $f(-2) = 54(-2) - 13 = -121$\n- $f(20) = 54(20) - 13 = 1067$\nRange of $f$: $-121 < y < 1067$.\n\n**(c)** From part (a), $f(2.5) = 122$, so $f^{-1}(122) = 2.5$ (or $\\frac{5}{2}$).\n\n**(d)** The range of $f^{-1}$ equals the domain of $f$: $-2 < y < 20$.",
+      "markscheme": [
+        "(A1) $122$.",
+        "(M1) Evaluating endpoints $f(-2) = -121$ and $f(20) = 1067$.",
+        "(A1) $-121 < y < 1067$ (strict inequalities).",
+        "(M1) Setting $54x - 13 = 122$ or using part (a).",
+        "(A1) $2.5$ (or $\\frac{5}{2}$).",
+        "(A1) $-2 < y < 20$."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "Functions and Lines Review (Q8)",
+      "marks": 5,
+      "commandTerm": "Find",
+      "prompt": "A function is defined by $f(x) = 4 - \\frac{12}{5x + 9}$, for $x \\in \\mathbb{R},\\; x \\neq a$.\n(a) Write down the value of $a$. [1 mark]\n(b) Find the range of $f$. [2 marks]\n(c) Find the value of $f^{-1}(2)$. [2 marks]",
+      "workedSolution": "**(a)** Set the denominator to zero: $5x + 9 = 0 \\implies a = -\\frac{9}{5} = -1.8$.\n\n**(b)** Since $\\frac{12}{5x + 9}$ can take any non-zero real value, $f(x)$ can take any real value except $4$ (horizontal asymptote $y = 4$).\nRange: $y \\in \\mathbb{R},\\; y \\neq 4$.\n\n**(c)** Set $f(x) = 2$:\n$$4 - \\frac{12}{5x + 9} = 2 \\implies \\frac{12}{5x + 9} = 2 \\implies 5x + 9 = 6 \\implies 5x = -3 \\implies x = -\\frac{3}{5} = -0.6$$\nThus $f^{-1}(2) = -0.6$.",
+      "markscheme": [
+        "(A1) $a = -\\frac{9}{5}$ (or $-1.8$).",
+        "(M1) Identifying horizontal asymptote $y = 4$.",
+        "(A1) $y \\in \\mathbb{R},\\; y \\neq 4$.",
+        "(M1) Equating $4 - \\frac{12}{5x+9} = 2$.",
+        "(A1) $-0.6$ (or $-\\frac{3}{5}$)."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "Functions and Lines Review (Q14)",
+      "marks": 9,
+      "commandTerm": "Explain",
+      "prompt": "Let $f(x) = 2x^4 - 2x^3 - 4x^2 + x + 1$, where $x \\in \\mathbb{R}$.\n(a) Solve the inequality $f(x) < 0$. [3 marks]\n(b) For the graph of $f$, find the coordinates of:\n  (i) the local maximum point; [1 mark]\n  (ii) the local minimum points. [2 marks]\n(c) Write down two possible restricted domains of $f$ for which $f$ has an inverse function, and explain why the domain must be restricted. [3 marks]",
+      "workedSolution": "**(a)** Using GDC to find the roots of $f(x) = 0$: $x \\approx -1.19,\\; -0.270,\\; 1,\\; 1.46$.\nSince $f(x)$ opens upward ($2x^4 > 0$), $f(x) < 0$ between the pairs of roots:\n$$-1.19 < x < -0.270 \\quad \\text{or} \\quad 1 < x < 1.46$$\n\n**(b)** Using GDC extremum finder:\n(i) Local maximum: $(-0.122, 1.06)$.\n(ii) Local minima: $(-0.888, -0.959)$ and $(1.26, -0.989)$.\n\n**(c)** On $\\mathbb{R}$, $f$ is a **many-to-one** function and fails the **horizontal line test**, so an inverse function does not exist unless the domain is restricted to an interval where $f$ is **one-to-one (strictly monotonic)**.\nPossible restricted domains include $x \\geq 1.26$, $x \\leq -0.888$, or $-0.122 \\leq x \\leq 1.26$.",
+      "markscheme": [
+        "(M1) Finding roots via GDC: $-1.19, -0.270, 1, 1.46$.",
+        "(A1) $-1.19 < x < -0.270$.",
+        "(A1) $1 < x < 1.46$.",
+        "(A1) Local max $(-0.12, 1.06)$ (accept 3 s.f.).",
+        "(A1)(A1) Local minima $(-0.89, -0.96)$ and $(1.26, -0.99)$.",
+        "(R1) Explanation: $f$ is many-to-one / fails horizontal line test and must be restricted to a monotonic (one-to-one) interval.",
+        "(A1)(A1) Any two valid monotonic intervals (e.g., $x \\geq 1.26$ and $x \\leq -0.89$)."
+      ]
+    }
+  ]
+}

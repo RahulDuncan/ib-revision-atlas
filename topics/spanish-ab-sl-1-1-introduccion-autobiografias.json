@@ -1,0 +1,206 @@
+{
+  "id": "spanish-ab-sl-1-1-introduccion-autobiografias",
+  "subject": "spanish-ab-sl",
+  "unitId": "spanish-ab-sl-unit-1-identidades",
+  "order": 1,
+  "syllabusCode": "1.1",
+  "title": "Introducción al Curso y Autobiografías",
+  "sourceFile": "gslides:1jc1eOE0XNDIbEtcvp6nTYlQTZuGkvyyAnMhJ6iT_q4I",
+  "summary": "Topic 1.1 establishes the foundational building blocks of IB Spanish Ab Initio SL under the **Identidades** theme: greetings and emotional states with **estar**, personal introductions (**llamarse**, **ser**, **tener**, **vivir**), numbers 1–31, months and birthdays, nationalities, and interrogative words used to write and comprehend short personal autobiographies.",
+  "sections": [
+    {
+      "heading": "Greetings, Feelings & Causal Connectors",
+      "bullets": [
+        "**Basic greetings & farewells**: *¡Hola!*, *Buenos días* (morning), *Buenas tardes* (afternoon), *Buenas noches* (evening/night), *¿Qué tal?* / *¿Cómo estás?* (How are you?).",
+        "**Expressing feelings with estar**: Always use **estar** (not *ser*) for temporary moods and states. Adjectives must agree in gender with the speaker: *estoy cansado/a*, *contento/a*, *estresado/a*, *entusiasmado/a*, *enfermo/a*, *nervioso/a*, *asustado/a*, *irritado/a*.",
+        "**Upgrading answers with causal connectors**: In IB Writing and Speaking, avoid one-word answers. Connect your mood to a reason using **porque** (because), **ya que** (since), **dado que** (given that), or contrast with **aunque** (although): *Estoy fenomenal ya que estoy entusiasmado; estoy bien aunque estoy cansado.*"
+      ],
+      "table": {
+        "headers": [
+          "Question / Prompt",
+          "Response Pattern",
+          "Example"
+        ],
+        "rows": [
+          [
+            "*¿Cómo estás? / ¿Qué tal?*",
+            "*Estoy [estado] porque / ya que / dado que...*",
+            "*Estoy muy bien dado que estoy feliz.*"
+          ],
+          [
+            "*¿Cómo te llamas?*",
+            "*Me llamo [nombre].*",
+            "*Me llamo Sofía.*"
+          ],
+          [
+            "*¿Cómo se escribe?*",
+            "*Se escribe [letras].*",
+            "*Se escribe S-O-F-Í-A.*"
+          ],
+          [
+            "*¿Cuántos años tienes?*",
+            "*Tengo [número] años.* (uses **tener**, not *ser*)",
+            "*Tengo dieciséis años.*"
+          ],
+          [
+            "*¿Cuándo es tu cumpleaños?*",
+            "*Mi cumpleaños es el [número] de [mes].*",
+            "*Mi cumpleaños es el siete de abril.*"
+          ],
+          [
+            "*¿De dónde eres?*",
+            "*Soy [nacionalidad]. Soy de [ciudad/país].*",
+            "*Soy española, soy de Madrid.*"
+          ],
+          [
+            "*¿Dónde vives?*",
+            "*Vivo en [ciudad/país].*",
+            "*Vivo en Manila.*"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Numbers (1–31), Months & Dates",
+      "bullets": [
+        "**Months are lowercase in Spanish**: *enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre*.",
+        "**Date formula**: *el [cardinal number] de [month]* — never use ordinal numbers like *séptimo* for dates (exception: *el primero de...* is sometimes heard, though *el uno de...* is standard). E.g., *el veinticuatro de junio*, *el dos de febrero*.",
+        "**Key spelling traps (1–31)**: *dieciséis* (accent), *veintidós / veintitrés / veintiséis* (single word with accent for 21–29), *treinta y uno* (three words from 31 onward)."
+      ],
+      "table": {
+        "headers": [
+          "Range",
+          "Spanish Forms",
+          "Accent / Spelling Rule"
+        ],
+        "rows": [
+          [
+            "1–10",
+            "*uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez*",
+            "No accents"
+          ],
+          [
+            "11–15",
+            "*once, doce, trece, catorce, quince*",
+            "Irregular stems; end in *-ce* except *catorce*"
+          ],
+          [
+            "16–19",
+            "*dieciséis, diecisiete, dieciocho, diecinueve*",
+            "*dieciséis* carries an accent on *-séis*"
+          ],
+          [
+            "20–29",
+            "*veinte, veintiuno, veintidós, veintitrés, veinticuatro, veinticinco, veintiséis, veintisiete, veintiocho, veintinueve*",
+            "Written as **one word** (*veinti-*); 22, 23, 26 need accents"
+          ],
+          [
+            "30–31",
+            "*treinta, treinta y uno*",
+            "Written as separate words with *y*"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Core Autobiography Verbs & Nationalities",
+      "bullets": [
+        "**Present-tense Big Four**: **llamarse** (*me llamo, te llamas, se llama*), **ser** (*soy, eres, es*), **tener** (*tengo, tienes, tiene*), and **vivir** (*vivo, vives, vive*).",
+        "**Nationalities are lowercase and agree in gender**: *argentino/a, colombiano/a, español/a, mexicano/a, chileno/a, venezolano/a, peruano/a, filipino/a*. Notice *español* adds *-a* for feminine (*española*), while *estadounidense* and *canadiense* stay the same for masculine and feminine.",
+        "**Profession without article**: After *ser*, omit *un/una* for unmodified professions: *Soy cantante* (I am a singer), *Soy futbolista*, *Soy estudiante*. Include *un/una* only when modified by an adjective: *Soy una cantante muy famosa.*"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Palabras interrogativas",
+      "definition": "Question words that always carry a written accent mark when asking direct or indirect questions: *¿Cómo?* (How), *¿Cuántos/as?* (How many), *¿Cuándo?* (When), *¿Dónde?* (Where), *¿De dónde?* (From where), *¿Qué?* (What), *¿Quién?* (Who)."
+    },
+    {
+      "term": "Verbo reflexivo (llamarse)",
+      "definition": "Literally 'to call oneself'. Uses reflexive pronouns *me / te / se / nos / os / se* before the conjugated verb: *Me llamo Carlos*."
+    },
+    {
+      "term": "Tener + años",
+      "definition": "Spanish expresses age with **tener** ('to have') rather than *ser*: *Tengo quince años* (never *Soy quince años*)."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Autobiography Blueprint & IB Paper 1 Text-Type Checklist",
+      "caption": "Essential elements for writing a complete personal introduction or short autobiography in IB Spanish Ab Initio.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"260\" rx=\"10\" fill=\"#faf8f5\"/><rect x=\"16\" y=\"16\" width=\"568\" height=\"40\" rx=\"6\" fill=\"#a64b3c\"/><text x=\"300\" y=\"41\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">Autobiografía: 6 Essential Building Blocks</text><rect x=\"20\" y=\"72\" width=\"176\" height=\"76\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"32\" y=\"94\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\">1. Saludo y Estado</text><text x=\"32\" y=\"114\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\">¡Hola! Estoy bien</text><text x=\"32\" y=\"132\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">ya que estoy feliz.</text><rect x=\"212\" y=\"72\" width=\"176\" height=\"76\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"224\" y=\"94\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\">2. Nombre y Edad</text><text x=\"224\" y=\"114\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\">Me llamo... y tengo</text><text x=\"224\" y=\"132\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">dieciséis años.</text><rect x=\"404\" y=\"72\" width=\"176\" height=\"76\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"416\" y=\"94\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\">3. Cumpleaños</text><text x=\"416\" y=\"114\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\">Mi cumpleaños es el</text><text x=\"416\" y=\"132\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">siete de abril.</text><rect x=\"20\" y=\"164\" width=\"176\" height=\"76\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"32\" y=\"186\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\">4. Origen (Ser)</text><text x=\"32\" y=\"206\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\">Soy mexicano/a y</text><text x=\"32\" y=\"224\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">soy de Guadalajara.</text><rect x=\"212\" y=\"164\" width=\"176\" height=\"76\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"224\" y=\"186\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\">5. Residencia (Vivir)</text><text x=\"224\" y=\"206\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\">Pero vivo en Manila,</text><text x=\"224\" y=\"224\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">Filipinas.</text><rect x=\"404\" y=\"164\" width=\"176\" height=\"76\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"416\" y=\"186\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\">6. Profesión / Estudio</text><text x=\"416\" y=\"206\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\">Soy estudiante de</text><text x=\"416\" y=\"224\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">Bachillerato Internacional.</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Celebrity Autobiography Model: Rosalía",
+      "meta": "Doc: Autobiografías",
+      "context": "*¡Hola! ¿Qué tal? Me llamo Rosalía, soy cantante de flamenco, soy española y tengo veintiséis años y mi cumpleaños es el veinticinco de septiembre. Soy de Barcelona pero vivo en Madrid, en el centro de España.*",
+      "impact": "Demonstrates the exact IB Ab Initio autobiography sequence: greeting → name → profession (no article) → nationality (feminine *-a*) → age (*tengo*) → birthday (*el... de...*) → hometown (*soy de*) → current residence (*vivo en*)."
+    },
+    {
+      "title": "Distinguishing Origin vs. Residence",
+      "meta": "Doc: Autobiografías (Leo Messi)",
+      "context": "*Me llamo Leo Messi, soy argentino y soy de Rosario pero vivo en Miami.*",
+      "impact": "Uses **soy de** for birthplace/hometown and **vivo en** for current city of residence, linked cleanly with **pero** (but)."
+    }
+  ],
+  "examTips": [
+    "**Writing**: Never capitalize Spanish months (*abril*) or nationalities (*española*), and never translate 'I am 16' with *soy* — always use **tengo**.",
+    "**Reading**: Watch for the contrast between *soy de [ciudad natal]* (hometown) and *vivo en [ciudad actual]* (current residence), which is frequently tested in multiple-choice questions.",
+    "**Speaking**: Answer *¿Cómo estás?* with a reason connector (*porque*, *ya que*, *dado que*) plus a contrast (*aunque*) to show immediate grammatical range.",
+    "**Listening**: Pay close attention to numbers 11–31 (e.g., *dieciséis* vs. *sesenta*, *catorce* vs. *cuarenta*) when speakers state ages and birthdays."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "skill": "Reading",
+      "source": "Autobiografías Class Worksheet",
+      "marks": 4,
+      "commandTerm": "Identify",
+      "stimulus": "*¡Hola! Buenas tardes. Me llamo Shakira, soy colombiana y soy de Barranquilla. Tengo cuarenta y ocho años y mi cumpleaños es el dos de febrero. Vivo en Barcelona, España y soy una cantante muy famosa.*",
+      "prompt": "Answer the following questions in English based on the text:\n(a) What is Shakira's nationality? [1 mark]\n(b) What is her hometown? [1 mark]\n(c) When is her birthday? [1 mark]\n(d) Where does she currently live? [1 mark]",
+      "workedSolution": "(a) Colombian.\n(b) Barranquilla.\n(c) February 2 (2nd of February).\n(d) Barcelona, Spain.",
+      "markscheme": [
+        "[1] Colombian (from *soy colombiana*).",
+        "[1] Barranquilla (from *soy de Barranquilla*).",
+        "[1] 2 February / February 2nd (from *el dos de febrero*).",
+        "[1] Barcelona, Spain (from *Vivo en Barcelona, España*)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "skill": "Writing",
+      "source": "Unidad 1 Autobiography Prompt",
+      "marks": 6,
+      "commandTerm": "Write",
+      "prompt": "Write a short personal profile (45–60 words) for a Spanish-speaking exchange forum. Include: a greeting, how you feel today with a reason, your name, age, birthday, nationality/hometown, and where you live now.",
+      "workedSolution": "*¡Hola! Buenos días. Hoy estoy muy bien ya que estoy entusiasmado, aunque estoy un poco cansado. Me llamo Rahul y tengo dieciséis años. Mi cumpleaños es el quince de agosto. Soy filipino y soy de Manila, donde vivo ahora con mi familia. Soy estudiante en el colegio internacional. ¡Mucho gusto!*",
+      "markscheme": [
+        "[2] Language: Correct use of *estar* + mood with gender agreement, *llamarse*, *tener + años*, *ser de*, and *vivir en*.",
+        "[3] Message: All required details included (greeting, mood + reason, name, age, birthday in *el [num] de [mes]* format, nationality/origin, current residence).",
+        "[1] Format & Connectors: Natural forum introduction tone using connectors such as *ya que* and *aunque*."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "skill": "Reading",
+      "source": "IB Reading Practice (Autobiografías)",
+      "marks": 5,
+      "commandTerm": "Identify",
+      "stimulus": "*¡Hola! Me llamo Camila, tengo dieciséis años y soy colombiana, de Medellín, aunque ahora vivo en Madrid con mis tíos porque estudio en un colegio internacional. Hoy estoy un poco nerviosa ya que tengo un examen de matemáticas, pero normalmente estoy muy contenta aquí. Mi cumpleaños es el veintidós de noviembre.*",
+      "prompt": "Answer in English based on Camila's profile:\n1. What is Camila's nationality and where was she born? [2]\n2. Where does she live now and why? [2]\n3. When is her birthday? [1]",
+      "workedSolution": "1. Colombian; born in Medellín.\n2. She lives in Madrid (with her aunt and uncle) because she studies at an international school.\n3. November 22 (*el veintidós de noviembre*).",
+      "markscheme": [
+        "[2] Colombian (*colombiana*); Medellín (*de Medellín*).",
+        "[2] Madrid (*vivo en Madrid*); because she studies at an international school.",
+        "[1] 22 November (*veintidós de noviembre*)."
+      ]
+    }
+  ]
+}

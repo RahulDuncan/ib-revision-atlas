@@ -1,0 +1,391 @@
+{
+  "unitId": "math-ai-hl-unit-4-exp-log",
+  "subject": "math-ai-hl",
+  "title": "Unit 4: Exponential, Log & Logistic Models — Practice Question Bank",
+  "description": "16 IB Math AI HL exam-style questions covering 4.01–4.07.",
+  "questions": [
+    {
+      "number": 1,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Simplify and Solve",
+      "topicsCovered": [
+        "4.01 Exponent Rules Review",
+        "4.03 Logarithm Rules"
+      ],
+      "prompt": "(a) Simplify $\\frac{27^{2/3} \\cdot 9^{-1/2}}{3^{-2}}$ without using a calculator. [2]\n(b) Solve the equation $5^{2x - 1} = 3^{x + 2}$, giving your answer in exact logarithmic form and to $3$ significant figures. [4]",
+      "markscheme": [
+        "**Part (a) [2 marks]**: (M1) Converting all terms to base $3$: $\\frac{(3^3)^{2/3} \\cdot (3^2)^{-1/2}}{3^{-2}} = \\frac{3^2 \\cdot 3^{-1}}{3^{-2}}$. (A1) $3^{2 - 1 - (-2)} = 3^3 = 27$.",
+        "**Part (b) [4 marks]**: (M1) Taking $\\ln$ of both sides: $(2x - 1)\\ln 5 = (x + 2)\\ln 3$. (M1) Expanding and collecting $x$-terms: $x(2\\ln 5 - \\ln 3) = 2\\ln 3 + \\ln 5$. (A1) Exact form $x = \\frac{2\\ln 3 + \\ln 5}{2\\ln 5 - \\ln 3}$ (or $\\frac{\\ln 45}{\\ln(25/3)}$). (A1) $x \\approx 1.80$ (3 s.f.)."
+      ],
+      "modelAnswer": "**(a)** Rewrite each factor as a power of $3$:\n$$\\frac{27^{2/3} \\cdot 9^{-1/2}}{3^{-2}} = \\frac{(3^3)^{2/3} \\cdot (3^2)^{-1/2}}{3^{-2}} = \\frac{3^2 \\cdot 3^{-1}}{3^{-2}} = 3^{2 - 1 - (-2)} = 3^3 = 27$$\n\n**(b)** Take the natural logarithm of both sides and apply the power law:\n$$(2x - 1)\\ln 5 = (x + 2)\\ln 3$$\nExpand both sides:\n$$2x\\ln 5 - \\ln 5 = x\\ln 3 + 2\\ln 3$$\nGroup $x$-terms on the left and constants on the right:\n$$x(2\\ln 5 - \\ln 3) = 2\\ln 3 + \\ln 5$$\n$$x = \\frac{2\\ln 3 + \\ln 5}{2\\ln 5 - \\ln 3} = \\frac{\\ln 45}{\\ln(25/3)} \\approx 1.80$$"
+    },
+    {
+      "number": 2,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "4.02 Exponential Models and Regressions",
+        "4.03 Logarithm Rules"
+      ],
+      "prompt": "A ceramic kiln cools in a $24^\\circ\\text{C}$ studio according to $T(t) = a \\cdot e^{-kt} + 24$, where $T$ is the kiln temperature in $^\\circ\\text{C}$ and $t$ is time in minutes after the power is switched off. At $t = 0$, the kiln is at $224^\\circ\\text{C}$, and after $15$ minutes it cools to $124^\\circ\\text{C}$.\n(a) State the value of $a$. [1]\n(b) Find the exact value of $k$ and write it to $3$ significant figures. [3]\n(c) Determine how many minutes it takes for the kiln to cool to $40^\\circ\\text{C}$. [2]",
+      "markscheme": [
+        "**Part (a) [1 mark]**: (A1) $T(0) = a + 24 = 224 \\implies a = 200$.",
+        "**Part (b) [3 marks]**: (M1) Substituting $t = 15, T = 124$: $200 e^{-15k} + 24 = 124 \\implies e^{-15k} = 0.5$. (M1) Taking $\\ln$: $-15k = \\ln(0.5)$. (A1) $k = \\frac{\\ln 2}{15} \\approx 0.0462$.",
+        "**Part (c) [2 marks]**: (M1) Setting $200 e^{-kt} + 24 = 40 \\implies e^{-kt} = \\frac{16}{200} = 0.08$. (A1) $t = \\frac{-\\ln(0.08)}{0.04621} \\approx 54.7\\text{ minutes}$."
+      ],
+      "modelAnswer": "**(a)** At $t = 0$, $200 + 24 = 224$, so $a = 200$.\n\n**(b)** Substitute $t = 15$ and $T = 124$:\n$$200 e^{-15k} + 24 = 124 \\implies 200 e^{-15k} = 100 \\implies e^{-15k} = 0.5$$\n$$-15k = \\ln(0.5) = -\\ln 2 \\implies k = \\frac{\\ln 2}{15} \\approx 0.0462\\text{ min}^{-1}$$\n\n**(c)** Set $T(t) = 40$:\n$$200 e^{-kt} + 24 = 40 \\implies 200 e^{-kt} = 16 \\implies e^{-kt} = 0.08$$\n$$t = \\frac{-\\ln(0.08)}{\\ln(2)/15} \\approx 54.7\\text{ minutes}$$"
+    },
+    {
+      "number": 3,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find and Calculate",
+      "topicsCovered": [
+        "4.04 Logarithm Models"
+      ],
+      "prompt": "The maximum charge capacity $C$ (as a percentage of original capacity) of a smartphone battery $t$ months after purchase is modelled by $C(t) = 85 - 18\\ln(t + 1)$ for $0 \\le t \\le 24$.\n(a) Find the battery's capacity after $6$ months. [2]\n(b) State the vertical asymptote of the mathematical function $C(t)$. [1]\n(c) Calculate the number of months until the battery capacity drops to $50\\%$. [3]",
+      "markscheme": [
+        "**Part (a) [2 marks]**: (M1) Substituting $t = 6$ into $85 - 18\\ln(7)$. (A1) $50.0\\%$ (accept $50\\%$ or $49.97\\%$).",
+        "**Part (b) [1 mark]**: (A1) $t = -1$.",
+        "**Part (c) [3 marks]**: (M1) Setting $85 - 18\\ln(t + 1) = 50 \\implies \\ln(t + 1) = \\frac{35}{18}$. (M1) $t + 1 = e^{35/18}$. (A1) $t = 5.99\\text{ months}$."
+      ],
+      "modelAnswer": "**(a)** Substitute $t = 6$:\n$$C(6) = 85 - 18\\ln(6 + 1) = 85 - 18\\ln(7) \\approx 50.0\\%$$\n\n**(b)** The argument $t + 1$ equals zero at $t = -1$, so the vertical asymptote is $t = -1$.\n\n**(c)** Set $C(t) = 50$:\n$$85 - 18\\ln(t + 1) = 50 \\implies 18\\ln(t + 1) = 35 \\implies \\ln(t + 1) = \\frac{35}{18}$$\n$$t + 1 = e^{35/18} \\approx 6.990 \\implies t \\approx 5.99\\text{ months}$$"
+    },
+    {
+      "number": 4,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Find and Interpret",
+      "topicsCovered": [
+        "4.05 Log-Log Graphs (Power Law Linearization)"
+      ],
+      "prompt": "In a hydraulics lab, a log-log plot of $\\log_{10}(P)$ against $\\log_{10}(L)$ is linear with equation $\\log_{10}(P) = 1.50\\log_{10}(L) + 0.30103$, where $P$ is power (W) and $L$ is turbine blade length (m).\n(a) Express $P$ in the form $P = a \\cdot L^n$, giving $a$ and $n$ to $3$ significant figures. [3]\n(b) Calculate $P$ when $L = 16\\text{ m}$. [1]\n(c) Find the percentage increase in $P$ when $L$ increases by $1\\%$. [2]",
+      "markscheme": [
+        "**Part (a) [3 marks]**: (M1) Exponentiating base $10$: $P = 10^{0.30103} L^{1.50}$. (A1) $a = 2.00$ and (A1) $n = 1.50$.",
+        "**Part (b) [1 mark]**: (A1) $P(16) = 2.00(16)^{1.50} = 128\\text{ W}$.",
+        "**Part (c) [2 marks]**: (M1) Computing $(1.01^{1.50} - 1) \\times 100\\%$. (A1) $1.50\\%$ increase."
+      ],
+      "modelAnswer": "**(a)** Exponentiate both sides with base $10$:\n$$P = 10^{0.30103} \\cdot L^{1.50} \\approx 2.00 L^{1.50}$$\n\n**(b)** Substitute $L = 16$:\n$$P(16) = 2.00(16)^{1.50} = 2.00(64) = 128\\text{ W}$$\n\n**(c)** Multiplying $L$ by $1.01$ multiplies $P$ by $1.01^{1.50} \\approx 1.01504$, which is a **$1.50\\%$** increase."
+    },
+    {
+      "number": 5,
+      "paper": "Paper 2",
+      "marks": 10,
+      "commandTerm": "Solve",
+      "topicsCovered": [
+        "4.01 Exponent Rules Review",
+        "4.03 Logarithm Rules"
+      ],
+      "prompt": "Solve each equation algebraically, showing all working and domain checks:\n(a) $2e^{2x} - 7e^x + 3 = 0$ [5]\n(b) $\\log_3(x + 2) + \\log_3(x - 4) = 3$ [5]",
+      "markscheme": [
+        "**Part (a) [5 marks]**: (M1) Substituting $u = e^x$ to obtain $2u^2 - 7u + 3 = 0$. (M1) Factoring as $(2u - 1)(u - 3) = 0$. (A1) $e^x = \\frac{1}{2}$ and $e^x = 3$. (A1) $x = -\\ln 2$ (or $\\ln(1/2)$) and (A1) $x = \\ln 3$.",
+        "**Part (b) [5 marks]**: (M1) Product law: $\\log_3((x+2)(x-4)) = 3$. (M1) Exponential form: $x^2 - 2x - 8 = 27 \\implies x^2 - 2x - 35 = 0$. (A1) $x = 7, -5$. (R1)(A1) Rejecting $x = -5$ (domain requires $x > 4$) to conclude $x = 7$."
+      ],
+      "modelAnswer": "**(a)** Let $u = e^x > 0$:\n$$2u^2 - 7u + 3 = 0 \\implies (2u - 1)(u - 3) = 0$$\nThus $u = \\frac{1}{2}$ or $u = 3$ (both positive). Solving for $x$:\n$$e^x = \\frac{1}{2} \\implies x = \\ln\\left(\\frac{1}{2}\\right) = -\\ln 2 \\approx -0.693$$\n$$e^x = 3 \\implies x = \\ln 3 \\approx 1.10$$\n\n**(b)** Domain requires $x + 2 > 0$ and $x - 4 > 0$, so $x > 4$. Combine using the product law:\n$$\\log_3\\big((x + 2)(x - 4)\\big) = 3 \\implies (x + 2)(x - 4) = 3^3 = 27$$\n$$x^2 - 2x - 8 = 27 \\implies x^2 - 2x - 35 = 0 \\implies (x - 7)(x + 5) = 0$$\nSo $x = 7$ or $x = -5$. Since $x = -5$ makes $\\log_3(-3)$ and $\\log_3(-9)$ undefined, reject $x = -5$. The unique solution is $x = 7$."
+    },
+    {
+      "number": 6,
+      "paper": "Paper 2",
+      "marks": 12,
+      "commandTerm": "Find, Interpret, and Evaluate",
+      "topicsCovered": [
+        "4.02 Exponential Models and Regressions",
+        "4.06 Semi-Log Graphs (Exponential Linearization)"
+      ],
+      "stimulus": "A forestry researcher records the age $A$ (years) and trunk diameter $d$ (cm) of $20$ trees of a pine species. Linear regression of $A$ on $d$ gives $R^2 = 0.835$, log-log regression ($\\log_{10} A$ on $\\log_{10} d$) gives $R^2 = 0.803$, and semi-log regression ($\\log_{10} A$ on $d$) gives $\\log_{10}(A) = 0.02105d + 0.6771$ with $R^2 = 0.898$.",
+      "prompt": "(a) Justify why the semi-log model is the most appropriate among the three candidates. [2]\n(b) Rewrite the semi-log model in exponential form $A = a \\cdot b^d$, giving $a$ and $b$ to $3$ significant figures. [4]\n(c) Interpret the parameters $a$ and $b$ in the context of tree growth. [2]\n(d) Predict the age of a tree with diameter $d = 23\\text{ cm}$ (within the observed range $[4.6, 44.7]\\text{ cm}$), and comment on the reliability of your prediction. [4]",
+      "markscheme": [
+        "**Part (a) [2 marks]**: (A1) Selecting semi-log model. (R1) Highest $R^2 = 0.898$ compared to linear ($0.835$) and log-log ($0.803$).",
+        "**Part (b) [4 marks]**: (M1) Exponentiating base $10$: $A = 10^{0.6771} (10^{0.02105})^d$. (A1) $a = 4.75$ (3 s.f.). (A1) $b = 1.05$ (or $1.050$). (A1) $A = 4.75(1.05)^d$.",
+        "**Part (c) [2 marks]**: (A1) $a = 4.75$ is the predicted age ($4.75$ years) at $d = 0\\text{ cm}$ (theoretical intercept). (A1) $b = 1.05$ means tree age increases by $5.0\\%$ for every $1\\text{ cm}$ increase in diameter.",
+        "**Part (d) [4 marks]**: (M1) Substituting $d = 23$. (A1) $A(23) \\approx 14.5\\text{ years}$. (R1) Reliable because $d = 23$ is interpolation within $[4.6, 44.7]$. (R1) Caveat: $R^2 = 0.898$ leaves $\\approx 10.2\\%$ unexplained biological variation, so individual trees may deviate."
+      ],
+      "modelAnswer": "**(a)** The **semi-log model** ($\\log_{10} A$ vs. $d$) is most appropriate because it achieves the highest coefficient of determination ($R^2 = 0.898 > 0.835 > 0.803$), explaining $89.8\\%$ of the variance in $\\log_{10}(A)$.\n\n**(b)** Exponentiate both sides with base $10$:\n$$A = 10^{0.6771} \\cdot (10^{0.02105})^d \\approx 4.75(1.05)^d$$\n\n**(c)** $a = 4.75$ represents the extrapolated $y$-intercept ($4.75$ years at $d = 0\\text{ cm}$, a theoretical baseline). $b = 1.05$ indicates that each $1\\text{ cm}$ increase in trunk diameter corresponds to a **$5.0\\%$** increase in estimated tree age.\n\n**(d)** At $d = 23\\text{ cm}$:\n$$A(23) = 4.754(1.0497)^{23} \\approx 14.5\\text{ years}$$\nBecause $d = 23\\text{ cm}$ lies centrally within the observed domain $[4.6, 44.7]\\text{ cm}$, this is **interpolation** and reasonably reliable; however, since $R^2 = 0.898$ (not $1$), natural environmental and genetic variation means individual tree ages may still differ from $14.5$ years."
+    },
+    {
+      "number": 7,
+      "paper": "Paper 2",
+      "marks": 12,
+      "commandTerm": "Find, Sketch, and Explain",
+      "topicsCovered": [
+        "4.07 Logistic Models"
+      ],
+      "prompt": "The population $P$ of an invasive fish species in a reservoir $t$ years after introduction is modelled by $P(t) = \\frac{1800}{1 + 14 e^{-0.35t}}$ for $t \\ge 0$.\n(a) Find the initial fish population at $t = 0$. [2]\n(b) State the carrying capacity of the reservoir. [1]\n(c) Find the time $t$ when the population reaches $1200$ fish. [3]\n(d) Find the coordinates of the point of inflection and explain its significance in context. [3]\n(e) Find the maximum rate of population growth in fish per year. [3]",
+      "markscheme": [
+        "**Part (a) [2 marks]**: (M1) $P(0) = \\frac{1800}{1 + 14}$. (A1) $120$ fish.",
+        "**Part (b) [1 mark]**: (A1) $1800$ fish.",
+        "**Part (c) [3 marks]**: (M1) Setting $1200 = \\frac{1800}{1 + 14e^{-0.35t}} \\implies 1 + 14e^{-0.35t} = 1.5 \\implies e^{-0.35t} = \\frac{1}{28}$. (M1) Taking $\\ln$. (A1) $t = \\frac{\\ln(28)}{0.35} \\approx 9.52\\text{ years}$.",
+        "**Part (d) [3 marks]**: (A1) $P = L/2 = 900$. (M1)(A1) $t = \\frac{\\ln(14)}{0.35} \\approx 7.54\\text{ years}$; significance: time when population grows fastest.",
+        "**Part (e) [3 marks]**: (M1)(M1) Using $\\left.\\frac{dP}{dt}\\right|_{\\max} = \\frac{kL}{4} = \\frac{0.35 \\times 1800}{4}$ (or GDC `nDeriv` at $t = 7.54$). (A1) $157.5$ (or $158$) fish/year."
+      ],
+      "modelAnswer": "**(a)** At $t = 0$: $P(0) = \\frac{1800}{1 + 14(1)} = \\frac{1800}{15} = 120$ fish.\n\n**(b)** The carrying capacity is $L = 1800$ fish.\n\n**(c)** Set $P(t) = 1200$:\n$$1 + 14e^{-0.35t} = \\frac{1800}{1200} = 1.5 \\implies 14e^{-0.35t} = 0.5 \\implies e^{-0.35t} = \\frac{1}{28}$$\n$$t = \\frac{\\ln(28)}{0.35} \\approx 9.52\\text{ years}$$\n\n**(d)** The point of inflection occurs at half the carrying capacity, $P = 900$:\n$$1 + 14e^{-0.35t} = 2 \\implies t = \\frac{\\ln(14)}{0.35} \\approx 7.54\\text{ years}$$\nCoordinates: $(7.54, 900)$. At $t \\approx 7.54$ years, the fish population is growing at its **maximum rate**.\n\n**(e)** At the inflection point, the maximum growth rate is:\n$$\\left.\\frac{dP}{dt}\\right|_{\\max} = \\frac{kL}{4} = \\frac{0.35 \\times 1800}{4} = 157.5\\text{ fish year}^{-1}$$"
+    },
+    {
+      "number": 8,
+      "paper": "Paper 2",
+      "marks": 12,
+      "commandTerm": "Determine and Calculate",
+      "topicsCovered": [
+        "4.04 Logarithm Models",
+        "4.05 Log-Log Graphs (Power Law Linearization)"
+      ],
+      "stimulus": "Biologists model resting heart rate $H$ (beats/min) as a power function of body mass $M$ (kg) across mammals: $H = a M^n$.",
+      "prompt": "(a) Linearizing data from $12$ mammal species yields $\\ln(H) = -0.250\\ln(M) + 5.48$. Express $H$ in the form $H = a M^n$, giving $a$ to $3$ significant figures. [3]\n(b) Predict the resting heart rate of a $70\\text{ kg}$ human and a $4000\\text{ kg}$ elephant. [3]\n(c) Explain what the exponent $n = -0.250$ implies if a mammal's body mass doubles. [3]\n(d) Separately, a mammal's auditory threshold $D$ (dB) is modelled by $D = 10\\log\\left(\\frac{I}{10^{-12}}\\right)$. Find the ratio of intensities $I_1 / I_2$ if $D_1 - D_2 = 15\\text{ dB}$. [3]",
+      "markscheme": [
+        "**Part (a) [3 marks]**: (M1) $H = e^{5.48} M^{-0.250}$. (A1) $a = 240$ (3 s.f., from $239.85$). (A1) $n = -0.250$.",
+        "**Part (b) [3 marks]**: (M1) Substituting $M = 70$ and $M = 4000$. (A1) Human: $82.9\\text{ bpm}$. (A1) Elephant: $30.2\\text{ bpm}$.",
+        "**Part (c) [3 marks]**: (M1) Computing $2^{-0.250} \\approx 0.8409$. (A1)(R1) Heart rate decreases by $15.9\\%$ (multiplied by $0.841$) whenever body mass doubles.",
+        "**Part (d) [3 marks]**: (M1) $15 = 10\\log(I_1/I_2) \\implies \\log(I_1/I_2) = 1.5$. (M1)(A1) $I_1/I_2 = 10^{1.5} \\approx 31.6$."
+      ],
+      "modelAnswer": "**(a)** Exponentiate with base $e$:\n$$H = e^{5.48} M^{-0.250} \\approx 240 M^{-0.250}$$\n\n**(b)** Using unrounded $a = e^{5.48} \\approx 239.85$:\n- Human ($M = 70$): $H(70) = 239.85(70)^{-0.250} \\approx 82.9\\text{ bpm}$\n- Elephant ($M = 4000$): $H(4000) = 239.85(4000)^{-0.250} \\approx 30.2\\text{ bpm}$\n\n**(c)** If $M$ doubles ($M_{\\text{new}} = 2M$):\n$$\\frac{H_{\\text{new}}}{H_{\\text{old}}} = 2^{-0.250} \\approx 0.8409$$\nThus, doubling body mass reduces resting heart rate by **$15.9\\%$**.\n\n**(d)** Subtracting the two dB equations:\n$$D_1 - D_2 = 10\\log\\left(\\frac{I_1}{I_2}\\right) = 15 \\implies \\log\\left(\\frac{I_1}{I_2}\\right) = 1.5 \\implies \\frac{I_1}{I_2} = 10^{1.5} \\approx 31.6$$"
+    },
+    {
+      "number": 9,
+      "paper": "Paper 3",
+      "marks": 18,
+      "commandTerm": "Investigate",
+      "topicsCovered": [
+        "4.02 Exponential Models and Regressions",
+        "4.05 Log-Log Graphs (Power Law Linearization)",
+        "4.06 Semi-Log Graphs (Exponential Linearization)"
+      ],
+      "stimulus": "A manufacturing startup models its weekly total production cost $C$ (in USD) for producing $N$ custom drones by $C = a N^b + K$, where $a, b, K > 0$. Fixed weekly overhead is $K = 5000\\text{ USD}$. Recorded weekly data is:\n- $N$: $100, \\; 200, \\; 400, \\; 800$\n- $C$: $8795, \\; 11382, \\; 15733, \\; 23051$",
+      "prompt": "(a) State the value of $K$ and explain its meaning in context. [2]\n(b) Create a table of $\\ln(N)$ and $\\ln(C - 5000)$ to $3$ decimal places. [4]\n(c) Use your GDC to find the linear regression of $\\ln(C - 5000)$ on $\\ln(N)$ and state $R^2$. [3]\n(d) Hence find $a$ and $b$ to $3$ significant figures, and write the cost model $C(N)$. [4]\n(e) Calculate the percentage increase in *variable* cost ($C - 5000$) when production $N$ increases by $1\\%$. [2]\n(f) Compare your model with an exponential regression `ExpReg` on $(N, C - 5000)$ ($R^2 = 0.946$) and justify why the shifted power model is superior, noting economies of scale. [3]",
+      "markscheme": [
+        "**Part (a) [2 marks]**: (A1) $K = 5000$. (A1) Fixed weekly cost incurred even when $N = 0$.",
+        "**Part (b) [4 marks]**: (A2) Correct $\\ln(N)$: $4.605, 5.298, 5.991, 6.685$. (A2) Correct $\\ln(C-5000)$: $8.241, 8.761, 9.281, 9.801$.",
+        "**Part (c) [3 marks]**: (M1) Running `LinReg` on $(\\ln N, \\ln(C-5000))$. (A1) $\\ln(C - 5000) = 0.750\\ln(N) + 4.788$. (A1) $R^2 = 1.00$ ($0.99999$).",
+        "**Part (d) [4 marks]**: (A1) $b = 0.750$. (M1) $a = e^{4.7877}$. (A1) $a = 120$. (A1) $C(N) = 120 N^{0.750} + 5000$.",
+        "**Part (e) [2 marks]**: (M1)(A1) $(1.01^{0.750} - 1)\\times 100\\% = 0.749\\%$ ($\\approx 0.75\\%$).",
+        "**Part (f) [3 marks]**: (R1) Power model has $R^2 = 1.00 > 0.946$. (R2) Since $0 < b < 1$, variable cost grows sub-linearly with $N$, reflecting **economies of scale** (falling marginal/average unit cost), whereas exponential cost would explode unrealistically."
+      ],
+      "modelAnswer": "**(a)** $K = 5000$ USD, representing fixed weekly overhead (rent, salaried staff) independent of output $N$.\n\n**(b)** Transformed values (3 d.p.):\n- $N = 100$: $\\ln(100) = 4.605$, $\\ln(3795) = 8.241$\n- $N = 200$: $\\ln(200) = 5.298$, $\\ln(6382) = 8.761$\n- $N = 400$: $\\ln(400) = 5.991$, $\\ln(10733) = 9.281$\n- $N = 800$: $\\ln(800) = 6.685$, $\\ln(18051) = 9.801$\n\n**(c)** Running `LinReg` gives:\n$$\\ln(C - 5000) = 0.750\\ln(N) + 4.788, \\quad R^2 = 1.00$$\n\n**(d)** Since $\\ln(C - 5000) = b\\ln(N) + \\ln(a)$:\n$$b = 0.750, \\quad a = e^{4.7877} \\approx 120$$\nThus $C(N) = 120 N^{0.750} + 5000$.\n\n**(e)** A $1\\%$ increase in $N$ multiplies variable cost $C - 5000$ by $1.01^{0.750} \\approx 1.00749$, a **$0.749\\%$** increase.\n\n**(f)** The shifted power model has a near-perfect fit ($R^2 = 1.00 > 0.946$). Crucially, because $0 < b = 0.750 < 1$, variable cost increases more slowly than output $N$, capturing **economies of scale** (bulk discounts and learning), whereas an exponential model ($b^N$) would imply accelerating marginal costs."
+    },
+    {
+      "number": 10,
+      "paper": "Paper 3",
+      "marks": 20,
+      "commandTerm": "Investigate",
+      "topicsCovered": [
+        "4.02 Exponential Models and Regressions",
+        "4.06 Semi-Log Graphs (Exponential Linearization)",
+        "4.07 Logistic Models"
+      ],
+      "stimulus": "A tech analyst tracks cumulative subscribers $S$ (in millions) to a new cloud platform $t$ years after launch. Early data for $0 \\le t \\le 5$ is:\n- $t$: $0, \\; 1, \\; 2, \\; 3, \\; 4, \\; 5$\n- $S$: $20.0, \\; 35.3, \\; 60.8, \\; 100.7, \\; 157.4, \\; 227.8$",
+      "prompt": "(a) Using semi-log transformation $\\ln(S)$ vs. $t$ for $0 \\le t \\le 5$, find the linear regression $\\ln(S) = mt + c$ and state $R^2$. [4]\n(b) Convert your equation in (a) to an exponential model $S_1(t) = a \\cdot e^{kt}$ to $3$ significant figures. [3]\n(c) Use $S_1(t)$ to predict $S_1(10)$ and explain why this exponential prediction is unrealistic for a finite addressable market. [3]\n(d) Later data shows growth slowing toward a saturation limit of $500$ million subscribers. Fit a logistic model $S_2(t) = \\frac{500}{1 + C e^{-rt}}$ using $(0, 20.0)$ and $(5, 227.8)$, finding $C$ and $r$ to $3$ significant figures. [5]\n(e) Find the point of inflection of $S_2(t)$ and compare $S_1(10)$ with $S_2(10)$ in a brief concluding evaluation. [5]",
+      "markscheme": [
+        "**Part (a) [4 marks]**: (M1) Computing $\\ln(S)$: $2.996, 3.564, 4.108, 4.612, 5.059, 5.428$. (M1) Running `LinReg` on $(t, \\ln S)$. (A1) $\\ln(S) = 0.490t + 3.07$. (A1) $R^2 = 0.996$ (or $0.9958$).",
+        "**Part (b) [3 marks]**: (M1) $a = e^{3.0692}$. (A1) $a = 21.5$. (A1) $S_1(t) = 21.5 e^{0.490t}$.",
+        "**Part (c) [3 marks]**: (M1)(A1) $S_1(10) \\approx 2890$ million ($2.89$ billion). (R1) Extrapolating $t = 10$ exceeds the $500$ million addressable market; exponential growth is unbounded.",
+        "**Part (d) [5 marks]**: (M1) $20.0 = \\frac{500}{1 + C} \\implies C = 24$. (A1) $C = 24$. (M1) $227.8 = \\frac{500}{1 + 24e^{-5r}} \\implies e^{-5r} = 0.049787$. (M1)(A1) $r = 0.600$.",
+        "**Part (e) [5 marks]**: (M1)(A1) Inflection at $S = 250$, $t = \\frac{\\ln(24)}{0.600} \\approx 5.30\\text{ years}$. (A1) $S_2(10) = \\frac{500}{1 + 24e^{-6}} \\approx 472$ million. (R2) Evaluation: $S_1$ overpredicts ($2890$ vs $472$ million) because it ignores carrying capacity, whereas $S_2$ captures early exponential growth AND market saturation."
+      ],
+      "modelAnswer": "**(a)** Taking $\\ln(S)$ gives $2.996, 3.564, 4.108, 4.612, 5.059, 5.428$. Running `LinReg` on $(t, \\ln S)$ yields:\n$$\\ln(S) = 0.490t + 3.07, \\quad R^2 = 0.996$$\n\n**(b)** Exponentiating with base $e$:\n$$S_1(t) = e^{3.0692} e^{0.4901t} \\approx 21.5 e^{0.490t}$$\n\n**(c)** At $t = 10$:\n$$S_1(10) = 21.53 e^{0.4901(10)} \\approx 2890\\text{ million}$$ \nThis is unrealistic because $t = 10$ is far outside $[0, 5]$ and $2890$ million far exceeds the finite addressable market ($500$ million).\n\n**(d)** At $t = 0$, $S_2(0) = 20.0$:\n$$20.0 = \\frac{500}{1 + C} \\implies 1 + C = 25 \\implies C = 24$$\nAt $t = 5$, $S_2(5) = 227.8$:\n$$227.8 = \\frac{500}{1 + 24 e^{-5r}} \\implies 1 + 24 e^{-5r} = 2.1949 \\implies e^{-5r} = \\frac{1.1949}{24} = 0.049788$$\n$$r = -\\frac{\\ln(0.049788)}{5} \\approx 0.600$$\nThus $S_2(t) = \\frac{500}{1 + 24 e^{-0.600t}}$.\n\n**(e)** The point of inflection of $S_2(t)$ occurs at $S = \\frac{500}{2} = 250$ million:\n$$t = \\frac{\\ln(24)}{0.600} \\approx 5.30\\text{ years}$$\nAt $t = 10$, $S_2(10) = \\frac{500}{1 + 24e^{-6}} \\approx 472$ million. While $S_1(t)$ fits early adoption ($t \\le 5$) well, it diverges wildly to $2890$ million by $t = 10$; the logistic model $S_2(t)$ is far superior long-term because it captures both initial rapid growth and realistic saturation toward the $500$ million carrying capacity."
+    },
+    {
+      "number": 11,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Solve",
+      "topicsCovered": [
+        "4.01 Exponent Rules Review",
+        "4.03 Logarithm Rules"
+      ],
+      "prompt": "(a) Simplify $\\log_3(54) - \\log_3(2)$ without a calculator. [2 marks]\n(b) Solve the equation $\\log_2(x + 3) + \\log_2(x - 1) = 5$ algebraically, showing any domain restrictions. [4 marks]",
+      "markscheme": [
+        "[2] (a) $\\log_3(54/2) = \\log_3(27) = 3$.",
+        "[4] (b) Domain: $x > 1$. Combine logs: $\\log_2((x+3)(x-1)) = 5 \\implies (x+3)(x-1) = 2^5 = 32 \\implies x^2 + 2x - 35 = 0 \\implies (x + 7)(x - 5) = 0$. Reject $x = -7$ (outside domain); **$x = 5$**."
+      ],
+      "modelAnswer": "**(a)**\n$$\\log_3(54) - \\log_3(2) = \\log_3\\left(\\frac{54}{2}\\right) = \\log_3(27) = \\mathbf{3}$$\n\n**(b)** Domain requires $x + 3 > 0$ and $x - 1 > 0$, so **$x > 1$**.\n$$\\log_2\\bigl((x+3)(x-1)\\bigr) = 5 \\implies (x+3)(x-1) = 2^5 = 32$$\n$$x^2 + 2x - 3 = 32 \\implies x^2 + 2x - 35 = 0 \\implies (x + 7)(x - 5) = 0$$\nSince $x > 1$, we reject $x = -7$ and obtain **$x = 5$**."
+    },
+    {
+      "number": 12,
+      "paper": "Paper 1",
+      "marks": 6,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "4.04 Logarithm Models"
+      ],
+      "prompt": "The magnitude $M$ of an earthquake on the Richter scale is given by $M = \\log_{10}\\left(\\frac{I}{I_0}\\right)$, where $I$ is the seismic wave intensity and $I_0$ is a reference intensity.\n(a) Earthquake A has magnitude $7.2$ and Earthquake B has magnitude $5.7$. Find the ratio $\\frac{I_A}{I_B}$, giving your answer to $3$ significant figures. [3 marks]\n(b) A third earthquake C has $250$ times the wave intensity of Earthquake B. Find the magnitude of Earthquake C to $2$ decimal places. [3 marks]",
+      "markscheme": [
+        "[3] (a) $7.2 - 5.7 = \\log_{10}(I_A / I_B) = 1.5 \\implies \\frac{I_A}{I_B} = 10^{1.5} \\approx 31.6$.",
+        "[3] (b) $M_C = \\log_{10}(250 I_B / I_0) = \\log_{10}(250) + M_B = 2.3979 + 5.7 = 8.10$."
+      ],
+      "modelAnswer": "**(a)**\n$$M_A - M_B = \\log_{10}\\left(\\frac{I_A}{I_0}\\right) - \\log_{10}\\left(\\frac{I_B}{I_0}\\right) = \\log_{10}\\left(\\frac{I_A}{I_B}\\right) = 7.2 - 5.7 = 1.5$$\n$$\\frac{I_A}{I_B} = 10^{1.5} \\approx \\mathbf{31.6}$$\n\n**(b)**\n$$M_C = \\log_{10}\\left(\\frac{250 I_B}{I_0}\\right) = \\log_{10}(250) + \\log_{10}\\left(\\frac{I_B}{I_0}\\right) \\approx 2.3979 + 5.7 = \\mathbf{8.10}$$"
+    },
+    {
+      "number": 13,
+      "paper": "Paper 2",
+      "marks": 8,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "4.02 Exponential Models and Regressions",
+        "4.03 Logarithm Rules"
+      ],
+      "prompt": "The mass $m$ (in grams) of a radioactive medical isotope remaining after $t$ days is modeled by $m(t) = 80e^{-0.045t}$.\n(a) Calculate the mass remaining after $30$ days. [2 marks]\n(b) Find the half-life of the isotope, correct to $3$ significant figures. [3 marks]\n(c) Determine after how many days the mass drops below $5\\text{ g}$. [3 marks]",
+      "markscheme": [
+        "[2] (a) $m(30) = 80e^{-0.045(30)} = 80e^{-1.35} \\approx 20.7\\text{ g}$.",
+        "[3] (b) $40 = 80e^{-0.045t} \\implies t = \\frac{\\ln 2}{0.045} \\approx 15.4\\text{ days}$.",
+        "[3] (c) $80e^{-0.045t} < 5 \\implies e^{-0.045t} < \\frac{1}{16} \\implies t > \\frac{\\ln 16}{0.045} \\approx 61.6\\text{ days}$."
+      ],
+      "modelAnswer": "**(a)** $m(30) = 80e^{-0.045(30)} = \\mathbf{20.74\\text{ g}}$ ($20.7\\text{ g}$ to 3 s.f.).\n\n**(b)** Half-life ($m = 40$):\n$$40 = 80e^{-0.045t} \\implies e^{-0.045t} = 0.5 \\implies t = \\frac{\\ln 2}{0.045} \\approx \\mathbf{15.4\\text{ days}}$$\n\n**(c)** Setting $m(t) < 5$:\n$$80e^{-0.045t} < 5 \\implies t > \\frac{\\ln 16}{0.045} \\approx \\mathbf{61.6\\text{ days}}$$"
+    },
+    {
+      "number": 14,
+      "paper": "Paper 2",
+      "marks": 9,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "4.05 Log-Log Graphs (Power Law Linearization)"
+      ],
+      "prompt": "In an aerodynamics experiment, wind drag force $F$ (Newtons) and airspeed $v$ (m/s) are plotted on a log-log graph, yielding the regression line:\n$$\\ln(F) = 1.65\\ln(v) + 0.92$$\n(a) Express $F$ as a power-law function $F = a v^b$, giving $a$ and $b$ to $3$ significant figures. [4 marks]\n(b) Predict the drag force at $v = 12\\text{ m/s}$. [2 marks]\n(c) Explain what happens to $F$ when $v$ doubles under this model. [3 marks]",
+      "markscheme": [
+        "[4] (a) $F = e^{0.92} v^{1.65}$; $a = e^{0.92} \\approx 2.51$, $b = 1.65$, so $F = 2.51 v^{1.65}$.",
+        "[2] (b) $F(12) = 2.5093 \\times 12^{1.65} \\approx 151\\text{ N}$.",
+        "[3] (c) $F(2v) / F(v) = 2^{1.65} \\approx 3.14$, so drag force increases by a factor of $3.14$ (about $+214\\%$)."
+      ],
+      "modelAnswer": "**(a)** Exponentiating both sides:\n$$F = e^{1.65\\ln(v) + 0.92} = e^{0.92} \\cdot v^{1.65} \\approx \\mathbf{2.51\\,v^{1.65}}$$\n\n**(b)** At $v = 12\\text{ m/s}$:\n$$F(12) = 2.5093 \\times 12^{1.65} \\approx \\mathbf{151.4\\text{ N}}$$\n\n**(c)** Doubling $v$ multiplies $F$ by $2^{1.65} \\approx \\mathbf{3.14}$ (a $214\\%$ increase)."
+    },
+    {
+      "number": 15,
+      "paper": "Paper 2",
+      "marks": 9,
+      "commandTerm": "Find",
+      "topicsCovered": [
+        "4.06 Semi-Log Graphs (Exponential Linearization)",
+        "4.02 Exponential Models and Regressions"
+      ],
+      "prompt": "A city's EV charging stations $N$ grow over $t$ years since 2020. Plotting $\\log_{10}(N)$ against $t$ produces the linear fit:\n$$\\log_{10}(N) = 0.082t + 2.15$$\n(a) Rewrite the model in the form $N(t) = a \\cdot b^t$, giving $a$ and $b$ to $3$ significant figures. [4 marks]\n(b) State the annual percentage growth rate of charging stations. [2 marks]\n(c) Calculate the doubling time of the charging network. [3 marks]",
+      "markscheme": [
+        "[4] (a) $N = 10^{2.15} \\cdot (10^{0.082})^t$; $a = 10^{2.15} \\approx 141$, $b = 10^{0.082} \\approx 1.21$ ($1.2078$).",
+        "[2] (b) Annual growth rate $= (1.2078 - 1) \\times 100\\% \\approx 20.8\\%$ per year.",
+        "[3] (c) $1.2078^t = 2 \\implies t = \\frac{\\log_{10} 2}{0.082} \\approx 3.67\\text{ years}$."
+      ],
+      "modelAnswer": "**(a)** Raising $10$ to both sides:\n$$N(t) = 10^{2.15} \\cdot (10^{0.082})^t \\approx \\mathbf{141.3 \\cdot (1.208)^t}$$\n(to 3 s.f.: $a = 141, b = 1.21$).\n\n**(b)** Since $b \\approx 1.2078$, the annual growth rate is **$20.8\\%$ per year**.\n\n**(c)** Doubling time solves $0.082t = \\log_{10}(2)$:\n$$t = \\frac{\\log_{10}(2)}{0.082} \\approx \\mathbf{3.67\\text{ years}}$$"
+    },
+    {
+      "number": 16,
+      "paper": "Paper 3",
+      "marks": 14,
+      "commandTerm": "Analyze",
+      "topicsCovered": [
+        "4.07 Logistic Models"
+      ],
+      "prompt": "The number of households $P(t)$ adopting rooftop solar in a town $t$ years after 2020 is modeled by the logistic function:\n$$P(t) = \\frac{1200}{1 + 19e^{-0.35t}}, \\quad t \\ge 0$$\n(a) Find the initial number of adopting households in 2020, and state the carrying capacity $L$. [3 marks]\n(b) Find the time $t$ when the adoption rate is at its maximum (point of inflection), and state the value of $P$ at this time. [4 marks]\n(c) Using the logistic differential equation $\\frac{dP}{dt} = kP\\left(1 - \\frac{P}{L}\\right)$ with $k = 0.35$, calculate the maximum adoption rate in households per year. [3 marks]\n(d) Explain two real-world reasons why a logistic model is more realistic than an exponential model for long-term technology adoption. [4 marks]",
+      "markscheme": [
+        "[3] (a) $P(0) = \\frac{1200}{1 + 19} = 60$ households; carrying capacity $L = 1200$ households.",
+        "[4] (b) Maximum growth occurs at $P = L/2 = 600$. Setting $19e^{-0.35t} = 1 \\implies t = \\frac{\\ln 19}{0.35} \\approx 8.41\\text{ years}$ (during 2028).",
+        "[3] (c) $\\left.\\frac{dP}{dt}\\right|_{\\max} = 0.35(600)\\left(1 - \\frac{600}{1200}\\right) = 105\\text{ households/year}$.",
+        "[4] (d) Market saturation (finite number of rooftops/households in the town) and grid/installer capacity constraints slow growth toward $L$, whereas exponential growth predicts $P \\to \\infty$."
+      ],
+      "modelAnswer": "**(a)** At $t = 0$: $P(0) = \\frac{1200}{1 + 19} = \\mathbf{60}$ households. As $t \\to \\infty$, $e^{-0.35t} \\to 0$, so carrying capacity **$L = 1200$** households.\n\n**(b)** The point of inflection occurs at $P = \\frac{L}{2} = \\mathbf{600}$ households, where $19e^{-0.35t} = 1$:\n$$t = \\frac{\\ln 19}{0.35} \\approx \\mathbf{8.41\\text{ years}}$$\n\n**(c)** At $P = 600$:\n$$\\left.\\frac{dP}{dt}\\right|_{\\max} = 0.35(600)\\left(1 - \\frac{600}{1200}\\right) = \\mathbf{105\\text{ households/year}}$$\n\n**(d)** A town has a finite number of suitable rooftops ($L = 1200$), and early adopters eventually saturate the market while remaining households face budget, shading, or grid constraints—causing growth to decelerate into an S-curve rather than exploding without bound."
+    }
+  ],
+  "pastExam": {
+    "title": "Unit 4 Test: Logarithms & Exponents",
+    "source": "(2025) IB HL AI Logarithms & Exponents Test .pdf",
+    "duration": "60 minutes",
+    "totalMarks": 57,
+    "instructions": "Calculator allowed. Round to 3 s.f. unless otherwise stated. Answers must be supported by working.",
+    "questions": [
+      {
+        "number": 1,
+        "marks": 7,
+        "markType": "TL",
+        "prompt": "The magnitude $m$ of a star is modelled as a function of its brightness $b$: $m = 1 - 2.5\\log_{10}(b)$.\n(a) The star Acubens has a brightness of $0.0525$. Find the magnitude of Acubens. [2]\n(b) Ceres has a magnitude of $7$. Find the brightness of Ceres. [2]\n(c) Proxima Centauri has a greater magnitude than Neptune by $3.2$. Find how many times brighter Neptune is compared to Proxima Centauri. [3]",
+        "markscheme": [
+          "(a) **(M1)** $m = 1 - 2.5\\log_{10}(0.0525)$ $\\rightarrow$ **(A1)** $m = 4.20$ ($4.1996\\dots$).",
+          "(b) **(M1)** $7 = 1 - 2.5\\log_{10}(b) \\implies \\log_{10}(b) = -2.4$ $\\rightarrow$ **(A1)** $b = 10^{-2.4} \\approx 0.00398$ ($3.98 \\times 10^{-3}$).",
+          "(c) **(M1)** $m_P - m_N = -2.5\\log_{10}(b_P / b_N) = 3.2$ $\\rightarrow$ **(A1)** $\\log_{10}(b_N / b_P) = 3.2 / 2.5 = 1.28$ $\\rightarrow$ **(A1)** $10^{1.28} \\approx \\mathbf{19.1}$ times brighter."
+        ],
+        "workedSolution": "**(a)** $m = 1 - 2.5\\log_{10}(0.0525) = \\mathbf{4.20}$.\n**(b)** $b = 10^{-2.4} = \\mathbf{0.00398}$.\n**(c)** $\\frac{b_N}{b_P} = 10^{3.2/2.5} = 10^{1.28} \\approx \\mathbf{19.1}$ times brighter."
+      },
+      {
+        "number": 2,
+        "marks": 5,
+        "markType": "KU",
+        "prompt": "Celeste's coffee temperature $T$ ($^\\circ\\text{C}$) after $t$ minutes is $T(t) = 71e^{-0.0514t} + 23,\\; t \\ge 0$.\n(a) Find the coffee's temperature $16$ minutes after it started to cool. [2]\n(b) Write down the room temperature. [1]\n(c) Given that $T^{-1}(50) = k$, find the value of $k$. [2]",
+        "markscheme": [
+          "(a) **(M1)** $T(16) = 71e^{-0.0514(16)} + 23$ $\\rightarrow$ **(A1)** $54.2^\\circ\\text{C}$.",
+          "(b) **(A1)** $23^\\circ\\text{C}$ (horizontal asymptote as $t \\to \\infty$).",
+          "(c) **(M1)** $71e^{-0.0514k} + 23 = 50 \\implies e^{-0.0514k} = \\frac{27}{71}$ $\\rightarrow$ **(A1)** $k = 18.8$ minutes."
+        ],
+        "workedSolution": "**(a)** $T(16) = 54.2^\\circ\\text{C}$. **(b)** $23^\\circ\\text{C}$. **(c)** $k = -\\frac{\\ln(27/71)}{0.0514} = \\mathbf{18.8}$ minutes."
+      },
+      {
+        "number": 3,
+        "marks": 5,
+        "markType": "KU",
+        "prompt": "The graph of $y = A + Be^{-kx}$ has horizontal asymptote $y = -1$, $y$-intercept $(0, 8)$, and $x$-intercept $(2, 0)$. Find the values of $A$, $B$, and $k$. [5]",
+        "markscheme": [
+          "**(A1)** $A = -1$ (from horizontal asymptote $y = -1$).",
+          "**(M1)(A1)** At $(0, 8)$: $8 = -1 + B(1) \\implies B = 9$.",
+          "**(M1)** At $(2, 0)$: $0 = -1 + 9e^{-2k} \\implies e^{-2k} = \\frac{1}{9}$ $\\rightarrow$ **(A1)** $k = \\frac{\\ln 9}{2} = \\ln 3 \\approx 1.10$ ($1.0986$)."
+        ],
+        "workedSolution": "$A = -1$, $B = 8 - (-1) = 9$, and $9e^{-2k} = 1 \\implies k = \\ln 3 \\approx \\mathbf{1.10}$."
+      },
+      {
+        "number": 4,
+        "marks": 5,
+        "markType": "KU",
+        "prompt": "A semi-log graph of caffeine $m$ (mg) has $t$ (hours) on the horizontal axis and $\\ln m$ on the vertical axis. The line of best fit passes through $(0, 4.6)$ and $(6, 3.7)$.\n(a) Use the graph to find the equation of the line of best fit. [3]\n(b) Hence find an expression for $m$ in terms of $t$. [2]",
+        "markscheme": [
+          "(a) **(M1)** Gradient $= \\frac{3.7 - 4.6}{6 - 0} = -0.15$; $y$-intercept $= 4.6$ $\\rightarrow$ **(A2)** $\\ln m = -0.15t + 4.6$.",
+          "(b) **(M1)(A1)** $m = e^{-0.15t + 4.6} = e^{4.6}e^{-0.15t} \\approx 99.5e^{-0.15t}$."
+        ],
+        "workedSolution": "**(a)** $\\ln m = -0.15t + 4.6$. **(b)** $m = e^{4.6}e^{-0.15t} \\approx \\mathbf{99.5e^{-0.15t}}$."
+      },
+      {
+        "number": 5,
+        "marks": 6,
+        "markType": "TL",
+        "prompt": "A vet plots two linearizations for puppy weight $w$ (kg) vs. age $d$ (days):\n- Graph 1 ($d$ vs. $\\ln w$): gradient $= 0.00571$, intercept $= 1.54$, $R^2 = 0.72$\n- Graph 2 ($\\ln d$ vs. $\\ln w$): gradient $= 0.302$, intercept $= 0.693$, $R^2 = 0.95$\nFind the best relationship $w = f(d)$ in simplified form and justify your choice.",
+        "markscheme": [
+          "**(R1)** Choose **Graph 2** because $R^2 = 0.95 > 0.72$ (explains $95\\%$ vs. $72\\%$ of variance).",
+          "**(M1)(A1)** $\\ln w = 0.302\\ln d + 0.693$.",
+          "**(M1)(A2)** $w = e^{0.693} d^{0.302} = \\mathbf{2.00\\,d^{0.302}}$ (since $e^{0.693} \\approx 2.00$)."
+        ],
+        "workedSolution": "Graph 2 is chosen because $R^2 = 0.95 > 0.72$. Exponentiating $\\ln w = 0.302\\ln d + 0.693$ gives $w = e^{0.693}d^{0.302} \\approx \\mathbf{2.00\\,d^{0.302}}$."
+      },
+      {
+        "number": 6,
+        "marks": 8,
+        "markType": "TL",
+        "prompt": "A satellite experiences gravitational force $F$ (N) varying inversely as the square of distance $d$ (km). When $d = 7000$, $F = 40\\,000$.\n(a) (i) Find an equation for $F$ in terms of $d$. (ii) Find $F$ when $d = 3500\\text{ km}$. [4]\n(b) (i) Identify which **two** graphs form a straight line: A. $F$ vs $d$; B. $F$ vs $d^2$; C. $F$ vs $d^{-2}$; D. $\\log_{10} F$ vs $\\log_{10} d$; E. $\\log_{10} F$ vs $d$; F. $F$ vs $\\log_{10} d$.\n(ii) For each of these two graphs, find the gradient of the line formed. [4]",
+        "markscheme": [
+          "(a)(i) **(M1)(A1)** $F = \\frac{1.96 \\times 10^{12}}{d^2}$.",
+          "(a)(ii) **(M1)(A1)** $F(3500) = 160\\,000\\text{ N}$.",
+          "(b)(i) **(A1)(A1)** **C** ($F$ vs. $d^{-2}$) and **D** ($\\log_{10} F$ vs. $\\log_{10} d$).",
+          "(b)(ii) **(A1)(A1)** For C: gradient $= 1.96 \\times 10^{12}$; for D: gradient $= -2$."
+        ],
+        "workedSolution": "**(a)** $F = \\frac{1.96 \\times 10^{12}}{d^2}$; $F(3500) = \\mathbf{160\\,000\\text{ N}}$. **(b)** **C** (gradient $1.96 \\times 10^{12}$) and **D** (gradient $-2$)."
+      },
+      {
+        "number": 7,
+        "marks": 6,
+        "markType": "TL",
+        "prompt": "Petra plots $x$ and $y$ on a log-log graph and observes a straight line passing through $(2, 13.1951)$ and $(4, 34.822)$. Find the equation connecting $x$ and $y$ without logarithms.",
+        "markscheme": [
+          "**(M1)** $y = ax^b \\implies 13.1951 = a(2^b)$ and $34.822 = a(4^b)$ (or slope $b = \\frac{\\ln(34.822/13.1951)}{\\ln(4/2)}$).",
+          "**(A2)** $b = 1.40$ ($1.4000$).",
+          "**(M1)(A2)** $a = \\frac{13.1951}{2^{1.4}} = 5.00 \\implies \\mathbf{y = 5x^{1.4}}$."
+        ],
+        "workedSolution": "$b = \\frac{\\ln(34.822/13.1951)}{\\ln 2} = 1.40$, $a = \\frac{13.1951}{2^{1.4}} = 5.00$, giving $\\mathbf{y = 5x^{1.4}}$."
+      },
+      {
+        "number": 8,
+        "marks": 13,
+        "markType": "KU",
+        "prompt": "Table of $(\\ln x, \\ln y)$: $(1.10, 5.63), (2.08, 5.22), (4.30, 4.18), (6.03, 3.41)$, modelled by $\\ln y = a\\ln x + b$.\n(a) Find the value of $a$ and of $b$. [3]\n(b) Use the regression equation to estimate $y$ when $x = 3.57$. [3]\n(c) The relationship can be modelled using $y = kx^n$. By expressing $\\ln y$ in terms of $\\ln x$, find $n$ and $k$. [7]",
+        "markscheme": [
+          "(a) **(M1)(A1)(A1)** $a = -0.454$ ($-0.4536$), $b = 6.14$ ($6.1421$).",
+          "(b) **(M1)** $\\ln y = -0.4536\\ln(3.57) + 6.1421 = 5.5648$ $\\rightarrow$ **(M1)(A1)** $y = e^{5.5648} \\approx \\mathbf{261}$.",
+          "(c) **(M2)** $\\ln y = \\ln(kx^n) = n\\ln x + \\ln k$ $\\rightarrow$ **(A2)** $n = a = -0.454$ $\\rightarrow$ **(M1)(A2)** $\\ln k = 6.1421 \\implies k = e^{6.1421} \\approx \\mathbf{465}$."
+        ],
+        "workedSolution": "**(a)** $a = -0.454, b = 6.14$. **(b)** $y(3.57) \\approx \\mathbf{261}$. **(c)** $\\ln y = n\\ln x + \\ln k \\implies n = -0.454,\\; k = e^{6.1421} \\approx \\mathbf{465}$."
+      }
+    ]
+  }
+}

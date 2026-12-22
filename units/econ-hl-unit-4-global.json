@@ -1,0 +1,293 @@
+{
+  "unitId": "econ-hl-unit-4-global",
+  "subject": "econ-hl",
+  "title": "Unit 4: The Global Economy — Practice Question Bank",
+  "description": "16 IB Economics HL exam-style questions covering 4.1–4.10.",
+  "questions": [
+    {
+      "number": 1,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "4.2"
+      ],
+      "prompt": "Explain why a government might impose an import tariff rather than an import quota to protect a domestic industry, and compare the welfare effects of the two measures.",
+      "markscheme": [
+        "Define **import tariff** (a tax on imported goods raising price from $P_w$ to $P_w + t$) and **import quota** (a legal physical limit on the quantity of imports).",
+        "Explain that both measures raise the domestic price, expand domestic production ($Q_1 \\to Q_2$), contract domestic consumption ($Q_4 \\to Q_3$), and reduce imports, resulting in a loss of consumer surplus and a gain in domestic producer surplus.",
+        "Explain the key fiscal difference: a **tariff** generates government tax revenue (area $e$), whereas a **quota** transfers the equivalent price-wedge rectangle as **quota rents** ($g+h$) to foreign or licensed exporters (unless import licenses are auctioned).",
+        "Identify the two deadweight welfare loss triangles in both cases: productive inefficiency from higher-cost domestic output ($d$ / $j$) and lost consumer surplus from reduced consumption ($f$ / $k$).",
+        "Include an accurately labeled tariff or quota diagram showing $S_d$, $D_d$, $P_w$, $P_w+t$ (or $P_{\\text{Quota}}$), and the revenue/welfare-loss areas."
+      ],
+      "modelAnswer": "An **import tariff** is a tax levied on imported goods, whereas an **import quota** is a legal physical limit on the quantity of a good that can be imported over a given period. While both instruments shield domestic producers from foreign competition, a government often prefers a tariff because it raises direct fiscal revenue—especially valuable in developing economies where income tax collection is weak—and avoids the administrative complexity of allocating import licenses.\n\nIn a standard trade diagram with a perfectly elastic world supply curve $S_w$ at world price $P_w$, imposing a per-unit tariff $t$ shifts the effective world supply curve upward to $P_w + t$. Domestic production expands from $0\\text{–}Q_1$ to $0\\text{–}Q_2$, domestic consumption falls from $Q_4$ to $Q_3$, and imports shrink from $Q_1\\text{–}Q_4$ to $Q_2\\text{–}Q_3$. Consumer surplus falls by $(c + d + e + f)$, while domestic producer surplus rises by $c$. Crucially, area $e$ is captured by the domestic government as tariff revenue, leaving two deadweight welfare loss triangles: $d$ (productive inefficiency from shifting output to higher-cost domestic firms) and $f$ (lost consumer utility from lower consumption).\n\nBy contrast, an import quota restricts imports to a fixed quantity, shifting the domestic supply curve rightward by the quota amount ($S_d + \\text{Quota}$) and raising the market price to $P_{\\text{Quota}}$. Although the price, output, and deadweight welfare loss effects ($j + k$) mirror those of an equivalent tariff, the middle rectangle ($g + h$) does not go to the government; instead, it accrues as **quota rents** to foreign exporters or domestic license holders unless the government auctions the licenses. Consequently, tariffs are generally more transparent and fiscally advantageous, even though both policies reduce allocative efficiency and act regressively on lower-income consumers."
+    },
+    {
+      "number": 2,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "4.5"
+      ],
+      "prompt": "Explain how higher domestic interest rates and lower domestic inflation relative to trading partners affect a country's floating exchange rate.",
+      "markscheme": [
+        "Define **floating exchange rate** (a currency's value determined purely by market demand and supply on the Forex market without government intervention) and **appreciation**.",
+        "Explain the **interest rate channel**: higher domestic interest rates raise the return on domestic financial assets, attracting foreign capital inflows (hot money / portfolio investment); foreigners must buy the domestic currency, shifting the demand curve rightward and causing appreciation.",
+        "Explain the **inflation differential channel**: lower domestic inflation makes domestic exports relatively cheaper and foreign imports relatively more expensive; foreign demand for exports rises (demand for domestic currency shifts right) while domestic demand for imports falls (supply of domestic currency shifts left), reinforcing appreciation.",
+        "Note the **inverse relationship** between currencies: as the domestic currency appreciates, the partner currency simultaneously depreciates.",
+        "Include an accurately labeled Forex diagram showing currency appreciation via a rightward shift in demand (and/or leftward shift in supply)."
+      ],
+      "modelAnswer": "In a **floating exchange rate** system, the price of a currency in terms of another is determined solely by market demand and supply on the foreign exchange (Forex) market, with no central bank intervention. Both higher domestic interest rates and lower relative inflation place upward pressure on a currency, causing it to **appreciate**.\n\nFirst, when the domestic central bank raises interest rates above those of trading partners, domestic bank deposits and bonds offer a higher rate of return. International investors and speculators shift funds into the country to capture these yields. To purchase domestic financial assets, they must buy the domestic currency on the Forex market, shifting the demand curve for the currency rightward ($D_1 \\to D_2$) and raising its equilibrium exchange rate ($E_1 \\to E_2$). Simultaneously, domestic residents have less incentive to save abroad, reducing the supply of the domestic currency.\n\nSecond, if domestic inflation is lower than inflation in trading-partner economies, domestically produced goods and services become more price-competitive. Foreign consumers and firms buy more of the country's exports, increasing demand for the domestic currency ($D_1 \\to D_2$). At the same time, foreign goods become relatively more expensive for domestic residents, reducing import demand and shifting the supply of the domestic currency leftward ($S_1 \\to S_2$). Both shifts reinforce currency appreciation—and by the inverse relationship of exchange rates, the trading partner's currency simultaneously depreciates."
+    },
+    {
+      "number": 3,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "4.8",
+        "4.9"
+      ],
+      "prompt": "Explain why GNI per capita at Purchasing Power Parity (PPP) and the Human Development Index (HDI) provide a more accurate assessment of economic development than nominal GDP per capita, and explain how the poverty cycle can trap households in low-income economies.",
+      "markscheme": [
+        "Distinguish **economic growth** (increase in real output/GDP) from **economic development** (multidimensional improvement in living standards, health, education, and poverty reduction).",
+        "Explain **GNI vs. GDP**: GNI captures income received by residents (including remittances and net factor income from abroad), making it a better proxy for household living standards than domestic output (GDP).",
+        "Explain **PPP adjustment**: accounts for differences in domestic price levels across countries so that income reflects actual purchasing power (e.g., lower non-traded service prices in developing nations).",
+        "Explain **HDI**: a composite index (0–1) combining life expectancy at birth, mean/expected years of schooling, and GNI per capita (PPP), capturing health and education outcomes that income alone misses.",
+        "Explain the **poverty cycle (poverty trap)**: low income $\\to$ all income spent on necessities $\\to$ zero/low savings $\\to$ low investment in physical and human capital (education, health) $\\to$ low productivity $\\to$ persistent low income across generations."
+      ],
+      "modelAnswer": "**Economic development** is a multidimensional improvement in living standards, human capabilities, and well-being across a population, whereas **economic growth** merely measures an increase in real output. Nominal GDP per capita is a narrow indicator of development for three reasons. First, **GNI per capita** is superior to GDP per capita for assessing living standards because it measures income actually received by residents—accounting for net remittances and foreign investment income—rather than output produced within borders. Second, adjusting GNI per capita for **Purchasing Power Parity (PPP)** corrects for cross-country price-level differences; because basic goods and services are typically cheaper in developing economies, nominal exchange-rate conversions systematically understate real purchasing power.\n\nEven GNI per capita (PPP), however, ignores non-income dimensions of well-being. The **Human Development Index (HDI)**—a composite indicator scaled from 0 to 1—combines GNI per capita (PPP) with **life expectancy at birth** (health) and **mean and expected years of schooling** (education), revealing cases where countries with similar incomes achieve very different human outcomes.\n\nLow-income households often remain excluded from these gains due to the **poverty cycle**. When incomes are barely sufficient for basic food and shelter, households cannot save. Without savings—and lacking collateral for formal bank credit—families cannot invest in physical capital (tools, fertilizers, machinery) or human capital (schooling, healthcare). This perpetuates low labor productivity, ensuring that low incomes are transmitted across generations unless external interventions such as public education, healthcare, or microfinance break the trap."
+    },
+    {
+      "number": 4,
+      "paper": "Paper 1 Part (b)",
+      "marks": 15,
+      "commandTerm": "Evaluate",
+      "topicsCovered": [
+        "4.3",
+        "4.4"
+      ],
+      "prompt": "Using real-world examples, evaluate the view that joining an economic and monetary union, such as the Eurozone, is always beneficial for member countries.",
+      "markscheme": [
+        "Define **economic and monetary union** (a common market with a single currency and common central bank sharing monetary policy, e.g., the Eurozone) and **trade creation / trade diversion (HL)**.",
+        "Analyze **benefits**: elimination of exchange rate fluctuations and transaction costs, price transparency/harmonization, greater business confidence and FDI, economies of scale in a larger market, and **trade creation** (tariff removal shifting output from higher-cost domestic producers to lower-cost union members, e.g., UK lawnmowers into France post-1973).",
+        "Analyze **drawbacks**: loss of independent **monetary policy** (inability to cut interest rates or depreciate the currency during asymmetric shocks, e.g., Greece in 2015), **fiscal spillover risks** from irresponsible member states, currency conversion costs, and **trade diversion (HL)** (common external tariffs shifting imports from lower-cost non-members to higher-cost members, e.g., UK shifting from Thai to EU textiles).",
+        "Provide **balanced evaluation**: whether net benefits are positive depends on structural convergence, labor mobility, fiscal transfer mechanisms, and whether trade creation outweighs trade diversion."
+      ],
+      "modelAnswer": "An **economic and monetary union** represents the fifth stage of economic integration, combining a common market (free movement of goods, services, capital, and labor) with a single currency and a shared central bank—exemplified by the 20-member **Eurozone**. While membership delivers substantial efficiency and stability gains, it is not *always* beneficial, particularly when member economies experience asymmetric shocks or trade diversion.\n\nOn the benefit side, adopting a single currency eliminates bilateral exchange rate volatility and currency conversion costs, boosting cross-border trade, price transparency, and business confidence. Deeper integration also expands market size, allowing firms to exploit **economies of scale** and attracting foreign direct investment. At Higher Level, customs-union membership generates **trade creation**: removing internal tariffs shifts production away from higher-cost domestic producers toward lower-cost member producers. For instance, after the UK joined the EEC in 1973, tariff-free UK lawnmowers expanded into France, lowering prices and raising consumer surplus and allocative efficiency.\n\nHowever, monetary union imposes severe constraints. Members surrender **monetary sovereignty**: they cannot adjust domestic interest rates or depreciate their currency to restore export competitiveness during a downturn. During the 2015 Eurozone crisis, **Greece** could not devalue its currency to stimulate net exports and was instead forced into contractionary fiscal austerity, deepening unemployment and triggering public protests. Furthermore, fiscally irresponsible members can destabilize union-wide bond markets, and one-size-fits-all ECB interest rates may overheat booming members while starving stagnant ones. In addition, the common external tariff can cause **trade diversion**—as seen when the UK's 1973 entry forced it to impose tariffs on cheaper Thai textiles, shifting imports toward higher-cost European producers and reducing global welfare.\n\nIn evaluation, joining an economic and monetary union is most beneficial when member economies have similar business cycles, flexible labor markets, and mechanisms for fiscal risk-sharing, and when **trade creation exceeds trade diversion**. Without those conditions, the loss of independent macroeconomic stabilization tools can outweigh the microeconomic efficiency gains of a common currency."
+    },
+    {
+      "number": 5,
+      "paper": "Paper 1 Part (b)",
+      "marks": 15,
+      "commandTerm": "Discuss",
+      "topicsCovered": [
+        "4.10"
+      ],
+      "prompt": "Using real-world examples, discuss the view that market-based policies are more effective than interventionist policies in promoting economic development.",
+      "markscheme": [
+        "Define **economic development** and distinguish **market-based policies** (trade liberalization, privatization, deregulation) from **interventionist policies** (merit-good provision in education/health, public infrastructure, progressive redistribution, export-promotion subsidies).",
+        "Analyze **strengths of market-based policies**: price signals allocate resources efficiently, competition lowers costs and spurs innovation, deregulation/trade liberalization attract FDI and boost exports; cite real-world evidence (e.g., export-oriented growth or IMF structural reforms).",
+        "Analyze **limitations of market-based policies**: widening income inequality, private monopoly abuse after privatization, under-provision of merit goods, environmental degradation, and collapse of infant industries (e.g., social costs of 1980s–1990s IMF structural adjustment in Latin America and Sub-Saharan Africa).",
+        "Analyze **strengths & limitations of interventionist policies**: builds human capital (education/healthcare), crowds in private investment via infrastructure, reduces poverty via transfers/minimum wages, and enabled **Asian Tiger** export promotion (e.g., South Korea); *but* risks fiscal deficits, debt, corruption, and bureaucratic inefficiency.",
+        "Conclude with **synthesized evaluation**: neither pure markets nor pure state control suffices; durable development requires pairing market competition with strong institutions (property rights, anti-corruption, microfinance/mobile banking like Kenya's M-Pesa) and targeted human-capital investment."
+      ],
+      "modelAnswer": "Promoting **economic development**—sustained improvements in living standards, human capital, and equity—requires choosing an appropriate balance between **market-based policies** and **interventionist policies**. Market-based strategies rely on price signals and private incentives through **trade liberalization**, **privatization**, and **deregulation**, whereas interventionist strategies use active government spending and regulation to provide **merit goods** (education and healthcare), **infrastructure**, and **income redistribution**.\n\nProponents of market-based policies argue that removing tariffs, cutting red tape, and privatizing inefficient state-owned enterprises (SOEs) eliminate rent-seeking, sharpen competition, and attract foreign direct investment (FDI). However, relying solely on market liberalization can undermine development. During the 1980s and 1990s, **IMF structural adjustment programs** in Sub-Saharan Africa and Latin America mandated rapid privatization, deregulation, and fiscal austerity. While inflation often fell, cuts to public health and education hurt vulnerable households, and premature trade liberalization exposed nascent domestic firms to foreign competition, widening inequality and unemployment.\n\nConversely, **interventionist policies** directly address market failures and the **poverty cycle**. Public investment in primary education, sanitation, and transport infrastructure raises labor productivity and crowds in private investment, while progressive taxation and transfer payments reduce extreme poverty. The **Asian Tigers** (such as South Korea and Singapore from the late 1960s) combined state-directed **export promotion**, targeted subsidies, and heavy investment in human capital to achieve rapid structural transformation. Yet interventionism also carries risks of **government failure**: weak tax collection, corruption, and political pet projects (\"roads to nowhere\") can drain fiscal budgets and fuel public debt, just as heavy **import substitution** in 1950s–1960s Latin America bred high-cost, inefficient domestic monopolies.\n\nIn conclusion, market-based policies are rarely more effective in isolation than interventionist policies. Markets excel at static efficiency and export competitiveness *only* when underpinned by interventionist investments in human capital and strong **institutional frameworks**—such as secure property rights, anti-corruption enforcement, and financial inclusion initiatives like **M-Pesa** in Kenya or **Grameen Bank** in Bangladesh. A pragmatic mix of both approaches is therefore most effective for long-run development."
+    },
+    {
+      "number": 6,
+      "paper": "Paper 2",
+      "marks": 8,
+      "commandTerm": "Evaluate",
+      "topicsCovered": [
+        "4.5",
+        "4.9"
+      ],
+      "stimulus": "Country X is a developing economy with a floating exchange rate. Over the past 12 months, rising US interest rates have triggered capital outflows, causing Country X's currency (the Peso) to depreciate by 18% against the US dollar. Country X relies heavily on imported fuel and fertilizer for its agricultural and manufacturing sectors, and 65% of its government external debt is denominated in USD.",
+      "prompt": "Using the stimulus and an AD/AS diagram, evaluate the macroeconomic consequences of the 18% currency depreciation for Country X.",
+      "markscheme": [
+        "Identify from the stimulus that Country X's Peso depreciated 18% due to capital outflows from higher US interest rates, while relying on imported fuel/fertilizer and holding 65% USD-denominated debt.",
+        "Explain the **positive AD effect**: depreciation makes Country X's exports cheaper in foreign currency and imports pricier, increasing net exports $(X - M)$ and shifting $AD$ rightward ($AD_1 \\to AD_2$), supporting short-run GDP growth and export employment.",
+        "Explain the **negative SRAS effect (cost-push inflation)**: because Country X relies on imported fuel and fertilizer, higher import prices raise production costs, shifting $SRAS$ leftward ($SRAS_1 \\to SRAS_2$), raising the price level and eroding real living standards.",
+        "Explain the **debt burden**: with 65% of external debt in USD, an 18% depreciation sharply increases the local-currency cost of debt servicing, squeezing fiscal space for health, education, and infrastructure.",
+        "Include a clear **AD/AS diagram** showing both $AD$ shifting right and $SRAS$ shifting left, and conclude that net real GDP and employment effects depend on import-cost elasticity and business-cycle slack."
+      ],
+      "modelAnswer": "An 18% depreciation of Country X's Peso—driven by capital outflows toward higher US interest rates—creates competing macroeconomic pressures across aggregate demand, aggregate supply, and fiscal sustainability.\n\nOn the positive side, depreciation lowers the foreign-currency price of Country X's exports while raising the domestic price of imported consumer goods. Assuming export and import demand are sufficiently responsive, net exports $(X - M)$ rise, shifting **Aggregate Demand** rightward ($AD_1 \\to AD_2$) on an AD/AS diagram. In the short run, this can stimulate real GDP and boost employment in export-oriented sectors.\n\nHowever, the stimulus highlights two severe drawbacks. First, because Country X relies heavily on imported fuel and fertilizer, the 18% depreciation sharply raises input costs for agriculture and manufacturing, shifting **Short-Run Aggregate Supply** leftward ($SRAS_1 \\to SRAS_2$). This generates **cost-push inflation** alongside higher consumer import prices, eroding household purchasing power and living standards—and potentially offsetting some of the export competitiveness gained from the weaker currency. Second, because 65% of Country X's external debt is denominated in USD, the depreciation automatically inflates the domestic-currency value of debt principal and interest payments. This forces the government to divert tax revenue toward debt servicing rather than merit goods or infrastructure.\n\nOverall, while depreciation offers a temporary boost to export revenues, for an import-dependent and USD-indebted developing economy like Country X, the net impact is likely stagflationary—higher inflation with limited real output gains and heightened fiscal vulnerability."
+    },
+    {
+      "number": 7,
+      "paper": "Paper 2",
+      "marks": 8,
+      "commandTerm": "Discuss",
+      "topicsCovered": [
+        "4.2",
+        "4.10"
+      ],
+      "stimulus": "Country Y is transitioning away from primary commodity exports (currently 55% of export earnings) toward light manufacturing. Previously, Country Y used high tariffs under an import substitution strategy, while also facing agricultural tariffs and subsidies in major developed-country markets. To accelerate development, the government is considering joining a regional Free Trade Area (FTA) and offering tax holidays to attract multinational corporations (MNCs) for Foreign Direct Investment (FDI).",
+      "prompt": "Using the stimulus, discuss the potential benefits and risks for Country Y of shifting toward FDI-led export promotion and joining a regional Free Trade Area.",
+      "markscheme": [
+        "Reference stimulus details: 55% primary commodity dependence, legacy of import substitution tariffs, rich-country agricultural protectionism, proposed FTA, and tax holidays for MNCs.",
+        "Analyze **benefits of FDI & export promotion**: diversifies exports away from volatile primary commodities, brings capital, technology/R&D transfer, skills training, and jobs, while FTA access expands market size for economies of scale.",
+        "Analyze **risks of tax-holiday FDI & FTA**: tax holidays erode fiscal revenue needed for education/health; MNCs may employ only low-skilled labor, suppress wages, or cause environmental damage; FTA exposure may cause structural unemployment in previously protected ISI firms.",
+        "Conclude with **evaluation**: FDI and FTA membership can overcome small domestic markets and commodity volatility, *provided* Country Y pairs them with human-capital investment and environmental/labor safeguards rather than a \"race to the bottom\" on taxes."
+      ],
+      "modelAnswer": "Country Y's reliance on primary commodities for 55% of export earnings exposes it to severe price and revenue volatility, compounded by developed-country agricultural protectionism (similar to the EU's Common Agricultural Policy). Shifting from inward-looking **import substitution** toward **FDI-led export promotion** and a **regional Free Trade Area (FTA)** offers a credible path to structural diversification, though it carries significant fiscal and social risks.\n\nAttracting MNCs into light manufacturing can inject scarce investment capital, transfer production technology and management skills, and create formal-sector employment. Combined with FTA membership—which eliminates internal tariffs among regional partners—Country Y's manufacturers gain a larger export market to achieve **economies of scale**, reducing dependence on volatile primary commodities and offsetting current account pressures.\n\nNevertheless, the proposed strategy has clear downsides. Offering generous **tax holidays** to MNCs may fail to generate the tax revenue needed to fund domestic education, healthcare, and infrastructure, while MNCs might restrict local hiring to low-skilled, low-wage assembly work or exploit weaker environmental standards. Simultaneously, dismantling import-substitution tariffs under an FTA will expose inefficient domestic firms to regional competition, risking short-run **structural unemployment**.\n\nIn evaluation, joining an FTA and courting FDI are likely to be far more sustainable than Country Y's legacy import substitution, which typically breeds high-cost inefficiency. To maximize development gains, however, Country Y should avoid overly generous tax giveaways, enforce environmental and labor standards, and reinvest export revenues into education and infrastructure so domestic firms can move up the value chain."
+    },
+    {
+      "number": 8,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate / Explain",
+      "topicsCovered": [
+        "4.1"
+      ],
+      "stimulus": "The table below shows the maximum output per day (in units) that Country A and Country B can produce using equal quantities of resources:\n\n| Country | Rice (kg) | Cloth (meters) |\n|---|---|---|\n| Country A | 100 | 80 |\n| Country B | 60 | 60 |",
+      "prompt": "(a) Identify which country has an absolute advantage in rice and which in cloth. [2 marks]\n(b) Calculate the opportunity cost of producing 1 kg of rice and 1 meter of cloth in both Country A and Country B, and state which good each country should specialize in. [4 marks]\n(c) Explain two real-world limitations of the theory of comparative advantage. [4 marks]",
+      "markscheme": [
+        "**(a) [2 marks]**: Country A has an absolute advantage in **both** rice ($100 > 60$) and cloth ($80 > 60$).",
+        "**(b) [4 marks]**: Correct output opportunity cost calculations ($\\text{Sacrifice} / \\text{Gain}$): Country A: $1\\text{ kg rice} = \\frac{80}{100} = 0.8\\text{ m cloth}$, $1\\text{ m cloth} = \\frac{100}{80} = 1.25\\text{ kg rice}$. Country B: $1\\text{ kg rice} = \\frac{60}{60} = 1\\text{ m cloth}$, $1\\text{ m cloth} = \\frac{60}{60} = 1\\text{ kg rice}$. Specialization: Country A in **rice** ($0.8 < 1$); Country B in **cloth** ($1 < 1.25$).",
+        "**(c) [4 marks]**: Explain any two valid limitations (e.g., **transportation costs** can eliminate small opportunity-cost gains; **overspecialization** exposes countries to structural unemployment and commodity price shocks; **unrealistic assumptions** such as fixed technology, homogenous goods, perfect factor mobility, or absence of tariffs/protectionism)."
+      ],
+      "modelAnswer": "**(a) Absolute Advantage [2 marks]**\nUsing the same quantity of resources, Country A can produce more rice ($100\\text{ kg} > 60\\text{ kg}$) and more cloth ($80\\text{ m} > 60\\text{ m}$) than Country B. Therefore, **Country A has an absolute advantage in both rice and cloth**.\n\n**(b) Opportunity Costs & Specialization [4 marks]**\nBecause the table reports **output**, the opportunity cost formula is $\\text{Opp. Cost of X} = \\frac{\\text{Sacrifice of Y}}{\\text{Gain of X}}$:\n\n- **Country A**:\n  - $\\text{Opp. Cost of } 1\\text{ kg rice} = \\frac{80}{100} = \\mathbf{0.8\\text{ m of cloth}}$\n  - $\\text{Opp. Cost of } 1\\text{ m cloth} = \\frac{100}{80} = \\mathbf{1.25\\text{ kg of rice}}$\n- **Country B**:\n  - $\\text{Opp. Cost of } 1\\text{ kg rice} = \\frac{60}{60} = \\mathbf{1.0\\text{ m of cloth}}$\n  - $\\text{Opp. Cost of } 1\\text{ m cloth} = \\frac{60}{60} = \\mathbf{1.0\\text{ kg of rice}}$\n\nComparing opportunity costs: Country A has a lower opportunity cost in **rice** ($0.8 < 1.0\\text{ m cloth}$), while Country B has a lower opportunity cost in **cloth** ($1.0 < 1.25\\text{ kg rice}$). Thus, **Country A should specialize in rice** and **Country B should specialize in cloth**.\n\n**(c) Two Limitations of Comparative Advantage [4 marks]**\n1. **Zero transport costs assumption**: The model ignores shipping, insurance, and logistics expenses. In reality, high transport costs—especially for bulky goods or landlocked countries—can exceed the cost savings from specialization, eliminating gains from trade.\n2. **Risk of overspecialization**: Complete specialization leaves an economy vulnerable to external demand shifts, technological obsolescence (e.g., synthetic substitutes), or falling export prices, which can trigger severe **structural unemployment** if labor and capital are not perfectly mobile across industries."
+    },
+    {
+      "number": 9,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate / Evaluate",
+      "topicsCovered": [
+        "4.2"
+      ],
+      "stimulus": "In Country Z, the domestic market for steel is open to free trade at a world price of $P_w = \\$400$ per ton. At $P_w = \\$400$, domestic producers supply $Q_1 = 200$ thousand tons and domestic consumers demand $Q_4 = 700$ thousand tons. To protect domestic steelmakers, the government imposes a specific import tariff of $t = \\$100$ per ton, raising the domestic price to $P_w + t = \\$500$ per ton. At $\\$500$, domestic supply rises to $Q_2 = 300$ thousand tons and domestic demand falls to $Q_3 = 550$ thousand tons.",
+      "prompt": "(a) Calculate the quantity of imports before and after the tariff. [2 marks]\n(b) Calculate: (i) the government tariff revenue, (ii) the change in domestic producer surplus, and (iii) the total deadweight welfare loss caused by the tariff. [4 marks]\n(c) Explain why a production subsidy to domestic steelmakers might be preferred over a tariff. [4 marks]",
+      "markscheme": [
+        "**(a) [2 marks]**: Imports before tariff $= 700 - 200 = 500\\text{ thousand tons}$; imports after tariff $= 550 - 300 = 250\\text{ thousand tons}$.",
+        "**(b) [4 marks]**: (i) Tariff revenue $= \\$100 \\times 250{,}000 = \\$25\\text{ million}$; (ii) Change in producer surplus (trapezoid $c$) $= \\frac{1}{2}(200{,}000 + 300{,}000) \\times \\$100 = \\$25\\text{ million}$; (iii) Deadweight welfare loss $= \\text{triangle } d + \\text{triangle } f = \\frac{1}{2}(100{,}000 \\times \\$100) + \\frac{1}{2}(150{,}000 \\times \\$100) = \\$5\\text{ million} + \\$7.5\\text{ million} = \\$12.5\\text{ million}$.",
+        "**(c) [4 marks]**: Explain that a **production subsidy** leaves the domestic price at $P_w = \\$400$, so consumers do not face higher prices or lose consumer surplus (avoiding triangle $f$ and regressive effects on steel-using industries), even though taxpayers bear the fiscal cost of the subsidy and productive inefficiency ($g$) remains."
+      ],
+      "modelAnswer": "**(a) Quantity of Imports [2 marks]**\n- **Before tariff**: $\\text{Imports} = Q_4 - Q_1 = 700{,}000 - 200{,}000 = \\mathbf{500{,}000\\text{ tons}}$ (500 thousand tons).\n- **After tariff**: $\\text{Imports} = Q_3 - Q_2 = 550{,}000 - 300{,}000 = \\mathbf{250{,}000\\text{ tons}}$ (250 thousand tons).\n\n**(b) Fiscal & Welfare Calculations [4 marks]**\n1. **Government tariff revenue (area $e$)**:\n   $$\\text{Revenue} = t \\times (Q_3 - Q_2) = \\$100 \\times 250{,}000 = \\mathbf{\\$25{,}000{,}000\\ (\\$25\\text{ million})}$$\n2. **Change in domestic producer surplus (area $c$)**:\n   $$\\Delta PS = \\frac{Q_1 + Q_2}{2} \\times t = \\frac{200{,}000 + 300{,}000}{2} \\times \\$100 = \\mathbf{+\\$25{,}000{,}000\\ (+\\$25\\text{ million})}$$\n3. **Total deadweight welfare loss (triangles $d + f$)**:\n   - Productive inefficiency ($d$): $\\frac{1}{2} \\times (Q_2 - Q_1) \\times t = \\frac{1}{2} \\times 100{,}000 \\times \\$100 = \\$5{,}000{,}000$\n   - Lost consumer surplus ($f$): $\\frac{1}{2} \\times (Q_4 - Q_3) \\times t = \\frac{1}{2} \\times 150{,}000 \\times \\$100 = \\$7{,}500{,}000$\n   - **Total deadweight loss**: $\\$5\\text{M} + \\$7.5\\text{M} = \\mathbf{\\$12{,}500{,}000\\ (\\$12.5\\text{ million})}$\n\n**(c) Why a Production Subsidy May Be Preferred [4 marks]**\nUnlike a tariff, a **domestic production subsidy** shifts the domestic supply curve downward while keeping the domestic market price anchored at $P_w = \\$400$. Consequently, **consumer surplus is unaffected**: households and downstream steel-using industries (e.g., construction and automotive firms) do not face higher input prices, eliminating the consumption deadweight loss triangle ($f$) and avoiding the regressive price burden of a tariff. While a subsidy still creates productive inefficiency ($g$) and requires government expenditure funded by taxpayers (carrying an opportunity cost), it is generally less distortionary and less likely to trigger retaliatory trade wars."
+    },
+    {
+      "number": 10,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate / Explain",
+      "topicsCovered": [
+        "4.5",
+        "4.8"
+      ],
+      "stimulus": "In Year 1, the exchange rate between the US Dollar (USD) and the Japanese Yen (JPY) is $\\text{1 USD} = 120\\text{ JPY}$. In Year 2, the exchange rate moves to $\\text{1 USD} = 150\\text{ JPY}$. Meanwhile, a standard basket of goods costs $\\$100$ in the US and $11{,}500\\text{ JPY}$ in Japan.",
+      "prompt": "(a) Calculate the percentage appreciation or depreciation of the USD against the JPY from Year 1 to Year 2, and state what happened to the JPY. [3 marks]\n(b) Calculate the implied Purchasing Power Parity (PPP) exchange rate (JPY per USD) using the standard basket, and determine whether the JPY is undervalued or overvalued at the Year 2 market rate of $150\\text{ JPY/USD}$. [3 marks]\n(c) Explain two ways the Bank of Japan could intervene to reverse the depreciation of the JPY under a managed exchange rate system, and note one drawback of each. [4 marks]",
+      "markscheme": [
+        "**(a) [3 marks]**: $\\%\\Delta\\text{USD} = \\frac{150 - 120}{120} \\times 100 = +25\\%$ (USD **appreciated** by 25%). Inverse rate for JPY: $\\frac{1}{120} = \\$0.00833 \\to \\frac{1}{150} = \\$0.00667$, so $\\%\\Delta\\text{JPY} = \\frac{0.00667 - 0.00833}{0.00833} \\times 100 = -20\\%$ (JPY **depreciated** by 20%).",
+        "**(b) [3 marks]**: $\\text{PPP rate} = \\frac{11{,}500\\text{ JPY}}{\\$100} = 115\\text{ JPY per USD}$. Since the Year 2 market rate ($150\\text{ JPY/USD}$) requires more JPY per USD than the PPP rate ($115\\text{ JPY/USD}$), the **JPY is undervalued** (and the USD is overvalued).",
+        "**(c) [4 marks]**: Tool 1: **Sell USD foreign reserves to buy JPY** on the Forex market (shifts $D_{\\text{JPY}}$ right); *drawback*: finite FX reserves can be depleted. Tool 2: **Raise domestic interest rates** (attracts foreign capital inflows, shifting $D_{\\text{JPY}}$ right); *drawback*: higher borrowing costs slow domestic $C$ and $I$, risking recession or deflation."
+      ],
+      "modelAnswer": "**(a) Percentage Exchange Rate Changes [3 marks]**\n- **USD change**:\n  $$\\frac{150 - 120}{120} \\times 100 = \\mathbf{+25\\%\\text{ (USD appreciated by 25\\%)}}$$\n- **JPY change** (using inverse rates: $\\text{Year 1: } \\frac{1}{120} = \\$0.008333$; $\\text{Year 2: } \\frac{1}{150} = \\$0.006667$):\n  $$\\frac{0.006667 - 0.008333}{0.008333} \\times 100 = \\mathbf{-20\\%\\text{ (JPY depreciated by 20\\%)}}$$\n\n**(b) Implied PPP Rate & Currency Valuation [3 marks]**\n- **Implied PPP exchange rate**:\n  $$\\text{PPP Rate} = \\frac{11{,}500\\text{ JPY}}{\\$100} = \\mathbf{115\\text{ JPY per USD}}$$\n- **Valuation**: At the Year 2 market rate of $150\\text{ JPY/USD}$, it takes more yen to buy one dollar than the $115\\text{ JPY/USD}$ implied by equal purchasing power. Therefore, the **JPY is undervalued** (by roughly $\\frac{150 - 115}{150} \\approx 23.3\\%$) relative to the USD.\n\n**(c) Central Bank Intervention & Drawbacks [4 marks]**\n1. **Foreign exchange reserve intervention**: The Bank of Japan can sell USD from its foreign currency reserves and buy JPY on the Forex market, shifting the demand for JPY rightward. *Drawback*: Foreign reserves are finite; sustained speculative selling can deplete reserves and undermine market confidence.\n2. **Monetary policy (raising interest rates)**: The Bank of Japan can raise domestic interest rates to attract foreign portfolio inflows into yen-denominated assets, increasing demand for JPY. *Drawback*: Higher interest rates increase borrowing costs for domestic households and firms, reducing consumption and investment ($AD$ shifts left) and risking slower growth or deflation."
+    },
+    {
+      "number": 11,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "4.1–4.4 International Trade & Economic Integration"
+      ],
+      "prompt": "Explain the concepts of trade creation and trade diversion when a country joins a customs union, using an international trade diagram.",
+      "markscheme": [
+        "Define a **customs union** (free trade among member countries + a common external tariff on non-members).",
+        "Define **trade creation**: replacing higher-cost domestic production with lower-cost imports from a more efficient customs union partner after internal tariffs are removed.",
+        "Define **trade diversion**: shifting imports away from a lower-cost non-member country (who still faces the common external tariff) toward a higher-cost member country (whose tariff is removed).",
+        "Include a labeled **trade/tariff diagram** showing domestic $D$ and $S$, world price $P_w$, partner price $P_{\\text{partner}}$, and tariff-inclusive price $P_w + t$, illustrating welfare gains (triangles) vs. welfare losses (tariff revenue diversion)."
+      ],
+      "modelAnswer": "A **customs union** is a form of economic integration in which member countries eliminate tariffs and quotas among themselves while adopting a **common external tariff (CET)** against non-members.\n\n**Trade creation** occurs when removing internal tariffs allows a member country to replace relatively inefficient, high-cost domestic production with lower-cost imports from a more efficient partner country. On an international trade diagram, the domestic price falls from $P_w + t$ to $P_{\\text{partner}}$, expanding domestic consumption and contracting high-cost domestic supply. This generates net welfare gains (consumer surplus increases by more than producer surplus and tariff revenue fall).\n\n**Trade diversion**, by contrast, occurs when the CET keeps the non-member's price at $P_w + t$, making a higher-cost partner country's tariff-free price ($P_{\\text{partner}}$) artificially cheaper to domestic buyers ($P_w < P_{\\text{partner}} < P_w + t$). Imports shift away from the globally most efficient producer toward the less efficient partner, causing a loss of tariff revenue and a global misallocation of resources. Whether joining a customs union improves net welfare depends on whether trade creation outweighs trade diversion."
+    },
+    {
+      "number": 12,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "4.5 Exchange Rates",
+        "4.6 Balance of Payments (HL)"
+      ],
+      "prompt": "Explain how a depreciation of a floating exchange rate can correct a persistent current account deficit, referring to the Marshall–Lerner condition and the J-curve effect.",
+      "markscheme": [
+        "Define **currency depreciation** (fall in the value of a floating currency relative to others) and **current account deficit** (net outflow of currency from trade in goods/services, primary and secondary income, typically $X < M$).",
+        "Explain the **price effect**: depreciation lowers the foreign-currency price of exports (raising $X$ volume) and raises the domestic-currency price of imports (reducing $M$ volume).",
+        "State and explain the **Marshall–Lerner condition**: depreciation improves the trade balance ($X - M$) in the long run only if $|PED_X| + |PED_M| > 1$.",
+        "Explain the **J-curve effect**: in the short run, trade contracts and consumer habits make $PED_X$ and $PED_M$ inelastic ($|PED_X| + |PED_M| < 1$), so the higher import bill initially worsens the deficit before elasticities rise in the long run and the balance improves."
+      ],
+      "modelAnswer": "A **persistent current account deficit** ($X < M$) in a floating exchange rate system puts downward pressure on the domestic currency as the supply of domestic currency (to buy foreign imports) exceeds foreign demand for it (to buy domestic exports), causing **currency depreciation**.\n\nDepreciation makes exports cheaper for foreign buyers and imports more expensive for domestic consumers, encouraging export volume to rise and import volume to fall. However, whether net export **revenue** ($X - M$) actually improves depends on the **Marshall–Lerner condition**: a depreciation improves the trade balance if and only if the sum of the price elasticities of demand for exports and imports exceeds one ($|PED_X| + |PED_M| > 1$).\n\nIn the **short run**, existing trade contracts, supply lags, and brand habits keep both $PED_X$ and $PED_M$ price inelastic ($|PED_X| + |PED_M| < 1$). Consequently, the domestic-currency cost of imports rises immediately while volumes barely adjust, causing the current account deficit to **worsen initially**—the downward dip of the **J-curve effect**. Over the **long run**, buyers switch to cheaper domestic goods and exporters expand capacity, elasticities rise so $|PED_X| + |PED_M| > 1$, and the current account moves toward balance or surplus."
+    },
+    {
+      "number": 13,
+      "paper": "Paper 1 Part (b)",
+      "marks": 15,
+      "commandTerm": "Evaluate",
+      "topicsCovered": [
+        "4.1–4.4 International Trade & Protectionism"
+      ],
+      "prompt": "Using real-world examples, evaluate the use of trade protectionism by developing economies to support infant industries.",
+      "markscheme": [
+        "Define **trade protectionism** (tariffs, quotas, subsidies) and the **infant industry argument** (newly established domestic industries lack economies of scale and need temporary shelter from established foreign competitors).",
+        "Include a labeled **tariff or subsidy diagram** showing higher domestic output, reduced imports, and deadweight welfare losses / consumer surplus loss.",
+        "Analyze **arguments in favor**: allows learning-by-doing, builds economies of scale, diversifies away from primary commodities, and creates higher-value manufacturing jobs (e.g., South Korea's 1960s–70s protection of steel/autos alongside export targets).",
+        "Analyze **arguments against**: risk of 'infants never growing up' (complacency, X-inefficiency), difficulty for governments to pick winning sectors, retaliation from trading partners, higher input costs for downstream firms, and regressive price rises for consumers (e.g., Import Substitution Industrialization in parts of Latin America).",
+        "Conclude with a balanced evaluation: temporary, sunset-clause protection tied to export performance or production subsidies is superior to permanent tariffs."
+      ],
+      "modelAnswer": "The **infant industry argument** justifies temporary trade protection (tariffs, quotas, or subsidies) for emerging domestic industries in developing economies that possess potential comparative advantage but cannot yet compete with established foreign multinationals enjoying economies of scale.\n\n**Arguments for protectionism:** Temporary tariffs raise the domestic price above $P_w$, allowing domestic firms to expand output, climb the learning curve, and achieve lower long-run average costs. Historically, **South Korea** protected nascent steel (POSCO) and automotive industries in the 1960s–1970s while simultaneously requiring firms to meet strict **export performance targets**, successfully transforming into a high-tech exporter. Diversification also reduces vulnerability to volatile primary-commodity prices.\n\n**Arguments against protectionism:** On a tariff diagram, protection imposes **deadweight production and consumption losses**, raises prices for low-income domestic consumers, and increases input costs for downstream industries. Crucially, many protected 'infants' never grow up: sheltered from competition, firms suffer **X-inefficiency** and lobby to keep tariffs permanently, as occurred during **Import Substitution Industrialization (ISI)** in several Latin American economies in the mid-20th century. Governments also face information failures when trying to pick future winners, and risk WTO disputes or foreign retaliation.\n\n**Evaluation:** Infant industry protection can succeed only if it is strictly **time-bound** (with sunset clauses), paired with investments in infrastructure and education, and uses **production subsidies** rather than tariffs—avoiding consumer price distortions while forcing firms to compete globally."
+    },
+    {
+      "number": 14,
+      "paper": "Paper 2",
+      "marks": 8,
+      "commandTerm": "Discuss",
+      "topicsCovered": [
+        "4.7–4.10 Economic Development",
+        "4.8–4.10 Development Strategies"
+      ],
+      "stimulus": "**Extract:** Country N is a low-income economy where $42\\%$ of the workforce is in subsistence agriculture and formal bank credit is unavailable to rural households. The government is weighing two strategies to break the poverty cycle: attracting Foreign Direct Investment (FDI) into light manufacturing zones, and expanding rural microfinance cooperatives.",
+      "prompt": "Using the stimulus, discuss the potential benefits and limitations of relying on Foreign Direct Investment (FDI) versus microfinance to promote economic development in Country N.",
+      "markscheme": [
+        "[4] **FDI analysis**: Injects capital, creates formal manufacturing jobs, transfers technology/skills, and boosts export tax revenue (filling savings and foreign-exchange gaps). *Limitations*: profit repatriation, enclave economies with weak local linkages, environmental/labor exploitation, and footloose MNCs.",
+        "[4] **Microfinance analysis**: Provides small collateral-free loans to rural entrepreneurs/women, building local businesses and smoothing household consumption without formal bank collateral. *Limitations*: high interest rates, small loan sizes insufficient for large-scale industrialization, risk of over-indebtedness if funds go to consumption rather than productive investment. Balanced synthesis combining both."
+      ],
+      "modelAnswer": "**Foreign Direct Investment (FDI)** can help Country N break the savings and technology gaps of the poverty cycle. Multinational corporations (MNCs) bring physical capital, modern production techniques, management training, and formal manufacturing jobs that raise productivity above subsistence agriculture. However, FDI has serious **limitations**: MNCs may repatriate profits abroad rather than reinvesting locally, create 'enclave' export zones with weak links to rural suppliers, demand tax holidays that erode government revenue, or exploit weak labor and environmental standards.\n\n**Microfinance**, by contrast, directly targets financial exclusion in Country N's rural sector by offering small, collateral-free loans (often to women's groups) to fund livestock, tailoring, or irrigation. This empowers grassroots entrepreneurship and smooths household income against shocks. Yet microfinance cannot drive structural transformation on its own: loan sizes are too small for heavy infrastructure or factories, micro-lenders often charge high interest rates to cover administrative costs, and borrowers risk debt traps if loans finance daily consumption rather than profitable enterprises.\n\n**Synthesis:** FDI and microfinance are **complementary**—FDI builds export-oriented formal employment and infrastructure, while microfinance strengthens rural resilience—provided the government enforces labor/environmental rules on MNCs and pairs microcredit with financial literacy."
+    },
+    {
+      "number": 15,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "4.1–4.4 International Trade (HL)"
+      ],
+      "prompt": "Using identical resources, Country A and Country B can produce the following maximum daily quantities of textiles or bicycles:\n- **Country A:** $60$ units of textiles OR $30$ bicycles\n- **Country B:** $40$ units of textiles OR $10$ bicycles\n\n(a) Identify which country has an **absolute advantage** in each good. [2 marks]\n(b) Calculate the **opportunity cost** of producing $1$ bicycle in Country A and in Country B, and state which country has a **comparative advantage** in bicycles. [4 marks]\n(c) State a mutually beneficial **terms of trade** range (in units of textiles per bicycle) for both countries, and explain why trade at $3$ textiles per bicycle benefits both. [4 marks]",
+      "markscheme": [
+        "[2] (a) Country A has an absolute advantage in **both** textiles ($60 > 40$) and bicycles ($30 > 10$).",
+        "[4] (b) Country A: $1\\text{ bicycle} = \\frac{60}{30} = 2\\text{ textiles}$; Country B: $1\\text{ bicycle} = \\frac{40}{10} = 4\\text{ textiles}$. **Country A** has comparative advantage in bicycles ($2 < 4$), while **Country B** has comparative advantage in textiles ($0.25 < 0.5$ bicycles).",
+        "[4] (c) Mutually beneficial range: $2\\text{ textiles} < 1\\text{ bicycle} < 4\\text{ textiles}$. At $3\\text{ textiles per bicycle}$, Country A receives $3$ textiles instead of its domestic $2$ ($+1$ gain), and Country B pays $3$ textiles instead of its domestic $4$ ($+1$ saving)."
+      ],
+      "modelAnswer": "**(a)** Country A has an **absolute advantage** in both goods because it can produce more textiles ($60 > 40$) and more bicycles ($30 > 10$) with the same resources.\n\n**(b)** Opportunity cost of $1$ bicycle:\n- **Country A:** $\\frac{60}{30} = 2\\text{ units of textiles}$\n- **Country B:** $\\frac{40}{10} = 4\\text{ units of textiles}$\nSince $2 < 4$, **Country A** has the lower opportunity cost and therefore a **comparative advantage in bicycles** (while Country B has a comparative advantage in textiles, at $0.25$ vs. $0.50$ bicycles per textile).\n\n**(c)** Any terms of trade strictly between the two domestic opportunity costs is mutually beneficial:\n$$2\\text{ textiles} < 1\\text{ bicycle} < 4\\text{ textiles}$$\nAt a trade price of **$3$ textiles per bicycle**:\n- **Country A** specializes in bicycles and exports $1$ bicycle for $3$ textiles, gaining $1$ more textile than its domestic opportunity cost of $2$.\n- **Country B** specializes in textiles and imports $1$ bicycle for $3$ textiles, saving $1$ textile compared to its domestic cost of $4$."
+    },
+    {
+      "number": 16,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "4.6 Balance of Payments (HL)",
+        "4.5 Exchange Rates"
+      ],
+      "prompt": "The Balance of Payments for Country V in 2025 (in billions of dollars) is partially shown below:\n- Balance of trade in goods: $-\\$38\\text{ bn}$\n- Balance of trade in services: $+\\$14\\text{ bn}$\n- Net primary income: $-\\$6\\text{ bn}$\n- Net secondary income: $+\\$4\\text{ bn}$\n- Capital account balance: $+\\$2\\text{ bn}$\n- Net errors and omissions: $+\\$1\\text{ bn}$\n\n(a) Calculate Country V's **Current Account balance**. [2 marks]\n(b) Assuming a floating exchange rate with no central bank reserve intervention, calculate the required **Financial Account balance** so the Balance of Payments sums to zero. [3 marks]\n(c) Explain two reasons why a persistent current account deficit might become unsustainable for Country V. [5 marks]",
+      "markscheme": [
+        "[2] (a) $\\text{Current Account} = -38 + 14 - 6 + 4 = -\\$26\\text{ bn}$.",
+        "[3] (b) $\\text{CA} + \\text{KA} + \\text{FA} + \\text{Errors} = 0 \\implies -26 + 2 + \\text{FA} + 1 = 0 \\implies \\text{FA} = +\\$23\\text{ bn}$.",
+        "[5] (c) Explain two valid reasons (2.5m each): e.g., rising external debt/interest servicing burden (worsening future primary income), loss of investor confidence triggering sudden capital flight and sharp currency depreciation, or imported inflation from currency weakness."
+      ],
+      "modelAnswer": "**(a)**\n$$\\text{Current Account} = -38 + 14 + (-6) + 4 = -\\$26\\text{ billion}$$\n\n**(b)** By the Balance of Payments accounting identity, $\\text{Current Account} + \\text{Capital Account} + \\text{Financial Account} + \\text{Errors & Omissions} = 0$:\n$$-26 + 2 + \\text{FA} + 1 = 0 \\implies \\text{Financial Account} = +\\$23\\text{ billion}$$\n\n**(c)** A persistent current account deficit can become unsustainable for two main reasons:\n1. **Rising external debt and primary income drain:** Financing the deficit requires continuous Financial Account surpluses (foreign borrowing or selling domestic assets). Accumulating external debt increases interest and dividend outflows, further worsening the **net primary income** balance.\n2. **Risk of sudden capital flight and currency crisis:** If foreign investors lose confidence in Country V's ability to service its external liabilities, portfolio capital inflows can reverse abruptly, forcing a sharp **exchange rate depreciation** that triggers imported inflation and higher foreign-currency debt burdens."
+    }
+  ]
+}

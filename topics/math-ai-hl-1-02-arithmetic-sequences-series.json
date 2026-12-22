@@ -1,0 +1,150 @@
+{
+  "id": "math-ai-hl-1-02-arithmetic-sequences-series",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-1-sequences",
+  "order": 1,
+  "syllabusCode": "1.02",
+  "title": "Arithmetic Sequences and Series",
+  "sourceFile": "gslides:1g8VJZtQc1blU1Rfxt5AUz_7l0RaPCWFPz-OWJylqUos",
+  "summary": "Topic 1.02 introduces number sequences and focuses on arithmetic sequences, where consecutive terms differ by a constant common difference $d$. It connects the discrete linear behavior of $u_n = u_1 + (n-1)d$ to linear functions $y = mx + c$, and derives the two IB formula booklet expressions for the partial sum $S_n$ of an arithmetic series.",
+  "sections": [
+    {
+      "heading": "Sequences, Explicit Formulas & Linear Connection",
+      "bullets": [
+        "**Sequence notation**: A sequence $\\{u_n\\}$ is an ordered list of numbers indexed by positive integers $n \\in \\mathbb{Z}^+$, where $u_1$ is the first term and $u_n$ is the $n$-th (general) term.",
+        "**Arithmetic sequence**: A sequence in which each term increases or decreases by a constant **common difference** $d$, so $u_{n+1} - u_n = d$ for all $n \\ge 1$.",
+        "**General ($n$-th) term formula**: $u_n = u_1 + (n-1)d$. Expanding gives $u_n = dn + (u_1 - d)$, which is a discrete linear function with slope $d$ and vertical intercept $u_1 - d$.",
+        "**Membership test**: To check whether a given value $k$ belongs to an arithmetic sequence, set $u_1 + (n-1)d = k$ and solve for $n$. The value $k$ is a term if and only if $n$ is a positive integer ($n \\in \\mathbb{Z}^+$)."
+      ],
+      "table": {
+        "headers": ["Parameter", "Symbol", "Meaning & Formula Booklet Role"],
+        "rows": [
+          ["First term", "$u_1$", "Starting value at $n = 1$"],
+          ["Common difference", "$d$", "Constant step $d = u_{n+1} - u_n$ ($d > 0$ increasing, $d < 0$ decreasing)"],
+          ["Term position", "$n$", "Positive integer index ($n \\in \\mathbb{Z}^+$)"],
+          ["$n$-th term", "$u_n$", "$u_n = u_1 + (n-1)d$"],
+          ["Sum of $n$ terms", "$S_n$", "$S_n = \\frac{n}{2}(2u_1 + (n-1)d) = \\frac{n}{2}(u_1 + u_n)$"]
+        ]
+      }
+    },
+    {
+      "heading": "Arithmetic Series & Partial Sums",
+      "bullets": [
+        "**Sequence vs. Series**: A **sequence** lists terms ($2, 4, 6, 8, \\dots$), whereas a **series** adds them ($2 + 4 + 6 + 8 + \\dots$). The $n$-th partial sum is $S_n = u_1 + u_2 + \\dots + u_n$.",
+        "**Gauss's pairing derivation**: Writing $S_n$ forwards and backwards and adding term-by-term yields $n$ identical pairs of $(u_1 + u_n)$, giving $2S_n = n(u_1 + u_n)$, hence $S_n = \\frac{n}{2}(u_1 + u_n)$.",
+        "**Choosing the right formula**: Use $S_n = \\frac{n}{2}(u_1 + u_n)$ when the first and last terms are known; use $S_n = \\frac{n}{2}(2u_1 + (n-1)d)$ when $u_1$, $d$, and $n$ are known.",
+        "**Recovering a term from sums**: For any sequence, $u_n = S_n - S_{n-1}$ for $n \\ge 2$, and $u_1 = S_1$."
+      ]
+    },
+    {
+      "heading": "Algebraic & GDC Problem-Solving Strategies",
+      "bullets": [
+        "**Two-term systems**: Given two terms $u_p$ and $u_q$, form two linear equations $u_1 + (p-1)d = u_p$ and $u_1 + (q-1)d = u_q$, or use $d = \\frac{u_q - u_p}{q - p}$ directly.",
+        "**Inequalities with $u_n$ or $S_n$**: When finding the smallest $n$ such that $S_n > K$, setting $S_n = K$ produces a quadratic in $n$. Use the GDC Polynomial Root Finder or graph $Y_1 = S_n$ and $Y_2 = K$ to find the intersection, then round up to the next integer."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Arithmetic Sequence",
+      "definition": "A sequence of numbers in which the difference between any two consecutive terms is constant.",
+      "formula": "u_n = u_1 + (n-1)d"
+    },
+    {
+      "term": "Common Difference",
+      "definition": "The constant value $d$ added to each term to obtain the next term in an arithmetic sequence.",
+      "formula": "d = u_{n+1} - u_n"
+    },
+    {
+      "term": "Arithmetic Series Sum",
+      "definition": "The sum of the first $n$ terms of an arithmetic sequence, expressible using either $u_1$ and $d$ or $u_1$ and $u_n$.",
+      "formula": "S_n = \\frac{n}{2}\\bigl(2u_1 + (n-1)d\\bigr) = \\frac{n}{2}(u_1 + u_n)"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Discrete Arithmetic Sequence vs. Continuous Linear Function",
+      "caption": "Comparing the discrete points of u_n = 3 + (n - 1)(2) = 2n + 1 (for n = 1, 2, 3, 4, 5) with the continuous line y = 2x + 1.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><line x1=\"70\" y1=\"265\" x2=\"515\" y2=\"265\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"265\" x2=\"70\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"515,261 525,265 515,269\" fill=\"#0f172a\"/><polygon points=\"66,30 70,20 74,30\" fill=\"#0f172a\"/><line x1=\"70\" y1=\"227\" x2=\"500\" y2=\"227\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"70\" y1=\"189\" x2=\"500\" y2=\"189\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"70\" y1=\"151\" x2=\"500\" y2=\"151\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"70\" y1=\"113\" x2=\"500\" y2=\"113\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"70\" y1=\"75\" x2=\"500\" y2=\"75\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"70\" y1=\"37\" x2=\"500\" y2=\"37\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"145\" y1=\"265\" x2=\"145\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"220\" y1=\"265\" x2=\"220\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"295\" y1=\"265\" x2=\"295\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"370\" y1=\"265\" x2=\"370\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"445\" y1=\"265\" x2=\"445\" y2=\"35\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"70\" y1=\"246\" x2=\"482\" y2=\"37\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6,5\"/><circle cx=\"145\" cy=\"208\" r=\"5.5\" fill=\"#0284c7\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><circle cx=\"220\" cy=\"170\" r=\"5.5\" fill=\"#0284c7\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><circle cx=\"295\" cy=\"132\" r=\"5.5\" fill=\"#0284c7\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><circle cx=\"370\" cy=\"94\" r=\"5.5\" fill=\"#0284c7\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><circle cx=\"445\" cy=\"56\" r=\"5.5\" fill=\"#0284c7\" stroke=\"#ffffff\" stroke-width=\"1.5\"/><path d=\"M 220 170 L 295 170 L 295 132\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/><text x=\"257\" y=\"185\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">+1 term</text><text x=\"325\" y=\"154\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#b45309\" text-anchor=\"middle\">d = +2</text><text x=\"145\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">1</text><text x=\"220\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">2</text><text x=\"295\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">3</text><text x=\"370\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">4</text><text x=\"445\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"middle\">5</text><text x=\"528\" y=\"269\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">n</text><text x=\"55\" y=\"212\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"end\">3</text><text x=\"55\" y=\"174\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"end\">5</text><text x=\"55\" y=\"136\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"end\">7</text><text x=\"55\" y=\"98\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"end\">9</text><text x=\"55\" y=\"60\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\" text-anchor=\"end\">11</text><text x=\"38\" y=\"25\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">uₙ</text><text x=\"145\" y=\"196\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0369a1\" text-anchor=\"middle\">(1, 3)</text><text x=\"445\" y=\"44\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0369a1\" text-anchor=\"middle\">(5, 11)</text><rect x=\"92\" y=\"32\" width=\"215\" height=\"52\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" rx=\"6\"/><circle cx=\"108\" cy=\"49\" r=\"4.5\" fill=\"#0284c7\"/><text x=\"120\" y=\"53\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Discrete: uₙ = 3 + (n - 1)2</text><line x1=\"100\" y1=\"70\" x2=\"116\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"120\" y=\"74\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">Continuous: y = 2x + 1</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Finding the 100th Term & Testing Sequence Membership",
+      "meta": "Topic 1.02 · Slide 9",
+      "context": "Consider the arithmetic sequence $2, 9, 16, 23, \\dots$ with $u_1 = 2$ and $d = 7$. We want $u_{100}$ and to test whether $828$ and $2341$ are members of the sequence.",
+      "impact": "Using $u_n = 2 + 7(n-1)$: $u_{100} = 2 + 7(99) = 695$. Setting $2 + 7(n-1) = 828$ gives $7(n-1) = 826 \\implies n = 119 \\in \\mathbb{Z}^+$ (Yes, $u_{119} = 828$). Setting $2 + 7(n-1) = 2341$ gives $n = 335.14\\dots \\notin \\mathbb{Z}^+$ (No)."
+    },
+    {
+      "title": "Gauss's Method: Sum of the First 100 Positive Integers",
+      "meta": "Topic 1.02 · Slide 12",
+      "context": "Add $1 + 2 + 3 + \\dots + 100$ without summing term by term.",
+      "impact": "With $u_1 = 1$, $u_{100} = 100$, and $n = 100$, applying $S_n = \\frac{n}{2}(u_1 + u_n)$ yields $S_{100} = \\frac{100}{2}(1 + 100) = 50 \\times 101 = 5050$."
+    },
+    {
+      "title": "GDC Workflow: Finding Least n for S_n > K",
+      "meta": "TI-84+ / TI-Nspire",
+      "context": "To find the smallest integer $n$ for which $S_n > K$, enter $Y_1 = \\frac{x}{2}(2u_1 + (x-1)d)$ and $Y_2 = K$ in Graph mode, or use Numeric Solver / Table.",
+      "impact": "Calculate the positive intersection $x^*$ (e.g. via `2nd CALC -> 5: intersect` on TI-84+ or `Menu -> 6: Analyze Graph -> 4: Intersection` on TI-Nspire) and take $\\lceil x^* \\rceil$ if $S_{x^*} = K$ is strictly exceeded."
+    }
+  ],
+  "examTips": [
+    "Always verify that $n$ is a **positive integer** when testing whether a number is in a sequence or solving for a term position.",
+    "Do not confuse $u_n$ (value of the $n$-th term) with $n$ (position of the term) or $S_n$ (sum of the first $n$ terms).",
+    "When given $u_p$ and $u_q$, computing $d = \\frac{u_q - u_p}{q - p}$ immediately saves time before finding $u_1$."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "Topic 1.02 Classroom Practice",
+      "marks": 5,
+      "commandTerm": "Find",
+      "prompt": "An arithmetic sequence has first term $u_1 = 2$ and fourth term $u_4 = 23$.\n(a) Find the common difference $d$. [2 marks]\n(b) Find the $100^{\\text{th}}$ term, $u_{100}$. [2 marks]\n(c) Determine whether $828$ is a term in this sequence. [1 mark]",
+      "workedSolution": "**(a)** Using $u_n = u_1 + (n-1)d$ for $n = 4$:\n$$23 = 2 + (4-1)d \\implies 3d = 21 \\implies d = 7$$\n\n**(b)** For $n = 100$:\n$$u_{100} = 2 + (100-1)(7) = 2 + 693 = 695$$\n\n**(c)** Set $u_n = 828$:\n$$2 + 7(n-1) = 828 \\implies 7(n-1) = 826 \\implies n - 1 = 118 \\implies n = 119$$\nSince $119 \\in \\mathbb{Z}^+$, yes, $828$ is the $119^{\\text{th}}$ term of the sequence.",
+      "markscheme": [
+        "(M1) Correct substitution into $u_4 = u_1 + 3d$.",
+        "(A1) $d = 7$.",
+        "(M1) Correct substitution of $u_1 = 2$, $d = 7$, $n = 100$ into $u_n$.",
+        "(A1) $u_{100} = 695$.",
+        "(A1) $n = 119$ with conclusion that $828$ is a term because $n \\in \\mathbb{Z}^+$."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "Unit 1 Review Style",
+      "marks": 6,
+      "commandTerm": "Find",
+      "prompt": "In an arithmetic sequence, the fifth term is $u_5 = 19$ and the twelfth term is $u_{12} = 47$.\n(a) Find the common difference $d$ and the first term $u_1$. [3 marks]\n(b) Find the sum of the first $20$ terms, $S_{20}$. [3 marks]",
+      "workedSolution": "**(a)** Form two equations:\n$$u_1 + 4d = 19$$\n$$u_1 + 11d = 47$$\nSubtracting the first from the second gives $7d = 28 \\implies d = 4$.\nSubstituting $d = 4$ back: $u_1 + 4(4) = 19 \\implies u_1 = 3$.\n\n**(b)** Using $S_n = \\frac{n}{2}(2u_1 + (n-1)d)$ with $n = 20$:\n$$S_{20} = \\frac{20}{2}\\bigl(2(3) + 19(4)\\bigr) = 10(6 + 76) = 820$$",
+      "markscheme": [
+        "(M1) Setting up $u_1 + 4d = 19$ and $u_1 + 11d = 47$ (or $d = \\frac{47-19}{12-5}$).",
+        "(A1) $d = 4$.",
+        "(A1) $u_1 = 3$.",
+        "(M1) Substituting $n = 20$, $u_1 = 3$, $d = 4$ into $S_n$.",
+        "(A2) $S_{20} = 820$."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "Unit 1 Assessment (2023) Inspired",
+      "marks": 7,
+      "commandTerm": "Determine",
+      "stimulus": "Andy is cycling laps around a $450\\text{ m}$ velodrome track for a $22.5\\text{ km}$ race. He completes his first lap in $45\\text{ seconds}$, and each subsequent lap takes $0.2\\text{ seconds}$ longer than the previous lap.",
+      "prompt": "(a) Calculate the total number of laps in the $22.5\\text{ km}$ race. [2 marks]\n(b) Find the time taken for Andy to complete his final lap. [2 marks]\n(c) Calculate Andy's total race time in minutes and seconds, and determine whether he finishes before a rival who finishes in $42\\text{ minutes}$. [3 marks]",
+      "workedSolution": "**(a)** Convert $22.5\\text{ km}$ to metres: $22.5 \\times 1000 = 22500\\text{ m}$.\n$$n = \\frac{22500}{450} = 50\\text{ laps}$$\n\n**(b)** Andy's lap times form an arithmetic sequence with $u_1 = 45$ and $d = 0.2$:\n$$u_{50} = 45 + (50-1)(0.2) = 45 + 9.8 = 54.8\\text{ seconds}$$\n\n**(c)** Total time is $S_{50}$:\n$$S_{50} = \\frac{50}{2}(45 + 54.8) = 25(99.8) = 2495\\text{ seconds}$$\nConvert to minutes: $\\frac{2495}{60} = 41\\text{ minutes } 35\\text{ seconds}$ ($41.583\\text{ min}$).\nSince $41\\text{ min } 35\\text{ s} < 42\\text{ min}$ (or $2495\\text{ s} < 2520\\text{ s}$), Andy finishes first.",
+      "markscheme": [
+        "(M1) Converting $22.5\\text{ km} = 22500\\text{ m}$ and dividing by $450$.",
+        "(A1) $n = 50$ laps.",
+        "(M1) Substituting $u_1 = 45, d = 0.2, n = 50$ into $u_n$.",
+        "(A1) $u_{50} = 54.8\\text{ s}$.",
+        "(M1) Using $S_{50} = \\frac{50}{2}(u_1 + u_{50})$.",
+        "(A1) $2495\\text{ s}$ ($41\\text{ min } 35\\text{ s}$).",
+        "(R1) Comparing $2495\\text{ s} < 2520\\text{ s}$ to conclude Andy finishes first."
+      ]
+    }
+  ]
+}

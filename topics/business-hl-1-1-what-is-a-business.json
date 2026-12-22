@@ -1,0 +1,120 @@
+{
+  "id": "business-hl-1-1-what-is-a-business",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-1-intro",
+  "order": 1,
+  "syllabusCode": "1.1",
+  "title": "What Is a Business?",
+  "sourceFile": "extracted/business-hl__unit-1__unit-1-1-what-is-a-business.txt",
+  "summary": "Unit 1.1 introduces the fundamental purpose of business activity: combining the four factors of production (land, labour, capital, entrepreneurship) through core business functions to produce goods and services that satisfy customer needs and wants while adding value. It also examines the four economic sectors (primary, secondary, tertiary, quaternary), the nature of entrepreneurship, and the challenges and opportunities of business start-ups.",
+  "sections": [
+    {
+      "heading": "The Nature of Business & Adding Value (AO1)",
+      "bullets": [
+        "**Purpose of a business**: Businesses exist to produce **goods** (tangible products) and **services** (intangible products) to satisfy the **needs** (basic human necessities: food, water, clothing, shelter) and **wants** (human desires: luxury items, holidays) of customers—individuals, other businesses, or governments—usually in return for a profit.",
+        "**Peter Drucker vs. Muhammad Yunus**: Drucker argued the sole valid purpose of business is to *create a customer* because the customer's willingness to pay determines value. In contrast, Yunus's **Social Business** model prioritizes solving social or environmental problems over profit maximization (Type 1: non-loss, non-dividend; Type 2: profit-making owned by the poor).",
+        "**Adding value**: The process of producing a good or service that is worth more than the cost of the resources used to produce it ($\\text{Added Value} = \\text{Selling Price} - \\text{Cost of Bought-in Inputs}$). Value can be added through design, quality, convenience, branding, or customer service.",
+        "**Factors of production**: Businesses combine **Land** (natural/physical resources), **Labour** (human resources), **Capital** (manufactured/financial resources), and **Entrepreneurship** (risk-taking owners) to create output."
+      ]
+    },
+    {
+      "heading": "The Four Business Functions & Inter-Functional Conflict (AO1)",
+      "bullets": [
+        "**Human Resources (HR)**: Handles all aspects related to the workforce, including recruitment, training, appraisal, and remuneration.",
+        "**Marketing**: Identifies and anticipates the needs and wants of customers through market research, pricing, promotion, and distribution.",
+        "**Finance & Accounts**: Ensures the business has sufficient funds for daily operations, manages cash flow, and records financial performance.",
+        "**Operations**: Transforms available inputs into finished goods and services efficiently and at the required quality.",
+        "**Potential conflicts**: Functions often clash—for example, Marketing may demand higher promotional budgets or product customization, while Finance seeks cost containment and Operations prefers standardized mass production."
+      ],
+      "table": {
+        "headers": ["Business Function", "Primary Role", "Typical Source of Conflict with Other Functions"],
+        "rows": [
+          ["Human Resources", "Recruit, train, motivate, and retain staff", "Requests higher wages/training budgets (clashes with Finance cost-cutting)"],
+          ["Marketing", "Identify customer needs, set prices, promote brand", "Wants larger ad spend or frequent product variants (clashes with Operations & Finance)"],
+          ["Finance & Accounts", "Secure funding, monitor cash flow, control budgets", "Restricts departmental spending (clashes with HR, Marketing, and Operations)"],
+          ["Operations", "Produce goods and deliver services efficiently", "Prioritizes standardized runs and quality equipment (clashes with Marketing customization)"]
+        ]
+      }
+    },
+    {
+      "heading": "Primary, Secondary, Tertiary, and Quaternary Sectors (AO2)",
+      "bullets": [
+        "**Primary sector**: Extraction of natural resources (e.g., agriculture, mining, forestry, fishing).",
+        "**Secondary sector**: Manufacturing, processing, and construction of finished or semi-finished goods from raw materials.",
+        "**Tertiary sector**: Providing intangible services to consumers and businesses (e.g., retail, banking, hospitality, healthcare).",
+        "**Quaternary sector**: A knowledge-based subset of the tertiary sector focused on creating, managing, and sharing information, R&D, IT, and consultancy.",
+        "**GDP composition & value added**: Low-income economies rely heavily on the primary sector; industrializing economies expand the secondary sector; high-income economies are dominated by tertiary and quaternary sectors, which typically capture the highest added value."
+      ],
+      "table": {
+        "headers": ["Sector", "Core Activity", "Examples", "Typical Value Added"],
+        "rows": [
+          ["Primary", "Extraction of natural resources", "Coffee farming, iron ore mining, fishing", "Low (commodity pricing)"],
+          ["Secondary", "Manufacturing & construction", "Automobile assembly, food processing, textiles", "Moderate to High"],
+          ["Tertiary", "Service delivery", "Retail banking, cafés, airlines, tourism", "High (experiential & convenience value)"],
+          ["Quaternary", "Knowledge & information creation", "Software R&D, AI engineering, management consulting", "Very High (intellectual property)"]
+        ]
+      }
+    },
+    {
+      "heading": "Entrepreneurship & Start-Up Challenges/Opportunities (AO2)",
+      "bullets": [
+        "**Entrepreneurship**: Describes individuals who are willing and able to take calculated financial and personal risks by investing in a business start-up or commercial initiative.",
+        "**Born vs. Made**: While traits like resilience, creativity, and risk appetite may be innate, business skills (financial literacy, strategic planning, leadership) are developed through education and experience.",
+        "**Start-up opportunities**: Autonomy ('be your own boss'), filling unmet market gaps, potential for high financial rewards, and pursuing social impact ('making a difference').",
+        "**Start-up challenges**: Limited access to finance and high cash burn in early months, lack of brand recognition, fierce competition from established firms, regulatory hurdles, and operational/pivoting risks."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Adding Value",
+      "definition": "The process of enhancing a good or service so that its selling price exceeds the cost of the bought-in resources used to produce it.",
+      "formula": "\\text{Added Value} = \\text{Selling Price} - \\text{Cost of Bought-in Inputs}"
+    },
+    {
+      "term": "Entrepreneur",
+      "definition": "An individual who is willing and able to take calculated risks by organizing the other factors of production to start and run a commercial or social initiative."
+    },
+    {
+      "term": "Goods vs. Services",
+      "definition": "Goods are tangible physical products (e.g., a smartphone), whereas services are intangible products (e.g., a haircut or cloud storage)."
+    },
+    {
+      "term": "Quaternary Sector",
+      "definition": "The knowledge-based sector of the economy involved in the creation, analysis, and sharing of information, technology, and R&D."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "The Value-Added Transformation Process",
+      "caption": "How businesses combine the four factors of production across core functions to generate goods, services, and added value.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"280\" fill=\"#f8fafc\" rx=\"10\"/><rect x=\"18\" y=\"35\" width=\"140\" height=\"210\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"1.5\" rx=\"8\"/><text x=\"88\" y=\"60\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">INPUTS (4 Factors)</text><text x=\"88\" y=\"92\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\">• Land (Resources)</text><text x=\"88\" y=\"122\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\">• Labour (Workforce)</text><text x=\"88\" y=\"152\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\">• Capital (Machinery)</text><text x=\"88\" y=\"182\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\">• Entrepreneurship</text><text x=\"88\" y=\"222\" font-family=\"sans-serif\" font-size=\"10\" font-style=\"italic\" fill=\"#334155\" text-anchor=\"middle\">Cost of Inputs</text><line x1=\"158\" y1=\"140\" x2=\"195\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"195,135 205,140 195,145\" fill=\"#0f172a\"/><rect x=\"205\" y=\"35\" width=\"150\" height=\"210\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\" rx=\"8\"/><text x=\"280\" y=\"60\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">BUSINESS FUNCTIONS</text><rect x=\"220\" y=\"78\" width=\"120\" height=\"32\" fill=\"#ffffff\" stroke=\"#d97706\" rx=\"4\"/><text x=\"280\" y=\"98\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\">Operations</text><rect x=\"220\" y=\"118\" width=\"120\" height=\"32\" fill=\"#ffffff\" stroke=\"#d97706\" rx=\"4\"/><text x=\"280\" y=\"138\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\">Marketing</text><rect x=\"220\" y=\"158\" width=\"120\" height=\"32\" fill=\"#ffffff\" stroke=\"#d97706\" rx=\"4\"/><text x=\"280\" y=\"178\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\">Human Resources</text><rect x=\"220\" y=\"198\" width=\"120\" height=\"32\" fill=\"#ffffff\" stroke=\"#d97706\" rx=\"4\"/><text x=\"280\" y=\"218\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\">Finance &amp; Accounts</text><line x1=\"355\" y1=\"140\" x2=\"392\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"392,135 402,140 392,145\" fill=\"#0f172a\"/><rect x=\"402\" y=\"35\" width=\"140\" height=\"210\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\" rx=\"8\"/><text x=\"472\" y=\"60\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">OUTPUTS</text><text x=\"472\" y=\"98\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\">Tangible Goods</text><text x=\"472\" y=\"122\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\">Intangible Services</text><rect x=\"417\" y=\"150\" width=\"110\" height=\"70\" fill=\"#bbf7d0\" stroke=\"#15803d\" rx=\"6\"/><text x=\"472\" y=\"175\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">ADDED VALUE</text><text x=\"472\" y=\"195\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\" text-anchor=\"middle\">Price &gt; Input Cost</text><text x=\"472\" y=\"210\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\" text-anchor=\"middle\">Satisfies Needs/Wants</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Adding Value in Specialty Coffee",
+      "meta": "Starbucks · 2024",
+      "context": "Starbucks purchases raw coffee beans globally (primary inputs) and transforms them in high-traffic retail stores using trained baristas, store ambience, free Wi-Fi, seasonal specialty drinks, and mobile ordering.",
+      "impact": "By bundling experiential and convenience value, Starbucks commands premium prices well above commodity coffee costs, strengthening brand loyalty and profit margins."
+    },
+    {
+      "title": "Early Start-Up Cash Burn & Strategic Pivot",
+      "meta": "Google · 1998–2000",
+      "context": "Founders Larry Page and Sergey Brin initially struggled to monetize their search engine by licensing technology to corporations, burning cash rapidly during their first year.",
+      "impact": "By pivoting to a ranked search advertising model (inspired by Overture and refined into AdWords), Google turned technical innovation into one of the world's most profitable business models."
+    },
+    {
+      "title": "Social Business Model in Practice",
+      "meta": "Grameen Danone Foods · 2006",
+      "context": "Founded as a joint venture between Grameen Bank (Muhammad Yunus) and Danone to combat child malnutrition in rural Bangladesh by producing affordable, nutrient-fortified yogurt.",
+      "impact": "Operates as a Type 1 non-loss, non-dividend social business where all surpluses are reinvested into expanding local nutrition and rural dairy farmer incomes."
+    }
+  ],
+  "examTips": [
+    "Always distinguish between **needs** and **wants**, and **goods** and **services**, using case-specific examples rather than generic textbook definitions.",
+    "When explaining how a business combines the **four factors of production** (4 marks), explicitly link Land, Labour, Capital, and Entrepreneurship to details in the stimulus.",
+    "For **added value** questions, note both financial measurement (selling price minus direct/bought-in material costs) and non-financial drivers (branding, convenience, service quality)."
+  ]
+}

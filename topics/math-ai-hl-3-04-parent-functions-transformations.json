@@ -1,0 +1,135 @@
+{
+  "id": "math-ai-hl-3-04-parent-functions-transformations",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-3-functions",
+  "order": 4,
+  "syllabusCode": "3.04",
+  "title": "Parent Functions and Transformations",
+  "sourceFile": "gslides:1DdWiHDMlIOVmPy_81x-3EmwzFVH5sGYc9wVvNBllXUs",
+  "summary": "Parent functions form the basic library of curve shapes—linear, quadratic, cubic, square root, reciprocal, exponential, logarithmic, and absolute value—from which complex models are built. Using the general transformation form $g(x) = a\\,f(b(x - h)) + k$, vertical and horizontal translations, reflections, and stretches/compressions can be applied systematically to any graph or equation.",
+  "sections": [
+    {
+      "heading": "1. Core IB Parent Functions",
+      "bullets": [
+        "**Polynomial Parents**: Linear $f(x) = x$, Quadratic $f(x) = x^2$ (parabola, vertex $(0,0)$, range $[0, \\infty)$), and Cubic $f(x) = x^3$ (inflection at $(0,0)$, range $\\mathbb{R}$).",
+        "**Root & Reciprocal Parents**: Square root $f(x) = \\sqrt{x}$ (domain $[0, \\infty)$, range $[0, \\infty)$) and Reciprocal $f(x) = \\frac{1}{x}$ (hyperbola with asymptotes $x = 0$ and $y = 0$, domain/range $\\mathbb{R} \\setminus \\{0\\}$).",
+        "**Exponential & Logarithmic Parents**: Exponential $f(x) = e^x$ or $a^x$ (passes through $(0,1)$, horizontal asymptote $y = 0$, range $(0, \\infty)$) and Logarithmic $f(x) = \\ln x$ or $\\log_{10} x$ (passes through $(1,0)$, vertical asymptote $x = 0$, domain $(0, \\infty)$)."
+      ],
+      "table": {
+        "headers": ["Parent Function", "Domain", "Range", "Key Feature / Asymptote"],
+        "rows": [
+          ["$f(x) = x^2$", "$\\mathbb{R}$", "$[0, \\infty)$", "Vertex at $(0, 0)$; axis of symmetry $x = 0$"],
+          ["$f(x) = x^3$", "$\\mathbb{R}$", "$\\mathbb{R}$", "Point of inflection at $(0, 0)$"],
+          ["$f(x) = \\sqrt{x}$", "$[0, \\infty)$", "$[0, \\infty)$", "Endpoint at $(0, 0)$"],
+          ["$f(x) = \\frac{1}{x}$", "$x \\neq 0$", "$y \\neq 0$", "VA: $x = 0$, HA: $y = 0$"],
+          ["$f(x) = e^x$", "$\\mathbb{R}$", "$(0, \\infty)$", "$y$-intercept $(0, 1)$, HA: $y = 0$"],
+          ["$f(x) = \\ln x$", "$(0, \\infty)$", "$\\mathbb{R}$", "$x$-intercept $(1, 0)$, VA: $x = 0$"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Transformations: g(x) = a f(b(x - h)) + k",
+      "bullets": [
+        "**Vertical Transformations (affect $y$, intuitive direction)**: $a$ gives a **vertical stretch** by scale factor $|a|$ (and reflection in the $x$-axis if $a < 0$); $+k$ gives a **vertical translation** of $k$ units ($k > 0$ up, $k < 0$ down).",
+        "**Horizontal Transformations (affect $x$, counter-intuitive)**: Factor $b$ inside $f(b(x - h))$ gives a **horizontal stretch** by scale factor $\\frac{1}{|b|}$ (and reflection in the $y$-axis if $b < 0$). Subtracting $h$ gives a **horizontal translation** of $h$ units right ($h > 0$ right, $h < 0$ left).",
+        "**Factoring Out $b$ First**: Always rewrite $f(bx - c)$ as $f\\left(b\\left(x - \\frac{c}{b}\\right)\\right)$ before reading the horizontal shift! For example, $f(2x - 6) = f(2(x - 3))$ is a horizontal stretch of scale factor $\\frac{1}{2}$ followed by a shift $3$ units right (not $6$).",
+        "**Point Mapping Rule**: A point $(x, y)$ on $y = f(x)$ maps to $\\left(\\frac{x}{b} + h,\\; ay + k\\right)$ on $y = a\\,f(b(x - h)) + k$."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "General Transformation Form",
+      "definition": "A unified representation of vertical and horizontal stretches, reflections, and translations applied to a parent function f(x).",
+      "formula": "g(x) = a\\,f\\big(b(x - h)\\big) + k"
+    },
+    {
+      "term": "Coordinate Mapping Rule",
+      "definition": "The exact image of any point (x, y) on y = f(x) under g(x) = a f(b(x - h)) + k.",
+      "formula": "(x, y) \\mapsto \\left(\\frac{x}{b} + h,\\; ay + k\\right)"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Quadratic Parent Function & Transformed Curve",
+      "caption": "Parent f(x) = x^2 (dashed) compared with g(x) = -0.5(x - 3)^2 + 4 (solid): reflected in x-axis, vertically compressed by 0.5, shifted 3 right and 4 up.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Transformations: f(x) = x² to g(x) = -0.5(x - 3)² + 4</text><line x1=\"60\" y1=\"210\" x2=\"500\" y2=\"210\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"295\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"506,210 496,206 496,214\" fill=\"#0f172a\"/><polygon points=\"180,34 176,44 184,44\" fill=\"#0f172a\"/><text x=\"512\" y=\"214\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">x</text><text x=\"188\" y=\"42\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">y</text><text x=\"166\" y=\"224\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">0</text><path d=\"M 110 60 Q 180 360 250 60\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><path d=\"M 140 285 Q 270 -50 400 285\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><circle cx=\"180\" cy=\"210\" r=\"4.5\" fill=\"#64748b\"/><circle cx=\"270\" cy=\"117\" r=\"5\" fill=\"#dc2626\"/><line x1=\"180\" y1=\"210\" x2=\"270\" y2=\"210\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"270\" y1=\"210\" x2=\"270\" y2=\"117\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"276\" y=\"112\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">Vertex (3, 4)</text><text x=\"236\" y=\"62\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#64748b\">f(x) = x²</text><text x=\"398\" y=\"265\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">g(x) = -0.5(x - 3)² + 4</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Identifying Transformations of a Square Root Function",
+      "meta": "Analytical Workflow · Review Q6",
+      "context": "Given $g(x) = \\sqrt{4 - x}$, rewrite the inside in factored form: $g(x) = \\sqrt{-(x - 4)}$.",
+      "impact": "Starting from $f(x) = \\sqrt{x}$, reflect across the $y$-axis ($x \\mapsto -x$) and translate $4$ units right. The endpoint moves from $(0,0)$ to $(4,0)$, giving domain $x \\leq 4$ and range $y \\geq 0$."
+    },
+    {
+      "title": "GDC Verification of Composite Transformations",
+      "meta": "TI-84+ CE / TI-Nspire CX II",
+      "context": "To verify that a sequence of transformations produces the correct equation $g(x)$ from $f(x)$, enter $Y_1 = f(X)$ and $Y_2 = a \\cdot Y_1(b(X - h)) + k$.",
+      "impact": "Compare `2nd` -> `TABLE` values of $Y_2$ against your simplified algebraic formula $Y_3$ to confirm zero discrepancy."
+    }
+  ],
+  "examTips": [
+    "Always factor out the horizontal coefficient $b$ before reading the horizontal translation $h$: $f(2x + 8) = f(2(x + 4))$ shifts **4 units left**, not 8!",
+    "When describing transformations in IB exams, use precise IB terminology: **translation** (by vector $\\binom{h}{k}$), **vertical stretch** (scale factor $a$), **horizontal stretch** (scale factor $\\frac{1}{b}$), and **reflection in the $x$-axis / $y$-axis**.",
+    "Remember that vertical stretches and vertical reflections affect the **range** and horizontal asymptotes, whereas horizontal shifts and horizontal stretches affect the **domain** and vertical asymptotes."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "Functions and Lines Review (Q6)",
+      "marks": 7,
+      "commandTerm": "Find",
+      "prompt": "Consider the function $g(x) = \\sqrt{4 - x}$.\n(a) State the coordinates of the $x$-intercept and $y$-intercept of $y = g(x)$ to sketch its graph. [3 marks]\n(b) Find:\n  (i) $g(-5)$; [1 mark]\n  (ii) the value of $x$ such that $g(x) = \\frac{1}{2}$. [1 mark]\n(c) Write down:\n  (i) the largest possible domain of $g$; [1 mark]\n  (ii) the corresponding range of $g$. [1 mark]",
+      "workedSolution": "**(a)**\n- $x$-intercept ($y = 0$): $\\sqrt{4 - x} = 0 \\implies x = 4$, so $(4, 0)$.\n- $y$-intercept ($x = 0$): $g(0) = \\sqrt{4} = 2$, so $(0, 2)$.\nThe curve starts at $(4, 0)$ and curves upward to the left through $(0, 2)$.\n\n**(b)**\n(i) $g(-5) = \\sqrt{4 - (-5)} = \\sqrt{9} = 3$.\n(ii) $\\sqrt{4 - x} = \\frac{1}{2} \\implies 4 - x = \\frac{1}{4} \\implies x = \\frac{15}{4} = 3.75$.\n\n**(c)**\n(i) Domain: $4 - x \\geq 0 \\implies x \\leq 4$ (or $(-\\infty, 4]$).\n(ii) Range: $y \\geq 0$ (or $[0, \\infty)$).",
+      "markscheme": [
+        "(A1) $x$-intercept $(4, 0)$.",
+        "(A1) $y$-intercept $(0, 2)$.",
+        "(A1) Correct square-root shape opening leftward from $(4, 0)$.",
+        "(A1) $g(-5) = 3$.",
+        "(A1) $x = 3.75$ (or $\\frac{15}{4}$).",
+        "(A1) Domain $x \\leq 4$.",
+        "(A1) Range $y \\geq 0$."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "Functions and Lines Review (Q11)",
+      "marks": 8,
+      "commandTerm": "Find",
+      "prompt": "A function is defined by $f(x) = \\frac{1}{(x - 3)^2} + 2$, for $x \\neq p$.\n(a) Find the value of $p$. [1 mark]\n(b) Write down the equation of:\n  (i) the vertical asymptote of the graph of $f$; [1 mark]\n  (ii) the horizontal asymptote of the graph of $f$. [1 mark]\n(c) Write down the range of $f$. [1 mark]\n(d) The line $l$ intersects the graph of $f$ at the points where $x = 1$ and $x = 4$. Find the equation of $l$ in the form $ax + by + d = 0$, where $a, b, d \\in \\mathbb{Z}$. [4 marks]",
+      "workedSolution": "**(a)** Denominator $(x - 3)^2 = 0 \\implies p = 3$.\n\n**(b)**\n(i) Vertical asymptote: $x = 3$ (parent $1/x^2$ shifted $3$ right).\n(ii) Horizontal asymptote: $y = 2$ (shifted $2$ up).\n\n**(c)** Since $(x - 3)^2 > 0$, $\\frac{1}{(x-3)^2} > 0$, so $f(x) > 2$ (or $(2, \\infty)$).\n\n**(d)** Find the two intersection points:\n- $f(1) = \\frac{1}{(1 - 3)^2} + 2 = \\frac{1}{4} + 2 = 2.25 \\implies (1, 2.25)$.\n- $f(4) = \\frac{1}{(4 - 3)^2} + 2 = 1 + 2 = 3 \\implies (4, 3)$.\nGradient: $m = \\frac{3 - 2.25}{4 - 1} = \\frac{0.75}{3} = \\frac{1}{4}$.\nLine equation: $y - 3 = \\frac{1}{4}(x - 4) \\implies 4y - 12 = x - 4 \\implies x - 4y + 8 = 0$.",
+      "markscheme": [
+        "(A1) $p = 3$.",
+        "(A1) Vertical asymptote $x = 3$.",
+        "(A1) Horizontal asymptote $y = 2$.",
+        "(A1) Range $y > 2$.",
+        "(A1) Points $(1, 2.25)$ and $(4, 3)$.",
+        "(M1) Gradient $m = \\frac{1}{4}$.",
+        "(M1) Substituting into point-slope form.",
+        "(A1) $x - 4y + 8 = 0$."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "IB AI HL Style — Transformation Sequence",
+      "marks": 6,
+      "commandTerm": "Find",
+      "prompt": "The graph of $y = f(x)$ has a local maximum at $(-4, 6)$ and a vertical asymptote at $x = 2$. The graph of $y = g(x)$ is obtained from $y = f(x)$ by the following sequence of transformations:\n1. A horizontal stretch of scale factor $\\frac{1}{2}$.\n2. A reflection in the $x$-axis.\n3. A translation by the vector $\\binom{3}{-1}$.\n\n(a) Write down an expression for $g(x)$ in terms of $f(x)$. [2 marks]\n(b) Find the coordinates of the corresponding local extremum on $y = g(x)$, stating whether it is a maximum or minimum. [2 marks]\n(c) Find the equation of the vertical asymptote of $y = g(x)$. [2 marks]",
+      "workedSolution": "**(a)** Apply transformations step by step:\n1. Horizontal stretch s.f. $\\frac{1}{2}$: $f(2x)$.\n2. Reflection in $x$-axis: $-f(2x)$.\n3. Translation $\\binom{3}{-1}$: replace $x$ with $x - 3$ and subtract $1$:\n$$g(x) = -f(2(x - 3)) - 1 = -f(2x - 6) - 1$$\n\n**(b)** Track $(-4, 6)$ through each step:\n1. Horizontal stretch s.f. $\\frac{1}{2}$: $(-2, 6)$.\n2. Reflection in $x$-axis: $(-2, -6)$ (local maximum becomes a **local minimum**).\n3. Translation $\\binom{3}{-1}$: $(-2 + 3, -6 - 1) = (1, -7)$.\nSo $(1, -7)$ is a **local minimum**.\n\n**(c)** Track vertical asymptote $x = 2$:\n1. Horizontal stretch s.f. $\\frac{1}{2}$: $x = 1$.\n2. Reflection in $x$-axis: $x = 1$ (unchanged).\n3. Translation $3$ right: $x = 1 + 3 = 4$.\nVertical asymptote: $x = 4$.",
+      "markscheme": [
+        "(M1) Correct horizontal factor $2(x-3)$.",
+        "(A1) $g(x) = -f(2(x - 3)) - 1$.",
+        "(A1) Coordinates $(1, -7)$.",
+        "(A1) Correctly identifies as a local minimum.",
+        "(M1) Dividing $x = 2$ by $2$ then adding $3$.",
+        "(A1) $x = 4$."
+      ]
+    }
+  ]
+}

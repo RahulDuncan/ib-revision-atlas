@@ -1,0 +1,132 @@
+{
+  "id": "spanish-ab-sl-2-1-como-es-tu-casa",
+  "subject": "spanish-ab-sl",
+  "unitId": "spanish-ab-sl-unit-2-la-casa",
+  "order": 1,
+  "syllabusCode": "2.1",
+  "title": "¿Cómo es tu casa?",
+  "sourceFile": "gslides:17f4l7JMwbzcb6Fmex2IA66T6ro6rn-p9m7qtQxIk5ls",
+  "summary": "Topic 2.1 explores types of housing, geographical locations, rooms and floors of a house, descriptive adjectives, and expressing activities done in each room using **hay**, **tiene**, **está**, and **donde** clauses.",
+  "sections": [
+    {
+      "heading": "Housing Types, Locations & Floors",
+      "bullets": [
+        "**Housing types**: *una casa* (house), *un apartamento / piso* (apartment/flat), *una granja* (farmhouse).",
+        "**Location phrases**: *en el centro (de la ciudad)* (in the city center), *en las afueras* (in the suburbs/outskirts), *en la costa* (on the coast), *en un pueblo* (in a village/town), *en el campo* (in the countryside), *en las montañas* (in the mountains), *junto al río* (next to the river), *cerca de* (close to), *lejos de* (far from), *al norte / sur / este / oeste de la ciudad*.",
+        "**Floors of the house**: *en el sótano* (basement), *en la planta baja* (ground floor), *en la primera planta* (first floor), *en la segunda planta* (second floor), *en el desván* (attic)."
+      ],
+      "table": {
+        "headers": ["Room / Space", "Spanish", "Typical Activity (*donde...*)"],
+        "rows": [
+          ["Living room", "*el salón*", "*donde descanso / vemos la televisión*"],
+          ["Kitchen", "*la cocina*", "*donde preparo la comida / desayuno*"],
+          ["Dining room", "*el comedor*", "*donde cenamos*"],
+          ["Bedroom", "*el dormitorio*", "*donde me acuesto / estudio en privado*"],
+          ["Bathroom", "*el cuarto de baño*", "*donde me ducho y me arreglo*"],
+          ["Study / Office", "*el despacho*", "*donde mi padre/madre trabaja / estudio*"],
+          ["Garden / Terrace / Pool", "*el jardín / la terraza / la piscina*", "*donde tomo el sol / nado*"],
+          ["Laundry / Garage", "*la lavandería / el garaje*", "*donde lavo la ropa / aparcamos el coche*"]
+        ]
+      }
+    },
+    {
+      "heading": "Descriptive Adjectives & Opposites for Homes",
+      "bullets": [
+        "**Agreement with housing nouns**: *casa* and *habitación* are feminine (*una casa amplia, cómoda, antigua, luminosa*), while *apartamento*, *salón*, and *dormitorio* are masculine (*un apartamento moderno, luminoso, pequeño*).",
+        "**Key adjective pairs**: *amplio/a* (spacious) ↔ *apretado/a* (cramped) / *estrecho/a* (narrow); *luminoso/a* (bright) ↔ *oscuro/a* (dark); *limpio/a* (clean) ↔ *sucio/a* (dirty); *cómodo/a* (comfortable) ↔ *incómodo/a* (uncomfortable); *barato/a* (cheap) ↔ *caro/a* (expensive); *moderno/a* ↔ *antiguo/a*; *grande* ↔ *pequeño/a*; *lujoso/a* (luxurious); *bien equipado/a* (well-equipped)."
+      ]
+    },
+    {
+      "heading": "Hay vs. Tiene vs. Está + Donde",
+      "bullets": [
+        "**En mi casa hay...**: Expresses existence ('there is / there are') + indefinite article (*un/una*): *En la planta baja hay una cocina moderna.*",
+        "**Mi casa tiene...**: Expresses possession ('my house has'): *Mi casa tiene cuatro dormitorios amplios.*",
+        "**Mi dormitorio está en...**: Uses **estar** for location of a specific room: *En la segunda planta está mi dormitorio.*",
+        "**Expanding with 'donde'**: Link every room to an activity: *En el jardín hay una terraza luminosa donde me relajo.*"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Las afueras",
+      "definition": "Always plural feminine: *en las afueras* ('in the suburbs / outskirts'). Never *en la afuera*."
+    },
+    {
+      "term": "Junto al / Cerca del / Lejos del",
+      "definition": "Contraction of *a + el = al* and *de + el = del*: *junto al río* (next to the river), *cerca del centro* (close to the center), *lejos del campo* (far from the countryside)."
+    },
+    {
+      "term": "Donde (where)",
+      "definition": "Relative adverb (no accent when connecting clauses) used to explain what happens in a room: *una cocina moderna donde preparo la comida*."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "La Casa: Floors, Rooms & 'Donde' Activity Map",
+      "caption": "Layered house blueprint connecting floors, rooms, adjectives, and activities.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"260\" rx=\"10\" fill=\"#faf8f5\"/><polygon points=\"300,14 40,70 560,70\" fill=\"#a64b3c\"/><text x=\"300\" y=\"52\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">El Desván: un despacho tranquilo donde estudio</text><rect x=\"50\" y=\"74\" width=\"500\" height=\"52\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"65\" y=\"96\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\">Primera Planta:</text><text x=\"180\" y=\"96\" font-family=\"sans-serif\" font-size=\"11.5\" fill=\"#1e1e1e\">el dormitorio (cómodo y luminoso) · el cuarto de baño (limpio)</text><text x=\"180\" y=\"114\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">→ donde me acuesto, me ducho y me arreglo</text><rect x=\"50\" y=\"130\" width=\"500\" height=\"52\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"65\" y=\"152\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\">Planta Baja:</text><text x=\"180\" y=\"152\" font-family=\"sans-serif\" font-size=\"11.5\" fill=\"#1e1e1e\">el salón (amplio) · la cocina (bien equipada) · el comedor</text><text x=\"180\" y=\"170\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">→ donde descansamos, preparamos la comida y cenamos</text><rect x=\"50\" y=\"186\" width=\"500\" height=\"56\" fill=\"#f3f0eb\" stroke=\"#d3ccc1\"/><text x=\"65\" y=\"208\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\">Sótano &amp; Exterior:</text><text x=\"195\" y=\"208\" font-family=\"sans-serif\" font-size=\"11.5\" fill=\"#1e1e1e\">la lavandería · el garaje · el jardín · la terraza · la piscina</text><text x=\"195\" y=\"226\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\">→ donde lavo la ropa, tomo el sol y nado</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Suburban House Description (Ramón)",
+      "meta": "Slides & Doc: ¿Cómo es tu casa?",
+      "context": "*Vivimos en una casa en las afueras, al sur de la ciudad. Mi casa tiene cuatro dormitorios amplios, una cocina bien equipada, un salón lujoso y un cuarto de baño grande donde me ducho y me arreglo. Me gusta mi casa ya que es grande y cómoda aunque está lejos de la ciudad.*",
+      "impact": "Models high-scoring IB Writing: housing type + compass location + rooms with adjectives + *donde* clause + justified opinion with *ya que* and *aunque*."
+    }
+  ],
+  "examTips": [
+    "**Writing**: Always give an opinion on your home (*Me gusta / No me gusta / Me encanta*) followed by **porque / ya que / puesto que** and at least one contrasting **aunque**.",
+    "**Reading**: Watch for compass directions (*al norte/sur/este/oeste de*) and distance phrases (*cerca de* vs. *lejos de*).",
+    "**Speaking**: When asked about your favorite room, include its adjectives, what furniture is in it, and what you do there (*donde...*).",
+    "**Listening**: Speakers often contrast what they like about their home (e.g., *cómodo*) with a drawback (*un poco pequeño* or *lejos del centro*)."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "skill": "Reading",
+      "source": "¿Cómo es tu casa? (Texto A — Raquel)",
+      "marks": 4,
+      "commandTerm": "Identify",
+      "stimulus": "*Vivimos en un apartamento en el este de la ciudad, junto al río. El apartamento tiene tres dormitorios pequeños, un salón luminoso, un comedor y una cocina moderna donde preparo la comida. Me gusta el apartamento puesto que es cómodo aunque es un poco pequeño.*",
+      "prompt": "(a) Where in the city is Raquel's apartment located? [2 marks]\n(b) What does she like and dislike about it? [2 marks]",
+      "workedSolution": "(a) In the east of the city, next to the river (*en el este de la ciudad, junto al río*).\n(b) She likes it because it is comfortable, although it is a bit small.",
+      "markscheme": [
+        "[2] 1 for 'in the east of the city', 1 for 'next to the river'.",
+        "[2] 1 for 'comfortable', 1 for 'a bit small' (contrast)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "skill": "Writing",
+      "source": "¿Cómo es tu casa? Translation Task",
+      "marks": 6,
+      "commandTerm": "Translate",
+      "prompt": "Translate into Spanish:\n(a) We live in an old apartment to the south of the city. [2 marks]\n(b) I like my apartment since it has a terrace where I sunbathe. [2 marks]\n(c) I don't like my bedroom since it is quite small and dark. [2 marks]",
+      "workedSolution": "(a) *Vivimos en un apartamento antiguo al sur de la ciudad.*\n(b) *Me gusta mi apartamento ya que tiene una terraza donde tomo el sol.*\n(c) *No me gusta mi dormitorio puesto que es bastante pequeño y oscuro.*",
+      "markscheme": [
+        "[2] *Vivimos en un apartamento antiguo al sur de la ciudad.*",
+        "[2] *Me gusta mi apartamento ya que/puesto que tiene una terraza donde tomo el sol.*",
+        "[2] *No me gusta mi dormitorio ya que/porque es bastante pequeño y oscuro.*"
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "skill": "Writing",
+      "source": "¿Cómo es tu casa? Slide 20 Prompt",
+      "marks": 8,
+      "commandTerm": "Write",
+      "prompt": "Describe in 80–100 words your favorite room in your house. Explain where it is, describe its size/lighting with adjectives, mention what furniture is inside, and explain what activities you do there.",
+      "workedSolution": "*Mi habitación favorita en mi casa es mi dormitorio, que está en la segunda planta. Es bastante amplio, limpio y muy luminoso porque tiene una ventana grande. En mi dormitorio hay una cama cómoda, un armario moderno y un escritorio donde estudio por la tarde. Al lado de la cama está la mesita de noche con una lámpara. Me encanta mi habitación ya que puedo estudiar en privado y descansar los fines de semana, aunque a veces está un poco desordenada.*",
+      "markscheme": [
+        "[3] Language: Accurate *estar* for room/furniture location, *hay* for existence, and noun-adjective gender/number agreement.",
+        "[3] Message: Favorite room, floor/location, descriptive adjectives, furniture, and activities (*donde...*).",
+        "[2] Range & Cohesion: Connectors (*porque, ya que, aunque*) and idiomatic expressions (*en privado, los fines de semana*)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "spanish-ab-sl-3-3-evaluacion-oral-escucha",
+  "subject": "spanish-ab-sl",
+  "unitId": "spanish-ab-sl-unit-3-rutina-oral",
+  "order": 3,
+  "syllabusCode": "3.3",
+  "title": "Evaluación Oral (IO) y Comprensión Auditiva",
+  "sourceFile": "gslides:1xkPl8gDgcDQHYWVaV52GQKpR4BrjGlk-cJsQPWCG1kY",
+  "summary": "Topic 3.3 synthesizes IB Ab Initio Individual Oral (IO) preparation — Part 1 photo presentation, Part 2 follow-up conversation on daily routine, home, and family relationships, and Part 3 general discussion — alongside Paper 2 Listening strategies from past paper `0530_w15_qp_11.pdf`.",
+  "sections": [
+    {
+      "heading": "IB Spanish Ab Initio Individual Oral (IO) Format",
+      "bullets": [
+        "**Preparation (15 minutes)**: Choose 1 of 2 unseen visual stimuli (each linked to an IB theme). Write brief bullet-point notes (maximum 10 bullet points; no full sentences).",
+        "**Part 1 — Presentation (1–2 minutes)**: Describe the photo and connect it to the IB theme and Hispanic culture.",
+        "**Part 2 — Follow-up Discussion (3–4 minutes)**: Teacher asks questions about the photo and related Unit 1–3 topics: *rutina diaria* (*¿A qué hora te levantas los lunes?*), *tu casa* (*¿Cómo es tu casa? ¿Te gusta?*), and *relaciones* (*¿Te llevas bien con tu familia? ¿Por qué?*).",
+        "**Part 3 — General Conversation (3–4 minutes)**: Moves to a **different** IB theme (e.g., *Identidades* or *Organización social*)."
+      ],
+      "table": {
+        "headers": [
+          "Core IO Question Area",
+          "Sample Teacher Question",
+          "Target Grammar & Connectors"
+        ],
+        "rows": [
+          [
+            "*Rutina diaria*",
+            "*¿Cómo es tu rutina diaria los domingos?*",
+            "Reflexive verbs + *normalmente, luego, después, a las...*"
+          ],
+          [
+            "*Rutina de otros*",
+            "*¿Cómo es la rutina diaria de tus padres entre semana?*",
+            "3rd-person plural (*se despiertan, salen, trabajan*)"
+          ],
+          [
+            "*Hora y razón*",
+            "*¿A qué hora te levantas los lunes? ¿Por qué?*",
+            "*Me levanto a las... porque / ya que tengo que...*"
+          ],
+          [
+            "*La casa*",
+            "*¿Cómo es tu casa? ¿Te gusta?*",
+            "*En mi casa hay... · (No) me gusta ya que... aunque...*"
+          ],
+          [
+            "*Relaciones*",
+            "*¿Te llevas bien con...? ¿Por qué?*",
+            "*Me llevo bien con... porque me ayuda / es comprensivo/a.*"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paper 2 Listening Strategies (from 0530/11 Practice)",
+      "bullets": [
+        "**Read questions before the audio plays**: Predict what type of answer is needed (a month, a price in euros, a room, a reason, or True/False).",
+        "**Watch for distractors & self-corrections**: Speakers often mention two options and reject one (*Quería ir al cine, pero al final prefiero escribir en mi despacho*). Never stop listening at the first keyword.",
+        "**Listen for negation & frequency**: *nunca* (never), *no me gusta*, *solo* (only), *ya no* (no longer) reverse True/False statements.",
+        "**Synonym spotting**: The question may say *profesor* while the audio says *maestro*, or *salón* vs. *despacho*."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Evaluación Individual Oral (IO)",
+      "definition": "The IB Ab Initio internal speaking assessment (25% of final grade): 15 min prep + 7–10 min recorded conversation across 3 parts."
+    },
+    {
+      "term": "Distractor auditivo",
+      "definition": "A word or option mentioned in a listening recording that is negated, rejected, or belongs to a different person/time than the question asks."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "IB Individual Oral (IO) Timing & Listening Strategy Guide",
+      "caption": "Breakdown of the 3 IO parts and key Paper 2 Listening distractor checks.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 230\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"230\" rx=\"10\" fill=\"#faf8f5\"/><rect x=\"16\" y=\"14\" width=\"568\" height=\"34\" rx=\"6\" fill=\"#a64b3c\"/><text x=\"300\" y=\"36\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">IB Individual Oral (IO) &amp; Listening Checklist</text><rect x=\"20\" y=\"62\" width=\"176\" height=\"84\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"108\" y=\"84\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\" text-anchor=\"middle\">Part 1: Presentation</text><text x=\"108\" y=\"103\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\" text-anchor=\"middle\">1–2 minutes</text><text x=\"108\" y=\"122\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#5c5853\" text-anchor=\"middle\">Photo + theme + culture</text><rect x=\"212\" y=\"62\" width=\"176\" height=\"84\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"300\" y=\"84\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2f4a6b\" text-anchor=\"middle\">Part 2: Follow-Up</text><text x=\"300\" y=\"103\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\" text-anchor=\"middle\">3–4 minutes</text><text x=\"300\" y=\"122\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#5c5853\" text-anchor=\"middle\">Routine, home, family Q&amp;A</text><rect x=\"404\" y=\"62\" width=\"176\" height=\"84\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"492\" y=\"84\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#a64b3c\" text-anchor=\"middle\">Part 3: General</text><text x=\"492\" y=\"103\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\" text-anchor=\"middle\">3–4 minutes</text><text x=\"492\" y=\"122\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#5c5853\" text-anchor=\"middle\">New IB theme discussion</text><rect x=\"20\" y=\"160\" width=\"560\" height=\"54\" rx=\"6\" fill=\"#f3f0eb\" stroke=\"#d3ccc1\"/><text x=\"34\" y=\"181\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#2f4a6b\">Listening Distractor Check (0530/11 Style):</text><text x=\"34\" y=\"200\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\">Always listen past the first word for 'pero', 'sin embargo', 'prefiero', or negation ('nunca / no').</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Practice Oral Assessment Question & Model Answer",
+      "meta": "Slides: Practice Oral Assessment",
+      "context": "*¿Cómo es tu rutina diaria los domingos? — Los domingos normalmente me despierto más tarde, a las nueve y media, porque no tengo colegio. Luego desayuno con mi familia en el comedor y por la tarde me relajo o paseo al perro en el parque.*",
+      "impact": "Answers directly, uses reflexive verbs + frequency adverb + connector (*porque*), and contrasts with school days."
+    }
+  ],
+  "examTips": [
+    "**Speaking**: During the 15-minute prep, jot down 3 connectors (*ya que, sin embargo, aunque*) and 2 present-continuous verbs so you use them naturally.",
+    "**Speaking (Part 2)**: If you don't understand a question, say *Perdón, ¿puede repetir la pregunta, por favor?* rather than staying silent.",
+    "**Listening**: In error-correction tasks (like `0530/11` Q17–21), cross-check the underlined word against what the speaker *actually* says, not what you expect."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "skill": "Speaking",
+      "source": "Practice Oral Assessment (Slide 1)",
+      "marks": 5,
+      "commandTerm": "Respond",
+      "prompt": "Answer the teacher's IO follow-up question in 3–4 full Spanish sentences:\n*¿A qué hora te levantas los lunes? ¿Por qué?*",
+      "workedSolution": "*Los lunes normalmente me levanto temprano, a las seis menos cuarto de la mañana, porque tengo que prepararme para el colegio. Primero me ducho, me visto y desayuno rápidamente con mi hermana. Aunque estoy un poco cansado los lunes, me gusta llegar a tiempo a mi primera clase.*",
+      "markscheme": [
+        "[2] Direct time + reflexive verb (*me levanto a las...*).",
+        "[2] Reason with connector (*porque tengo que...*).",
+        "[1] Natural extension with sequencing or contrast (*primero, aunque*)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "skill": "Speaking",
+      "source": "Practice Oral Assessment (Slide 1)",
+      "marks": 6,
+      "commandTerm": "Compare",
+      "prompt": "Answer both IO questions in Spanish, contrasting weekend vs. weekday routines and using 3rd-person plural verbs:\n(a) *¿Cómo es tu rutina diaria los domingos?* [3 marks]\n(b) *¿Cómo es la rutina diaria de tus padres entre semana?* [3 marks]",
+      "workedSolution": "**(a)** *Los domingos son muy tranquilos. Me despierto a las diez, me relajo en el salón y por la tarde salgo con mis amigos o ayudo a mi madre en la cocina.*\n**(b)** *Entre semana mis padres se despiertan muy temprano, a las cinco y media. Se duchan, toman café y salen para trabajar. Por la noche cenamos juntos a las ocho y se acuestan a las diez y media.*",
+      "markscheme": [
+        "[3] Weekend routine with 1st-person reflexive verbs and time/frequency markers.",
+        "[3] Parents' routine with accurate 3rd-person plural reflexives (*se despiertan, se duchan, se acuestan*) and *entre semana*."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "skill": "Reading",
+      "source": "IB Reading Practice (Entrevista a una escritora)",
+      "marks": 5,
+      "commandTerm": "Correct",
+      "stimulus": "*Entrevistador: Lola, eres una escritora joven muy conocida. ¿Qué tipo de libros escribes?*\n*Lola: Escribo novelas románticas, aunque mucha gente piensa que escribo novelas policíacas. Además, trabajo como periodista en una revista local. En casa, el salón es muy ruidoso, así que prefiero escribir en el jardín. En mi tiempo libre me encanta ir al teatro con mis amigos, aunque casi nunca voy al cine. Ellos siempre me dicen que tengo que descansar más porque trabajo demasiado.*",
+      "prompt": "Each sentence below contains one incorrect word (in **bold**). Read the interview and write the **correct** Spanish word from the text:\n1. Lola escribe novelas **policíacas**. [1]\n2. Lola también trabaja como **profesora**. [1]\n3. Lola prefiere escribir en el **salón** de su casa. [1]\n4. En su tiempo libre, a Lola le encanta ir al **cine**. [1]\n5. Los amigos de Lola le dicen que tiene que **comer** más. [1]",
+      "workedSolution": "1. **románticas**\n2. **periodista**\n3. **jardín**\n4. **teatro**\n5. **descansar**",
+      "markscheme": [
+        "[1] *románticas*",
+        "[1] *periodista*",
+        "[1] *jardín*",
+        "[1] *teatro*",
+        "[1] *descansar*"
+      ]
+    }
+  ]
+}

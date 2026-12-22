@@ -1,0 +1,115 @@
+{
+  "id": "business-hl-3-8-investment-appraisal",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-3-finance",
+  "order": 2,
+  "syllabusCode": "3.8 & 3.2",
+  "title": "Investment Appraisal & Sources of Finance",
+  "sourceFile": "extracted/business-hl__unit-3__3-8-3-2-investment-appraisal-sources-of-finance-berg.txt",
+  "summary": "Units 3.8 and 3.2 examine how businesses evaluate capital expenditure using Payback Period (PBP), Average Rate of Return (ARR), and Net Present Value (NPV, HL only), and how they fund operations and investments through internal and external sources of finance evaluated with the SPACED framework.",
+  "sections": [
+    {
+      "heading": "3.8 Investment Appraisal: Payback Period & ARR",
+      "bullets": [
+        "**Payback Period (PBP)**: Measures how long it takes an investment's cumulative net cash flows (NCF) to repay its initial cost. Fast, simple, and prioritizes liquidity/cash flow, but ignores profits earned *after* payback and encourages short-termism.",
+        "**Variable NCF PBP steps**: (1) Calculate cumulative NCF; (2) Identify the year payback occurs; (3) Find the shortfall from the previous year; (4) Divide shortfall by that year's monthly NCF ($\\frac{\\text{Annual NCF}}{12}$).",
+        "**Average Rate of Return (ARR)**: Expresses average annual profit over the project's lifespan as a percentage of initial investment. Enables easy comparison against bank interest rates or target hurdle rates, but ignores the timing (time value) of cash flows and relies on forecasts."
+      ]
+    },
+    {
+      "heading": "3.8 Net Present Value (NPV) (HL Only)",
+      "bullets": [
+        "**Time value of money**: Cash received today is worth more than the same nominal sum in the future due to inflation, opportunity cost, and risk.",
+        "**Calculation**: Multiply each year's NCF by its given **discount factor** to find Present Value (PV), sum all PVs, and subtract the initial investment cost.",
+        "**Decision rule**: Accept if $\\text{NPV} > 0$ (future discounted cash flows exceed initial cost); reject on financial grounds if $\\text{NPV} < 0$.",
+        "**Limitation**: Sensitive to changes in interest rates / discount factors and accuracy of multi-year cash flow forecasts."
+      ]
+    },
+    {
+      "heading": "3.2 Internal & External Sources of Finance",
+      "bullets": [
+        "**Internal sources**: **Personal funds** (sole traders), **Retained profit** (no interest or dilution, but opportunity cost and limited by past profits), and **Sale of assets** (unwanted non-current assets).",
+        "**External sources**: **Share capital** (selling shares via IPO or rights issue—no interest, permanent capital, but dilutes ownership), **Loan capital** (bank loans, mortgages, debentures—fixed repayments with interest), **Overdrafts** (flexible short-term working capital, high interest), **Trade credit** (delaying supplier payment), **Crowdfunding** (many small backers), **Leasing** (renting assets or sale-and-leaseback), **Microfinance** (small loans for low-income entrepreneurs), and **Business angels** (wealthy individuals investing in high-growth start-ups for equity)."
+      ],
+      "table": {
+        "headers": ["Source of Finance", "Internal / External", "Time Horizon", "Key Trade-Off"],
+        "rows": [
+          ["Retained Profit", "Internal", "Long-term", "No interest or debt, but depletes cash reserves"],
+          ["Share Capital", "External", "Long-term", "No repayment required, but dilutes control & expects dividends"],
+          ["Loan Capital / Debentures", "External", "Medium / Long-term", "Retains ownership, but fixed interest increases gearing"],
+          ["Overdraft / Trade Credit", "External", "Short-term (<1 yr)", "Solves immediate cash flow; overdrafts carry high interest"],
+          ["Leasing / Sale-and-Leaseback", "External", "Medium / Long-term", "Preserves cash; higher cumulative cost & no asset ownership"],
+          ["Business Angels / Crowdfunding", "External", "Medium / Long-term", "Access to capital/mentoring; equity dilution or campaign risk"]
+        ]
+      }
+    },
+    {
+      "heading": "3.2 Selecting Finance: Short-Term vs. Long-Term (SPACED)",
+      "bullets": [
+        "**Short-term finance (< 1 year)**: Funds day-to-day revenue expenditure and working capital shortfalls (overdrafts, trade credit).",
+        "**Long-term finance (> 1 year)**: Funds capital expenditure (capex) on non-current assets or overseas expansion (share capital, long-term loans, retained profit).",
+        "**SPACED evaluation criteria**: **S**ize & status of business, **P**urpose of finance, **A**mount required, **C**ost (interest/dilution), **E**xternal economic factors (interest rates), and **D**uration (matching asset life to finance term)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Payback Period (PBP)",
+      "definition": "The time required for an investment project's net cash inflows to recover its initial capital cost.",
+      "formula": "\\text{PBP (constant NCF)} = \\frac{\\text{Initial Investment}}{\\text{Annual Net Cash Flow}}"
+    },
+    {
+      "term": "Average Rate of Return (ARR)",
+      "definition": "The average annual profit of an investment project expressed as a percentage of the initial investment cost.",
+      "formula": "\\text{ARR} = \\frac{(\\text{Total Net Cash Flow} - \\text{Initial Cost}) / \\text{Years}}{\\text{Initial Cost}} \\times 100"
+    },
+    {
+      "term": "Net Present Value (NPV) (HL)",
+      "definition": "The sum of all discounted future net cash flows minus the initial cost of the investment.",
+      "formula": "\\text{NPV} = \\sum (\\text{NCF}_t \\times \\text{Discount Factor}_t) - \\text{Initial Cost}"
+    },
+    {
+      "term": "SPACED Framework",
+      "definition": "A mnemonic for evaluating appropriate sources of finance: Size/status, Purpose, Amount, Cost, External environment, and Duration."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Worked Investment Appraisal Example (8% Discount Rate, $500,000 Outlay)",
+      "caption": "Comparing Payback, ARR, and NPV on a 3-year teacher-training investment ($500,000 cost; NCFs: $300k, $200k, $50k).",
+      "type": "html",
+      "content": "<table style=\"width:100%;border-collapse:collapse;font-family:sans-serif;font-size:13px;\"><thead><tr style=\"background:#0f172a;color:#ffffff;\"><th style=\"padding:8px;\">Year</th><th style=\"padding:8px;\">Net Cash Flow (<span class=\"curr\">$</span>)</th><th style=\"padding:8px;\">Cumulative NCF (<span class=\"curr\">$</span>)</th><th style=\"padding:8px;\">8% Discount Factor</th><th style=\"padding:8px;\">Present Value (<span class=\"curr\">$</span>)</th></tr></thead><tbody><tr><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">0 (Initial)</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">-500,000</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">-500,000</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">1.0000</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">-500,000</td></tr><tr><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">1</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">300,000</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">-200,000</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">0.9259</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">277,770</td></tr><tr><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">2</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">200,000</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">0 (Payback!)</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">0.8573</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">171,460</td></tr><tr><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">3</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">50,000</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">+50,000</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">0.7938</td><td style=\"padding:7px;border-bottom:1px solid #cbd5e1;\">39,690</td></tr><tr style=\"background:#fee2e2;font-weight:bold;\"><td colspan=\"4\" style=\"padding:8px;\">PBP = 2 years | ARR = (<span class=\"curr\">$</span>50,000 / 3) / <span class=\"curr\">$</span>500,000 = 3.33% | Net Present Value (NPV)</td><td style=\"padding:8px;\">-<span class=\"curr\">$</span>11,080 (Reject)</td></tr></tbody></table>"
+    },
+    {
+      "title": "SPACED Finance Decision Framework",
+      "caption": "Six criteria managers weigh before recommending a short-term or long-term source of finance.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"220\" fill=\"#f8fafc\" rx=\"10\"/><text x=\"280\" y=\"26\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">SPACED Criteria for Selecting Sources of Finance</text><rect x=\"20\" y=\"45\" width=\"165\" height=\"75\" fill=\"#e0f2fe\" stroke=\"#0284c7\" rx=\"6\"/><text x=\"102\" y=\"68\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">S — Size &amp; Status</text><text x=\"102\" y=\"88\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Sole trader vs. PLC</text><text x=\"102\" y=\"103\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">(share issue eligibility)</text><rect x=\"197\" y=\"45\" width=\"165\" height=\"75\" fill=\"#dcfce7\" stroke=\"#16a34a\" rx=\"6\"/><text x=\"279\" y=\"68\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">P — Purpose</text><text x=\"279\" y=\"88\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Working capital vs.</text><text x=\"279\" y=\"103\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">fixed asset capex</text><rect x=\"374\" y=\"45\" width=\"165\" height=\"75\" fill=\"#fef3c7\" stroke=\"#d97706\" rx=\"6\"/><text x=\"456\" y=\"68\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">A — Amount</text><text x=\"456\" y=\"88\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Small overdraft vs.</text><text x=\"456\" y=\"103\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">multi-million IPO/bond</text><rect x=\"20\" y=\"132\" width=\"165\" height=\"75\" fill=\"#fee2e2\" stroke=\"#dc2626\" rx=\"6\"/><text x=\"102\" y=\"155\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">C — Cost</text><text x=\"102\" y=\"175\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Interest rates, fees,</text><text x=\"102\" y=\"190\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">equity dilution</text><rect x=\"197\" y=\"132\" width=\"165\" height=\"75\" fill=\"#ede9fe\" stroke=\"#7c3aed\" rx=\"6\"/><text x=\"279\" y=\"155\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">E — External Factors</text><text x=\"279\" y=\"175\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Central bank rates,</text><text x=\"279\" y=\"190\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">investor confidence</text><rect x=\"374\" y=\"132\" width=\"165\" height=\"75\" fill=\"#e2e8f0\" stroke=\"#475569\" rx=\"6\"/><text x=\"456\" y=\"155\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">D — Duration</text><text x=\"456\" y=\"175\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">Match finance term</text><text x=\"456\" y=\"190\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">to asset lifespan</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "NPV vs. PBP in Capital-Intensive Training",
+      "meta": "KCM Educational Institute · 2024",
+      "context": "KCM evaluated a $500,000 teacher-training investment generating $300k, $200k, and $50k over 3 years. While PBP was 2 years and ARR was positive (3.33%), discounting at 8% yielded an NPV of -$11,080.",
+      "impact": "Shows why HL candidates must evaluate NPV alongside PBP/ARR: a project can pay back nominally yet destroy real value once the cost of capital is factored in."
+    },
+    {
+      "title": "Crowdfunding & Business Angels in Product Launch",
+      "meta": "Pebble Technology · 2012–2015",
+      "context": "Unable to secure traditional bank loans, smartwatch pioneer Pebble raised over $10 million on Kickstarter (crowdfunding) alongside angel/VC backing.",
+      "impact": "Demonstrated how crowdfunding validates market demand and raises non-dilutive pre-order capital, though later scale-up pressures still forced a sale to Fitbit."
+    },
+    {
+      "title": "Sale-and-Leaseback for Liquidity",
+      "meta": "British Airways · 2020–2021",
+      "context": "Facing severe pandemic cash burn, airlines sold aircraft to leasing firms and immediately leased them back to unlock immediate cash.",
+      "impact": "Preserved short-term working capital and survival without issuing equity at depressed prices, at the cost of higher long-term operating lease expenses."
+    }
+  ],
+  "examTips": [
+    "In **ARR** calculations, always subtract the **initial investment** (and add any scrap/residual value if applicable) from total net cash flows before dividing by lifespan—ARR uses *profit*, not raw cash flow.",
+    "Always include **qualitative factors** (PESTLE, ethics, brand image, staff impact, accuracy of forecasts) alongside PBP, ARR, and NPV in 6- or 10-mark investment recommendations.",
+    "Match the **time horizon** of finance to the asset: never recommend an overdraft for a 10-year factory expansion, or a 15-year mortgage for temporary seasonal stock."
+  ]
+}

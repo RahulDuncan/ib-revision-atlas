@@ -1,0 +1,130 @@
+{
+  "id": "spanish-ab-sl-2-3-ser-vs-estar",
+  "subject": "spanish-ab-sl",
+  "unitId": "spanish-ab-sl-unit-2-la-casa",
+  "order": 3,
+  "syllabusCode": "2.3",
+  "title": "Ser vs. Estar y Adjetivos Posesivos",
+  "sourceFile": "gdoc:1V6mJ2ng6JXoKwkfsWbUwDKq7w9xhN4O2GKZdySc6jKA",
+  "summary": "Topic 2.3 masters the distinction between Spanish's two 'to be' verbs — **SER** (DOCTOR: Description, Occupation, Characteristics, Time, Origin, Relations) and **ESTAR** (PLACE: Position, Location, Action, Condition, Emotion) — along with full present-tense conjugations and possessive adjectives.",
+  "sections": [
+    {
+      "heading": "Present-Tense Conjugations: Ser vs. Estar",
+      "bullets": [
+        "**Both verbs are irregular in the present tense**, and *estar* carries written accent marks on *estás, está, están* (to distinguish them from demonstrative adjectives *estas, esta*). Notice *estamos* has no accent."
+      ],
+      "table": {
+        "headers": ["Pronoun", "**SER** (Permanent / Identity)", "**ESTAR** (State / Location)"],
+        "rows": [
+          ["*yo*", "*soy*", "*estoy*"],
+          ["*tú*", "*eres*", "*estás*"],
+          ["*él / ella / usted*", "*es*", "*está*"],
+          ["*nosotros / as*", "*somos*", "*estamos*"],
+          ["*vosotros / as*", "*sois*", "*estáis*"],
+          ["*ellos / ellas / ustedes*", "*son*", "*están*"]
+        ]
+      }
+    },
+    {
+      "heading": "When to Use SER (DOCTOR) vs. ESTAR (PLACE)",
+      "bullets": [
+        "**SER — DOCTOR**: **D**escription (*Ali es alto*), **O**ccupation (*Sr. Mac es profesor*), **C**haracteristic (*Momoka es graciosa*), **T**ime/Date (*Son las doce y media; hoy es lunes*), **O**rigin/Nationality (*Jirene es neozelandesa*), **R**elations (*Alfonso es el hermano gemelo de...*).",
+        "**ESTAR — PLACE**: **P**osition (*La piscina está en el jardín*), **L**ocation (*BGC está en Taguig*), **A**ction (*Jed está comiendo* — present continuous), **C**ondition (*Jaleb está tranquilo; la casa está limpia*), **E**motion (*Niso está feliz*).",
+        "**Crucial IB Trap — Event Location**: Physical places use **estar** (*Manila está en Filipinas*), **but events** (parties, concerts, classes) use **ser**: *La fiesta es en mi casa.*"
+      ]
+    },
+    {
+      "heading": "Possessive Adjectives Review (Mi/Tu/Su vs. Nuestro/Vuestro)",
+      "bullets": [
+        "**mi / mis**, **tu / tus**, **su / sus** change **only for singular vs. plural** based on the noun possessed: *mi casa / mis hermanos*, *tu casa / tus hermanos*, *su casa / sus hermanos*.",
+        "**nuestro/a/os/as** and **vuestro/a/os/as** change for **both gender and number**: *nuestro apartamento*, *nuestra casa*, *nuestros primos*, *nuestras tías*."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "DOCTOR (Ser)",
+      "definition": "Mnemonic for **ser**: **D**escription, **O**ccupation, **C**haracteristic, **T**ime, **O**rigin, **R**elation."
+    },
+    {
+      "term": "PLACE (Estar)",
+      "definition": "Mnemonic for **estar**: **P**osition, **L**ocation, **A**ction (*estar + gerundio*), **C**ondition, **E**motion."
+    },
+    {
+      "term": "Meaning-Changing Adjectives",
+      "definition": "Adjectives whose meaning shifts with *ser* vs. *estar*: *ser listo* (to be clever) vs. *estar listo* (to be ready); *ser aburrido* (to be boring) vs. *estar aburrido* (to be bored)."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Ser (DOCTOR) vs. Estar (PLACE) Decision Tree",
+      "caption": "Step-by-step decision flowchart to choose accurately between *ser* and *estar*.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"260\" rx=\"10\" fill=\"#faf8f5\"/><rect x=\"180\" y=\"14\" width=\"240\" height=\"34\" rx=\"6\" fill=\"#2f4a6b\"/><text x=\"300\" y=\"36\" font-family=\"sans-serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">Need 'to be' in Spanish?</text><path d=\"M240 48 L150 74 M360 48 L450 74\" stroke=\"#5c5853\" stroke-width=\"1.8\"/><rect x=\"20\" y=\"76\" width=\"265\" height=\"166\" rx=\"8\" fill=\"#ffffff\" stroke=\"#a64b3c\" stroke-width=\"1.5\"/><text x=\"152\" y=\"98\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#a64b3c\" text-anchor=\"middle\">Use SER (DOCTOR)</text><text x=\"34\" y=\"120\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\"><tspan font-weight=\"bold\">D</tspan>escription: Ali es alto y delgado.</text><text x=\"34\" y=\"139\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\"><tspan font-weight=\"bold\">O</tspan>ccupation: Sr. Mac es profesor.</text><text x=\"34\" y=\"158\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\"><tspan font-weight=\"bold\">C</tspan>haracteristic: Momoka es graciosa.</text><text x=\"34\" y=\"177\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\"><tspan font-weight=\"bold\">T</tspan>ime / Date: Son las doce y media.</text><text x=\"34\" y=\"196\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\"><tspan font-weight=\"bold\">O</tspan>rigin: Jirene es neozelandesa.</text><text x=\"34\" y=\"215\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\"><tspan font-weight=\"bold\">R</tspan>elation: Es el hermano gemelo de...</text><rect x=\"315\" y=\"76\" width=\"265\" height=\"166\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2f4a6b\" stroke-width=\"1.5\"/><text x=\"447\" y=\"98\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#2f4a6b\" text-anchor=\"middle\">Use ESTAR (PLACE)</text><text x=\"329\" y=\"120\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\"><tspan font-weight=\"bold\">P</tspan>osition: La piscina está en el jardín.</text><text x=\"329\" y=\"139\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\"><tspan font-weight=\"bold\">L</tspan>ocation: BGC está en Taguig.</text><text x=\"329\" y=\"158\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\"><tspan font-weight=\"bold\">A</tspan>ction: Jed está comiendo.</text><text x=\"329\" y=\"177\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\"><tspan font-weight=\"bold\">C</tspan>ondition: Jaleb está tranquilo.</text><text x=\"329\" y=\"196\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\"><tspan font-weight=\"bold\">E</tspan>motion: Niso está feliz.</text><text x=\"329\" y=\"222\" font-family=\"sans-serif\" font-size=\"10.5\" font-style=\"italic\" fill=\"#a64b3c\">Trap: Events use SER (La fiesta es aquí).</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Combining Ser, Estar & Possessives in One Paragraph",
+      "meta": "Doc: Ser vs Estar",
+      "context": "*Nuestra casa es muy cómoda y moderna, pero hoy está un poco sucia porque mis hermanos están comiendo en el salón. Nuestra abuela es de Madrid, aunque ahora está en Manila.*",
+      "impact": "Contrasts permanent characteristics/origin (**ser**) with temporary condition, ongoing action, and physical location (**estar**), while showing *nuestro/a* agreement."
+    }
+  ],
+  "examTips": [
+    "**Writing**: Double-check accent marks on *estás, está, están* and verify *nuestro/nuestra/nuestros/nuestras* matches the noun's gender and number.",
+    "**Reading**: Watch for *ser* vs. *estar* meaning shifts (*es aburrido* = boring vs. *está aburrido* = bored) in inference questions.",
+    "**Speaking**: Use *estar + gerundio* (*está hablando, están jugando*) for actions in Individual Oral photos, and *es* for permanent traits.",
+    "**Listening**: Pay attention to whether a speaker says *está* (currently located/feeling) or *es* (origin/identity)."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "skill": "Writing",
+      "source": "Ser vs. Estar Classroom Drill",
+      "marks": 5,
+      "commandTerm": "Complete",
+      "prompt": "Choose the correct form of **ser** or **estar** for each sentence:\n(a) Mi profesor ______ muy simpático. [1]\n(b) BGC ______ en Taguig. [1]\n(c) Hoy nosotros ______ muy contentos. [1]\n(d) ______ las doce y media. [1]\n(e) Mi hermana ______ comiendo en el comedor. [1]",
+      "workedSolution": "(a) **es** (Characteristic — DOCTOR)\n(b) **está** (Location — PLACE)\n(c) **estamos** (Emotion — PLACE)\n(d) **Son** (Time — DOCTOR)\n(e) **está** (Action: *estar + gerundio* — PLACE)",
+      "markscheme": [
+        "[1] *es*",
+        "[1] *está*",
+        "[1] *estamos*",
+        "[1] *Son*",
+        "[1] *está*"
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "skill": "Writing",
+      "source": "Possessives & Ser/Estar Practice",
+      "marks": 4,
+      "commandTerm": "Correct",
+      "prompt": "Correct the 4 errors in the following student sentences:\n1. *Nuestro casa es muy grande.*\n2. *El dormitorio esta en la primera planta.*\n3. *Mis padre son de Ecuador.*\n4. *La fiesta está en mi casa a las ocho.*",
+      "workedSolution": "1. ***Nuestra** casa es muy grande.* (*casa* is feminine).\n2. *El dormitorio **está** en la primera planta.* (accent required on *está*).\n3. ***Mi** padre **es** de Ecuador* (or ***Mis padres son** de Ecuador*).\n4. *La fiesta **es** en mi casa a las ocho.* (events use *ser*, not *estar*).",
+      "markscheme": [
+        "[1] *Nuestra casa* (feminine agreement).",
+        "[1] *está* (written accent).",
+        "[1] *Mi padre es* or *Mis padres son* (number agreement).",
+        "[1] *La fiesta es* (event location uses *ser*)."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "skill": "Speaking",
+      "source": "Ser vs. Estar Oral Justification",
+      "marks": 6,
+      "commandTerm": "Explain",
+      "prompt": "In a 45-second spoken response, describe your home and your family today, deliberately using at least 2 uses of **ser**, 2 uses of **estar**, and 2 different **possessive adjectives** (*mi/mis* and *nuestro/a*).",
+      "workedSolution": "*Nuestra casa está en las afueras de Manila y es muy cómoda y luminosa. Mis padres son trabajadores y cariñosos, pero hoy están un poco cansados porque están preparando la cena en la cocina. Mi dormitorio está en la segunda planta y ahora está muy limpio.*",
+      "markscheme": [
+        "[2] Accurate **ser** (characteristics/identity: *es cómoda, son trabajadores*).",
+        "[2] Accurate **estar** (location, emotion/condition, action: *está en, están cansados, están preparando*).",
+        "[2] Accurate possessive adjectives (*Nuestra casa, Mis padres, Mi dormitorio*)."
+      ]
+    }
+  ]
+}

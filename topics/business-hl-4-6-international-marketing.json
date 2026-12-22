@@ -1,0 +1,72 @@
+{
+  "id": "business-hl-4-6-international-marketing",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-4-marketing",
+  "order": 10,
+  "syllabusCode": "4.6",
+  "title": "International Marketing [HL]",
+  "sourceFile": "Business Management /Unit 4 - Marketing/Unit 4.6 [HL] - International Marketing.txt",
+  "summary": "Unit 4.6 [HL] explores international marketing—selling products in markets outside the firm's original domestic market. It evaluates methods of international market entry (exporting, e-commerce, licensing, franchising, joint ventures, strategic alliances, direct investment, and M&A), analyzes opportunities and threats, examines strategic and operational STEEPLE implications (standardization vs. glocalization), and assesses the impact of globalization.",
+  "sections": [
+    {
+      "heading": "Methods of Entry into International Markets [HL] (AO3)",
+      "bullets": [
+        "**International Marketing**: Marketing and selling a firm's products in foreign countries outside its domestic home market.",
+        "**Low-Commitment / Lower-Risk Entry**: **Exporting** (producing domestically and shipping abroad—low capital risk, but faces tariffs and transport costs); **E-Commerce** (selling globally via digital storefronts with low physical footprint, though subject to shipping/customs and localization); **Licensing & Franchising** (granting foreign partners IP or brand rights in return for royalties/fees—fast expansion, but risks quality dilution).",
+        "**Collaborative & High-Commitment Entry**: **Joint Ventures (JVs)** and **Strategic Alliances** (sharing risk, local market knowledge, and regulatory access with a host-country partner); **Foreign Direct Investment (FDI)** (building wholly owned subsidiaries/factories abroad—maximum control and tariff avoidance, but huge capital cost and political risk); **Mergers & Acquisitions (M&A)** (buying an existing foreign firm for instant market share and distribution, at the risk of culture clashes)."
+      ],
+      "table": {
+        "headers": ["Entry Method", "Capital Risk", "Control Level", "Key Advantage / Trade-Off"],
+        "rows": [
+          ["Exporting / E-Commerce", "Low", "Moderate", "Fast & reversible; exposed to tariffs, FX & shipping"],
+          ["Licensing / Franchising", "Low", "Low–Moderate", "Rapid global scaling via partner capital; quality/brand risk"],
+          ["Joint Venture / Alliance", "Shared", "Shared", "Local cultural/legal insight; potential partner conflict"],
+          ["FDI / M&A", "High", "High", "Full control & tariff bypass; high cost & cultural integration risk"]
+        ]
+      }
+    },
+    {
+      "heading": "Opportunities, Threats & Strategic/Operational Implications (AO3)",
+      "bullets": [
+        "**Opportunities**: Larger customer base and revenue growth; **economies of scale**; risk spreading across regions when domestic markets stagnate; extended product life cycles; and enhanced brand prestige.",
+        "**Threats & Operational Implications (STEEPLE)**: **Cultural & Language differences** (translation blunders, taboo colors/symbols, differing business etiquette); **Legal & Political barriers** (tariffs, quotas, advertising bans, IP theft); **Economic factors** (exchange-rate volatility, local purchasing power); and **Infrastructure gaps** (logistics, cold-chain, payment networks).",
+        "**Standardization vs. Adaptation (Glocalization)**: **Global marketing** (standardization) uses a uniform marketing mix worldwide to maximize economies of scale and consistent brand identity. **Glocalization** (*think global, act local*) adapts product features, pricing, promotion, and etiquette to local cultural norms while keeping core brand values.",
+        "**Implications of Globalization**: Greater economic interdependence lowers trade barriers and spreads global consumer culture—intensifying cross-border competition even in domestic markets while enabling multi-country supply chains."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "International Marketing",
+      "definition": "The marketing and sale of an organization's goods and services in foreign countries beyond its original domestic market."
+    },
+    {
+      "term": "Globalization",
+      "definition": "The growing integration and interdependence of national economies, cultures, and markets through cross-border trade, investment, and digital communication."
+    },
+    {
+      "term": "Glocalization (Adaptation vs. Standardization)",
+      "definition": "Adapting a global brand's products, pricing, or promotional messaging to suit local cultural, legal, and economic conditions while retaining core brand identity."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "International Market Entry Modes: Risk vs. Control Spectrum",
+      "caption": "Progression of international entry strategies from low-risk exporting and e-commerce through franchising/JVs to high-control FDI and M&A.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"220\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">International Entry Modes: Risk &amp; Control Spectrum</text><line x1=\"40\" y1=\"165\" x2=\"560\" y2=\"165\" stroke=\"#334155\" stroke-width=\"2\"/><polygon points=\"556,161 564,165 556,169\" fill=\"#334155\"/><text x=\"40\" y=\"188\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#166534\">Low Risk / Low Capital</text><text x=\"560\" y=\"188\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#991b1b\">High Control / High Risk &amp; Cost</text><rect x=\"30\" y=\"56\" width=\"120\" height=\"86\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"90\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#166534\">Exporting &amp;</text><text x=\"90\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#166534\">E-Commerce</text><text x=\"90\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#334155\">Tariffs &amp; FX exposure</text><rect x=\"168\" y=\"56\" width=\"124\" height=\"86\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"230\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e40af\">Licensing &amp;</text><text x=\"230\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e40af\">Franchising</text><text x=\"230\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#334155\">Royalties; brand risk</text><rect x=\"310\" y=\"56\" width=\"124\" height=\"86\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"372\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#92400e\">Joint Ventures &amp;</text><text x=\"372\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#92400e\">Alliances</text><text x=\"372\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#334155\">Shared local insight</text><rect x=\"452\" y=\"56\" width=\"120\" height=\"86\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"512\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#991b1b\">FDI &amp;</text><text x=\"512\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#991b1b\">M&amp;A</text><text x=\"512\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#334155\">Full control; high cost</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Glocalization in Global Fast Food & Tech",
+      "meta": "McDonald's / Microsoft · Cultural & Ethical Adaptation",
+      "context": "Global firms entering diverse regions adapt menus, languages, and workplace/marketing inclusion (such as Microsoft's global diversity and inclusion commitments) to respect local legal and cultural norms.",
+      "impact": "Glocalization avoids costly cultural faux pas and builds local legitimacy while preserving global brand recognition and supply-chain scale."
+    }
+  ],
+  "examTips": [
+    "In **International Marketing (10-mark HL)** questions, organize external barriers using **STEEPLE** (cultural/language, legal, economic/FX, infrastructure) and explicitly weigh **standardization vs. glocalization**.",
+    "Always match the **entry mode** to the firm's **financial capacity and risk appetite** (e.g., e-commerce/exporting for cash-constrained SMEs; joint ventures where local regulations or culture are complex)."
+  ]
+}

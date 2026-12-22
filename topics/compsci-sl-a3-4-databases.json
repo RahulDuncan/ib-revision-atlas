@@ -1,0 +1,117 @@
+{
+  "id": "compsci-sl-a3-4-databases",
+  "subject": "compsci-sl",
+  "unitId": "compsci-sl-unit-a3-databases",
+  "order": 4,
+  "syllabusCode": "A3.4",
+  "title": "Alternative Databases and Data Warehouses (HL)",
+  "sourceFile": "extracted/compsci-sl__a3__a-3-databases-a3-4.txt",
+  "summary": "Topic A3.4 explores non-relational and specialized database architectures—NoSQL (Document, Key-Value, Wide-Column, Graph), Cloud DBaaS, Spatial, and In-Memory databases—alongside Data Warehouses (ETL, append-only, subject-oriented, time-variant, non-volatile), Business Intelligence tools (OLAP multidimensional cubes vs. ML/AI Data Mining), and Distributed Databases.",
+  "sections": [
+    {
+      "heading": "A3.4.1 NoSQL, Cloud, Spatial, and In-Memory Databases",
+      "bullets": [
+        "**NoSQL Databases** handle massive volumes, horizontal scaling, and semi-/unstructured schemas in modern web apps and big data. Four core models exist:",
+        "1. **Document Databases**: Store JSON-like field–value objects; ideal for CMS and e-commerce catalogs with flexible attributes.",
+        "2. **Key-Value Databases**: Store simple key–value pairs for ultra-fast caching, session management, and real-time analytics (limited complex querying).",
+        "3. **Wide-Column Stores**: Organize tables with dynamic columns where different rows can have different column sets; suited for sparse big data.",
+        "4. **Graph Databases**: Store **nodes** (people/places/things) and **edges** (relationships), ideal for social networks and recommendation engines.",
+        "**Cloud Databases**: SQL or NoSQL run either **self-managed** on IaaS VMs or as **Managed DBaaS** (Google Cloud SQL, Azure SQL, Amazon RDS) where the vendor automates backups, patching, and scaling.",
+        "**Spatial & In-Memory Databases**: **Spatial** DBs (PostGIS, Oracle Spatial, MongoDB Geospatial) index 2D/3D coordinates, polygons, and GIS maps; **In-Memory** DBs keep data in **RAM** for ultra-low-latency gaming, caching, and real-time analytics."
+      ],
+      "table": {
+        "headers": ["Database Model", "Data Structure", "Primary Use Cases", "Key Trade-Off"],
+        "rows": [
+          ["Document (NoSQL)", "JSON / BSON documents", "CMS, e-commerce product catalogs", "Flexible schema; weaker multi-doc joins"],
+          ["Key-Value (NoSQL)", "Key → opaque value pairs", "Session stores, caching, leaderboards", "Ultra-fast lookup; limited ad-hoc querying"],
+          ["Wide-Column (NoSQL)", "Rows with dynamic column families", "Big data telemetry, sparse datasets", "High write throughput; complex query design"],
+          ["Graph (NoSQL)", "Nodes + typed Edges", "Social graphs, fraud rings, recommendations", "Fast relationship traversal; harder sharding"],
+          ["Spatial", "Points, lines, polygons, 3D geometry", "GIS, navigation, location services", "Specialized geospatial indexing"],
+          ["In-Memory", "RAM-resident structures", "Real-time bidding, gaming, caching", "Sub-millisecond latency; higher RAM cost/volatility"]
+        ]
+      }
+    },
+    {
+      "heading": "A3.4.2 Data Warehouses and ETL",
+      "bullets": [
+        "A **Data Warehouse** is an analytical repository (not for live transactional processing) that consolidates historical data from multiple operational systems to support strategic decision-making.",
+        "**Integrated (ETL)**: **Extract, Transform, Load** pipelines clean and merge data from disparate sources into a single source of truth.",
+        "**Subject-Oriented**: Organized around business themes (sales, marketing, finance) rather than day-to-day app workflows.",
+        "**Time-Variant & Append-Only**: Stores historical snapshots; new records are **appended** rather than overwriting old rows so change over time can be analyzed.",
+        "**Non-Volatile & Query-Optimized**: Once loaded, historical data is rarely updated or deleted, and storage/indexing are tuned for fast analytical reads."
+      ]
+    },
+    {
+      "heading": "A3.4.3 Business Intelligence: OLAP vs. Data Mining",
+      "bullets": [
+        "**Business Intelligence (BI)** encompasses technologies and practices for collecting, analyzing, and presenting business data to drive decisions.",
+        "**OLAP (Online Analytical Processing)**: Enables interactive exploration of **multidimensional data** (e.g., slicing by *time*, *product*, and *region*) using pre-aggregated views for fast dashboards, year-over-year comparisons, and ad-hoc queries.",
+        "**Data Mining**: Applies statistical algorithms, **machine learning**, and AI to large datasets to uncover hidden patterns—powering **predictive forecasting**, **behavioral customer segmentation**, **fraud/anomaly detection**, and **market basket analysis** (items frequently bought together)."
+      ],
+      "table": {
+        "headers": ["Dimension", "OLAP", "Data Mining"],
+        "rows": [
+          ["Core Goal", "Summarize & explore known dimensions (what happened?)", "Discover hidden patterns & predict future outcomes"],
+          ["Techniques", "Multidimensional cubes, pre-aggregation, slice/dice", "ML clustering, classification, anomaly & association rules"],
+          ["Output", "Interactive dashboards, YoY reports, ad-hoc queries", "Forecasts, customer segments, fraud alerts, product bundles"]
+        ]
+      }
+    },
+    {
+      "heading": "A3.4.4 Distributed Databases",
+      "bullets": [
+        "A **Distributed Database** stores data across multiple files/nodes located on different sites within the same network or across separate networks, while presenting a **single unified logical view** to users and applications.",
+        "**Core Challenge**: Maintaining **data consistency**, synchronization, and reliability across geographically separated nodes during concurrent updates or network partitions."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "NoSQL Database",
+      "definition": "A non-relational database architecture (Document, Key-Value, Wide-Column, or Graph) designed for horizontal scalability, flexible schemas, and high-volume or unstructured data."
+    },
+    {
+      "term": "Data Warehouse",
+      "definition": "A subject-oriented, integrated, time-variant, append-only, and non-volatile analytical repository populated via ETL for historical Business Intelligence."
+    },
+    {
+      "term": "ETL (Extract, Transform, Load)",
+      "definition": "The pipeline that extracts raw data from operational sources, transforms/cleans it into a consistent format, and loads it into a data warehouse."
+    },
+    {
+      "term": "OLAP (Online Analytical Processing)",
+      "definition": "Interactive multidimensional analysis of pre-aggregated warehouse data across dimensions such as time, product, and region."
+    },
+    {
+      "term": "Data Mining",
+      "definition": "The use of statistical, machine learning, and AI techniques to discover hidden patterns, segments, anomalies, and predictive trends in large datasets."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Data Warehouse ETL Pipeline & BI (OLAP + Data Mining)",
+      "caption": "Operational databases feed an ETL pipeline into a non-volatile Data Warehouse powering OLAP dashboards and ML Data Mining.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"280\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Data Warehouse Architecture: ETL → Storage → BI</text><rect x=\"22\" y=\"56\" width=\"112\" height=\"44\" fill=\"#dbeafe\" stroke=\"#2563eb\" rx=\"5\"/><text x=\"78\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e40af\">SQL Sales DB</text><text x=\"78\" y=\"91\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">Operational OLTP</text><rect x=\"22\" y=\"114\" width=\"112\" height=\"44\" fill=\"#dbeafe\" stroke=\"#2563eb\" rx=\"5\"/><text x=\"78\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e40af\">NoSQL Web Logs</text><text x=\"78\" y=\"149\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">JSON Events</text><rect x=\"22\" y=\"172\" width=\"112\" height=\"44\" fill=\"#dbeafe\" stroke=\"#2563eb\" rx=\"5\"/><text x=\"78\" y=\"192\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#1e40af\">CRM / External</text><text x=\"78\" y=\"207\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#334155\">CSV / APIs</text><line x1=\"134\" y1=\"78\" x2=\"174\" y2=\"136\" stroke=\"#475569\" stroke-width=\"1.8\"/><line x1=\"134\" y1=\"136\" x2=\"174\" y2=\"136\" stroke=\"#475569\" stroke-width=\"1.8\"/><line x1=\"134\" y1=\"194\" x2=\"174\" y2=\"136\" stroke=\"#475569\" stroke-width=\"1.8\"/><rect x=\"174\" y=\"96\" width=\"96\" height=\"80\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\" rx=\"6\"/><text x=\"222\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400e\">ETL</text><text x=\"222\" y=\"140\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#78350f\">Extract</text><text x=\"222\" y=\"154\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#78350f\">Transform</text><text x=\"222\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#78350f\">Load</text><line x1=\"270\" y1=\"136\" x2=\"304\" y2=\"136\" stroke=\"#059669\" stroke-width=\"2.2\"/><polygon points=\"310,136 302,131 302,141\" fill=\"#059669\"/><rect x=\"310\" y=\"76\" width=\"112\" height=\"120\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\" rx=\"6\"/><text x=\"366\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">Data Warehouse</text><text x=\"366\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#14532d\">• Append-only</text><text x=\"366\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#14532d\">• Subject-oriented</text><text x=\"366\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#14532d\">• Time-variant</text><text x=\"366\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#14532d\">• Non-volatile</text><line x1=\"422\" y1=\"110\" x2=\"454\" y2=\"90\" stroke=\"#7c3aed\" stroke-width=\"2\"/><polygon points=\"458,87 449,88 453,95\" fill=\"#7c3aed\"/><line x1=\"422\" y1=\"162\" x2=\"454\" y2=\"182\" stroke=\"#dc2626\" stroke-width=\"2\"/><polygon points=\"458,185 453,177 449,184\" fill=\"#dc2626\"/><rect x=\"458\" y=\"56\" width=\"84\" height=\"64\" fill=\"#ede9fe\" stroke=\"#7c3aed\" rx=\"5\"/><text x=\"500\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#5b21b6\">OLAP</text><text x=\"500\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#4c1d95\">Cubes &amp; YoY</text><text x=\"500\" y=\"109\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#4c1d95\">Dashboards</text><rect x=\"458\" y=\"152\" width=\"84\" height=\"64\" fill=\"#fee2e2\" stroke=\"#dc2626\" rx=\"5\"/><text x=\"500\" y=\"174\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#991b1b\">Data Mining</text><text x=\"500\" y=\"191\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#7f1d1d\">ML Forecasts</text><text x=\"500\" y=\"205\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#7f1d1d\">&amp; Fraud</text><text x=\"280\" y=\"272\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#475569\">Warehouses separate heavy historical analytics from live operational transactions.</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "High-Traffic School LMS: SQL vs. NoSQL Trade-Off",
+      "meta": "System Architecture | 10,000 Students Peak Load",
+      "context": "A school LMS stores structured grades/enrollments (ideal for SQL ACID integrity) alongside high-volume comments, activity logs, and varied submission metadata during deadline spikes (where NoSQL Document/Key-Value stores scale horizontally).",
+      "impact": "Many modern systems adopt polyglot persistence—SQL for transactional grades and NoSQL for unstructured logs/caching."
+    },
+    {
+      "title": "Retail Market Basket & Fraud Detection via Data Mining",
+      "meta": "Business Intelligence | Predictive Analytics",
+      "context": "Retailers mine historical warehouse transactions to discover items frequently bought together (market basket analysis) and flag anomalous card purchases in real time.",
+      "impact": "Increases cross-selling revenue and reduces fraudulent chargebacks."
+    }
+  ],
+  "examTips": [
+    "Know all **four NoSQL types** (**Document, Key-Value, Wide-Column, Graph**) and match each to a concrete scenario (e.g., Graph → social networks/recommendations; Key-Value → caching/sessions).",
+    "Memorize the 5 Data Warehouse traits: **Append-only, Subject-oriented, Integrated (ETL), Time-variant, Non-volatile**.",
+    "Distinguish **OLAP** (multidimensional slicing/dicing and pre-aggregated summaries of historical metrics) from **Data Mining** (ML/statistical discovery of hidden patterns, clustering, anomalies, and forecasts)."
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "business-hl-4-5-1-product",
+  "subject": "business-hl",
+  "unitId": "business-hl-unit-4-marketing",
+  "order": 5,
+  "syllabusCode": "4.5.1",
+  "title": "The Seven Ps: Product",
+  "sourceFile": "Business Management /Unit 4 - Marketing/Unit 4.5.1 - Product.txt",
+  "summary": "Unit 4.5.1 covers the first P of the marketing mix: Product (tangible goods and intangible services). It analyzes the Product Life Cycle (PLC) across R&D, Launch, Growth, Maturity, and Decline; links PLC stages to investment, profit, cash flow, and the marketing mix; evaluates extension strategies (AO3); applies the Boston Consulting Group (BCG) Matrix for portfolio balance; and examines branding (awareness, development, loyalty, and brand value).",
+  "sections": [
+    {
+      "heading": "Product Life Cycle (PLC), Cash Flow & the Marketing Mix (AO2)",
+      "bullets": [
+        "**Product & Product Portfolio**: A **product** is any tangible good (e.g., smartphone) or intangible service (e.g., Instagram) satisfying customer needs/wants. A **product portfolio** is the full range of products and brands sold by a business.",
+        "**Five Stages of the PLC**: **R&D** (heavy cash outflow, zero sales); **Launch/Introduction** (slow sales growth, negative cash flow due to high promotion/distribution costs, price skimming or penetration); **Growth** (rapid sales rise, cash flow turns positive, competitors enter); **Maturity/Saturation** (peak sales, intense competition, strong positive cash flow, reminder/loyalty promotion); **Decline** (falling sales/profits as tastes shift or tech obsoletes the product).",
+        "**Extension Strategies (AO3)**: Tactics to prolong the Maturity stage and delay Decline—such as **repositioning** (e.g., Listerine from floor wash to mouthwash; Play-Doh from wallpaper cleaner to toy clay), **new packaging/sizing**, **entering new geographic markets**, **adding new features**, or **price discounting**."
+      ],
+      "table": {
+        "headers": ["PLC Stage", "Sales & Cash Flow", "Typical Marketing Mix Focus"],
+        "rows": [
+          ["R&D", "Zero sales; heavy negative cash flow", "Prototype testing, market research, IP protection"],
+          ["Launch", "Low sales; negative cash flow", "Skimming or penetration pricing; informative ATL promotion; selective distribution"],
+          ["Growth", "Rising sales; positive cash flow", "Product improvements; competitive pricing; wider distribution channels"],
+          ["Maturity", "Peak sales; highest cash flow", "Extension strategies; loyalty/persuasive promotion; defensive pricing"],
+          ["Decline", "Falling sales & margins", "Cost-cutting; promotional markdowns; divestment or harvesting"]
+        ]
+      }
+    },
+    {
+      "heading": "Product Portfolio & Boston Consulting Group (BCG) Matrix (AO2, AO3)",
+      "bullets": [
+        "**BCG Matrix**: Evaluates a firm's product portfolio along two axes—**Market Growth** (high/low) and **Relative Market Share** (high/low)—to guide balanced resource allocation.",
+        "**Four Quadrants & Strategies**: **Stars** (high growth, high share—*Hold* via heavy reinvestment); **Cash Cows** (low growth, high share—*Milk* excess cash to fund Stars/Question Marks); **Question Marks / Problem Children** (high growth, low share—*Build* selectively or drop); **Dogs** (low growth, low share—*Divest* or harvest).",
+        "**Limitations of BCG**: A simplified snapshot tool—it cannot predict future success/failure on its own and assumes high market share automatically yields high profit margins, which is not always true in price-competitive markets."
+      ],
+      "table": {
+        "headers": ["BCG Quadrant", "Market Growth", "Market Share", "Cash Flow & Recommended Strategy"],
+        "rows": [
+          ["Stars", "High", "High", "Neutral/balanced cash; **Hold** & invest to defend leadership"],
+          ["Cash Cows", "Low", "High", "Strong positive cash; **Milk** to finance other portfolio items"],
+          ["Question Marks", "High", "Low", "Negative cash; **Build** selectively into Stars or **Divest**"],
+          ["Dogs", "Low", "Low", "Low/negative cash; **Divest** (discontinue) or reposition"]
+        ]
+      }
+    },
+    {
+      "heading": "Branding: Awareness, Development, Loyalty & Value (AO2, AO3)",
+      "bullets": [
+        "**Product vs. Brand**: A *product* is the generic item (e.g., a running shoe); a *brand* is the name, symbol, logo, slogan, and emotional identity differentiating it (e.g., Nike, Adidas, Asics).",
+        "**Four Aspects of Branding**: (1) **Brand Awareness** (extent to which consumers recognize and recall a brand); (2) **Brand Development** (ongoing effort to grow brand appeal via research, USP, logo/slogan, and cohesive marketing mix); (3) **Brand Loyalty** (repeat habitual purchasing, reducing switching to rivals); (4) **Brand Value** (financial premium customers pay above generic utility, e.g., Rolex)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Product Life Cycle (PLC)",
+      "definition": "The pattern of sales, investment, profit, and cash flow recorded by a product from R&D and launch through growth, maturity, and decline."
+    },
+    {
+      "term": "Extension Strategy",
+      "definition": "A marketing tactic (such as repositioning, new features, repackaging, or entering new markets) used to prolong a product's maturity stage and delay decline."
+    },
+    {
+      "term": "Boston Consulting Group (BCG) Matrix",
+      "definition": "A portfolio analysis tool classifying products into Stars, Cash Cows, Question Marks, and Dogs based on market growth and relative market share."
+    },
+    {
+      "term": "Brand Loyalty & Brand Value",
+      "definition": "Brand loyalty is repeat customer purchasing over rivals; brand value is the price premium and expected future earning potential attributable to the brand name."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Product Life Cycle (PLC), Cash Flow & Extension Strategy",
+      "caption": "Sales volume and net cash flow across R&D, Launch, Growth, Maturity, and Decline, showing how an extension strategy revives maturity.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"260\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Product Life Cycle (PLC) &amp; Cash Flow</text><line x1=\"50\" y1=\"175\" x2=\"560\" y2=\"175\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"235\" x2=\"50\" y2=\"40\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"24\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#475569\" transform=\"rotate(-90 24 110)\">Sales / Cash ($)</text><path d=\"M 110 175 C 165 175, 200 105, 260 68 C 320 48, 380 52, 430 80 C 470 105, 510 140, 545 162\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><path d=\"M 370 58 C 425 46, 485 42, 545 56\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-dasharray=\"5,4\"/><path d=\"M 50 180 C 90 225, 140 232, 195 190 C 245 152, 310 105, 390 108 C 455 112, 505 142, 545 168\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2\"/><line x1=\"110\" y1=\"42\" x2=\"110\" y2=\"230\" stroke=\"#cbd5e1\" stroke-dasharray=\"3,3\"/><line x1=\"185\" y1=\"42\" x2=\"185\" y2=\"230\" stroke=\"#cbd5e1\" stroke-dasharray=\"3,3\"/><line x1=\"285\" y1=\"42\" x2=\"285\" y2=\"230\" stroke=\"#cbd5e1\" stroke-dasharray=\"3,3\"/><line x1=\"415\" y1=\"42\" x2=\"415\" y2=\"230\" stroke=\"#cbd5e1\" stroke-dasharray=\"3,3\"/><text x=\"80\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#334155\">R&amp;D</text><text x=\"148\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#334155\">Launch</text><text x=\"235\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#334155\">Growth</text><text x=\"350\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#334155\">Maturity</text><text x=\"485\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#334155\">Decline</text><text x=\"475\" y=\"40\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#166534\">Extension Strategy</text><text x=\"245\" y=\"62\" font-family=\"sans-serif\" font-size=\"9\" font-weight=\"bold\" fill=\"#1e40af\">Sales Curve</text><text x=\"135\" y=\"228\" font-family=\"sans-serif\" font-size=\"8.5\" font-weight=\"bold\" fill=\"#92400e\">Negative Cash Flow</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Product Repositioning as an Extension Strategy",
+      "meta": "Listerine, Play-Doh, Bubble Wrap, Vans",
+      "context": "Listerine began as a surgical antiseptic and floor wash before being repositioned as a mouthwash; Play-Doh started as wallpaper cleaner; Vans evolved from niche skateboard shoes into mainstream casual fashion.",
+      "impact": "Repositioning unlocks entirely new target segments and restarts the growth curve without inventing a new core manufacturing process."
+    }
+  ],
+  "examTips": [
+    "In **BCG Matrix** questions, always use the exact quadrant names (**Stars, Cash Cows, Question Marks, Dogs**) and link them to **cash-flow balance** (milking Cash Cows to fund Question Marks/Stars).",
+    "Explain **PLC and Cash Flow** together: cash flow stays negative through R&D and Launch due to upfront fixed/promotional costs, turning positive only in late Growth/Maturity.",
+    "Distinguish the four branding concepts (**awareness, development, loyalty, value**) clearly when answering 4- or 6-mark branding questions."
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "econ-hl-3-5-policies",
+  "subject": "econ-hl",
+  "unitId": "econ-hl-unit-3-macro",
+  "order": 4,
+  "syllabusCode": "3.5–3.7",
+  "title": "Fiscal, Monetary & Supply-Side Policies",
+  "sourceFile": "extracted/econ-hl__macro__fiscal-monetary-supply-side-policies-3-5-3-7.txt",
+  "summary": "Governments stabilize short-run fluctuations and expand long-run capacity using demand-side policies (fiscal and monetary) and supply-side policies (market-based and interventionist). Fiscal policy alters government spending ($G$, $I_{\\text{public}}$) and taxation ($T$), amplified at HL by the Keynesian spending multiplier ($k = 1/(MPS + MPT + MPM)$) and automatic stabilizers, but constrained by time lags, debt sustainability, and HL crowding out. Monetary policy adjusts the money supply and base interest rate via open market operations, quantitative easing, and reserve requirements (HL), offering speed and political independence though losing effectiveness in a liquidity trap. Supply-side policies shift $LRAS$ outward to achieve non-inflationary long-run growth.",
+  "sections": [
+    {
+      "heading": "1. Fiscal Policy, [HL] Crowding Out & The Multiplier (3.5)",
+      "bullets": [
+        "**Government Budget & Spending**: A **budget deficit** ($G > T$) is financed by issuing government bonds. Spending comprises **capital expenditure** (infrastructure, schools), **current expenditure** (public-sector wages, maintenance), and **transfer payments** (pensions, unemployment benefits—excluded from GDP).",
+        "**Expansionary vs. Contractionary**: **Expansionary fiscal policy** ($G \\uparrow$, personal/corporate $T \\downarrow$) shifts $AD$ right to close a deflationary gap. **Contractionary fiscal policy** ($G \\downarrow$, $T \\uparrow$) shifts $AD$ left to close an inflationary gap.",
+        "**[HL] Automatic Stabilizers**: Built-in mechanisms requiring no new legislation—during recessions, **progressive income taxes** automatically collect less revenue and **transfer payments** automatically rise, cushioning $AD$.",
+        "**[HL] Crowding Out**: Financing deficits through heavy borrowing increases demand for loanable funds, driving up interest rates ($r_1 \\rightarrow r_2$). Higher rates discourage private investment ($I$) and consumption ($C$), and attract capital inflows that appreciate the currency and reduce net exports ($X - M$), partially offsetting the initial $G$ stimulus.",
+        "**[HL] Keynesian Spending Multiplier**: An initial injection ($\\Delta J$) generates successive rounds of spending: $k = \\frac{1}{1 - MPC} = \\frac{1}{MPS + MPT + MPM}$, so $\\Delta Y = k \\times \\Delta J$. Higher leakages (saving, taxes, imports) shrink $k$."
+      ]
+    },
+    {
+      "heading": "2. Monetary Policy & [HL] Money Market Tools (3.6)",
+      "bullets": [
+        "**Monetary Policy**: Central bank management of the **money supply** and **benchmark (base) interest rate** to achieve **inflation targeting** (typically ~2%), low unemployment, and stable growth.",
+        "**Expansionary vs. Contractionary**: **Expansionary ('loose') policy** cuts interest rates to boost borrowing for $C$ and $I$ ($AD$ right); **contractionary ('tight') policy** raises interest rates to cool demand-pull inflation ($AD$ left).",
+        "**[HL] Money Market & Three Tools**: In the money market (Nominal Interest Rate vs. Quantity of Money), vertical money supply ($MS$) intersects downward-sloping money demand ($MD$). Tools: (1) **Open Market Operations (OMO)** — buying government bonds increases $MS$ ('Buy Big'), selling bonds reduces $MS$ ('Sell Small'); (2) **Quantitative Easing (QE)** — creating electronic bank reserves to buy private assets/securities from commercial banks when rates hit zero; (3) **Minimum Reserve Requirement ($r$)** — lowering $r$ expands commercial bank lending via the money multiplier ($\\frac{1}{r}$).",
+        "**Strengths & Constraints**: Strengths include rapid implementation, central bank political independence, absence of fiscal crowding out, and fine-tuning (25 bps increments). Constraints include transmission **time lags**, weak business/consumer confidence in deep recessions, and the **liquidity trap** (near-zero rates fail to stimulate borrowing)."
+      ]
+    },
+    {
+      "heading": "3. Supply-Side Policies & Policy Interactions (3.7)",
+      "bullets": [
+        "**Supply-Side Policies**: Aim to shift $LRAS$ (and the PPC) rightward by expanding the **quantity** and **quality** of factors of production, enabling non-inflationary long-run growth.",
+        "**Market-Based Supply-Side Policies**: Lowering marginal income and corporate taxes (work/investment incentives), labor market deregulation (reducing union power, minimum wages, or job protections), deregulation, privatization, competition/antitrust enforcement, and trade liberalization. *Limitations*: rising income inequality, environmental/worker safety risks, private monopolies, and time lags.",
+        "**Interventionist Supply-Side Policies**: Public investment in **human capital** (education, vocational training), **R&D grants/tax credits** and intellectual property protection, public **infrastructure**, and targeted industrial support. *Limitations*: high fiscal cost/opportunity cost, rising public debt, political capture, and long time lags.",
+        "**Demand–Supply Interaction**: Supply-side policies (e.g., tax cuts, infrastructure spending) also boost **$AD$ in the short run**; conversely, expansionary fiscal spending on education/infrastructure or corporate tax cuts can expand **$LRAS$ in the long run**."
+      ],
+      "table": {
+        "headers": ["Policy Type", "Primary Curve(s) Shifted", "Key Strengths", "Key Constraints"],
+        "rows": [
+          ["**Fiscal Policy**", "$AD$ (and $LRAS$ if capital spending)", "Targets specific sectors; effective in deep recessions/liquidity traps", "Legislative lags, political bias, debt buildup, **crowding out (HL)**"],
+          ["**Monetary Policy**", "$MS \\rightarrow i \\rightarrow AD$", "Fast, politically independent, reversible, no crowding out", "6–18 month lags, ineffective in **liquidity trap** / low confidence"],
+          ["**Market-Based SSP**", "$LRAS$ right (+ $AD$ if tax cuts)", "Lowers fiscal burden; boosts efficiency & competitiveness", "Widens **inequality**; deregulation risks; long time lags"],
+          ["**Interventionist SSP**", "$LRAS$ right + $AD$ right", "Directly builds human capital/infrastructure; reduces inequality", "High **opportunity cost** / fiscal deficit; long time lags"]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Fiscal Policy",
+      "definition": "Government use of taxation and public expenditure to influence aggregate demand, economic activity, and income distribution."
+    },
+    {
+      "term": "Crowding Out (HL)",
+      "definition": "A situation in which increased government borrowing to finance a budget deficit raises interest rates in the loanable funds market, reducing private investment and consumption spending."
+    },
+    {
+      "term": "Keynesian Spending Multiplier (HL)",
+      "definition": "The ratio of the total change in real national income to the initial autonomous injection (G, I, or X) that caused it.",
+      "formula": "k = \\frac{1}{1 - MPC} = \\frac{1}{MPS + MPT + MPM}"
+    },
+    {
+      "term": "Monetary Policy & Money Multiplier (HL)",
+      "definition": "Central bank actions controlling money supply and interest rates. Under fractional reserve banking, the maximum credit-creation multiplier equals the reciprocal of the reserve ratio.",
+      "formula": "\\text{Money Multiplier} = \\frac{1}{\\text{Minimum Reserve Requirement } (r)}"
+    },
+    {
+      "term": "Liquidity Trap",
+      "definition": "A situation in which nominal interest rates are near zero and households/firms prefer holding cash rather than spending or investing, rendering expansionary monetary policy ineffective."
+    },
+    {
+      "term": "Supply-Side Policies",
+      "definition": "Market-based or interventionist policies designed to increase the economy's productive capacity (LRAS) by improving the quantity or quality of factors of production."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "HL: Money Market & Expansionary Monetary Policy Transmission",
+      "caption": "Left: Central bank OMO bond purchases or QE shift MS1 to MS2, lowering nominal interest rate (i1 to i2). Right: Lower borrowing costs boost C and I, shifting AD1 to AD2.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"142\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Money Market (HL)</text><line x1=\"50\" y1=\"45\" x2=\"50\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"50\" y1=\"275\" x2=\"260\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"26\" y=\"160\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 26,160)\" text-anchor=\"middle\">Nominal Interest Rate (i)</text><text x=\"155\" y=\"298\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">Quantity of Money (Qm)</text><line x1=\"130\" y1=\"55\" x2=\"130\" y2=\"275\" stroke=\"#16a34a\" stroke-width=\"2.4\"/><line x1=\"190\" y1=\"55\" x2=\"190\" y2=\"275\" stroke=\"#0d9488\" stroke-width=\"2.4\"/><line x1=\"75\" y1=\"80\" x2=\"240\" y2=\"245\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"50\" y1=\"135\" x2=\"130\" y2=\"135\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"50\" y1=\"195\" x2=\"190\" y2=\"195\" stroke=\"#0d9488\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"32\" y=\"139\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">i1</text><text x=\"32\" y=\"199\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0d9488\">i2</text><text x=\"130\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#16a34a\">MS1</text><text x=\"190\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0d9488\">MS2</text><text x=\"242\" y=\"248\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#2563eb\">MD</text><line x1=\"280\" y1=\"35\" x2=\"280\" y2=\"305\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"420\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Macroeconomic Impact (AD/AS)</text><line x1=\"320\" y1=\"45\" x2=\"320\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"320\" y1=\"275\" x2=\"535\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"298\" y=\"160\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 298,160)\" text-anchor=\"middle\">Average Price Level</text><text x=\"428\" y=\"298\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">Real GDP</text><line x1=\"455\" y1=\"50\" x2=\"455\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"345\" y1=\"245\" x2=\"510\" y2=\"85\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"335\" y1=\"105\" x2=\"465\" y2=\"245\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><line x1=\"380\" y1=\"75\" x2=\"515\" y2=\"220\" stroke=\"#2563eb\" stroke-width=\"2.4\"/><line x1=\"412\" y1=\"185\" x2=\"412\" y2=\"275\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><line x1=\"455\" y1=\"140\" x2=\"455\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"412\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#64748b\">Y1</text><text x=\"455\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">Yf</text><text x=\"455\" y=\"45\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#0f172a\">LRAS</text><text x=\"514\" y=\"88\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#16a34a\">SRAS</text><text x=\"468\" y=\"250\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#64748b\">AD1</text><text x=\"518\" y=\"224\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#2563eb\">AD2</text></svg>"
+    },
+    {
+      "title": "HL: Crowding Out in the Loanable Funds Market",
+      "caption": "Government deficit borrowing shifts demand for loanable funds from DLF1 to DLF2, pushing real interest rates from r1 to r2 and crowding out private investment (I1 to I2).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Loanable Funds Market: Crowding Out (HL)</text><line x1=\"90\" y1=\"45\" x2=\"90\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"90\" y1=\"275\" x2=\"495\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"90,40 86,50 94,50\" fill=\"#0f172a\"/><polygon points=\"501,275 491,271 491,279\" fill=\"#0f172a\"/><text x=\"76\" y=\"289\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"42\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 42,160)\" text-anchor=\"middle\">Real Interest Rate (r)</text><text x=\"290\" y=\"305\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Quantity of Loanable Funds</text><line x1=\"120\" y1=\"250\" x2=\"440\" y2=\"70\" stroke=\"#16a34a\" stroke-width=\"2.6\"/><line x1=\"120\" y1=\"90\" x2=\"360\" y2=\"255\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"185\" y1=\"60\" x2=\"445\" y2=\"240\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><line x1=\"90\" y1=\"166\" x2=\"268\" y2=\"166\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"90\" y1=\"143\" x2=\"309\" y2=\"143\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"196\" y1=\"143\" x2=\"196\" y2=\"275\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"268\" y1=\"166\" x2=\"268\" y2=\"275\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><text x=\"65\" y=\"170\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">r1</text><text x=\"65\" y=\"147\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">r2</text><text x=\"196\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">I2</text><text x=\"268\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">I1</text><text x=\"232\" y=\"313\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">Crowded-Out Private Investment</text><text x=\"445\" y=\"74\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#16a34a\">SLF (Savings)</text><text x=\"365\" y=\"258\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#2563eb\">DLF1</text><text x=\"450\" y=\"242\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#dc2626\">DLF2 (+Gov)</text></svg>"
+    },
+    {
+      "title": "Supply-Side Policies: Long-Run Potential Output Expansion",
+      "caption": "Market-based or interventionist supply-side policies increase factor quantity/quality, shifting LRAS1 right to LRAS2 (Yf1 to Yf2) and lowering inflationary pressure (P1 to P2).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Supply-Side Policy: Non-Inflationary Growth</text><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"280\" x2=\"500\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"80,40 76,50 84,50\" fill=\"#0f172a\"/><polygon points=\"506,280 496,276 496,284\" fill=\"#0f172a\"/><text x=\"68\" y=\"294\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"35\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,160)\" text-anchor=\"middle\">Average Price Level (APL)</text><text x=\"290\" y=\"306\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Real GDP (rGDP)</text><line x1=\"230\" y1=\"50\" x2=\"230\" y2=\"280\" stroke=\"#64748b\" stroke-width=\"2.3\" stroke-dasharray=\"5,3\"/><line x1=\"320\" y1=\"50\" x2=\"320\" y2=\"280\" stroke=\"#0d9488\" stroke-width=\"2.8\"/><line x1=\"110\" y1=\"75\" x2=\"440\" y2=\"245\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"80\" y1=\"137\" x2=\"230\" y2=\"137\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"80\" y1=\"183\" x2=\"320\" y2=\"183\" stroke=\"#0d9488\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"245\" y1=\"95\" x2=\"305\" y2=\"95\" stroke=\"#0d9488\" stroke-width=\"2\"/><polygon points=\"310,95 302,91 302,99\" fill=\"#0d9488\"/><text x=\"52\" y=\"141\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">P1</text><text x=\"52\" y=\"187\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0d9488\">P2</text><text x=\"230\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" fill=\"#64748b\">Yf1</text><text x=\"320\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0d9488\">Yf2</text><text x=\"230\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#64748b\">LRAS1</text><text x=\"320\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0d9488\">LRAS2</text><text x=\"446\" y=\"248\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">AD</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Federal Reserve & ECB Aggressive Rate Hikes Against Inflation",
+      "meta": "United States & Eurozone · 2022–2023",
+      "context": "To combat post-pandemic inflation peaking above 8–10%, the U.S. Federal Reserve raised its policy rate from near 0% to 5.25–5.50% (and the ECB raised its deposit rate to 4.0%) via contractionary monetary policy.",
+      "impact": "Higher borrowing costs slowed housing and business investment, cooling demand-pull inflation toward 2.5–3% by 2024 without triggering a severe recession."
+    },
+    {
+      "title": "U.S. CHIPS Act & Infrastructure Investment (Interventionist SSP + Fiscal)",
+      "meta": "United States · 2021–2024",
+      "context": "The 2021 Bipartisan Infrastructure Law ($1.2T) and 2022 CHIPS and Science Act ($52B in semiconductor subsidies/R&D) combined short-run AD stimulus with long-run human capital and capital-stock expansion.",
+      "impact": "Spurred a surge in domestic manufacturing construction (shifting both AD and LRAS right), though raising federal debt-to-GDP concerns."
+    },
+    {
+      "title": "Japan's Quantitative Easing (QE) & Liquidity Trap",
+      "meta": "Japan · 2013–2023",
+      "context": "Facing near-zero policy rates and entrenched deflationary expectations, the Bank of Japan launched massive QE ('Abenomics'), purchasing government bonds and private ETFs to expand bank reserves.",
+      "impact": "Weakened the yen and supported asset prices, but domestic consumption remained sluggish for years—highlighting monetary policy's limits in a liquidity trap."
+    }
+  ],
+  "examTips": [
+    "Whenever an **HL** question asks about **monetary policy or interest rate changes**, always draw **both** a **Money Market** diagram ($MS$ shift $\\rightarrow$ interest rate change) and an **AD/AS** diagram.",
+    "In **HL Paper 3** multiplier problems, check whether leakages ($MPS$, $MPT$, $MPM$) are given; if only $MPC$ is given, use $k = \\frac{1}{1 - MPC}$, and remember $\\Delta Y = k \\times \\Delta J$.",
+    "In **Paper 1 Part (b)** policy evaluations, synthesize **short-run vs. long-run** effects, **crowding out**, **liquidity traps**, **inequality trade-offs**, and **opportunity cost** of fiscal deficits."
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "compsci-sl-a4-1-fundamentals",
+  "subject": "compsci-sl",
+  "unitId": "compsci-sl-unit-a4-ml",
+  "order": 1,
+  "syllabusCode": "A4.1",
+  "title": "Machine Learning Fundamentals",
+  "sourceFile": "Comp Sci /Unit 4 - Machine Learning /A.4 Machine Learning Fundamentals.txt",
+  "summary": "Topic A4.1 introduces machine learning as a subfield of artificial intelligence where algorithms learn patterns from data rather than following explicit programmed rules. It contrasts supervised, unsupervised, reinforcement, deep, and transfer learning with real-world applications, and examines the hardware architectures—CPUs, GPUs, TPUs, NPUs, ASICs, FPGAs, cloud platforms, and HPC centres—suited to different training and deployment scenarios.",
+  "sections": [
+    {
+      "heading": "A4.1.1 Types of Machine Learning & Real-World Applications",
+      "bullets": [
+        "**Traditional Programming vs. Machine Learning**: Traditional programs apply explicit, human-written rules to input data to produce outputs. **Machine learning (ML)** flips this paradigm: an algorithm receives data (and often desired outputs) and infers statistical rules/patterns to generalize to unseen inputs.",
+        "**Supervised Learning**: Trained on **labeled datasets** containing paired inputs $X$ and ground-truth outputs $y$. Splits into **Regression** (predicting continuous numerical values, e.g., predicted exam grades from hours studied/attendance, or weather forecasting from temperature/humidity/pressure) and **Classification** (predicting discrete categories, e.g., identifying whether an image shows a dog or a cat, or spam filtering).",
+        "**Unsupervised Learning**: Trained on **unlabeled data** with no target output provided; the algorithm discovers hidden structure, clusters, or associations independently (e.g., customer segmentation or market basket analysis).",
+        "**Reinforcement Learning (RL)**: An agent observes a state, selects an action, and receives a **reward** or **penalty** after the fact from the environment, iteratively refining its policy to maximize cumulative long-term reward (e.g., game-playing AI, robotics, autonomous navigation).",
+        "**Deep Learning**: A specialized subset of ML that uses multi-layered **artificial neural networks** to automatically learn hierarchical feature representations from large, unstructured datasets (images, audio, text). Classical ML techniques (linear regression, decision trees, $k$-means) often work better and faster on smaller tabular datasets.",
+        "**Transfer Learning**: Reusing weights/knowledge learned from solving one task (e.g., an image classifier trained on millions of photos) to accelerate solving a related target task (e.g., medical X-ray classification) with far less labeled data and fine-tuning time."
+      ],
+      "table": {
+        "headers": ["ML Paradigm", "Training Data", "Core Objective", "Real-World Examples"],
+        "rows": [
+          ["Supervised (Regression)", "Labeled $(X, y)$ continuous", "Predict a continuous numerical value", "House price prediction, weather forecasting, grade prediction"],
+          ["Supervised (Classification)", "Labeled $(X, y)$ categorical", "Assign input to a discrete class", "Spam detection, image recognition (cat vs. dog), medical diagnosis"],
+          ["Unsupervised", "Unlabeled $X$ only", "Discover hidden groups or associations", "Customer segmentation, anomaly detection, product recommendations"],
+          ["Reinforcement", "Environment states & rewards", "Learn optimal action policy via trial-and-error", "Autonomous robotics, game AI (AlphaGo), traffic signal control"],
+          ["Transfer Learning", "Pre-trained model + small target dataset", "Adapt prior knowledge to a related task", "Fine-tuning Vision/LLM models for medical imaging or domain chat"]
+        ]
+      }
+    },
+    {
+      "heading": "A4.1.2 Hardware Requirements Across ML Scenarios",
+      "bullets": [
+        "**Why Hardware Choice Matters**: ML workloads vary dramatically between **training** (computing gradients across millions of examples—compute- and memory-intensive) and **inference** (making predictions on new inputs—latency- and power-constrained). Selection balances performance, cost, power efficiency, and flexibility.",
+        "**Standard Laptops & NPUs**: Typical developer laptops (e.g., Intel Core i7 or Apple Silicon with 16–32 GB RAM) suit learning ML concepts and prototyping small tabular models, but lack capacity for commercial deep learning. **Apple Silicon (SoC)** shares **unified memory** across CPU, GPU, and Neural Engine, while modern Windows AI laptops include dedicated **NPUs (Neural Processing Units)** rated at $\\ge 40$ TOPS for low-power local inference.",
+        "**Dedicated Workstations (GPUs)**: Desktops with discrete GPUs (e.g., NVIDIA RTX) deliver up to $10\\times$ faster training than CPU-only machines because GPUs contain **thousands of parallel cores** optimized for matrix and vector multiplications.",
+        "**Cloud-Based Platforms & TPUs**: Provide elastic, on-demand access to CPUs, GPUs, and Google **TPUs (Tensor Processing Units)**—custom processors optimized for low-precision (8–16 bit) tensor arithmetic in large-scale deep learning—alongside API deployment, at the trade-off of ongoing subscription costs, vendor lock-in, and data privacy concerns.",
+        "**High-Performance Computing (HPC) Centres**: Dedicated institutional supercomputing clusters (requiring university/grant access) engineered for sustained, massive-scale scientific simulations and foundation-model training rather than pay-as-you-go commercial APIs.",
+        "**ASICs vs. FPGAs**: **ASICs (Application-Specific Integrated Circuits)** are custom-fabricated for a single fixed ML workload, offering unmatched speed and energy efficiency at scale despite huge upfront design cost and zero reprogrammability. **FPGAs (Field-Programmable Gate Arrays)** are hardware-reconfigurable accelerators bridging flexibility and efficiency for prototyping or evolving models."
+      ],
+      "table": {
+        "headers": ["Processor", "Architecture & Design", "Key Strengths", "Key Limitations", "Best-Fit Scenario"],
+        "rows": [
+          ["CPU", "Few complex general-purpose cores", "Flexible; excels at sequential logic & branching", "Poor at massive matrix parallelism", "Data prep, introductory ML, small tabular models"],
+          ["GPU", "Thousands of parallel cores + high-bandwidth VRAM", "Massive speedup on vector/matrix math", "High power draw; requires CUDA/compatible stack", "Training neural networks & deep learning workstations"],
+          ["TPU", "Google custom tensor matrix processor (8–16 bit)", "Extreme throughput & efficiency for tensors", "Cloud/TensorFlow ecosystem lock-in", "Large-scale deep learning in Google Cloud / Colab"],
+          ["NPU", "Low-power on-chip neural accelerator ($\\ge 40$ TOPS)", "Energy-efficient on-device inference", "Not built for large-scale model training", "Edge/laptop AI features (voice, camera, local LLMs)"],
+          ["ASIC", "Hardwired silicon for one fixed task", "Maximum speed & lowest per-inference energy", "Very high NRE cost; cannot be reprogrammed", "High-volume, stable production inference at scale"],
+          ["FPGA", "Reprogrammable logic gates", "Configurable hardware pipeline; lower latency", "Harder to program (HDL); slower than ASIC", "Rapid hardware prototyping & adaptive edge inference"]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Machine Learning (ML)",
+      "definition": "A subfield of artificial intelligence focused on algorithms and statistical models that enable computers to learn patterns and make decisions from data without explicit step-by-step instructions."
+    },
+    {
+      "term": "Supervised vs. Unsupervised Learning",
+      "definition": "Supervised learning trains on labeled input–output pairs to predict continuous values (regression) or categories (classification); unsupervised learning finds hidden structure in unlabeled data."
+    },
+    {
+      "term": "Deep Learning",
+      "definition": "A subset of machine learning that uses multi-layered artificial neural networks to learn complex hierarchical representations from raw data."
+    },
+    {
+      "term": "Transfer Learning",
+      "definition": "Reusing knowledge (learned weights/features) from a model trained on one problem to accelerate and improve learning on a different but related problem with less data."
+    },
+    {
+      "term": "Tensor / TPU",
+      "definition": "A tensor is a multi-dimensional array of numerical data (generalizing scalars, vectors, and matrices); a Tensor Processing Unit (TPU) is a custom ASIC designed by Google specifically to accelerate tensor operations."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Machine Learning Paradigms & Deployment Hardware Tiers",
+      "caption": "Comparison of supervised, unsupervised, and reinforcement learning feedback loops alongside matching compute hardware from edge NPUs to cloud TPUs/HPC.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"320\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">ML Paradigms &amp; Hardware Compute Spectrum</text><rect x=\"20\" y=\"44\" width=\"175\" height=\"132\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"107\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">Supervised Learning</text><text x=\"107\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#334155\">Labeled Data (X, y)</text><text x=\"107\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Regression (Continuous)</text><text x=\"107\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Classification (Discrete)</text><text x=\"107\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-style=\"italic\" fill=\"#475569\">e.g., Grade Prediction, Spam</text><rect x=\"212\" y=\"44\" width=\"175\" height=\"132\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"299\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">Unsupervised Learning</text><text x=\"299\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#334155\">Unlabeled Data (X only)</text><text x=\"299\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Clustering (k-Means)</text><text x=\"299\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Association Rules</text><text x=\"299\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-style=\"italic\" fill=\"#475569\">e.g., Market Segmentation</text><rect x=\"405\" y=\"44\" width=\"175\" height=\"132\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\" rx=\"6\"/><text x=\"492\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400e\">Reinforcement Learning</text><text x=\"492\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#334155\">Agent ↔ Environment</text><text x=\"492\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Actions &amp; States</text><text x=\"492\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">• Reward / Penalty Signal</text><text x=\"492\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9\" font-style=\"italic\" fill=\"#475569\">e.g., Robotics, Game AI</text><rect x=\"20\" y=\"196\" width=\"560\" height=\"104\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" rx=\"6\"/><text x=\"300\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Hardware Deployment Spectrum (Edge Inference → Large-Scale Training)</text><rect x=\"36\" y=\"232\" width=\"120\" height=\"52\" fill=\"#ffffff\" stroke=\"#64748b\" rx=\"4\"/><text x=\"96\" y=\"253\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\">Laptop / NPU</text><text x=\"96\" y=\"270\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Small ML &amp; Local Edge</text><rect x=\"172\" y=\"232\" width=\"120\" height=\"52\" fill=\"#ffffff\" stroke=\"#2563eb\" rx=\"4\"/><text x=\"232\" y=\"253\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e40af\">GPU Workstation</text><text x=\"232\" y=\"270\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">10× Parallel Matrix Math</text><rect x=\"308\" y=\"232\" width=\"120\" height=\"52\" fill=\"#ffffff\" stroke=\"#059669\" rx=\"4\"/><text x=\"368\" y=\"253\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#166534\">Cloud GPU / TPU</text><text x=\"368\" y=\"270\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Elastic Deep Learning</text><rect x=\"444\" y=\"232\" width=\"120\" height=\"52\" fill=\"#ffffff\" stroke=\"#d97706\" rx=\"4\"/><text x=\"504\" y=\"253\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#92400e\">HPC / ASIC</text><text x=\"504\" y=\"270\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Research &amp; Fixed Scale</text><line x1=\"156\" y1=\"258\" x2=\"172\" y2=\"258\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"292\" y1=\"258\" x2=\"308\" y2=\"258\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"428\" y1=\"258\" x2=\"444\" y2=\"258\" stroke=\"#475569\" stroke-width=\"1.5\"/></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Transfer Learning in Medical Radiology",
+      "meta": "Healthcare AI | Supervised + Transfer Learning",
+      "context": "A hospital has only 1,500 labeled chest X-rays for detecting pneumonia—far too few to train a deep convolutional neural network from scratch without severe overfitting.",
+      "impact": "By taking a vision model pre-trained on ImageNet (millions of general images) and fine-tuning only its final classification layers on a single GPU workstation, the hospital achieves high diagnostic accuracy at a fraction of the compute cost."
+    },
+    {
+      "title": "On-Device NPU Inference vs. Cloud TPU Training",
+      "meta": "Mobile & Edge AI | Hardware Architecture",
+      "context": "A smartphone camera app performs real-time portrait segmentation and noise reduction without an internet connection.",
+      "impact": "The deep model is trained in the cloud using TPUs/GPUs on millions of images, then quantized and deployed to the phone's built-in NPU for low-latency, low-power local inference that preserves user privacy."
+    }
+  ],
+  "examTips": [
+    "Always justify **hardware selection** by linking the workload (training vs. inference, dataset size, tensor/matrix parallelism, latency/power constraints) to specific processor traits (e.g., GPU thousands of cores vs. CPU sequential flexibility vs. NPU power efficiency).",
+    "Distinguish **Deep Learning** from general **Machine Learning**: deep learning specifically relies on multi-layered neural networks, whereas classical ML (e.g., linear regression, $k$-means) does not.",
+    "When comparing **ASICs and FPGAs**, emphasize the trade-off between fixed maximum efficiency/high upfront cost (ASIC) and reprogrammable flexibility for prototyping (FPGA)."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "math-ai-hl-3-08-rational-direct-indirect-variation",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-3-functions",
+  "order": 7,
+  "syllabusCode": "3.08",
+  "title": "Rational Functions & Direct/Indirect Variation",
+  "sourceFile": "gslides:1y8C6qmZEoMETHFyTCYf47VwHxJAUZPVl-6Md9cgIRoQ",
+  "summary": "Direct and indirect (inverse) variation models describe proportional power relationships of the form $y = ax^n$, where $n > 0$ yields direct polynomial growth from $(0,0)$ and $n < 0$ yields inverse-power decay with asymptotes along the axes. Extending these ideas, transformed rational functions $f(x) = \\frac{a}{x - h} + k$ model situations with horizontal and vertical limiting behaviors, and can be fitted to bivariate data using GDC power regression (`PwrReg`).",
+  "sections": [
+    {
+      "heading": "1. Direct Variation Models (y = a x^n, n > 0)",
+      "bullets": [
+        "**Definition**: $y$ varies directly as $x^n$ ($y \\propto x^n$) if $y = a x^n$ for a non-zero constant of variation/proportionality $a$ and $n \\in \\mathbb{Z}^+$.",
+        "**Key Feature**: All direct variation models pass through the **origin $(0, 0)$**—when the input is $0$, the output is $0$.",
+        "**Linear vs. Power Direct Variation**: For $n = 1$ ($y = ax$), doubling $x$ doubles $y$ (e.g., call cost $C = 0.12m$). For $n = 2$ ($y = ax^2$), doubling $x$ quadruples $y$ (e.g., free-fall distance $d = 4t^2$)."
+      ]
+    },
+    {
+      "heading": "2. Reciprocal & Transformed Rational Functions",
+      "bullets": [
+        "**Parent Reciprocal Function**: $f(x) = \\frac{1}{x}$ has domain $x \\neq 0$, range $y \\neq 0$, **vertical asymptote (VA)** $x = 0$, **horizontal asymptote (HA)** $y = 0$, and symmetry center $(0, 0)$. It has no $x$- or $y$-intercepts.",
+        "**Transformed Rational Form**: $g(x) = \\frac{a}{x - h} + k$ shifts the center to $(h, k)$, moving the VA to $x = h$ and the HA to $y = k$.",
+        "**General Linear-over-Linear Rational**: $f(x) = \\frac{ax + b}{cx + d}$ has VA at $cx + d = 0$ ($x = -\\frac{d}{c}$) and HA at $y = \\frac{a}{c}$."
+      ],
+      "table": {
+        "headers": ["Model Type", "Equation", "Origin / Intercepts", "Asymptotes"],
+        "rows": [
+          ["Direct Variation ($n \\in \\mathbb{Z}^+$)", "$y = ax^n$", "Passes through $(0, 0)$", "None"],
+          ["Inverse Variation ($n \\in \\mathbb{Z}^-$)", "$y = ax^n = \\frac{a}{x^{|n|}}$", "No intercepts ($x \\neq 0, y \\neq 0$)", "VA: $x = 0$, HA: $y = 0$"],
+          ["Shifted Rational", "$y = \\frac{a}{x - h} + k$", "Solve $y = 0$ and $x = 0$", "VA: $x = h$, HA: $y = k$"]
+        ]
+      }
+    },
+    {
+      "heading": "3. Indirect (Inverse) Variation Models (y = a x^n, n < 0)",
+      "bullets": [
+        "**Definition**: $y$ varies inversely with $x^k$ ($k > 0$) if $y = \\frac{a}{x^k} = a x^{-k}$. As $x$ increases, $y$ decreases toward $0$; as $x \\to 0^+$, $y \\to \\infty$ (assuming $a > 0$).",
+        "**Inverse-Square Law**: Many physical laws (gravity, light intensity, sound) follow $y = \\frac{a}{x^2}$. Doubling the distance $x$ reduces $y$ to $\\frac{1}{4}$ of its original value.",
+        "**Finding $a$**: Substitute one known pair $(x_0, y_0)$ into $y = \\frac{a}{x^k}$ to solve $a = y_0 x_0^k$, then use the model to predict or solve."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Direct Variation",
+      "definition": "A relationship where y is proportional to a positive power of x, passing through (0, 0).",
+      "formula": "y = ax^n,\\quad n \\in \\mathbb{Z},\\; n > 0"
+    },
+    {
+      "term": "Inverse (Indirect) Variation",
+      "definition": "A relationship where y is proportional to a negative power of x, so one quantity decreases as the other increases.",
+      "formula": "y = ax^n = \\frac{a}{x^{|n|}},\\quad n \\in \\mathbb{Z},\\; n < 0"
+    },
+    {
+      "term": "Asymptote",
+      "definition": "A line that a curve approaches arbitrarily closely as x approaches a restricted value (vertical asymptote) or as x tends to infinity (horizontal asymptote)."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Direct Variation (y = 0.5x²) vs. Inverse Variation (y = 4/x)",
+      "caption": "Direct variation starts at (0, 0) and grows without bound; inverse variation has vertical asymptote x = 0 and horizontal asymptote y = 0.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Direct Variation vs. Inverse Variation (First Quadrant)</text><line x1=\"70\" y1=\"270\" x2=\"500\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"45\" x2=\"70\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"506,270 496,266 496,274\" fill=\"#0f172a\"/><polygon points=\"70,39 66,49 74,49\" fill=\"#0f172a\"/><text x=\"512\" y=\"274\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">x</text><text x=\"78\" y=\"46\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">y</text><text x=\"56\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">0</text><path d=\"M 70 270 Q 200 255 340 55\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><path d=\"M 92 52 Q 120 225 480 256\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.8\"/><circle cx=\"70\" cy=\"270\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"348\" y=\"62\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">Direct: y = ax²</text><text x=\"348\" y=\"78\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e40af\">Starts at (0, 0)</text><text x=\"348\" y=\"235\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">Inverse: y = a / x</text><text x=\"348\" y=\"250\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#991b1b\">Asymptotes x = 0, y = 0</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: Fitting Variation Models with Power Regression",
+      "meta": "TI-84+ CE / TI-Nspire CX II",
+      "context": "When bivariate data $(x, y)$ with $x > 0, y > 0$ appears to follow $y = ax^n$ (direct or inverse variation), use Power Regression.",
+      "impact": "Enter $x$ in `L1` and $y$ in `L2`, then press `STAT` -> `CALC` -> `A: PwrReg`. The calculator outputs $y = a \\cdot x^b$ along with $R^2$ and $r$ (e.g., $b \\approx -2$ confirms an inverse-square law)."
+    },
+    {
+      "title": "Physics Application: Astronaut Weight on the ISS",
+      "meta": "Inverse-Square Variation · 3.08 Class Example",
+      "context": "An astronaut's weight $W$ (Newtons) varies inversely with the square of distance $d$ (km) from Earth's center: $W = \\frac{a}{d^2}$. At sea level ($d = 6370\\text{ km}$), $W = 600\\text{ N}$.",
+      "impact": "Solving $600 = \\frac{a}{6370^2}$ gives $a = 2.4346 \\times 10^{10}$. At the ISS ($d = 6370 + 408 = 6778\\text{ km}$), $W = \\frac{2.4346 \\times 10^{10}}{6778^2} \\approx 530\\text{ N}$ (astronauts feel weightless because they are in continuous free-fall orbit, not because gravity is zero!)."
+    }
+  ],
+  "examTips": [
+    "Keep units consistent in variation problems! If sea-level radius is in $\\text{km}$ ($6370\\text{ km}$) and altitude is in $\\text{km}$ ($408\\text{ km}$), add them directly before squaring.",
+    "To test whether data fits $y = \\frac{a}{x^2}$ without `PwrReg`, plot $y$ against $\\frac{1}{x^2}$—it should form a straight line through the origin with gradient $a$.",
+    "When finding the range of a shifted rational function $y = \\frac{a}{x - h} + k$, exclude the horizontal asymptote: $y \\neq k$."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "3.08 Class Example — Direct Variation",
+      "marks": 5,
+      "commandTerm": "Find",
+      "prompt": "The cost $C$ (in dollars) of a mobile phone call varies directly with the length of the call $m$ (in minutes). A $5$-minute phone call costs $\\$0.60$.\n(a) Write down a direct variation model for $C$ in terms of $m$. [2 marks]\n(b) Predict the cost of a $7$-minute phone call. [1 mark]\n(c) Find the length of a call that costs $\\$1.56$. [2 marks]",
+      "workedSolution": "**(a)** $C = am$. Using $(m, C) = (5, 0.60)$:\n$$0.60 = 5a \\implies a = 0.12$$\nModel: $C = 0.12m$.\n\n**(b)** For $m = 7$: $C = 0.12(7) = \\$0.84$.\n\n**(c)** Set $C = 1.56$: $1.56 = 0.12m \\implies m = \\frac{1.56}{0.12} = 13\\text{ minutes}$.",
+      "markscheme": [
+        "(M1) Setting $C = am$ and substituting $(5, 0.60)$.",
+        "(A1) $C = 0.12m$.",
+        "(A1) $\\$0.84$.",
+        "(M1) Equating $0.12m = 1.56$.",
+        "(A1) $13\\text{ minutes}$."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "3.08 Class Example — Inverse-Square Variation",
+      "marks": 6,
+      "commandTerm": "Calculate",
+      "prompt": "The weight $W$ (in Newtons) of an astronaut varies inversely with the square of her distance $d$ (in km) from the center of the Earth.\n(a) At sea level ($d = 6370\\text{ km}$), the astronaut weighs $600\\text{ N}$. Find the constant of variation $a$ in $W = \\frac{a}{d^2}$. [2 marks]\n(b) The International Space Station (ISS) orbits at an altitude of $408\\text{ km}$ above sea level. Calculate the astronaut's weight while aboard the ISS. [2 marks]\n(c) Find the distance from the center of the Earth at which the astronaut weighs half of her sea-level weight. [2 marks]",
+      "workedSolution": "**(a)** $600 = \\frac{a}{6370^2} \\implies a = 600 \\times 40\\,576\\,900 = 2.434614 \\times 10^{10} \\approx 2.43 \\times 10^{10}$.\n\n**(b)** Distance from Earth's center: $d = 6370 + 408 = 6778\\text{ km}$.\n$$W = \\frac{2.434614 \\times 10^{10}}{6778^2} \\approx 530\\text{ N} \\quad (3\\text{ s.f.})$$\n\n**(c)** Half of sea-level weight is $300\\text{ N}$:\n$$300 = \\frac{2.434614 \\times 10^{10}}{d^2} \\implies d^2 = 2 \\times 6370^2 \\implies d = 6370\\sqrt{2} \\approx 9010\\text{ km} \\quad (9009\\text{ km})$$",
+      "markscheme": [
+        "(M1) Substituting $W = 600, d = 6370$ into $W = \\frac{a}{d^2}$.",
+        "(A1) $a = 2.43 \\times 10^{10}$ (exact $24\\,346\\,140\\,000$).",
+        "(M1) Using $d = 6370 + 408 = 6778$.",
+        "(A1) $W = 530\\text{ N}$.",
+        "(M1) Setting $W = 300$ and solving for $d$.",
+        "(A1) $d \\approx 9010\\text{ km}$."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "IB AI HL Style — Rational Asymptotes & Power Fit",
+      "marks": 7,
+      "commandTerm": "Find",
+      "prompt": "A rational model for the average cost per unit $C(x)$ (in dollars) of producing $x$ thousand microchips ($x > 2$) is given by $C(x) = \\frac{18}{x - 2} + 4.5$.\n(a) Write down the equations of the vertical and horizontal asymptotes of $y = C(x)$, and interpret the horizontal asymptote in context. [3 marks]\n(b) Find the number of microchips that must be produced for the average cost to drop to $\\$6.00$ per unit. [2 marks]\n(c) Find $C^{-1}(x)$ and state its domain. [2 marks]",
+      "workedSolution": "**(a)**\n- Vertical asymptote: $x = 2$.\n- Horizontal asymptote: $y = 4.5$.\nInterpretation: As production volume $x$ becomes very large, the average cost per unit approaches a minimum floor of $\\$4.50$ (the marginal/variable cost per unit).\n\n**(b)** Set $C(x) = 6.00$:\n$$\\frac{18}{x - 2} + 4.5 = 6 \\implies \\frac{18}{x - 2} = 1.5 \\implies x - 2 = 12 \\implies x = 14$$\nSo $14\\text{ thousand}$ ($14\\,000$) microchips must be produced.\n\n**(c)** Swap $x$ and $y$ in $y = \\frac{18}{x - 2} + 4.5$:\n$$x = \\frac{18}{y - 2} + 4.5 \\implies x - 4.5 = \\frac{18}{y - 2} \\implies y - 2 = \\frac{18}{x - 4.5} \\implies C^{-1}(x) = \\frac{18}{x - 4.5} + 2$$\nSince the range of $C(x)$ for $x > 2$ is $y > 4.5$, the domain of $C^{-1}$ is $x > 4.5$.",
+      "markscheme": [
+        "(A1) VA: $x = 2$.",
+        "(A1) HA: $y = 4.5$.",
+        "(R1) As output grows, average cost approaches $\\$4.50$ per unit.",
+        "(M1) Setting $\\frac{18}{x-2} + 4.5 = 6$.",
+        "(A1) $x = 14$ ($14\\,000$ microchips).",
+        "(A1) $C^{-1}(x) = \\frac{18}{x - 4.5} + 2$.",
+        "(A1) Domain $x > 4.5$."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "math-ai-hl-2-05-standard-deviation-variance",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-2-statistics",
+  "order": 5,
+  "syllabusCode": "2.05",
+  "title": "Standard Deviation and Variance",
+  "sourceFile": "gslides:1uAXJIFBWlhkcJD0q3GFv3h3fRKOfqy_2DL5vZ78zxK0",
+  "summary": "Standard deviation and variance quantify how widely data values are dispersed around the mean, pairing with the mean just as IQR pairs with the median. In IB Math AI HL, students compute population standard deviation (σ) and variance (σ²) via GDC, distinguish σ from the unbiased sample estimate (s_{n-1}), and apply linear transformation rules when data are shifted or scaled.",
+  "sections": [
+    {
+      "heading": "1. Standard Deviation (σ) and Variance (σ²)",
+      "bullets": [
+        "**Connection to the Mean**: While $\\text{IQR}$ measures spread around the **median**, **standard deviation ($\\sigma$)** measures spread around the **mean ($\\mu$ or $\\bar{x}$)** and is most appropriate for roughly symmetric, unimodal data without extreme outliers.",
+        "**Variance ($\\sigma^2$)**: Defined as the average of the squared deviations from the mean, $\\sigma^2 = \\frac{\\sum (x_i - \\mu)^2}{n}$. Because variance is in **squared units** (e.g., $\\text{cm}^2$), taking its square root gives standard deviation $\\sigma$ in the **original units** (e.g., $\\text{cm}$).",
+        "**GDC Output (`σx` vs. `Sx`)**: On TI-84+/TI-Nspire `1-Var Stats`, **`σx`** is the population standard deviation (dividing by $n$), while **`Sx`** ($s_{n-1}$) is the unbiased estimate of the population standard deviation from a sample (dividing by $n-1$). In IB Math AI descriptive statistics, use **`σx`** unless specifically asked for an unbiased sample estimate.",
+        "**Sensitivity to Outliers**: Because deviations $(x_i - \\bar{x})$ are **squared**, outliers strongly inflate both $\\sigma$ and $\\sigma^2$."
+      ]
+    },
+    {
+      "heading": "2. Linear Transformation Rules (Shifting & Scaling)",
+      "bullets": [
+        "**Adding/Subtracting a Constant ($y = x + c$)**: Shifting every data value by $+c$ shifts the **mean** by $+c$ ($\\mu_y = \\mu_x + c$), but leaves **standard deviation and variance unchanged** ($\\sigma_y = \\sigma_x$, $\\sigma_y^2 = \\sigma_x^2$) because distances between values do not change.",
+        "**Multiplying by a Constant ($y = kx$)**: Scaling every data value by $k$ scales the **mean** by $k$ ($\\mu_y = k\\mu_x$), scales **standard deviation** by $|k|$ ($\\sigma_y = |k|\\sigma_x$), and scales **variance** by **$k^2$** ($\\sigma_y^2 = k^2 \\sigma_x^2$)."
+      ],
+      "table": {
+        "headers": ["Statistic", "Original ($X$)", "After Shift ($X + c$)", "After Scale ($kX$)", "Combined ($kX + c$)"],
+        "rows": [
+          ["**Mean**", "$\\mu$", "$\\mu + c$", "$k\\mu$", "$k\\mu + c$"],
+          ["**Standard Deviation**", "$\\sigma$", "$\\sigma$ (unchanged)", "$|k|\\sigma$", "$|k|\\sigma$"],
+          ["**Variance**", "$\\sigma^2$", "$\\sigma^2$ (unchanged)", "$k^2\\sigma^2$", "$k^2\\sigma^2$"]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Population Variance",
+      "definition": "The mean of the squared deviations of each data value from the population mean.",
+      "formula": "\\sigma^2 = \\frac{\\sum_{i=1}^{n} (x_i - \\mu)^2}{n} = \\frac{\\sum_{i=1}^{n} x_i^2}{n} - \\mu^2"
+    },
+    {
+      "term": "Population Standard Deviation",
+      "definition": "The positive square root of the variance, measuring typical deviation from the mean in the original units of the data.",
+      "formula": "\\sigma = \\sqrt{\\frac{\\sum_{i=1}^{n} (x_i - \\mu)^2}{n}}"
+    },
+    {
+      "term": "Variance Scaling Law",
+      "definition": "Under a linear transformation Y = kX + c, variance scales by the square of the multiplicative factor k and is unaffected by the additive constant c.",
+      "formula": "\\text{Var}(kX + c) = k^2 \\text{Var}(X)"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Comparing Standard Deviations & Linear Transformation Effects",
+      "caption": "Top: Two distributions with identical mean (μ = 50) but different standard deviations (σ = 5 vs. σ = 12). Bottom: Effect of shifting (+c) vs. scaling (×k).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Standard Deviation (σ): Spread Around the Mean</text><line x1=\"60\" y1=\"205\" x2=\"500\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"280\" y1=\"45\" x2=\"280\" y2=\"205\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"280\" y=\"221\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">μ = 50</text><path d=\"M 110,205 C 180,203 220,165 250,95 C 265,60 272,52 280,52 C 288,52 295,60 310,95 C 340,165 380,203 450,205\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><path d=\"M 70,205 C 120,200 175,168 220,145 C 245,132 265,128 280,128 C 295,128 315,132 340,145 C 385,168 440,200 490,205\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"2.8\" stroke-dasharray=\"6,3\"/><rect x=\"355\" y=\"48\" width=\"160\" height=\"48\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><line x1=\"365\" y1=\"65\" x2=\"390\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><text x=\"396\" y=\"69\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e40af\">Small σ (σ = 5): Tight</text><line x1=\"365\" y1=\"83\" x2=\"390\" y2=\"83\" stroke=\"#ea580c\" stroke-width=\"2.8\" stroke-dasharray=\"6,3\"/><text x=\"396\" y=\"87\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#c2410c\">Large σ (σ = 12): Wide</text><rect x=\"45\" y=\"240\" width=\"470\" height=\"64\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#bfdbfe\"/><text x=\"280\" y=\"259\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">Linear Transformation Rules (Y = kX + c)</text><text x=\"280\" y=\"277\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Mean: μ_Y = k·μ_X + c   |   Std Dev: σ_Y = |k|·σ_X   |   Variance: σ_Y² = k²·σ_X²</text><text x=\"280\" y=\"294\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">Note: Adding a constant (+c) shifts the center but NEVER changes standard deviation or variance.</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: Computing Mean, σ, and Variance",
+      "meta": "GDC Workflow · 2.05 Example 1",
+      "context": "Find the mean, standard deviation, and variance of: $4, 6, 3, 2, 7, 8, 3, 4, 4, 7, 6, 6, 4$ ($n = 13$).",
+      "impact": "Enter values into `L1`, run `STAT` → `CALC` → `1:1-Var Stats` (with `FreqList` blank). Read $\\bar{x} = 4.9231 \\approx 4.92$ and $\\sigma_x = 1.7742 \\approx 1.77$. Square the **unrounded** $\\sigma_x$ (`VARS` → `5:Statistics` → `σx^2`) to get variance $\\sigma^2 = (1.7742\\dots)^2 = 3.1479 \\approx 3.15$."
+    },
+    {
+      "title": "Scaling Heights: Middle School to High School",
+      "meta": "Linear Scaling · 2.05 Example 3",
+      "context": "A middle school basketball team has mean height $175\\text{ cm}$ and standard deviation $7\\text{ cm}$. In high school, every player's height increases by a factor of $1.2$.",
+      "impact": "New mean $= 1.2(175) = 210\\text{ cm}$. New standard deviation $= 1.2(7) = 8.4\\text{ cm}$. New variance $= (8.4)^2 = 1.2^2 \\times 7^2 = 1.44 \\times 49 = 70.56\\text{ cm}^2$."
+    }
+  ],
+  "examTips": [
+    "To find **variance** on your GDC, ALWAYS square the **full-precision** $\\sigma_x$ stored in calculator memory (or use `σx²`), rather than squaring a 3 s.f. rounded value—squaring $1.77^2 = 3.13$ instead of $1.7742^2 = 3.15$ loses an accuracy mark!",
+    "Remember that **variance scales by $k^2$**, not $k$! If all values are doubled ($k=2$), standard deviation doubles ($\\times 2$) while variance **quadruples** ($\\times 4$).",
+    "If a question gives a **grouped frequency table** and asks for an estimate of the standard deviation, enter the **mid-interval values** in `L1` and frequencies in `L2`, then read `σx` from `1-Var Stats`."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "2.05 Example 1 (Raw Data)",
+      "marks": 3,
+      "commandTerm": "Find",
+      "stimulus": "Consider the data set: $4, 6, 3, 2, 7, 8, 3, 4, 4, 7, 6, 6, 4$.",
+      "prompt": "Using your GDC, find:\n(a) the mean; [1]\n(b) the standard deviation; [1]\n(c) the variance. [1]",
+      "workedSolution": "Entering the $13$ values into `1-Var Stats` on the GDC:\n\n**(a)** $\\bar{x} = \\frac{64}{13} \\approx 4.92$ (3 s.f.)\n\n**(b)** $\\sigma = 1.7742\\dots \\approx 1.77$ (3 s.f.)\n\n**(c)** $\\sigma^2 = (1.7742\\dots)^2 = 3.1479\\dots \\approx 3.15$ (3 s.f.)",
+      "markscheme": [
+        "(A1) $\\bar{x} = 4.92$ (or $\\frac{64}{13}$).",
+        "(A1) $\\sigma = 1.77$ (accept $1.85$ if $s_{n-1}$ explicitly justified).",
+        "(A1) $\\sigma^2 = 3.15$ (FT from unrounded $\\sigma$)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "2.05 Example 3 (Linear Scaling)",
+      "marks": 4,
+      "commandTerm": "Find",
+      "stimulus": "The heights (in cm) of a middle school basketball team have a mean of $175\\text{ cm}$ and a standard deviation of $7\\text{ cm}$. In high school, the heights of all players increase by a factor of $1.2$.",
+      "prompt": "(a) Find the new mean height. [1]\n(b) Find the new standard deviation. [1]\n(c) Find the new variance. [2]",
+      "workedSolution": "**(a)** $\\mu_{\\text{new}} = 1.2 \\times 175 = 210\\text{ cm}$.\n\n**(b)** $\\sigma_{\\text{new}} = 1.2 \\times 7 = 8.4\\text{ cm}$.\n\n**(c)** $\\sigma_{\\text{new}}^2 = (8.4)^2 = 70.56\\text{ cm}^2 \\approx 70.6\\text{ cm}^2$ (3 s.f.).",
+      "markscheme": [
+        "(A1) New mean $= 210\\text{ cm}$.",
+        "(A1) New standard deviation $= 8.4\\text{ cm}$.",
+        "(M1) Square new standard deviation $(8.4)^2$ or multiply old variance by $1.2^2$.",
+        "(A1) New variance $= 70.6\\text{ cm}^2$ (exact $70.56$)."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "IB AI HL Style (Combined Shift, Scale & Grouped Estimate)",
+      "marks": 6,
+      "commandTerm": "Calculate / Explain",
+      "stimulus": "A teacher records the scores $X$ of $20$ students on a physics quiz. The summary statistics are $\\bar{x} = 14.5$ and $\\sigma_X = 3.2$. To standardize grades, the teacher applies the transformation $Y = 2X + 10$.",
+      "prompt": "(a) Calculate the mean, standard deviation, and variance of the transformed scores $Y$. [4]\n(b) One student's original score of $4$ was later found to be a data-entry error and removed. Without recalculating, explain what happens to the standard deviation of the remaining $19$ scores. [2]",
+      "workedSolution": "**(a)**\n- Mean: $\\bar{y} = 2(14.5) + 10 = 39.0$\n- Standard deviation (unaffected by $+10$): $\\sigma_Y = 2 \\times 3.2 = 6.4$\n- Variance: $\\sigma_Y^2 = 6.4^2 = 40.96 \\approx 41.0$ (3 s.f.)\n\n**(b)** The removed score of $4$ is far below the mean ($14.5$), making it an extreme low value that contributed a large squared deviation $(4 - 14.5)^2 = 110.25$. Removing this extreme value reduces overall spread, so the **standard deviation will decrease**.",
+      "markscheme": [
+        "(A1) $\\bar{y} = 39$.",
+        "(M1) Ignore $+10$ when transforming standard deviation.",
+        "(A1) $\\sigma_Y = 6.4$.",
+        "(A1) $\\sigma_Y^2 = 40.96$ (or $41.0$).",
+        "(A1) Standard deviation decreases.",
+        "(R1) Because $4$ is far from the mean ($14.5$), removing an extreme deviation reduces the average squared distance from the mean."
+      ]
+    }
+  ]
+}

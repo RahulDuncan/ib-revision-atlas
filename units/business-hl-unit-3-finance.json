@@ -1,0 +1,219 @@
+{
+  "unitId": "business-hl-unit-3-finance",
+  "subject": "business-hl",
+  "title": "Unit 3: Finance and Accounts — Practice Question Bank",
+  "description": "16 IB Business Management HL exam-style questions covering 3.2–3.5 & 3.8.",
+  "questions": [
+    {
+      "number": 1,
+      "commandTerm": "Define",
+      "marks": 2,
+      "syllabusRef": "3.4",
+      "question": "Define the term intangible asset and state two examples.",
+      "markscheme": [
+        "Award [1 mark] for defining an intangible asset as a non-physical, non-current asset that can earn revenue or add value for a business.",
+        "Award [1 mark] for stating any two valid examples (e.g., patents, copyrights, goodwill, registered trademarks, brand value)."
+      ],
+      "modelAnswer": "An intangible asset is a non-physical, non-current asset owned by a business that generates future economic benefits or revenue. Two examples are **patents** (exclusive legal rights to an invention) and **registered trademarks** (distinctive logos or brand symbols)."
+    },
+    {
+      "number": 2,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "3.3",
+      "question": "With reference to a commercial airline, explain the difference between fixed costs and variable costs, and between direct costs and indirect costs.",
+      "markscheme": [
+        "Mark as 2 + 2: Award [1 mark] for distinguishing fixed vs. variable costs and [1 mark] for accurate airline examples (e.g., aircraft lease/salaries vs. aviation fuel/in-flight meals).",
+        "Award [1 mark] for distinguishing direct vs. indirect costs and [1 mark] for accurate airline examples (e.g., route-specific landing fees vs. corporate HQ legal/marketing overheads)."
+      ],
+      "modelAnswer": "For a commercial airline, **fixed costs** remain constant regardless of passenger or flight volume—such as aircraft hangar rent and permanent management salaries—whereas **variable costs** change proportionally with output, such as jet fuel and onboard passenger meals.\n\nMeanwhile, **direct costs** are specifically traceable to a particular flight or route (such as airport landing fees for that flight or dedicated flight-crew wages), whereas **indirect costs (overheads)** cannot be traced to a single flight or service, such as corporate advertising, legal fees, and head-office insurance."
+    },
+    {
+      "number": 3,
+      "commandTerm": "Calculate",
+      "marks": 4,
+      "syllabusRef": "3.4",
+      "question": "A print shop buys a commercial photocopier for $26,000 with an expected 4-year lifespan, a residual value of $2,000, and a total expected lifetime output of 800,000 copies. In Year 1, it produces 150,000 copies. (a) Calculate the Year 1 depreciation using the straight-line method. [2] (b) Calculate the Year 1 depreciation using the units of production method. [2]",
+      "markscheme": [
+        "(a) Award [1 mark] for correct formula/working: ($26,000 − $2,000) / 4.",
+        "(a) Award [1 mark] for correct answer: $6,000.",
+        "(b) Award [1 mark] for depreciation per unit: ($26,000 − $2,000) / 800,000 = $0.03 per copy.",
+        "(b) Award [1 mark] for Year 1 expense: $0.03 × 150,000 = $4,500."
+      ],
+      "modelAnswer": "(a) **Straight-line method:**\n$$\\text{Annual Depreciation} = \\frac{\\$26,000 - \\$2,000}{4} = \\frac{\\$24,000}{4} = \\$6,000$$\n\n(b) **Units of production method:**\n$$\\text{Depreciation per copy} = \\frac{\\$26,000 - \\$2,000}{800,000} = \\$0.03$$\n$$\\text{Year 1 Depreciation Expense} = \\$0.03 \\times 150,000 = \\$4,500$$"
+    },
+    {
+      "number": 4,
+      "commandTerm": "Calculate",
+      "marks": 6,
+      "syllabusRef": "3.5",
+      "question": "Selected financial data for Horizon Retail Ltd (in $000s): Sales Revenue = $800; Cost of Sales = $480; Expenses = $200; Non-current Liabilities = $150; Equity = $450; Current Assets = $180 (including Stock = $80); Current Liabilities = $120. Calculate: (a) Gross Profit Margin [2], (b) Return on Capital Employed (ROCE) [2], and (c) Acid Test (Quick) Ratio [2].",
+      "markscheme": [
+        "(a) Award [1 mark] for Gross Profit = $800 − $480 = $320; [1 mark] for GPM = ($320 / $800) × 100 = 40%.",
+        "(b) Award [1 mark] for PBIT = $320 − $200 = $120 and Capital Employed = $150 + $450 = $600; [1 mark] for ROCE = ($120 / $600) × 100 = 20%.",
+        "(c) Award [1 mark] for Liquid Assets = $180 − $80 = $100; [1 mark] for Acid Test = $100 / $120 = 0.83 : 1 (accept 0.83)."
+      ],
+      "modelAnswer": "(a) **Gross Profit Margin (GPM):**\nGross Profit = $\\$800 - \\$480 = \\$320\\text{k}$.\n$$\\text{GPM} = \\frac{320}{800} \\times 100 = 40\\%$$\n\n(b) **Return on Capital Employed (ROCE):**\nPBIT = $\\$320 - \\$200 = \\$120\\text{k}$. Capital Employed = $\\$150 + \\$450 = \\$600\\text{k}$.\n$$\\text{ROCE} = \\frac{120}{600} \\times 100 = 20\\%$$\n\n(c) **Acid Test (Quick) Ratio:**\n$$\\text{Acid Test} = \\frac{180 - 80}{120} = \\frac{100}{120} = 0.83 : 1$$"
+    },
+    {
+      "number": 5,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "3.5",
+      "question": "Based on Horizon Retail Ltd's Acid Test Ratio of 0.83 : 1 in Question 4, explain two strategies the company could use to improve its short-term liquidity position.",
+      "markscheme": [
+        "Mark as 2 + 2: Award [1 mark] for each valid liquidity strategy and [1 mark] for explaining how it increases liquid assets or reduces current liabilities without harming operations.",
+        "Strategy 1: Reduce stock/inventory levels (e.g., via promotional discounts or Just-in-Time ordering) to convert illiquid inventory into cash.",
+        "Strategy 2: Chase trade debtors faster or convert short-term bank overdrafts into a long-term loan to reduce current liabilities."
+      ],
+      "modelAnswer": "First, Horizon Retail Ltd can **reduce excess stock** ($80,000) through targeted promotional discounts or tighter inventory control. Selling slow-moving stock converts illiquid inventory directly into cash, raising the numerator of the Acid Test Ratio toward the safe $1.0 : 1$ benchmark.\n\nSecond, Horizon can **convert short-term debt into long-term finance**—for instance, replacing a bank overdraft (a current liability) with a multi-year bank loan (a non-current liability). This lowers current liabilities in the denominator and eases immediate cash-flow pressure, though it incurs ongoing interest."
+    },
+    {
+      "number": 6,
+      "commandTerm": "Calculate",
+      "marks": 6,
+      "syllabusRef": "3.8",
+      "question": "Puri Garments is considering buying new factory machinery costing $230,000 with a 4-year lifespan and no scrap value. Expected net cash flows are: Year 1 = $70,000; Year 2 = $90,000; Year 3 = $100,000; Year 4 = $60,000. The 8% discount factors are: Year 1 = 0.9259; Year 2 = 0.8573; Year 3 = 0.7938; Year 4 = 0.7350. Calculate: (a) Payback Period [2], (b) Average Rate of Return (ARR) [2], and (c) Net Present Value (NPV) [2].",
+      "markscheme": [
+        "(a) Cumulative NCF: Yr 1 = $70k; Yr 2 = $160k; Yr 3 = $260k. Shortfall after Yr 2 = $230k − $160k = $70k. ($70k / $100k) × 12 = 8.4 months. PBP = 2 years 8.4 months (or 2.7 years). [2 marks]",
+        "(b) Total NCF = $320,000. Total Profit = $320,000 − $230,000 = $90,000. Avg Annual Profit = $90,000 / 4 = $22,500. ARR = ($22,500 / $230,000) × 100 = 9.78%. [2 marks]",
+        "(c) Sum of PVs = ($70k×0.9259) + ($90k×0.8573) + ($100k×0.7938) + ($60k×0.7350) = $64,813 + $77,157 + $79,380 + $44,100 = $265,450. NPV = $265,450 − $230,000 = +$35,450. [2 marks]"
+      ],
+      "modelAnswer": "(a) **Payback Period:**\nCumulative NCF reaches $160,000 at Year 2, leaving a $70,000 shortfall. In Year 3, monthly NCF = $\\frac{\\$100,000}{12} \\approx \\$8,333.33$, so $\\frac{\\$70,000}{\\$100,000} \\times 12 = 8.4$ months. **PBP = 2 years and 8.4 months (2.7 years)**.\n\n(b) **Average Rate of Return (ARR):**\nTotal NCF = $\\$320,000$. Net Profit = $\\$320,000 - \\$230,000 = \\$90,000$. Average annual profit = $\\frac{\\$90,000}{4} = \\$22,500$.\n$$\\text{ARR} = \\frac{\\$22,500}{\\$230,000} \\times 100 = 9.78\\%$$\n\n(c) **Net Present Value (NPV):**\nSum of Present Values = $\\$64,813 + \\$77,157 + \\$79,380 + \\$44,100 = \\$265,450$.\n$$\\text{NPV} = \\$265,450 - \\$230,000 = +\\$35,450$$"
+    },
+    {
+      "number": 7,
+      "commandTerm": "Recommend",
+      "marks": 6,
+      "syllabusRef": "3.2",
+      "question": "A privately held bakery chain wants to raise $400,000 to open three new regional outlets. The founders want to avoid diluting their ownership. Recommend an appropriate source of finance using the SPACED framework.",
+      "markscheme": [
+        "Award [1–2 marks] for identifying a source of finance with minimal justification.",
+        "Award [3–4 marks] for comparing two relevant sources (e.g., long-term bank loan vs. retained profit or share capital) applied to the bakery.",
+        "Award [5–6 marks] for a clear recommendation using SPACED criteria (Size/status, Purpose, Amount, Cost, External rates, Duration) and stakeholder impact."
+      ],
+      "modelAnswer": "Applying the **SPACED** criteria, the bakery is a **privately held** firm (**S**ize/status) seeking **$400,000** (**A**mount) for **long-term** outlet expansion (**P**urpose & **D**uration), while prioritizing founder control.\n\nIssuing external **share capital** would avoid interest costs but violates the founders' goal by diluting ownership and control. **Retained profit** preserves ownership and avoids interest, but $400,000 may exceed available cash reserves and leave the chain vulnerable to working-capital shocks. A **long-term commercial bank loan** (or mortgage) matches the multi-year lifespan of new outlets, preserves 100% ownership, and provides immediate capital—though fixed interest repayments (**C**ost) depend on prevailing central bank interest rates (**E**xternal factors).\n\n**Recommendation:** The bakery should use a **long-term bank loan** (potentially combined with partial retained profit to reduce borrowing costs), provided projected outlet cash flows comfortably cover monthly debt service."
+    },
+    {
+      "number": 8,
+      "commandTerm": "Evaluate",
+      "marks": 10,
+      "syllabusRef": "3.8",
+      "question": "GreenPulse, a mid-sized logistics firm, is evaluating an automated electric-van fleet costing $500,000. Its Payback Period is 3.5 years (against a 3-year target), ARR is 11%, and NPV at an 8% discount rate is +$48,000. Evaluate whether GreenPulse should proceed with the investment.",
+      "markscheme": [
+        "Award [1–2 marks] for basic summary of the given figures.",
+        "Award [3–4 marks] for balanced pros and cons of the investment based on PBP, ARR, and NPV.",
+        "Award [5–6 marks] for integrated quantitative and qualitative analysis applied to GreenPulse.",
+        "Award [7–8 marks] for evaluation comparing short-term liquidity risk (PBP > 3 yrs) vs. long-term value creation (positive NPV, high ARR), plus stakeholder impacts.",
+        "Award [9–10 marks] for sustained CUEGIS evaluation (Innovation, Ethics, Change, Strategy) and clear conditional recommendation."
+      ],
+      "modelAnswer": "GreenPulse's investment appraisal presents a classic conflict between short-term liquidity and long-term value creation.\n\n**Quantitative Case Against & For:**\nOn **Payback Period**, 3.5 years misses GreenPulse's 3-year internal target, exposing the firm to short-term cash-flow strain if fuel or electricity prices fluctuate. However, PBP ignores cash flows after payback. Both **ARR (11%)**—which beats the 8% cost of capital—and **NPV (+$48,000)** confirm that the electric fleet creates real financial value over its full lifespan after accounting for the time value of money.\n\n**Qualitative, Stakeholder & CUEGIS Evaluation:**\nStrategically (**Innovation** & **Ethics**), transitioning to an electric fleet reduces carbon emissions, appeals to eco-conscious corporate clients (customers), and shields GreenPulse from future carbon taxes (government stakeholders). However, **Change** management risks include driver retraining costs and charging-infrastructure downtime (employees & operations). Furthermore, NPV relies on multi-year cash flow forecasts and an 8% discount rate that could rise if central bank interest rates increase.\n\n**Conclusion:**\nGreenPulse **should proceed** with the investment, prioritizing the positive NPV (+$48,000) and long-term strategic/ethical positioning over the minor 6-month PBP overshoot—*provided* it has sufficient working capital (e.g., via leasing or a long-term green loan) to absorb the 3.5-year payback window."
+    },
+    {
+      "number": 9,
+      "commandTerm": "Evaluate",
+      "marks": 10,
+      "syllabusRef": "3.5",
+      "question": "Evaluate the usefulness of profitability and liquidity ratios to an external investor considering buying shares in a retail company.",
+      "markscheme": [
+        "Award [1–2 marks] for defining ratios with minimal evaluation.",
+        "Award [3–4 marks] for explaining how GPM, Profit Margin, ROCE, Current Ratio, and Acid Test help investors.",
+        "Award [5–6 marks] for balanced analysis of strengths and limitations of ratio analysis.",
+        "Award [7–8 marks] for evaluation referencing historical/inter-firm comparisons, window dressing, and qualitative factors.",
+        "Award [9–10 marks] for comprehensive evaluation integrating stakeholder perspectives and CUEGIS (Strategy, Culture, Ethics)."
+      ],
+      "modelAnswer": "Profitability and liquidity ratios are essential screening tools for external investors, yet they provide an incomplete picture on their own.\n\n**Usefulness to Investors:**\n**ROCE** and **Profit Margin** reveal how efficiently management converts capital and revenue into operating profit (PBIT) after overheads, enabling **inter-firm** benchmarking against retail rivals and **historical** trend analysis. Meanwhile, **Current** and **Acid Test Ratios** alert investors to short-term insolvency risk—especially critical in retail, where slow-moving inventory can mask cash-flow fragility.\n\n**Limitations & Missing Context:**\nHowever, ratios are backward-looking snapshots derived from historical final accounts; they cannot predict future disruption from e-commerce rivals (**Change** & **Innovation**). Accounting policies (such as straight-line vs. units-of-production depreciation or inventory valuation) and 'window dressing' can distort comparisons. Crucially, ratios omit qualitative drivers of long-term value—such as brand loyalty, employee **Culture**, supply-chain **Ethics**, and unrecorded **intangible assets**.\n\n**Conclusion:**\nRatios are **highly useful as a starting point** to eliminate financially weak or illiquid retailers, but an investor should never rely on them in isolation. Sound **Strategy** requires pairing ratio trends with qualitative research on competitive advantage, leadership quality, and macroeconomic conditions."
+    },
+    {
+      "number": 10,
+      "commandTerm": "Evaluate",
+      "marks": 10,
+      "syllabusRef": "3.2 & 3.4",
+      "question": "To what extent is retained profit the best source of finance for a publicly held company pursuing international expansion?",
+      "markscheme": [
+        "Award [1–2 marks] for basic description of retained profit.",
+        "Award [3–4 marks] for explaining advantages and disadvantages of retained profit for a PLC.",
+        "Award [5–6 marks] for comparing retained profit against alternatives (share capital, debentures/loans) in an international expansion context.",
+        "Award [7–8 marks] for evaluation considering stakeholder conflicts (shareholders wanting dividends vs. management wanting growth) and opportunity cost.",
+        "Award [9–10 marks] for sustained CUEGIS evaluation (Globalization, Strategy, Change) and a justified 'to what extent' conclusion."
+      ],
+      "modelAnswer": "Retained profit is often viewed as the safest internal source of finance, but its suitability for a PLC's international expansion (**Globalization**) is limited by scale and stakeholder expectations.\n\n**Case for Retained Profit:**\nUsing retained profit avoids interest charges, preserves existing ownership ratios (no equity dilution), and avoids increasing financial gearing—making it attractive during periods of high commercial interest rates.\n\n**Limitations & Stakeholder Conflict:**\nHowever, international expansion (acquiring overseas facilities or subsidiaries) requires massive capital expenditure that may exceed accumulated retained profits, slowing growth (**Strategy**). More importantly, reinvesting all profits reduces **dividends**, creating direct conflict with income-focused **shareholders** who may sell their shares and depress the company's market value. Retained profit also carries an opportunity cost, as idle cash could earn interest or fund domestic R&D (**Innovation**).\n\n**Comparison & Conclusion:**\nFor modest, phased overseas expansion, retained profit is ideal. However, for rapid, capital-intensive **Globalization**, a PLC is better served by a **blended financing strategy**—combining retained profit with long-term **loan capital / debentures** (to preserve dividend payouts and gain tax-deductible interest) or a **rights issue of shares** if gearing is already high. Thus, retained profit is only the 'best' source to the extent that expansion scale fits within existing cash reserves without alienating dividend-seeking shareholders."
+    },
+    {
+      "number": 11,
+      "commandTerm": "Calculate",
+      "marks": 4,
+      "syllabusRef": "3.3",
+      "question": "A specialty coffee roaster sells 1 kg bags of beans at $24 each. Variable cost per bag is $9, and monthly fixed costs are $12,000. Current monthly sales are 1,100 bags.\n(a) Calculate the monthly break-even quantity and the current margin of safety. [2 marks]\n(b) If the landlord increases monthly rent by $1,500, calculate the new break-even quantity. [2 marks]",
+      "markscheme": [
+        "[2] (a) Contribution per unit $= 24 - 9 = \\$15$. Break-even quantity $= \\frac{12{,}000}{15} = 800$ bags. Margin of safety $= 1{,}100 - 800 = 300$ bags.",
+        "[2] (b) New fixed costs $= 12{,}000 + 1{,}500 = \\$13{,}500$. New break-even quantity $= \\frac{13{,}500}{15} = 900$ bags."
+      ],
+      "modelAnswer": "**(a)**\n- Unit contribution $= \\$24 - \\$9 = \\$15$ per bag.\n- Break-even quantity $= \\frac{\\text{Fixed Costs}}{\\text{Unit Contribution}} = \\frac{12{,}000}{15} = \\mathbf{800\\text{ bags}}$.\n- Margin of safety $= 1{,}100 - 800 = \\mathbf{300\\text{ bags}}$.\n\n**(b)**\n- New fixed costs $= \\$12{,}000 + \\$1{,}500 = \\$13{,}500$.\n- New break-even quantity $= \\frac{13{,}500}{15} = \\mathbf{900\\text{ bags}}$."
+    },
+    {
+      "number": 12,
+      "commandTerm": "Calculate",
+      "marks": 6,
+      "syllabusRef": "3.4",
+      "question": "The following financial data is extracted for Verde Apparel Ltd for the year ended 31 December 2025 (in $000s): Sales Revenue = 840; Cost of Sales = 510; Operating Expenses = 170; Interest Paid = 20; Tax Rate = 25%.\n(a) Construct Verde Apparel Ltd's Statement of Profit or Loss (Income Statement) down to Profit for the Period. [4 marks]\n(b) Calculate the Gross Profit Margin (GPM) and Net Profit Margin (NPM) before interest and tax. [2 marks]",
+      "markscheme": [
+        "[4] (a) Gross Profit $= 840 - 510 = \\$330\\text{k}$; Profit before interest and tax $= 330 - 170 = \\$160\\text{k}$; Profit before tax $= 160 - 20 = \\$140\\text{k}$; Tax ($25\\% \\times 140$) $= \\$35\\text{k}$; Profit for the period $= \\$105\\text{k}$.",
+        "[2] (b) $\\text{GPM} = \\frac{330}{840} \\times 100 = 39.29\\%$; $\\text{NPM (before interest & tax)} = \\frac{160}{840} \\times 100 = 19.05\\%$."
+      ],
+      "modelAnswer": "**(a) Statement of Profit or Loss for Verde Apparel Ltd (in $000s):**\n- Sales Revenue: **$840**\n- Less Cost of Sales: **($510)**\n- **Gross Profit:** **$330**\n- Less Operating Expenses: **($170)**\n- **Profit before interest and tax:** **$160**\n- Less Interest: **($20)**\n- **Profit before tax:** **$140**\n- Less Tax (25%): **($35)**\n- **Profit for the period:** **$105** ($105,000)\n\n**(b)**\n- $\\text{GPM} = \\frac{330}{840} \\times 100\\% = \\mathbf{39.29\\%}$\n- $\\text{NPM} = \\frac{160}{840} \\times 100\\% = \\mathbf{19.05\\%}$"
+    },
+    {
+      "number": 13,
+      "commandTerm": "Calculate",
+      "marks": 4,
+      "syllabusRef": "3.5",
+      "question": "A home-electronics distributor reports annual Sales Revenue of $900,000 (all on credit), Cost of Sales of $600,000, Average Inventory of $75,000, and Trade Receivables (Debtors) of $120,000.\n(a) Calculate the Inventory Turnover (in days) and Debtor Days. [2 marks]\n(b) Explain one operational risk suggested by these efficiency ratios. [2 marks]",
+      "markscheme": [
+        "[2] (a) $\\text{Inventory Turnover (days)} = \\frac{75{,}000}{600{,}000} \\times 365 = 45.63\\text{ days}$ (or $8\\text{ times/year}$). $\\text{Debtor Days} = \\frac{120{,}000}{900{,}000} \\times 365 = 48.67\\text{ days}$.",
+        "[2] (b) Explain risk: Taking nearly 49 days to collect cash from customers while holding stock for ~46 days ties up working capital for over 90 days, risking cash-flow shortages or bad debts (or electronics obsolescence while sitting in inventory)."
+      ],
+      "modelAnswer": "**(a)**\n- $\\text{Inventory Turnover (days)} = \\frac{75{,}000}{600{,}000} \\times 365 = \\mathbf{45.63\\text{ days}}$ (8 times per year).\n- $\\text{Debtor Days} = \\frac{120{,}000}{900{,}000} \\times 365 = \\mathbf{48.67\\text{ days}}$.\n\n**(b)** Holding electronics inventory for ~46 days and waiting ~49 days for credit customers to pay creates a long cash-conversion cycle (over 94 days). This ties up **working capital**, increases the risk of **liquidity shortages** when paying suppliers, and exposes fast-moving electronics to technological obsolescence."
+    },
+    {
+      "number": 14,
+      "commandTerm": "Calculate",
+      "marks": 6,
+      "syllabusRef": "3.8",
+      "question": "A packaging company is considering a $150,000 automated machine with expected net cash inflows of $55,000 in Year 1, $65,000 in Year 2, $60,000 in Year 3, and $50,000 in Year 4. Using a 10% discount rate (discount factors: Year 1 = 0.9091, Year 2 = 0.8264, Year 3 = 0.7513, Year 4 = 0.6830):\n(a) Calculate the Payback Period. [2 marks]\n(b) Calculate the Net Present Value (NPV) and state whether the investment is financially viable. [4 marks]",
+      "markscheme": [
+        "[2] (a) Cumulative cash flow: Year 1 = $55k; Year 2 = $120k; remaining $30k needed in Year 3 ($30{,}000 / 60{,}000 = 0.5$ years). Payback Period $= 2.5$ years (2 years 6 months).",
+        "[3] (b) Present values: Y1 $= 55{,}000 \\times 0.9091 = \\$50{,}000.50$; Y2 $= 65{,}000 \\times 0.8264 = \\$53{,}716.00$; Y3 $= 60{,}000 \\times 0.7513 = \\$45{,}078.00$; Y4 $= 50{,}000 \\times 0.6830 = \\$34{,}150.00$. Total PV $= \\$182{,}944.50$. $\\text{NPV} = 182{,}944.50 - 150{,}000 = +\\$32{,}944.50$.",
+        "[1] Financially viable because $\\text{NPV} > 0$."
+      ],
+      "modelAnswer": "**(a) Payback Period:**\n- End of Year 1: $\\$55{,}000$ recovered ($\\$95{,}000$ left).\n- End of Year 2: $\\$55{,}000 + \\$65{,}000 = \\$120{,}000$ recovered ($\\$30{,}000$ left).\n- In Year 3: $\\frac{30{,}000}{60{,}000} = 0.5$ years.\n- **Payback Period = 2.5 years** (2 years, 6 months).\n\n**(b) Net Present Value (NPV) at 10%:**\n- Year 1 PV: $55{,}000 \\times 0.9091 = \\$50{,}000.50$\n- Year 2 PV: $65{,}000 \\times 0.8264 = \\$53{,}716.00$\n- Year 3 PV: $60{,}000 \\times 0.7513 = \\$45{,}078.00$\n- Year 4 PV: $50{,}000 \\times 0.6830 = \\$34{,}150.00$\n- Total PV $= \\$182{,}944.50$\n- $\\text{NPV} = \\$182{,}944.50 - \\$150{,}000 = \\mathbf{+\\$32{,}944.50}$\n\nSince $\\text{NPV} > 0$, the project earns above the 10% hurdle rate and is **financially viable**."
+    },
+    {
+      "number": 15,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "3.2",
+      "question": "Distinguish between venture capital and debt factoring as sources of finance for a rapidly growing B2B software company.",
+      "markscheme": [
+        "Mark as 2 + 2: Award [1 mark] for defining each source and [1 mark] for explaining its purpose, cost, or ownership/cash-flow impact.",
+        "**Venture capital**: Long-term external equity finance from specialist investors in exchange for an ownership stake and board influence; no fixed interest repayments, used to scale high-growth firms.",
+        "**Debt factoring**: Short-term external finance where a firm sells its unpaid customer invoices (receivables) to a factoring agency at a discount for immediate cash (~80–90% upfront) to solve working-capital bottlenecks without diluting equity."
+      ],
+      "modelAnswer": "**Venture capital** is a long-term external equity source provided by specialist investors to high-potential start-ups or scale-ups in exchange for partial ownership (shares) and strategic board influence. It does not require fixed interest payments or collateral, making it ideal for funding major software R&D or market expansion, though founders dilute their control.\n\n**Debt factoring**, by contrast, is a short-term working-capital solution where the software firm sells its unpaid B2B invoices (trade receivables) to a third-party factor for immediate cash (typically 80–90% of invoice value upfront, minus a fee). It preserves 100% ownership and solves immediate cash-flow gaps, but reduces profit margins due to factoring fees and can signal financial stress to clients."
+    },
+    {
+      "number": 16,
+      "commandTerm": "Evaluate",
+      "marks": 10,
+      "syllabusRef": "3.3 & 3.5",
+      "question": "A mid-sized furniture manufacturer has seen its Gross Profit Margin fall from 44% to 35% and its Net Profit Margin fall from 14% to 6% over two years. Evaluate two strategies the firm could use to restore its profitability without damaging its quality reputation.",
+      "markscheme": [
+        "Diagnose the two margins: falling **GPM** indicates rising direct costs (timber, labor, waste) or discounting; falling **NPM** indicates rising indirect overheads (rent, marketing, admin) relative to revenue.",
+        "Strategy 1 (targeting GPM without cutting quality): e.g., **bulk-buying/renegotiating supplier contracts or lean production (reducing defect waste)** rather than switching to inferior materials. Evaluate cost savings vs. inventory holding costs / supplier reliability.",
+        "Strategy 2 (targeting NPM / value-added pricing): e.g., **automating admin/energy-efficient factory upgrades** to cut overheads, or **repositioning/raising prices** on flagship lines with stronger branding. Evaluate upfront CapEx vs. long-term overhead reduction.",
+        "Provide a balanced **conclusion** recommending the optimal combination."
+      ],
+      "modelAnswer": "The drop in **Gross Profit Margin (GPM)** from 44% to 35% signals rising direct costs of sales (raw timber, direct labor, or production scrap) or excessive price discounting, while the steeper fall in **Net Profit Margin (NPM)** from 14% to 6% also points to escalating indirect overheads.\n\n**Strategy 1: Lean manufacturing and supplier renegotiation (targeting GPM).** Instead of substituting cheaper, lower-grade wood—which would erode its quality reputation—the manufacturer can implement lean production to cut timber offcut waste and defects, while negotiating longer-term bulk-purchase agreements with existing certified suppliers. *Evaluation:* This lowers Cost of Sales while preserving craftsmanship. However, bulk buying increases inventory storage costs and ties up working capital, and lean training takes time to embed.\n\n**Strategy 2: Overhead rationalization and value-based pricing (targeting NPM).** The firm can audit indirect expenses (switching to energy-efficient lighting/machinery or streamlining administrative processes) and selectively raise prices on bespoke, low-PED furniture lines where customers value design over price. *Evaluation:* Cutting non-value-adding overheads improves NPM without touching product quality, though energy upgrades require upfront capital expenditure and price increases risk losing price-sensitive buyers if brand differentiation is weak.\n\n**Conclusion:** Combining **lean waste reduction** with **targeted overhead control** offers the safest path to restoring both GPM and NPM without compromising the firm's quality positioning."
+    }
+  ]
+}

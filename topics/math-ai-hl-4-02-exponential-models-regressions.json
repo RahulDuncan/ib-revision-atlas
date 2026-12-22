@@ -1,0 +1,133 @@
+{
+  "id": "math-ai-hl-4-02-exponential-models-regressions",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-4-exp-log",
+  "order": 2,
+  "syllabusCode": "4.02",
+  "title": "Exponential Models and Regressions",
+  "sourceFile": "gslides:10jKMLrB7GU41Sl_fSw86IfTlRJ2AQodaaA6ycP0wJ0I",
+  "summary": "Exponential models describe quantities that grow or decay by a constant percentage rate per unit time, taking the form $f(x) = a \\cdot b^x + d$ or $f(x) = a \\cdot e^{rx} + d$. In IB Math AI HL, you must interpret parameters ($a, b, r, d$) in real-world contexts, fit exponential regressions on your GDC, and critically evaluate model validity using $R^2$, residual behaviour, and long-term asymptotes.",
+  "sections": [
+    {
+      "heading": "1. Forms & Parameters of Exponential Models",
+      "bullets": [
+        "**Discrete / Standard Form**: $f(x) = a \\cdot b^x + d$ (where $b > 0, b \\neq 1$). If $a > 0$ and $b > 1$, the model shows **exponential growth** at percentage rate $(b - 1) \\times 100\\%$ per unit $x$. If $a > 0$ and $0 < b < 1$, it shows **exponential decay** at rate $(1 - b) \\times 100\\%$ per unit $x$.",
+        "**Continuous Form**: $f(x) = a \\cdot e^{rx} + d$, where $r > 0$ gives continuous growth and $r < 0$ (often written $a e^{-kx} + d$ with $k > 0$) gives continuous decay.",
+        "**Role of the Constant $d$**: $y = d$ is the **horizontal asymptote**—the long-term limiting value (e.g., ambient room temperature in Newton's Law of Cooling, or a baseline floor cost). The $y$-intercept is $(0, a + d)$, NOT $(0, a)$ when $d \\neq 0$.",
+        "**Converting Between $b$ and $e^r$**: Since $b^x = (e^{\\ln b})^x = e^{(\\ln b)x}$, the continuous rate is $r = \\ln b$ and the discrete factor is $b = e^r$."
+      ],
+      "table": {
+        "headers": ["Parameter / Value", "Growth Example ($b = 1.25$)", "Decay Example ($b = 0.80$)"],
+        "rows": [
+          ["Growth / Decay Factor $b$", "$b = 1.25 > 1$", "$b = 0.80 \\in (0, 1)$"],
+          ["Percentage Rate per Unit $x$", "$+25\\%$ growth ($1.25 - 1 = 0.25$)", "$-20\\%$ decay ($1 - 0.80 = 0.20$)"],
+          ["Equivalent Continuous Rate $r = \\ln b$", "$r = \\ln(1.25) \\approx +0.223$", "$r = \\ln(0.80) \\approx -0.223$"],
+          ["Long-term Behaviour ($a > 0, d = 0$)", "$f(x) \\to \\infty$ as $x \\to \\infty$", "$f(x) \\to 0$ as $x \\to \\infty$"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Modeling Cycle & GDC Exponential Regression",
+      "bullets": [
+        "**Step 1 — Visual Inspection**: Plot a scatter diagram. Look for a curved, accelerating rise (growth) or concave-up flattening toward a horizontal asymptote (decay).",
+        "**Step 2 — Fit Regression (`ExpReg`)**: On TI-84+/TI-Nspire, standard `ExpReg` fits $y = a \\cdot b^x$ (assuming asymptote $d = 0$). If data approaches a non-zero asymptote $y = d$ (such as cooling coffee approaching $22^\\circ\\text{C}$), subtract $d$ from all $y$-values first ($y - d$) before running `ExpReg`!",
+        "**Step 3 — Evaluate Goodness of Fit**: Check the coefficient of determination $R^2$ (closer to $1$ means a higher proportion of variance explained) AND inspect **residuals** ($y_{\\text{obs}} - y_{\\text{pred}}$)—random scatter around zero confirms an appropriate model, whereas a U-shaped pattern signals model misspecification.",
+        "**Step 4 — Domain & Extrapolation Critique**: Exponential models cannot grow unbounded forever in physical/economic systems (resource limits eventually force logistic saturation), so extrapolating far beyond the observed domain is unreliable."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Exponential Growth / Decay Model",
+      "definition": "A model $f(x) = a \\cdot b^x + d$ ($b > 0, b \\neq 1$) where the rate of change is proportional to the current amount above the asymptote $d$.",
+      "formula": "f(x) = a \\cdot b^x + d \\quad \\text{or} \\quad f(x) = a \\cdot e^{rx} + d"
+    },
+    {
+      "term": "Horizontal Asymptote (d)",
+      "definition": "The horizontal line $y = d$ that the graph of $f(x) = a \\cdot b^x + d$ approaches arbitrarily closely as $x \\to -\\infty$ (growth) or $x \\to +\\infty$ (decay).",
+      "formula": "\\lim_{x \\to \\pm\\infty} f(x) = d"
+    },
+    {
+      "term": "Half-Life / Doubling Time",
+      "definition": "The constant interval $\\Delta x$ required for an exponential quantity (with $d = 0$) to halve ($b^{\\Delta x} = 0.5$) or double ($b^{\\Delta x} = 2$).",
+      "formula": "T_{\\text{double}} = \\frac{\\ln 2}{\\ln b}, \\quad T_{\\text{half}} = \\frac{\\ln(0.5)}{\\ln b}"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Shifted Exponential Decay: Cooling Curve f(t) = 70(0.85)^t + 22",
+      "caption": "Initial temperature at t = 0 is a + d = 70 + 22 = 92 °C. As t increases, f(t) decays toward the ambient room temperature asymptote y = 22 °C.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Shifted Exponential Decay: f(t) = 70(0.85)^t + 22</text><line x1=\"70\" y1=\"270\" x2=\"510\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"70\" y1=\"45\" x2=\"70\" y2=\"270\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"515,270 506,266 506,274\" fill=\"#0f172a\"/><polygon points=\"70,40 66,49 74,49\" fill=\"#0f172a\"/><text x=\"518\" y=\"274\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">t (min)</text><text x=\"36\" y=\"155\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 36,155)\" text-anchor=\"middle\">Temp (°C)</text><line x1=\"70\" y1=\"218\" x2=\"500\" y2=\"218\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"6,4\"/><text x=\"360\" y=\"210\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">Horizontal Asymptote d = 22 °C</text><path d=\"M 70,62 Q 160,155 270,194 T 490,216\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.8\"/><circle cx=\"70\" cy=\"62\" r=\"4.5\" fill=\"#0f172a\"/><text x=\"80\" y=\"64\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">(0, 92) = (0, a + d)</text><circle cx=\"150\" cy=\"135\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"230\" cy=\"175\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"310\" cy=\"198\" r=\"3.5\" fill=\"#2563eb\"/><circle cx=\"390\" cy=\"209\" r=\"3.5\" fill=\"#2563eb\"/><text x=\"46\" y=\"222\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#dc2626\">22</text><text x=\"46\" y=\"66\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">92</text><text x=\"56\" y=\"284\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">0</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: Exponential Regression (ExpReg)",
+      "meta": "TI-84 Plus CE & TI-Nspire CX II",
+      "context": "Given bivariate data $(x_i, y_i)$ with asymptote $y = 0$, find the exponential regression $y = a \\cdot b^x$ and $R^2$.",
+      "impact": "TI-84+: Enter $x$ in `L1` and $y$ in `L2` (`STAT > Edit`). Ensure `DiagnosticOn` is enabled (`2nd > 0 > DiagnosticOn`). Run `STAT > CALC > 0:ExpReg`, set `Xlist:L1`, `Ylist:L2`, and `Calculate` to read $a, b, r^2, r$. TI-Nspire: In `Lists & Spreadsheets`, run `Menu > 4:Statistics > 1:Stat Calculations > A:Exponential Regression`."
+    },
+    {
+      "title": "Handling a Non-Zero Asymptote in Regression",
+      "meta": "Modeling & Critique Template",
+      "context": "A cup of tea cools in a $20^\\circ\\text{C}$ room, so $T(t) = a \\cdot b^t + 20$.",
+      "impact": "Running `ExpReg` directly on $(t, T)$ forces the asymptote to $0$ and gives a poor fit. Instead, define $L_3 = L_2 - 20$ (excess temperature above room temperature), run `ExpReg` on $(L_1, L_3)$ to obtain $a$ and $b$, and write the final model $T(t) = a \\cdot b^t + 20$."
+    }
+  ],
+  "examTips": [
+    "Be careful with $f(0)$ when $d \\neq 0$: the initial value is $a + d$, NOT $a$ alone.",
+    "When asked to interpret $b$ in $y = a \\cdot b^x$, state the **percentage change** per unit $x$ (e.g., $b = 1.045$ means a $4.5\\%$ increase per year; $b = 0.92$ means an $8\\%$ decrease per year).",
+    "Never blindly trust a high $R^2$ for extrapolation; always state whether the prediction lies outside the given data range and whether real-world constraints (e.g., carrying capacity) limit exponential growth."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "Unit 4 Review (4.02)",
+      "marks": 4,
+      "commandTerm": "Find",
+      "prompt": "The value $V$ (in USD) of a laptop $t$ years after purchase is modelled by $V(t) = 1800(0.78)^t$.\n(a) State the initial value of the laptop and the annual percentage rate of depreciation. [2]\n(b) Find the value of the laptop after $4$ years, to the nearest dollar. [2]",
+      "workedSolution": "**(a)** At $t = 0$, $V(0) = 1800(0.78)^0 = \\$1800$.\nSince $b = 0.78 = 1 - 0.22$, the annual percentage rate of depreciation is **$22\\%$ per year**.\n\n**(b)** Substitute $t = 4$:\n$$V(4) = 1800(0.78)^4 = 1800(0.37015056) \\approx \\$666.27 \\approx \\$666$$",
+      "markscheme": [
+        "(A1) Initial value $= \\$1800$.",
+        "(A1) Annual depreciation rate $= 22\\%$.",
+        "(M1) Substituting $t = 4$ into $1800(0.78)^4$.",
+        "(A1) $\\$666$ (accept $\\$666.27$)."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "IB Math AI HL Paper 2 Style",
+      "marks": 6,
+      "commandTerm": "Calculate",
+      "prompt": "A heated metal rod cools according to $T(t) = a \\cdot e^{-kt} + 21$, where $T$ is the temperature in $^\\circ\\text{C}$ and $t$ is time in minutes. Initially ($t = 0$), the rod is at $145^\\circ\\text{C}$. After $10$ minutes, its temperature is $83^\\circ\\text{C}$.\n(a) Find the exact value of $a$. [2]\n(b) Find the value of $k$ to $3$ significant figures. [2]\n(c) Determine the time taken for the rod to cool to $30^\\circ\\text{C}$. [2]",
+      "workedSolution": "**(a)** At $t = 0$, $T(0) = 145$:\n$$a \\cdot e^{0} + 21 = 145 \\implies a = 145 - 21 = 124$$\n\n**(b)** At $t = 10$, $T(10) = 83$:\n$$124 e^{-10k} + 21 = 83 \\implies 124 e^{-10k} = 62 \\implies e^{-10k} = 0.5$$\nTake the natural logarithm:\n$$-10k = \\ln(0.5) \\implies k = -\\frac{\\ln(0.5)}{10} = \\frac{\\ln 2}{10} \\approx 0.0693$$\n\n**(c)** Set $T(t) = 30$:\n$$124 e^{-0.069315t} + 21 = 30 \\implies 124 e^{-0.069315t} = 9 \\implies e^{-0.069315t} = \\frac{9}{124}$$\n$$t = \\frac{\\ln(9/124)}{-0.069315} \\approx 37.8\\text{ minutes}$$",
+      "markscheme": [
+        "(M1)(A1) $a + 21 = 145 \\implies a = 124$.",
+        "(M1) Setting up $124 e^{-10k} + 21 = 83 \\implies e^{-10k} = 0.5$.",
+        "(A1) $k = 0.0693$ (3 s.f.).",
+        "(M1) Setting $124 e^{-kt} + 21 = 30$ (or using GDC intersection).",
+        "(A1) $t = 37.8$ minutes."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "IB Math AI HL Paper 1/2 Style",
+      "marks": 6,
+      "commandTerm": "Find and Critique",
+      "stimulus": "A biologist records the number of bacteria $P$ (in thousands) in a petri dish at $t$ hours:\n$t$: $0, 2, 4, 6, 8$\n$P$: $5.0, 11.2, 24.8, 55.1, 122.4$",
+      "prompt": "(a) Use your GDC to find an exponential regression model of the form $P = a \\cdot b^t$, giving $a$ and $b$ to $3$ significant figures, and state the coefficient of determination $R^2$. [3]\n(b) Rewrite your model in continuous form $P = a \\cdot e^{rt}$. [1]\n(c) Use the model to predict $P$ at $t = 24$ hours, and explain why this prediction may be unreliable. [2]",
+      "workedSolution": "**(a)** Entering $t$ in $L_1$ and $P$ in $L_2$ and running `ExpReg`:\n$$a = 5.02, \\quad b = 1.49, \\quad R^2 = 1.00 \\; (0.99999)$$\nSo $P = 5.02(1.49)^t$.\n\n**(b)** Using $r = \\ln(b) = \\ln(1.491\\dots) \\approx 0.399$:\n$$P = 5.02 e^{0.399t}$$\n\n**(c)** At $t = 24$:\n$$P(24) = 5.0165(1.4910)^{24} \\approx 73\\,100\\text{ thousand} \\; (7.31 \\times 10^7\\text{ bacteria})$$\nThis prediction is **unreliable** because $t = 24$ is far outside the observed domain $[0, 8]$ (extrapolation), and in a finite petri dish nutrient depletion and space limits prevent unbounded exponential growth (a logistic model would be more realistic).",
+      "markscheme": [
+        "(A1) $a = 5.02$ and $b = 1.49$ (3 s.f.).",
+        "(A1) $P = 5.02(1.49)^t$ and (A1) $R^2 = 1.00$ (or $0.99999$).",
+        "(A1) $r = \\ln(b) \\approx 0.399 \\implies P = 5.02e^{0.399t}$.",
+        "(A1) $P(24) \\approx 73\\,100$ (thousand).",
+        "(R1) Valid critique: extrapolation beyond $t = 8$ and physical/nutrient carrying capacity limits."
+      ]
+    }
+  ]
+}

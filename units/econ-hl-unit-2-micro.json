@@ -1,0 +1,297 @@
+{
+  "unitId": "econ-hl-unit-2-micro",
+  "subject": "econ-hl",
+  "title": "Unit 2: Microeconomics — Practice Question Bank",
+  "description": "16 IB Economics HL exam-style questions covering 2.1–2.12.",
+  "questions": [
+    {
+      "number": 1,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "2.1–2.3 Demand, Supply & Equilibrium",
+        "2.3 Price Mechanism"
+      ],
+      "prompt": "Explain how the price mechanism reallocates resources when a severe drought reduces the supply of cocoa beans, and explain why this leads to allocative efficiency in a competitive market.",
+      "markscheme": [
+        "Define the **price mechanism** (interaction of demand and supply via signalling, incentive, and rationing functions) and **allocative efficiency** ($MSB = MSC$, maximizing community surplus).",
+        "Include a fully labeled supply and demand diagram for cocoa beans showing a leftward shift from $S_1$ to $S_2$, creating temporary excess demand (shortage) at $P_1$, and rising price from $P_1$ to $P_2$ with quantity falling from $Q_1$ to $Q_2$.",
+        "Explain the **signalling function**: higher price $P_2$ signals increased scarcity of cocoa to consumers and producers.",
+        "Explain the **incentive function**: higher prices incentivize farmers to allocate more resources where possible while incentivizing consumers/chocolatiers to economize or substitute.",
+        "Explain the **rationing function**: rising price eliminates the shortage by rationing scarce cocoa to buyers willing and able to pay $P_2$, restoring $MSB = MSC$ and maximizing $CS + PS$."
+      ],
+      "modelAnswer": "The **price mechanism** allocates scarce resources through the forces of demand and supply via its signalling, incentive, and rationing functions. When a severe drought hits cocoa-producing regions, higher production risks and crop losses shift the supply curve leftward from $S_1$ to $S_2$. At the initial equilibrium price $P_1$, quantity demanded ($Q_1$) now exceeds the reduced quantity supplied, creating **excess demand (a shortage)**.\n\nThis disequilibrium triggers the price mechanism: rising prices act as a **signal** to both buyers and sellers that cocoa has become scarcer. The higher price creates an **incentive** for producers to bring any available inventories to market and for consumers/manufacturers to reduce consumption or seek substitutes. Finally, the rising price **rations** the limited supply to those consumers willing and able to pay the new equilibrium price $P_2$, where quantity falls to $Q_2$ and the shortage is eliminated.\n\nAssuming no externalities ($D = MSB$ and $S = MSC$), the new competitive equilibrium $(P_2, Q_2)$ achieves **allocative efficiency** because $MSB = MSC$, maximizing **community surplus** (consumer surplus plus producer surplus) given the new resource constraint."
+    },
+    {
+      "number": 2,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "2.5–2.6 Elasticities",
+        "2.6 HL Commodity Price Volatility"
+      ],
+      "prompt": "Explain why primary commodities experience greater price volatility than manufactured goods, making use of both price elasticity of demand (PED) and price elasticity of supply (PES).",
+      "markscheme": [
+        "Define **PED** ($\\frac{\\%\\Delta Q_d}{\\%\\Delta P}$) and **PES** ($\\frac{\\%\\Delta Q_s}{\\%\\Delta P}$).",
+        "Explain why primary commodities have **low (inelastic) PED** ($0 < PED < 1$): they are essential inputs/staples with few close substitutes.",
+        "Explain why primary commodities have **low (inelastic) PES** ($0 < PES < 1$): long agricultural growing cycles, biological lags, perishability, and weather dependence prevent rapid output adjustment.",
+        "Contrast with manufactured goods: **elastic PED** (many close brand substitutes) and **elastic PES** (adjustable factory shifts, storable inventories, mobile factors).",
+        "Include two side-by-side diagrams showing an equivalent leftward supply shift ($S_1 \\rightarrow S_2$) causing a large $\\Delta P$ and small $\\Delta Q$ for primary commodities versus a small $\\Delta P$ and larger $\\Delta Q$ for manufactured goods."
+      ],
+      "modelAnswer": "**Price elasticity of demand (PED)** measures the responsiveness of quantity demanded to a price change ($PED = \\%\\Delta Q_d / \\%\\Delta P$), while **price elasticity of supply (PES)** measures the responsiveness of quantity supplied to a price change ($PES = \\%\\Delta Q_s / \\%\\Delta P$).\n\nPrimary commodities (such as cocoa, wheat, or crude oil) typically exhibit **price-inelastic demand** ($0 < PED < 1$) because they are necessities or essential industrial raw materials with few close substitutes. Simultaneously, they exhibit **price-inelastic supply** ($0 < PES < 1$) due to long biological growing seasons, limited storage for perishables, and vulnerability to weather shocks—firms cannot quickly expand output when prices spike.\n\nBy contrast, manufactured goods (such as apparel or packaged snacks) have **price-elastic demand** ($PED > 1$) due to abundant close substitutes and **price-elastic supply** ($PES > 1$) because factories can adjust shifts, draw down stored inventories, or reallocate factors of production. Consequently, as shown in a side-by-side supply-and-demand comparison, an identical leftward supply shock ($S_1 \\rightarrow S_2$) causes a **sharp price spike** and minor quantity change in the primary commodity market, but only a **modest price rise** in the manufactured good market."
+    },
+    {
+      "number": 3,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "2.11–2.12 Market Power (HL)",
+        "2.12 Monopoly vs. Perfect Competition"
+      ],
+      "prompt": "Explain why a profit-maximizing monopoly fails to achieve both productive efficiency and allocative efficiency in the long run.",
+      "markscheme": [
+        "Define **monopoly** (single dominant firm with high barriers to entry, facing downward-sloping $D = AR$ and $MR < AR$), **productive efficiency** ($MC = AC_{\\text{min}}$), and **allocative efficiency** ($P = MC$).",
+        "Include a fully labeled monopoly diagram showing $D = AR$, $MR$, $MC$, and $AC$, with profit-maximizing output $Q_m$ where $MC = MR$, price $P_m$ on $D$, unit cost $C$ on $AC$, abnormal profit $(P_m - C) \\times Q_m$, and deadweight loss relative to $P = MC$.",
+        "Explain **allocative inefficiency**: at $Q_m$, $P_m > MC$, meaning consumers value additional units more than the marginal cost of producing them, creating a deadweight welfare loss.",
+        "Explain **productive inefficiency**: $Q_m$ does not occur at the minimum point of $AC$ ($MC \\neq AC$), meaning resources are not used at lowest unit cost."
+      ],
+      "modelAnswer": "A **monopoly** is a market structure dominated by a single firm protected by high barriers to entry (such as patents, natural monopoly infrastructure, or economies of scale). Because the monopolist is the industry, it faces a downward-sloping demand curve ($D = AR$) with marginal revenue ($MR$) lying below $AR$.\n\nTo maximize profits, the monopolist produces output $Q_m$ where $MC = MR$ (with $MC$ rising) and charges price $P_m$ from the demand curve. Because $P_m$ exceeds average cost $C$, high barriers to entry allow the firm to sustain **long-run abnormal profit** equal to $(P_m - C) \\times Q_m$.\n\nThis outcome fails both efficiency criteria. First, it is **allocatively inefficient** because $P_m > MC$ at $Q_m$: society's marginal benefit ($P_m$) exceeds marginal production cost ($MC$), meaning output is restricted below the socially optimal level $Q^*$ (where $P = MC$), generating a **deadweight welfare loss**. Second, it is **productively inefficient** because the profit-maximizing output $Q_m$ lies to the left of the minimum point of the $AC$ curve ($MC \\neq AC_{\\text{min}}$), so goods are not produced at the lowest possible average cost."
+    },
+    {
+      "number": 4,
+      "paper": "Paper 1 Part (b)",
+      "marks": 15,
+      "commandTerm": "Evaluate",
+      "topicsCovered": [
+        "2.7 Government Intervention",
+        "2.8 Market Failure",
+        "2.4 Behavioral Economics (HL)"
+      ],
+      "prompt": "Using real-world examples, evaluate the effectiveness of indirect taxes compared with behavioral 'nudges' in reducing the negative externalities of consumption from sugary drinks.",
+      "markscheme": [
+        "Define **negative externalities of consumption** ($MPB > MSB$), **indirect tax** (specific/ad valorem tax shifting $MPC$ upward toward $MSC$), and **nudges** (HL: choice architecture steering choices without bans or financial penalties).",
+        "Include a labeled negative consumption externality diagram showing $Q_m > Q^*$ and welfare loss, plus how an indirect tax shifts $MPC \\rightarrow MPC + \\text{tax}$ (or $MSC$) and how nudges/information shift $MPB \\rightarrow MSB$.",
+        "Analyze **indirect taxes**: internalizes external cost, raises fiscal revenue (which can fund public health), and creates clear price signals; **limitations** include regressive burden on low-income households, inelastic PED limiting quantity reduction, and potential cross-border shopping (e.g., Philadelphia soda tax).",
+        "Analyze **nudges**: preserves consumer freedom of choice (libertarian paternalism), low fiscal cost, directly targets cognitive biases like **availability bias** or **hyperbolic discounting** (e.g., traffic-light nutrition labels, moving sugary drinks away from checkouts); **limitations** include uncertain/weak impact on habitual consumers and no tax revenue raised.",
+        "Provide a balanced **evaluation/synthesis**: indirect taxes work best when paired with nudges and subsidies for healthy substitutes, addressing both price incentives and bounded self-control."
+      ],
+      "modelAnswer": "Sugary drinks generate **negative externalities of consumption** because private marginal benefit exceeds social marginal benefit ($MPB > MSB$) due to third-party healthcare costs from obesity and diabetes, leading to free-market overconsumption ($Q_m > Q^*$) and deadweight welfare loss.\n\nAn **indirect excise tax** shifts $MPC$ upward toward $MSC$, raising consumer price and reducing consumption toward $Q^*$. Its strengths include internalizing the external cost and generating government revenue that can be earmarked for preventive healthcare. However, if demand for sugary drinks is **price-inelastic** ($PED < 1$), quantity falls only modestly, while the tax is **regressive**—consuming a larger share of low-income budgets. Moreover, city-level taxes (such as **Philadelphia's 2017 beverage tax**) can trigger cross-border shopping, eroding tax revenue.\n\nAlternatively, **behavioral nudges** (HL) alter **choice architecture** without removing freedom of choice or imposing financial penalties. Placing water at eye level, removing soda from checkout lines, or adding front-of-pack traffic-light labels counters **hyperbolic discounting** and **bounded self-control** by shifting $MPB$ leftward toward $MSB$. Nudges avoid regressive financial burdens and face less political resistance, yet their effect on heavily habitual consumers may be modest and they generate no fiscal revenue.\n\n**Evaluation**: Neither policy alone is sufficient. Indirect taxes provide strong price signals across the whole market, while nudges reshape daily habits at low cost. Combining a modest sugar tax (with revenues funding clean water or nutrition education) and choice-architecture nudges offers the most equitable and durable reduction in welfare loss."
+    },
+    {
+      "number": 5,
+      "paper": "Paper 1 Part (b)",
+      "marks": 15,
+      "commandTerm": "Discuss",
+      "topicsCovered": [
+        "2.11–2.12 Market Power (HL)",
+        "2.12 Oligopoly & Government Intervention"
+      ],
+      "prompt": "Using real-world examples, discuss whether governments should always break up or heavily regulate monopolies and collusive oligopolies.",
+      "markscheme": [
+        "Define **monopoly** and **collusive oligopoly** (high barriers to entry, $MC = MR$ output restriction, $P > MC$).",
+        "Include a monopoly/collusive oligopoly diagram illustrating abnormal profits $(P_m - C) \\times Q_m$ and deadweight loss, alongside an economies-of-scale comparison ($MC_{\\text{monopoly}} < MC_{\\text{PC}}$) or natural monopoly diagram.",
+        "Present arguments **for** breaking up/regulating market power: eliminates price exploitation, reduces DWL ($P > MC$), prevents anti-competitive behavior, and protects consumers (e.g., **DOJ blocking the JetBlue–Spirit merger in 2023–2024**; **UK Ofgem** energy price caps).",
+        "Present arguments **against** breaking up monopolies: loss of **economies of scale** (raising $AC$ and prices in **natural monopolies** like water/power grids), reduced **dynamic efficiency** (abnormal profits fund R&D in pharmaceuticals/tech), and risk of **regulatory capture** or inefficient state-run enterprises.",
+        "Conclude with a nuanced judgment: break up artificial/collusive monopolies and block horizontal mergers, while using price-cap regulation or public ownership rather than breakup for **natural monopolies**."
+      ],
+      "modelAnswer": "Monopolies and collusive oligopolies (such as cartels) possess substantial **market power**, enabling them to restrict output where $MC = MR$ and charge $P_m > MC$. This creates **allocative and productive inefficiency**, deadweight welfare loss, and persistent **abnormal profits** at consumers' expense.\n\nConsequently, governments frequently intervene via antitrust law, merger blocks, and price regulation. For instance, in **2023–2024 the U.S. Department of Justice blocked the JetBlue–Spirit Airlines merger** to prevent higher oligopoly concentration and rising airfares, while the **UK's Ofgem** imposes default tariff caps on regional energy monopolies. Breaking up cartels or blocking mergers restores competition, lowers prices, and spurs X-efficiency.\n\nHowever, breaking up monopolies is not always optimal. First, in **natural monopolies** (e.g., municipal water pipes or electricity grids), massive fixed costs mean one firm achieves far lower average costs than multiple competing firms; splitting a natural monopoly destroys **economies of scale** and raises consumer prices. Second, abnormal profits can finance **dynamic efficiency**—long-term R&D and innovation in industries like pharmaceuticals, where temporary patent monopolies incentivize life-saving drugs. Third, heavy regulation risks **regulatory capture** and high monitoring costs.\n\n**Evaluation**: Governments should aggressively prohibit formal collusion, block anti-competitive mergers, and break up artificial monopolies lacking scale economies. However, for natural monopolies and R&D-intensive sectors, targeted **price-cap regulation** or time-limited patents are superior to outright breakup."
+    },
+    {
+      "number": 6,
+      "paper": "Paper 2",
+      "marks": 15,
+      "commandTerm": "Analyze and Evaluate",
+      "topicsCovered": [
+        "2.7 Price Ceilings & Subsidies",
+        "2.1–2.3 Equilibrium"
+      ],
+      "stimulus": "Extract: Following typhoon damage and import delays in late 2022, retail red onion prices in Metro Manila surged from PHP 120/kg to over PHP 600/kg. In response, the Department of Agriculture imposed a temporary Suggested Retail Price (SRP) ceiling of PHP 250/kg in January 2023. Within days, market vendors withheld stock, supermarket shelves emptied, and buyers queued early or turned to informal online resellers charging PHP 450/kg. Economists urged the government to expedite import permits and subsidize cold-storage logistics instead of relying on price caps.",
+      "prompt": "Using the stimulus and appropriate diagrams:\n(a) Explain why the PHP 250/kg price ceiling led to empty shelves and informal reselling at PHP 450/kg. [6 marks]\n(b) Evaluate the policy of imposing a price ceiling compared with subsidizing cold-storage logistics and expediting imports to stabilize onion prices. [9 marks]",
+      "markscheme": [
+        "**Part (a) [6 marks]**: Define **price ceiling ($P_{\\text{max}} < P_e$)**; draw a supply-and-demand diagram showing $P_e > 250$ and a binding ceiling at PHP 250/kg creating excess demand ($Q_d - Q_s$); explain how $Q_d > Q_s$ causes empty shelves/queues and incentivizes parallel/black markets at PHP 450/kg.",
+        "**Part (b) [9 marks]**: Draw/explain how expediting imports and subsidizing cold-storage logistics shifts supply rightward ($S_1 \\rightarrow S_2$), lowering equilibrium price naturally without shortages; evaluate **price ceiling** (immediate affordability on paper, zero direct fiscal cost vs. shortages, parallel markets, DWL, farmer disincentive) against **supply-side subsidies/imports** (eliminates shortage, improves long-run PES via storage vs. fiscal opportunity cost of subsidies, import competition hurting domestic farmers)."
+      ],
+      "modelAnswer": "**(a)** A **price ceiling (maximum price)** is a legally mandated price set **below** the market-clearing equilibrium price ($P_{\\text{max}} < P_e$). Because typhoon damage shifted onion supply leftward, equilibrium price rose above PHP 250/kg (reaching PHP 600/kg). Imposing $P_{\\text{max}} = \\text{PHP } 250$ meant quantity demanded ($Q_d$) far exceeded quantity supplied ($Q_s$), creating a persistent **shortage** of $Q_d - Q_s$. Because price could no longer ration scarce onions, non-price rationing emerged—long queues, empty shelves, and **parallel (black) markets** where resellers charged PHP 450/kg to buyers willing to pay above the legal cap.\n\n**(b)** While the price ceiling aimed to protect low-income households at zero direct fiscal cost, it failed in practice: vendors withheld stock, consumer access fell ($Q_s < Q_e$), and deadweight loss arose from under-provision. By contrast, **expediting imports and subsidizing cold-storage logistics** directly expands market supply ($S_1 \\rightarrow S_2$) and increases **PES** (ability to store stocks), lowering the equilibrium price naturally while increasing quantity consumed and eliminating parallel markets. However, subsidies carry a **government opportunity cost** (diverting funds from other public needs), and sudden import surges can depress domestic farmers' incomes. Overall, supply-side storage subsidies and timely import permits are far more effective than price ceilings, which treat symptoms while worsening scarcity."
+    },
+    {
+      "number": 7,
+      "paper": "Paper 2",
+      "marks": 15,
+      "commandTerm": "Analyze and Evaluate",
+      "topicsCovered": [
+        "2.8 Negative Production Externalities",
+        "2.8 Tradable Permits vs. Carbon Taxes"
+      ],
+      "stimulus": "Extract: Under the EU Emissions Trading System (EU ETS), power plants and heavy industries must surrender one tradable carbon allowance for every tonne of CO2 emitted. Between 2021 and 2024, tighter EU caps pushed allowance prices from €30/tonne to €65–€90/tonne. While EU power-sector emissions fell sharply, steelmakers warned that high carbon costs erode international competitiveness against non-EU producers, prompting the EU to phase in a Carbon Border Adjustment Mechanism (CBAM).",
+      "prompt": "Using the stimulus and an externality diagram:\n(a) Explain the market failure present in unregulated carbon-intensive electricity generation and how the EU ETS corrects it. [6 marks]\n(b) Evaluate the use of tradable carbon permits (cap-and-trade) compared with a fixed carbon tax to reduce industrial CO2 emissions. [9 marks]",
+      "markscheme": [
+        "**Part (a) [6 marks]**: Define **negative externality of production** ($MSC > MPC$); draw a diagram showing $Q_m > Q^*$ and deadweight welfare loss; explain how forcing firms to buy EU ETS permits internalizes the external cost, shifting $MPC$ upward toward $MSC$ and reducing emissions toward $Q^*$.",
+        "**Part (b) [9 marks]**: Compare **tradable permits** (fixes total emissions quantity via cap, rewards low-abatement-cost firms who sell surplus permits vs. price volatility, over-allocation risk, monitoring costs, and competitiveness loss noted in stimulus) with **carbon tax** (provides price certainty for investment, raises steady fiscal revenue, simpler to administer vs. uncertain emissions reduction if PED is inelastic, regressive impact on energy bills). Provide a justified conclusion."
+      ],
+      "modelAnswer": "**(a)** Unregulated carbon-intensive power generation creates a **negative externality of production** because firms only consider their **marginal private cost ($MPC$)** (fuel, labor, capital) and ignore external climate damages borne by third parties, so **$MSC > MPC$**. Consequently, the free market overproduces at $Q_m > Q^*$ (where $MPC = MPB$), generating a deadweight welfare loss triangle. Under the **EU ETS**, firms must purchase scarce carbon allowances (€65–€90/tonne) for each tonne emitted, raising their private marginal cost so **$MPC$ shifts upward toward $MSC$**, reducing output and emissions toward the socially optimal $Q^*$.\n\n**(b)** **Tradable permits (cap-and-trade)** have the major advantage of **quantity certainty**: regulators directly cap total CO2 emissions, and firms with low abatement costs can profit by cutting emissions and selling surplus permits. However, as the stimulus notes, volatile permit prices (€30 to €90/tonne) create investment uncertainty, require costly monitoring, and can erode EU steelmakers' competitiveness (prompting CBAM). Conversely, a **fixed carbon tax** provides **price certainty** for long-term green investment and steady fiscal revenue with lower administrative complexity, though it cannot guarantee a specific emissions target if energy demand is inelastic and may regressively raise household utility bills. Ultimately, cap-and-trade is superior when meeting strict binding emissions targets (like the EU's net-zero path), provided permit supply is steadily tightened and paired with border adjustments (CBAM) to prevent carbon leakage."
+    },
+    {
+      "number": 8,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate and Explain",
+      "topicsCovered": [
+        "2.3 Consumer & Producer Surplus (HL)",
+        "2.7 Indirect Taxes"
+      ],
+      "stimulus": "A competitive market for specialty coffee has linear demand $P = 20 - 0.5Q$ and supply $P = 2 + 0.4Q$, where $P$ is in dollars per kg and $Q$ is in thousands of kg per week.",
+      "prompt": "(a) Calculate the equilibrium price ($P_e$) and equilibrium quantity ($Q_e$). [2 marks]\n(b) Calculate the consumer surplus ($CS$) and producer surplus ($PS$) at equilibrium. [4 marks]\n(c) Suppose the government imposes a specific indirect tax of $4.50 per kg. Calculate the new equilibrium quantity ($Q_t$), the price paid by consumers ($P_c$), and the deadweight loss ($DWL$) caused by the tax. [4 marks]",
+      "markscheme": [
+        "**(a)** Equate $20 - 0.5Q = 2 + 0.4Q \\Rightarrow 0.9Q = 18 \\Rightarrow Q_e = 20$ (thousand kg); $P_e = 20 - 0.5(20) = \\$10\\text{/kg}$ [2 marks].",
+        "**(b)** $CS = \\frac{1}{2} \\times 20 \\times (20 - 10) = \\$100\\text{ thousand}$; $PS = \\frac{1}{2} \\times 20 \\times (10 - 2) = \\$80\\text{ thousand}$ [4 marks].",
+        "**(c)** New supply: $P = (2 + 4.5) + 0.4Q = 6.5 + 0.4Q$. Equate $20 - 0.5Q = 6.5 + 0.4Q \\Rightarrow 0.9Q = 13.5 \\Rightarrow Q_t = 15$ (thousand kg); $P_c = 20 - 0.5(15) = \\$12.50\\text{/kg}$; $DWL = \\frac{1}{2} \\times 4.50 \\times (20 - 15) = \\$11.25\\text{ thousand}$ [4 marks]."
+      ],
+      "modelAnswer": "**(a) Equilibrium:**\nSet $P_d = P_s$:\n$$20 - 0.5Q = 2 + 0.4Q \\implies 18 = 0.9Q \\implies Q_e = 20\\text{ thousand kg}$$\n$$P_e = 20 - 0.5(20) = \\$10\\text{/kg}$$\n\n**(b) Consumer and Producer Surplus:**\n- Demand y-intercept: $P_{\\text{max}} = \\$20$. Thus:\n$$CS = \\frac{1}{2} \\times 20 \\times (20 - 10) = \\$100\\text{ thousand}$$\n- Supply y-intercept: $P_{\\text{min}} = \\$2$. Thus:\n$$PS = \\frac{1}{2} \\times 20 \\times (10 - 2) = \\$80\\text{ thousand}$$\n\n**(c) Effect of a $\\$4.50$ Specific Tax:**\nThe tax shifts the supply curve upward by $4.50$:\n$$P_{s,\\text{tax}} = 2 + 4.5 + 0.4Q = 6.5 + 0.4Q$$\nSet $P_d = P_{s,\\text{tax}}$:\n$$20 - 0.5Q = 6.5 + 0.4Q \\implies 13.5 = 0.9Q \\implies Q_t = 15\\text{ thousand kg}$$\n$$P_c = 20 - 0.5(15) = \\$12.50\\text{/kg}$$\n$$DWL = \\frac{1}{2} \\times t \\times (Q_e - Q_t) = \\frac{1}{2} \\times 4.50 \\times (20 - 15) = \\$11.25\\text{ thousand}$$"
+    },
+    {
+      "number": 9,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate and Recommend",
+      "topicsCovered": [
+        "2.5 Elasticities (PED & YED)",
+        "2.5 Total Revenue Test"
+      ],
+      "stimulus": "A regional airline cuts its economy fare on a route from $200 to $170, increasing weekly ticket sales from 1,000 to 1,250. Separately, average regional household income rises by 8%, and weekly demand for the airline's budget tickets falls from 1,250 to 1,150.",
+      "prompt": "(a) Calculate the Price Elasticity of Demand (PED) for the route and explain its effect on the airline's total revenue. [4 marks]\n(b) Calculate the Income Elasticity of Demand (YED) for the airline's budget tickets and classify the good. [3 marks]\n(c) Recommend a pricing or product strategy for the airline based on your calculations. [3 marks]",
+      "markscheme": [
+        "**(a)** $\\%\\Delta P = \\frac{170 - 200}{200} \\times 100 = -15\\%$; $\\%\\Delta Q = \\frac{1250 - 1000}{1000} \\times 100 = +25\\%$; $PED = \\frac{25\\%}{-15\\%} = -1.67$ (absolute value $1.67$, price elastic); $TR_1 = \\$200,000 \\rightarrow TR_2 = \\$212,500$ (revenue rises by $\\$12,500$) [4 marks].",
+        "**(b)** $\\%\\Delta Q = \\frac{1150 - 1250}{1250} \\times 100 = -8\\%$; $YED = \\frac{-8\\%}{+8\\%} = -1.0$; because $YED < 0$, budget tickets are an **inferior good** [3 marks].",
+        "**(c)** Recommend maintaining competitive/lower economy fares where $PED > 1$ to boost revenue, while introducing higher-YED **premium/business-class tiers** as regional incomes grow [3 marks]."
+      ],
+      "modelAnswer": "**(a) PED and Total Revenue:**\n$$\\%\\Delta P = \\frac{170 - 200}{200} \\times 100 = -15\\%, \\qquad \\%\\Delta Q_d = \\frac{1250 - 1000}{1000} \\times 100 = +25\\%$$\n$$PED = \\frac{+25\\%}{-15\\%} = -1.67 \\quad (|PED| = 1.67 > 1, \\text{ price elastic})$$\nBecause demand is price elastic, lowering price increases total revenue:\n$$TR_1 = \\$200 \\times 1,000 = \\$200,000 \\longrightarrow TR_2 = \\$170 \\times 1,250 = \\$212,500 \\quad (+\\$12,500)$$\n\n**(b) YED Classification:**\n$$\\%\\Delta Q_d = \\frac{1150 - 1250}{1250} \\times 100 = -8\\%, \\qquad \\%\\Delta Y = +8\\%$$\n$$YED = \\frac{-8\\%}{+8\\%} = -1.0$$\nSince $YED < 0$ (retaining the negative sign), budget tickets are an **inferior good**—as incomes rise, travelers substitute toward higher-quality travel options.\n\n**(c) Policy/Business Recommendation:**\nThe airline should **keep base economy fares competitive** (since $|PED| = 1.67 > 1$ increases total revenue) while **expanding premium economy or business-class cabins** (high positive YED) so it captures growing demand as regional household incomes continue rising."
+    },
+    {
+      "number": 10,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate and Recommend",
+      "topicsCovered": [
+        "2.11 Costs, Revenue & Profit (HL)",
+        "2.12 Monopoly & Regulation"
+      ],
+      "stimulus": "A local water utility (a natural monopoly) faces inverse demand $P = 50 - 0.5Q$, where $P$ is in dollars per cubic meter and $Q$ is in thousands of cubic meters. Its total cost function is $TC = 200 + 10Q$, giving constant marginal cost $MC = 10$ and $MR = 50 - Q$.",
+      "prompt": "(a) Calculate the profit-maximizing output ($Q_m$), price ($P_m$), and economic profit ($\\pi$) of the unregulated monopolist. [4 marks]\n(b) Calculate the allocatively efficient output ($Q^*$) and price ($P^*$) if a regulator imposes marginal-cost pricing ($P = MC$), and determine the firm's profit or loss at $Q^*$. [4 marks]\n(c) Recommend a regulatory policy for this natural monopoly based on your results. [2 marks]",
+      "markscheme": [
+        "**(a)** Set $MC = MR$: $10 = 50 - Q \\Rightarrow Q_m = 40$; $P_m = 50 - 0.5(40) = \\$30$; $TR = 30 \\times 40 = \\$1,200$, $TC = 200 + 10(40) = \\$600$, $\\pi = \\$600$ (thousand) [4 marks].",
+        "**(b)** Set $P = MC$: $50 - 0.5Q = 10 \\Rightarrow 0.5Q = 40 \\Rightarrow Q^* = 80$; $P^* = \\$10$; $TR = 10 \\times 80 = \\$800$, $TC = 200 + 10(80) = \\$1,000$, Loss $= -\\$200$ (thousand, equal to fixed cost) [4 marks].",
+        "**(c)** Recommend **average-cost pricing ($P = AC$)** or **marginal-cost pricing paired with a lump-sum government subsidy of $\\$200$ thousand** (or nationalization) so the utility covers fixed costs without exiting [2 marks]."
+      ],
+      "modelAnswer": "**(a) Unregulated Monopoly Equilibrium:**\nProfit maximization occurs where $MC = MR$:\n$$10 = 50 - Q \\implies Q_m = 40\\text{ thousand } m^3$$\n$$P_m = 50 - 0.5(40) = \\$30$$\n$$TR = P_m \\times Q_m = 30 \\times 40 = \\$1,200\\text{ thousand}$$\n$$TC = 200 + 10(40) = \\$600\\text{ thousand}$$\n$$\\pi = TR - TC = 1,200 - 600 = \\$600\\text{ thousand (abnormal profit)}$$\n\n**(b) Allocatively Efficient ($P = MC$) Regulation:**\nSet $P = MC$:\n$$50 - 0.5Q = 10 \\implies 0.5Q = 40 \\implies Q^* = 80\\text{ thousand } m^3, \\quad P^* = \\$10$$\n$$TR^* = 10 \\times 80 = \\$800\\text{ thousand}, \\qquad TC^* = 200 + 10(80) = \\$1,000\\text{ thousand}$$\n$$\\pi^* = 800 - 1,000 = -\\$200\\text{ thousand (economic loss equal to TFC)}$$\n\n**(c) Regulatory Recommendation:**\nBecause $P = MC$ leaves the natural monopoly with a $\\$200$ thousand loss (as $MC < AC$ due to high fixed infrastructure costs), the regulator should either **combine $P = MC$ pricing with a $\\$200$ thousand lump-sum subsidy** to achieve allocative efficiency, or use **average-cost pricing ($P = AC$)** so the firm earns normal profit without requiring taxpayer subsidies."
+    },
+    {
+      "number": 11,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "2.4 Behavioral Economics (HL)",
+        "2.1–2.3 Demand, Supply & Equilibrium"
+      ],
+      "prompt": "Explain how cognitive biases and bounded rationality challenge the traditional assumption of rational consumer choice, and explain how choice architecture (nudges) can improve consumer welfare.",
+      "markscheme": [
+        "Define **rational consumer choice** (maximizing utility with perfect information and consistent preferences) and **bounded rationality** (cognitive, informational, and time limits preventing optimization).",
+        "Explain at least two **cognitive biases** such as **anchoring** (relying heavily on an initial reference price), **framing** (choices altered by how options are presented), or **availability heuristic**.",
+        "Define **choice architecture** and **nudge** (altering the decision environment to steer predictable behavior without forbidding options or changing economic incentives).",
+        "Provide a clear example of a welfare-improving nudge (e.g., default enrollment in retirement savings or placing healthier foods at eye level in cafeterias) and explain how it counteracts inertia or present bias."
+      ],
+      "modelAnswer": "Traditional neoclassical microeconomics assumes **rational consumer choice**: consumers possess perfect information, stable preferences, and unlimited computational capacity to maximize utility subject to their budget constraint. **Behavioral economics** challenges this via **bounded rationality**—in reality, consumers face limited time, incomplete information, and finite cognitive bandwidth, leading them to rely on mental shortcuts (heuristics) that produce systematic errors.\n\nKey **cognitive biases** include **anchoring** (where an arbitrary initial number, such as a high 'original' retail price, distorts a consumer's perceived value of a discount), **framing** (where identical facts presented as '90% fat-free' versus '10% fat' yield different choices), and **present bias** (overweighting immediate gratification relative to long-term costs, such as under-saving for retirement).\n\nPolicymakers can improve welfare using **choice architecture**—designing the environment in which decisions are made—through **nudges** (predictable behavioral interventions that preserve freedom of choice without banning options or altering prices). For example, switching workplace pension plans from opt-in to **default opt-out** leverages status quo bias and inertia to raise retirement savings substantially, while placing nutritious options at eye level in school cafeterias uses salience to encourage healthier diets."
+    },
+    {
+      "number": 12,
+      "paper": "Paper 1 Part (a)",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "2.8–2.10 Market Failure & Public Goods"
+      ],
+      "prompt": "Explain why pure public goods are underprovided by the free market, using the concepts of non-rivalry, non-excludability, and the free-rider problem.",
+      "markscheme": [
+        "Define **market failure** (allocation of resources by the free market that is not socially optimal, where $MSB \\neq MSC$) and **public goods**.",
+        "Explain **non-rivalry**: one person's consumption of the good does not reduce the amount available for others ($MC$ of an additional user is zero).",
+        "Explain **non-excludability**: it is impossible or prohibitively costly to prevent non-payers from enjoying the benefits of the good.",
+        "Explain the **free-rider problem**: rational self-interested consumers wait for others to pay, driving market demand to near zero so private firms cannot earn revenue or profit.",
+        "Conclude that **missing markets** / complete underprovision occur ($Q = 0 < Q_{\\text{opt}}$), requiring government direct provision financed by taxation."
+      ],
+      "modelAnswer": "A **pure public good** (such as national defense, flood barriers, or public street lighting) possesses two defining characteristics: **non-rivalry** and **non-excludability**. **Non-rivalry** means one individual's consumption does not diminish the quantity or quality available for anyone else; the marginal cost of serving an additional user is effectively zero. **Non-excludability** means it is technically impossible or prohibitively expensive to stop individuals who have not paid from consuming the good.\n\nBecause of non-excludability, pure public goods suffer from the **free-rider problem**. Rational consumers realize they can enjoy the benefit once it is provided regardless of whether they contribute, so they conceal their true willingness to pay and wait for others to fund it. Consequently, private firms cannot enforce a price mechanism or earn sufficient revenue to cover production costs.\n\nAs a result, the free market either severely underprovides the good or fails to provide it altogether (**missing market**), leaving output at $Q = 0$ even though $MSB > MSC$ for society. Governments therefore intervene via **direct provision** funded by compulsory taxation."
+    },
+    {
+      "number": 13,
+      "paper": "Paper 1 Part (b)",
+      "marks": 15,
+      "commandTerm": "Evaluate",
+      "topicsCovered": [
+        "2.7 Government Intervention"
+      ],
+      "prompt": "Using real-world examples, evaluate the effectiveness of minimum prices (price floors) in agricultural markets compared to direct income support for farmers.",
+      "markscheme": [
+        "Define **price floor (minimum price)** set above equilibrium ($P_{\\min} > P_e$) and **direct income support** (lump-sum/decoupled transfers to farmers).",
+        "Include a fully labeled **price floor diagram** showing excess supply ($Q_s - Q_d$), higher consumer price $P_{\\min}$, reduced consumer surplus, and deadweight welfare loss.",
+        "Analyze advantages/disadvantages of price floors (guarantees higher unit price for farmers, but causes chronic surpluses, storage/disposal costs, regressive impact on low-income food buyers, and encourages overproduction).",
+        "Analyze advantages/disadvantages of direct income support (preserves market-clearing price $P_e$, avoids surpluses and deadweight loss in the product market, targets low-income farmers directly, but creates opportunity cost for the government budget and potential dependency).",
+        "Provide real-world examples (e.g., EU Common Agricultural Policy historical price floors vs. decoupled Single Farm Payments, or US farm subsidies) and a justified evaluative conclusion."
+      ],
+      "modelAnswer": "Governments frequently intervene in agricultural markets to stabilize farm incomes against volatile commodity prices. Two prominent tools are **minimum prices (price floors)** and **direct income support**.\n\nA **price floor** ($P_{\\min} > P_e$) legally prevents prices from falling below a guaranteed minimum. On a supply-and-demand diagram, $P_{\\min}$ stimulates quantity supplied to $Q_s$ while contracting quantity demanded to $Q_d$, creating persistent **excess supply (surplus)** of $Q_s - Q_d$. To maintain $P_{\\min}$, the government must purchase the surplus at cost $P_{\\min}(Q_s - Q_d)$. Historically, the **EU Common Agricultural Policy (CAP)** generated massive 'butter mountains' and 'wine lakes,' incurring high storage costs and distorting global trade when surpluses were dumped abroad. Moreover, higher food prices are **regressive**, hurting low-income consumers who spend a larger share of income on food, and generate **deadweight welfare loss**.\n\nBy contrast, **direct income support** (such as decoupled cash transfers based on historical acreage or household income, used in modern EU CAP reforms) allows the market price to remain at $P_e$. Consumers continue to buy at lower market prices with no surplus waste or allocative distortion, while aid can be targeted specifically to small, vulnerable farms rather than disproportionately rewarding large agribusinesses. However, direct transfers impose a transparent **fiscal burden** on taxpayers (opportunity cost in healthcare or education) and may reduce incentives for farm diversification.\n\n**Evaluation:** Overall, **direct income support** is more economically efficient and equitable than price floors because it protects farm livelihoods without creating deadweight loss, food surpluses, or regressive price hikes for consumers—provided transfers are targeted and paired with productivity investments."
+    },
+    {
+      "number": 14,
+      "paper": "Paper 2",
+      "marks": 15,
+      "commandTerm": "Evaluate",
+      "topicsCovered": [
+        "2.5–2.6 Elasticities",
+        "2.1–2.3 Demand, Supply & Equilibrium"
+      ],
+      "stimulus": "**Extract:** In Country K, rapid urbanization and wage growth increased average household disposable income by 8% in 2025. Over the same period, demand for intercity bus tickets fell by 4%, while demand for domestic air travel rose by 16%. Meanwhile, a major domestic airline raised economy fares by 10% on business-heavy routes and observed only a 3% drop in passenger numbers.",
+      "prompt": "Using the stimulus and appropriate economic concepts:\n(a) Calculate the Income Elasticity of Demand (YED) for (i) intercity bus tickets and (ii) domestic air travel, and classify each good. [4 marks]\n(b) Calculate the Price Elasticity of Demand (PED) for business-heavy airline routes and explain the impact on the airline's total revenue. [4 marks]\n(c) Evaluate whether the airline can rely on raising fares indefinitely to increase profit. [7 marks]",
+      "markscheme": [
+        "[4] (a) $YED_{\\text{bus}} = \\frac{-4\\%}{+8\\%} = -0.5$ (**inferior good**); $YED_{\\text{air}} = \\frac{+16\\%}{+8\\%} = +2.0$ (**luxury / income-elastic normal good**).",
+        "[4] (b) $PED = \\frac{-3\\%}{+10\\%} = -0.3$ (magnitude $0.3 < 1$, **price inelastic**). Since demand is inelastic, the percentage rise in price ($10\\%$) exceeds the percentage fall in quantity ($3\\%$), so **total revenue increases** (by approx. $6.7\\%$).",
+        "[7] (c) Balanced evaluation: In the short run, inelastic PED (few substitutes, urgent business travel, company expense accounts) allows higher fares to boost TR and profit if costs fall with fewer passengers. However, in the long run, high fares attract new entrants/low-cost carriers or high-speed rail substitutes, making PED more elastic; consumer backlash/brand damage or regulatory scrutiny may also limit sustained fare hikes."
+      ],
+      "modelAnswer": "**(a)** Using $YED = \\frac{\\%\\Delta Q_d}{\\%\\Delta Y}$:\n- **Intercity bus tickets:** $YED = \\frac{-4\\%}{+8\\%} = -0.5$. Since $YED < 0$, bus travel is an **inferior good** (as incomes rise, commuters switch to faster alternatives).\n- **Domestic air travel:** $YED = \\frac{+16\\%}{+8\\%} = +2.0$. Since $YED > 1$, domestic air travel is a **luxury (income-elastic normal) good**.\n\n**(b)** Using $PED = \\frac{\\%\\Delta Q_d}{\\%\\Delta P}$:\n$$PED = \\frac{-3\\%}{+10\\%} = -0.3 \\quad (|PED| = 0.3 < 1)$$\nDemand is **price inelastic**. By the total revenue test, when $|PED| < 1$, raising price increases **total revenue** ($TR = P \\times Q$) because the $10\\%$ price increase outweighs the $3\\%$ drop in ticket volume ($1.10 \\times 0.97 = 1.067$, a $6.7\\%$ TR gain).\n\n**(c)** Raising fares initially boosts both total revenue and profit (since carrying 3% fewer passengers may slightly reduce variable fuel/service costs). However, the airline **cannot rely on fare hikes indefinitely** for three reasons:\n1. **Time horizon & substitutes:** PED increases in the long run as competitors enter profitable routes, low-cost carriers expand, or travelers adopt rail/videoconferencing.\n2. **Moving up the linear demand curve:** Even on a linear demand curve, PED becomes progressively more elastic at higher prices; eventually $|PED| > 1$, where further price rises reduce total revenue.\n3. **Customer loyalty & regulation:** Persistent fare increases risk brand damage and antitrust/price-gouging investigation. Thus, sustainable profit growth requires pairing targeted yield management with cost efficiency rather than continuous price hikes."
+    },
+    {
+      "number": 15,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Calculate",
+      "topicsCovered": [
+        "2.7 Government Intervention",
+        "2.3 Consumer & Producer Surplus (HL)"
+      ],
+      "prompt": "The market for solar-powered water heaters is represented by:\n$$Q_d = 120 - 4P \\qquad Q_s = 2P$$\nwhere $P$ is in dollars and $Q$ is in thousands of units.\n(a) Calculate the initial equilibrium price $P_e$ and quantity $Q_e$. [2 marks]\nThe government introduces a specific subsidy of $\\$6$ per unit to producers.\n(b) Find the new supply equation, the new equilibrium price paid by consumers ($P_c$), the price received by producers ($P_p$), and the new equilibrium quantity ($Q_2$). [4 marks]\n(c) Calculate the total government expenditure on the subsidy and the resulting deadweight welfare loss (assuming no externalities). [4 marks]",
+      "markscheme": [
+        "[2] (a) $120 - 4P = 2P \\implies 6P = 120 \\implies P_e = \\$20$, $Q_e = 40$ thousand units.",
+        "[4] (b) New supply: $Q_s' = 2(P + 6) = 2P + 12$. Setting $120 - 4P = 2P + 12 \\implies 6P = 108 \\implies P_c = \\$18$, $P_p = 18 + 6 = \\$24$, $Q_2 = 2(18) + 12 = 48$ thousand units.",
+        "[2] (c) Government expenditure $= \\$6 \\times 48{,}000 = \\$288{,}000$.",
+        "[2] Deadweight loss $= \\frac{1}{2} \\times \\text{subsidy} \\times (Q_2 - Q_e) = \\frac{1}{2} \\times 6 \\times (48{,}000 - 40{,}000) = \\$24{,}000$."
+      ],
+      "modelAnswer": "**(a)** At equilibrium, $Q_d = Q_s$:\n$$120 - 4P = 2P \\implies 6P = 120 \\implies P_e = \\$20$$\n$$Q_e = 2(20) = 40\\text{ thousand units}$$\n\n**(b)** With a $\\$6$ per-unit producer subsidy, producers receive $P + 6$ when consumers pay $P$:\n$$Q_s' = 2(P + 6) = 2P + 12$$\nSetting $Q_d = Q_s'$:\n$$120 - 4P = 2P + 12 \\implies 6P = 108 \\implies P_c = \\$18$$\n- Price received by producers: $P_p = P_c + 6 = \\$24$\n- New equilibrium quantity: $Q_2 = 120 - 4(18) = 48\\text{ thousand units}$\n\n**(c)**\n- **Government expenditure:** $G = \\text{Subsidy} \\times Q_2 = \\$6 \\times 48{,}000 = \\$288{,}000$.\n- **Deadweight welfare loss (assuming no externalities):**\n$$DWL = \\frac{1}{2} \\times (P_p - P_c) \\times (Q_2 - Q_e) = \\frac{1}{2} \\times 6 \\times 8{,}000 = \\$24{,}000$$"
+    },
+    {
+      "number": 16,
+      "paper": "Paper 3",
+      "marks": 10,
+      "commandTerm": "Explain",
+      "topicsCovered": [
+        "2.11–2.12 Market Power (HL)"
+      ],
+      "prompt": "A city's municipal water supplier is a **natural monopoly** facing demand $P = 100 - Q$, marginal revenue $MR = 100 - 2Q$, constant marginal cost $MC = \\$20$, and fixed costs $FC = \\$900$ (so $ATC = 20 + \\frac{900}{Q}$).\n(a) Calculate the unregulated profit-maximizing output ($Q_m$), price ($P_m$), and economic profit. [4 marks]\n(b) Calculate the socially optimal (allocatively efficient) output ($Q_{\\text{opt}}$) and price ($P_{\\text{opt}}$), and explain why the firm would incur a loss at this output. [4 marks]\n(c) Calculate the minimum lump-sum government subsidy required if regulators enforce $P = MC$ pricing. [2 marks]",
+      "markscheme": [
+        "[4] (a) Set $MR = MC$: $100 - 2Q = 20 \\implies Q_m = 40$, $P_m = 100 - 40 = \\$60$. Total revenue $= 60 \\times 40 = \\$2{,}400$; Total cost $= 20(40) + 900 = \\$1{,}700$; Profit $= \\$700$.",
+        "[4] (b) Set $P = MC$: $100 - Q = 20 \\implies Q_{\\text{opt}} = 80$, $P_{\\text{opt}} = \\$20$. Because $FC = \\$900 > 0$, $ATC$ is strictly falling and always lies above $MC$ ($ATC = 20 + 900/80 = \\$31.25 > \\$20$), so $P < ATC$ creates a loss.",
+        "[2] (c) Loss at $Q = 80$: $(ATC - P) \\times Q = (31.25 - 20) \\times 80 = \\$900$ (equal to fixed costs). Minimum lump-sum subsidy $= \\$900$."
+      ],
+      "modelAnswer": "**(a)** Profit maximization occurs where $MR = MC$:\n$$100 - 2Q = 20 \\implies 2Q = 80 \\implies Q_m = 40$$\n$$P_m = 100 - 40 = \\$60$$\n$$TR = 60 \\times 40 = \\$2{,}400, \\quad TC = 20(40) + 900 = \\$1{,}700$$\n$$\\text{Economic Profit} = 2{,}400 - 1{,}700 = \\$700$$\n\n**(b)** Allocative efficiency occurs where $P = MC$:\n$$100 - Q = 20 \\implies Q_{\\text{opt}} = 80, \\quad P_{\\text{opt}} = \\$20$$\nAt $Q = 80$, $ATC = 20 + \\frac{900}{80} = \\$31.25$. Because $ATC$ is continuously falling across the relevant range of demand (high fixed costs of water infrastructure), $MC < ATC$ everywhere. Charging $P = MC = \\$20$ means price is below average total cost ($\\$20 < \\$31.25$), causing an economic loss.\n\n**(c)** Total loss at $Q = 80$ is:\n$$\\text{Loss} = (ATC - P_{\\text{opt}}) \\times Q_{\\text{opt}} = (31.25 - 20) \\times 80 = \\$900$$\nThus, regulators must provide a **$\\$900$ lump-sum subsidy** to cover fixed costs and keep the natural monopoly operating at the socially optimal output."
+    }
+  ]
+}

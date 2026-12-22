@@ -1,0 +1,128 @@
+{
+  "id": "math-ai-hl-2-02-statistical-measures",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-2-statistics",
+  "order": 2,
+  "syllabusCode": "2.02",
+  "title": "Statistical Measures of Discrete Data",
+  "sourceFile": "gslides:1VwDbxpHf6p2kro3uWn3y9eRSjAe3ZHcyune_7tm3XLI",
+  "summary": "Summarizing discrete and grouped data requires selecting appropriate measures of central tendency (mean, median, mode/modal class) and measures of dispersion (range, interquartile range). IB Math AI HL emphasizes computing the 5-number summary from raw lists and frequency tables, estimating the mean of grouped data using mid-interval values, and identifying outliers via Tukey's $1.5 \\times \\text{IQR}$ rule.",
+  "sections": [
+    {
+      "heading": "1. Measures of Central Tendency",
+      "bullets": [
+        "**Mean ($\\mu$ for population, $\\bar{x}$ for sample)**: The arithmetic average, $\\bar{x} = \\frac{\\sum f_i x_i}{\\sum f_i}$. Sensitive to **outliers** and extreme skewness because every data value contributes to the sum.",
+        "**Median ($Q_2$)**: The middle value when data are ordered from smallest to largest. For $n$ observations, located at position $\\frac{n+1}{2}$ (average of the two middle values if $n$ is even). **Resistant** to outliers.",
+        "**Mode & Modal Class**: The value occurring most frequently. Data with two modes is **bimodal**; if 3 or more modes exist, mode is not an appropriate measure of center. For **grouped** or continuous data, state the **modal class** (the class interval with the highest frequency).",
+        "**Grouped Data Mean Estimate**: For grouped intervals $a \\le x < b$, use the **mid-interval value** $x_{\\text{mid}} = \\frac{a+b}{2}$ to estimate the mean. This is only an *estimate* because the exact individual values within each class are unknown."
+      ]
+    },
+    {
+      "heading": "2. Five-Number Summary, Dispersion & Outliers",
+      "bullets": [
+        "**Five-Number Summary**: Consists of $(\\text{min},\\, Q_1,\\, \\text{median},\\, Q_3,\\, \\text{max})$. $Q_1$ (lower quartile) is the median of the bottom half of the data (25th percentile); $Q_3$ (upper quartile) is the median of the top half (75th percentile).",
+        "**Range & Interquartile Range (IQR)**: $\\text{Range} = \\text{max} - \\text{min}$ (affected by outliers). $\\text{IQR} = Q_3 - Q_1$ measures the spread of the middle $50\\%$ of data and is **resistant** to outliers.",
+        "**Tukey's Outlier Rule**: A data value $x$ is classified as an **outlier** if $x < Q_1 - 1.5 \\times \\text{IQR}$ or $x > Q_3 + 1.5 \\times \\text{IQR}$. This is a heuristic convention (roughly $\\pm 2.7\\sigma$ in a normal distribution).",
+        "**Linear Scaling Effects**: If every value in a data set is multiplied by $k$ and shifted by $c$ ($y = kx + c$), the **mean, median, and quartiles** transform as $k(\\text{old}) + c$, whereas measures of spread (**range and IQR**) scale only by $|k|$ (unaffected by $+c$)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Sample Mean (Frequency Table)",
+      "definition": "The weighted arithmetic average of discrete values or class midpoints multiplied by their respective frequencies.",
+      "formula": "\\bar{x} = \\frac{\\sum_{i=1}^{k} f_i x_i}{\\sum_{i=1}^{k} f_i}"
+    },
+    {
+      "term": "Interquartile Range (IQR)",
+      "definition": "The difference between the upper quartile (75th percentile) and lower quartile (25th percentile), measuring the spread of the middle 50% of data.",
+      "formula": "\\text{IQR} = Q_3 - Q_1"
+    },
+    {
+      "term": "Outlier Boundaries (Tukey's Rule)",
+      "definition": "Threshold fences beyond which extreme observations are classified as outliers.",
+      "formula": "\\text{Lower} = Q_1 - 1.5(\\text{IQR}), \\quad \\text{Upper} = Q_3 + 1.5(\\text{IQR})"
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Five-Number Summary & Tukey Outlier Fences",
+      "caption": "Illustration of quartiles (Q1, Median, Q3), the middle 50% (IQR), and the 1.5 × IQR upper/lower outlier boundaries.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">5-Number Summary &amp; Tukey's 1.5 × IQR Outlier Rule</text><line x1=\"45\" y1=\"230\" x2=\"515\" y2=\"230\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"60\" x2=\"80\" y2=\"230\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"420\" y1=\"60\" x2=\"420\" y2=\"230\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"80\" y=\"52\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">Lower Fence</text><text x=\"80\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#dc2626\">Q1 - 1.5(IQR)</text><text x=\"420\" y=\"52\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">Upper Fence</text><text x=\"420\" y=\"246\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#dc2626\">Q3 + 1.5(IQR)</text><line x1=\"125\" y1=\"145\" x2=\"190\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"125\" y1=\"130\" x2=\"125\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"310\" y1=\"145\" x2=\"385\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"385\" y1=\"130\" x2=\"385\" y2=\"160\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"190\" y=\"110\" width=\"120\" height=\"70\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"245\" y1=\"110\" x2=\"245\" y2=\"180\" stroke=\"#1e40af\" stroke-width=\"3\"/><circle cx=\"485\" cy=\"145\" r=\"5\" fill=\"#dc2626\"/><text x=\"485\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#dc2626\">Outlier</text><text x=\"125\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Min</text><text x=\"190\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">Q1</text><text x=\"245\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">Med</text><text x=\"310\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">Q3</text><text x=\"385\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Max (in-fence)</text><line x1=\"190\" y1=\"92\" x2=\"310\" y2=\"92\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"250\" y=\"85\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">IQR = Q3 - Q1 (Middle 50%)</text><rect x=\"45\" y=\"266\" width=\"470\" height=\"40\" rx=\"5\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"280\" y=\"284\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">Resistant to Outliers: Median &amp; IQR  |  Sensitive to Outliers: Mean, Range &amp; Standard Deviation</text><text x=\"280\" y=\"299\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">Discrete data uses column graphs with gaps; grouped continuous data uses mid-interval values to estimate mean.</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "GDC Workflow: 1-Var Stats from a Frequency Table",
+      "meta": "GDC Workflow · TI-84+ / TI-Nspire",
+      "context": "Given discrete values $x \\in \\{0, 1, 2, 3, 4, 5\\}$ with frequencies $f = \\{20, 24, 30, 31, 10, 4\\}$ ($n = 119$).",
+      "impact": "Enter $x$ in `L1` and $f$ in `L2`. On **TI-84+**: `STAT` → `CALC` → `1:1-Var Stats`, set `List: L1`, `FreqList: L2` → `Calculate`. Read `x̄` and scroll down for `minX=0, Q1=1, Med=2, Q3=3, maxX=5`, giving $\\text{Range}=5$ and $\\text{IQR}=3-1=2$."
+    },
+    {
+      "title": "Grouped Frequency Table: Estimating Mean & Identifying Modal Class",
+      "meta": "Grouped Data · Mid-Interval Method",
+      "context": "Hours slept: $[0,2): 1$, $[2,4): 2$, $[4,6): 3$, $[6,8): 11$, $[8,10): 4$ ($n = 21$).",
+      "impact": "The **modal class** is $6 \\le x < 8$ (highest frequency $11$). Using mid-interval values $\\{1, 3, 5, 7, 9\\}$ in `L1` and frequencies in `L2`, `1-Var Stats` gives estimated mean $\\bar{x} = \\frac{1(1)+3(2)+5(3)+7(11)+9(4)}{21} = \\frac{135}{21} \\approx 6.43$ hours."
+    }
+  ],
+  "examTips": [
+    "On the **TI-84+**, NEVER forget to clear `FreqList` back to blank (or `1`) after a frequency-table problem, or subsequent raw-list calculations will fail or give wrong results.",
+    "When asked why a mean calculated from a grouped table is an **estimate**, always state: *'Individual data values within each class interval are unknown, so mid-interval values are used as approximations.'*",
+    "In **missing-frequency** problems where the estimated mean is given, set up $\\frac{\\sum f_i x_{\\text{mid}}}{\\sum f_i} = \\bar{x}$ with the unknown frequency $a$ in **both** the numerator and denominator."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "Unit 2 Assessment (Q3)",
+      "marks": 5,
+      "commandTerm": "Find / Write down",
+      "stimulus": "There are 10 items in a data set. The sum of the items is 60.",
+      "prompt": "(a) Find the mean. [2]\n(b) The range of this data set is 7. Each value in the set is multiplied by 4.\n(i) Write down the value of the new mean. [1]\n(ii) Find the value of the new range. [2]",
+      "workedSolution": "**(a)**\n$$\\bar{x} = \\frac{\\sum x}{n} = \\frac{60}{10} = 6$$\n\n**(b)(i)** Multiplying every data value by $4$ multiplies the mean by $4$:\n$$\\bar{x}_{\\text{new}} = 4 \\times 6 = 24$$\n\n**(b)(ii)** Multiplying every data value by $4$ scales the range by $|4|$:\n$$\\text{Range}_{\\text{new}} = 4 \\times 7 = 28$$",
+      "markscheme": [
+        "(M1) Correct division $\\frac{60}{10}$.",
+        "(A1) $\\bar{x} = 6$.",
+        "(A1) New mean $= 24$.",
+        "(M1) Multiply range by $4$.",
+        "(A1) New range $= 28$."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "2025 IB HL AI Descriptive Statistics Test (Q1)",
+      "marks": 5,
+      "commandTerm": "Calculate",
+      "stimulus": "The number of words in the first 20 sentences of Chapter 1 of *The Hunger Games* by Suzanne Collins are as follows:\n12, 17, 12, 4, 7, 7, 9, 18, 13, 18, 7, 5, 11, 14, 14, 3, 5, 25, 9, 10",
+      "prompt": "(a) Calculate the IQR for the data. [2]\n(b) What is the largest data value that is not an outlier? [3]",
+      "workedSolution": "**(a)** Ordering the $20$ values:\n$$3, 4, 5, 5, 7,\\, 7, 7, 9, 9, 10 \\;\\mid\\; 11, 12, 12, 13, 14,\\, 14, 17, 18, 18, 25$$\nThe lower half has $10$ values; $Q_1 = \\frac{7 + 7}{2} = 7$.\nThe upper half has $10$ values; $Q_3 = \\frac{14 + 14}{2} = 14$.\n$$\\text{IQR} = Q_3 - Q_1 = 14 - 7 = 7$$\n\n**(b)** Upper outlier boundary:\n$$Q_3 + 1.5 \\times \\text{IQR} = 14 + 1.5(7) = 14 + 10.5 = 24.5$$\nSince $25 > 24.5$, $25$ is an outlier. The next largest value in the data set is **$18$**, which is $\\le 24.5$. Thus, the largest non-outlier data value is **$18$**.",
+      "markscheme": [
+        "(M1) Find $Q_1 = 7$ and $Q_3 = 14$ (via ordered list or GDC `1-Var Stats`).",
+        "(A1) $\\text{IQR} = 7$.",
+        "(M1) Substitute into $Q_3 + 1.5(\\text{IQR}) = 14 + 1.5(7)$.",
+        "(A1) Upper fence $= 24.5$ (identifying $25$ as an outlier).",
+        "(A1) Largest data value that is not an outlier is $18$."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "Unit 2 Assessment (Q2b)",
+      "marks": 6,
+      "commandTerm": "Write down / Calculate",
+      "stimulus": "Students were asked how many hours ($t$) they spend practising mathematics during the week:\n- $0 \\le t < 1$: $35$ students\n- $1 \\le t < 2$: $30$ students\n- $2 \\le t < 3$: $a$ students\n- $3 \\le t < 4$: $52$ students\n- $4 \\le t < 5$: $43$ students\nIt is known that $35 < a < 52$.",
+      "prompt": "(a) Write down: (i) the modal class; (ii) the mid-interval value of the modal class; (iii) the class in which the median lies. [3]\n(b) The estimated mean number of hours spent practising mathematics is $2.69$. Calculate the value of $a$. [3]",
+      "workedSolution": "**(a)**\n(i) Since $a < 52$ and $52$ is the highest frequency, the **modal class** is **$3 \\le t < 4$**.\n(ii) Mid-interval value of $3 \\le t < 4$: $\\frac{3 + 4}{2} = 3.5$.\n(iii) Total frequency is $N = 35 + 30 + a + 52 + 43 = 160 + a$. Since $35 < a < 52$, $195 < N < 212$, so the median position $\\frac{N+1}{2}$ lies between $98$ and $106.5$. Cumulative frequency before $2 \\le t < 3$ is $35 + 30 = 65$; cumulative frequency after $2 \\le t < 3$ is $65 + a$ (which is between $101$ and $116$). Wait—check carefully! If $a = 40$, $N = 200$, median position is $100.5$, and $65 + 40 = 105 \\ge 100.5$. Even for $a = 36$, $N = 196$, median position $= 98.5 \\le 65 + 36 = 101$. Thus the median ALWAYS lies in **$2 \\le t < 3$**.\n\n**(b)** Using mid-interval values $0.5, 1.5, 2.5, 3.5, 4.5$:\n$$\\frac{35(0.5) + 30(1.5) + 2.5a + 52(3.5) + 43(4.5)}{35 + 30 + a + 52 + 43} = 2.69$$\n$$\\frac{438 + 2.5a}{160 + a} = 2.69$$\n$$438 + 2.5a = 430.4 + 2.69a \\implies 7.6 = 0.19a \\implies a = 40$$",
+      "markscheme": [
+        "(A1) Modal class $3 \\le t < 4$.",
+        "(A1) Mid-interval value $3.5$.",
+        "(A1) Median class $2 \\le t < 3$.",
+        "(M1) Correct weighted mean equation with midpoints $0.5, 1.5, 2.5, 3.5, 4.5$.",
+        "(M1) Clear denominator and collect $a$ terms: $7.6 = 0.19a$.",
+        "(A1) $a = 40$."
+      ]
+    }
+  ]
+}

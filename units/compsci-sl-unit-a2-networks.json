@@ -1,0 +1,225 @@
+{
+  "unitId": "compsci-sl-unit-a2-networks",
+  "subject": "compsci-sl",
+  "title": "A.2: Networks — Practice Question Bank",
+  "description": "16 IB Computer Science SL exam-style questions covering A2.1–A2.4.",
+  "questions": [
+    {
+      "number": 1,
+      "commandTerm": "Distinguish",
+      "marks": 4,
+      "syllabusRef": "A2.1.1",
+      "question": "Distinguish between a PAN, a LAN, a WAN, and a VPN, giving one practical example of each.",
+      "markscheme": [
+        "Award [1 mark] for PAN: connects personal devices within ~10 m around an individual (e.g., smartwatch syncing with a smartphone via Bluetooth).",
+        "Award [1 mark] for LAN: connects devices within a single building/campus at high bandwidth (100 Mbps–10 Gbps, e.g., a school computer lab).",
+        "Award [1 mark] for WAN: interconnects multiple LANs across cities, countries, or continents (e.g., multinational bank branches linked via leased lines).",
+        "Award [1 mark] for VPN: creates an encrypted private tunnel over public internet infrastructure so remote users can access private networks securely (e.g., remote employee connecting to company intranet)."
+      ],
+      "modelAnswer": "A **PAN (Personal Area Network)** interconnects devices centered around one person within roughly 10 metres, such as a smartwatch syncing with a smartphone over Bluetooth. A **LAN (Local Area Network)** connects devices within a single building or campus at high internal speeds (100 Mbps–10 Gbps), such as a school computer lab sharing a local server and printer. A **WAN (Wide Area Network)** links multiple LANs across wide geographical distances—across cities or continents—such as a multinational bank connecting branches via leased lines. Finally, a **VPN (Virtual Private Network)** uses encryption over the public internet to build a secure private tunnel, allowing a remote employee to access corporate internal systems without dedicated WAN cabling."
+    },
+    {
+      "number": 2,
+      "commandTerm": "Compare",
+      "marks": 4,
+      "syllabusRef": "A2.1.2",
+      "question": "Compare distributed systems and edge computing in modern digital infrastructure, stating one benefit and one challenge for each.",
+      "markscheme": [
+        "Award [1 mark] for distributed system benefit: multiple coordinated nodes (e.g., CDNs, blockchains, ATM networks) provide high fault tolerance because the system continues working if one node fails.",
+        "Award [1 mark] for distributed system challenge: complex to design/manage and difficult to maintain data consistency across all nodes.",
+        "Award [1 mark] for edge computing benefit: places compute/caching close to users (e.g., Netflix regional caches, smart cameras processing locally), reducing latency and saving core bandwidth.",
+        "Award [1 mark] for edge computing challenge: more distributed endpoints expand the security attack surface and increase maintenance complexity."
+      ],
+      "modelAnswer": "A **distributed system** connects multiple computers across a network to collaborate on a shared task (such as an ATM banking network or CDN). Its key benefit is **fault tolerance**—if one node fails, traffic reroutes to surviving nodes—while its main challenge is the complexity of maintaining **data consistency** across nodes. **Edge computing**, by contrast, moves processing and storage closer to where data is generated or consumed (such as smart security cameras detecting motion locally or Netflix caching popular shows in city servers). Its primary benefit is **reduced latency** and lower core-network bandwidth usage, whereas its key challenge is **increased security risk** and maintenance overhead across many exposed endpoints."
+    },
+    {
+      "number": 3,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A2.1.3",
+      "question": "Explain the distinct functions of a Network Interface Card (NIC), a Switch, a Wireless Access Point (WAP), and a Router in a school network.",
+      "markscheme": [
+        "Award [1 mark] for NIC: hardware interface in each device with a unique MAC address that converts signals between the device and the physical/wireless network.",
+        "Award [1 mark] for Switch: connects wired devices within the LAN and forwards Ethernet frames specifically to the destination port using MAC addresses.",
+        "Award [1 mark] for WAP: bridges wired Ethernet infrastructure to wireless Wi-Fi devices (using WPA2/WPA3 encryption).",
+        "Award [1 mark] for Router: connects different networks (e.g., school LAN to ISP/WAN) by inspecting destination IP addresses and consulting routing tables for the optimal next hop."
+      ],
+      "modelAnswer": "Each computer or printer contains a **NIC** with a unique hardware **MAC address** that converts digital data into electrical, optical, or radio signals. Wired devices connect to a **Switch**, which reads frame MAC addresses to forward traffic directly to the intended local device rather than broadcasting to everyone. A **Wireless Access Point (WAP)** plugs into the wired switch and converts Ethernet data into encrypted Wi-Fi signals (WPA2/WPA3) for laptops and tablets. Finally, a **Router** sits at the network boundary to connect the school LAN to the wider internet (WAN), examining destination **IP addresses** and using routing tables to direct packets along the best path."
+    },
+    {
+      "number": 4,
+      "commandTerm": "Compare",
+      "marks": 4,
+      "syllabusRef": "A2.1.4",
+      "question": "(a) Compare TCP and UDP as transport-layer protocols, identifying one suitable application for each. [2] (b) Explain why HTTP is described as stateless and how web applications maintain user login sessions over HTTP. [2]",
+      "markscheme": [
+        "Award [1 mark] for TCP: stateful, connection-oriented (handshake), uses sequence numbers, ACKs, and flow control for reliable, ordered delivery (e.g., file transfer, web pages, banking).",
+        "Award [1 mark] for UDP: stateless, connectionless, low-overhead datagrams with no delivery guarantee, supporting multicasting (e.g., live video streaming, online gaming).",
+        "Award [1 mark] for HTTP statelessness: the server stores no memory of prior requests; each request is treated as an independent blank slate.",
+        "Award [1 mark] for cookies: the client stores small cookie files containing session IDs and sends them with each HTTP request so the server can track logged-in state or cart items."
+      ],
+      "modelAnswer": "(a) **TCP** is a connection-oriented, stateful protocol that establishes a handshake, numbers segments, and uses acknowledgments and flow control to guarantee reliable, ordered delivery—making it ideal for web pages, email, and file transfers. **UDP** is connectionless and stateless, sending datagrams without handshakes or retransmission overhead and supporting multicasting—making it ideal for live video streaming or multiplayer gaming where low latency matters more than occasional packet loss. (b) **HTTP** is **stateless** because the server retains no session context between individual requests. Web applications overcome this by storing **cookies** on the client device; the browser attaches the session cookie to subsequent requests so the server knows the user is logged in."
+    },
+    {
+      "number": 5,
+      "commandTerm": "Describe",
+      "marks": 4,
+      "syllabusRef": "A2.1.5",
+      "question": "Describe the responsibilities of each of the four layers in the TCP/IP networking model.",
+      "markscheme": [
+        "Award [1 mark] for Application Layer: forms user-level messages and handles application protocols (e.g., HTTP, DNS, DHCP, FTP).",
+        "Award [1 mark] for Transport Layer: receives application data, segments it, manages ports, and handles error detection/flow control (TCP/UDP).",
+        "Award [1 mark] for Internet Layer: handles logical IP addressing and routes packets across interconnected networks.",
+        "Award [1 mark] for Network Interface (Link) Layer: manages physical transmission of frames/bits across NICs, cables, and wireless media."
+      ],
+      "modelAnswer": "1. **Application Layer**: Formats and interprets user messages using protocols such as HTTP, HTTPS, DNS, and DHCP.\n2. **Transport Layer**: Receives data from the application layer, breaks it into segments/datagrams, assigns port numbers, and handles error detection and flow control via TCP or UDP.\n3. **Internet Layer**: Attaches logical IP addresses and manages packet routing across networks toward the destination.\n4. **Network Interface (Link) Layer**: Manages the physical transmission of frames and raw bits across hardware interfaces (NICs, switches, Ethernet cables, or Wi-Fi)."
+    },
+    {
+      "number": 6,
+      "commandTerm": "Compare",
+      "marks": 4,
+      "syllabusRef": "A2.2.1, A2.2.3",
+      "question": "Compare a Star topology and a Mesh topology in terms of reliability and scalability, and explain how the Peer-to-Peer (P2P) model differs from the Client–Server model.",
+      "markscheme": [
+        "Award [1 mark] for Star vs. Mesh reliability: Star has a single point of failure at the central switch, whereas Mesh has high fault tolerance because packets auto-reroute around failed nodes/links.",
+        "Award [1 mark] for Star vs. Mesh scalability: Star is constrained by the switch's port capacity, whereas Mesh scales easily via auto-configuration as new nodes join within range.",
+        "Award [1 mark] for Client–Server: centralized model where dedicated servers host resources and respond to client requests.",
+        "Award [1 mark] for P2P: decentralized model with no dedicated server; each peer has equal capabilities and acts as both client and server (e.g., BitTorrent, blockchain)."
+      ],
+      "modelAnswer": "In a **Star topology**, all nodes connect to a central switch, which is simple and cheap for small LANs, but creates a **single point of failure** and limits **scalability** to the switch's port count. In a **Mesh topology**, nodes connect directly to many or all peers, providing very high **reliability** (automatic rerouting around broken links) and easy **scalability** through auto-configuration. Regarding networking models, the **Client–Server model** is centralized: dedicated, high-reliability servers store data and answer client requests. In contrast, the **Peer-to-Peer (P2P) model** is decentralized with no dedicated server; every participant acts simultaneously as both client and server, as seen in BitTorrent and blockchain networks."
+    },
+    {
+      "number": 7,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A2.2.2, A2.2.4",
+      "question": "(a) Outline the four-step DORA process used by a DHCP server to assign an IP address. [2] (b) Explain how a school can use a Forward Proxy and VLANs to improve network security and performance. [2]",
+      "markscheme": [
+        "Award [1 mark] for Discovery & Offer: client broadcasts `DHCPDISCOVER`; server responds with `DHCPOFFER` containing an available IP.",
+        "Award [1 mark] for Request & Acknowledge: client sends `DHCPREQUEST` accepting the IP; server confirms the lease with `DHCPACK`.",
+        "Award [1 mark] for Forward Proxy: sits between student devices and the internet to filter restricted websites, enforce access control, and log outgoing traffic.",
+        "Award [1 mark] for VLANs: logically segment the physical switch into isolated broadcast domains (e.g., Staff VLAN vs. Student VLAN), reducing congestion and isolating sensitive traffic."
+      ],
+      "modelAnswer": "(a) When a device joins a network, DHCP executes **DORA**: (1) **Discover** (`DHCPDISCOVER` broadcast to find a server), (2) **Offer** (`DHCPOFFER` proposing an IP address), (3) **Request** (`DHCPREQUEST` accepting the offered IP), and (4) **Acknowledge** (`DHCPACK` confirming the IP lease). (b) A **Forward Proxy** acts on behalf of client devices to filter inappropriate websites, enforce student/staff access policies, and monitor outgoing requests. **VLANs (Virtual LANs)** divide the school's physical switch infrastructure into separate logical broadcast domains (e.g., isolating Staff and Student networks), which reduces broadcast congestion and prevents unauthorized cross-segment access."
+    },
+    {
+      "number": 8,
+      "commandTerm": "Compare",
+      "marks": 4,
+      "syllabusRef": "A2.3.1, A2.3.2",
+      "question": "(a) Explain why IPv6 was introduced to replace IPv4, and state how NAT has delayed IPv4 exhaustion. [2] (b) Compare fibre-optic cabling and twisted-pair copper cabling for connecting two buildings 250 m apart. [2]",
+      "markscheme": [
+        "Award [1 mark] for IPv4 vs. IPv6: IPv4 uses 32-bit addresses (~4.3 billion, now exhausted), whereas IPv6 uses 128-bit hexadecimal addresses ($2^{128}$).",
+        "Award [1 mark] for NAT: translates multiple private LAN IPv4 addresses (`192.168.x.x`) into a single shared public IPv4 address at the router.",
+        "Award [1 mark] for Twisted-pair limitation: copper Ethernet (Cat5e/6) has a ~100 m maximum segment limit and suffers electromagnetic interference (EMI), making it unsuitable without repeaters over 250 m.",
+        "Award [1 mark] for Fibre-optic suitability: transmits light pulses with minimal attenuation over kilometres, immune to EMI, and supports very high bandwidth (though more expensive to install)."
+      ],
+      "modelAnswer": "(a) **IPv4** uses 32-bit addresses ($2^{32} \\approx 4.3\\text{ billion}$), which have been exhausted by global device growth; **IPv6** uses 128-bit hexadecimal addresses ($2^{128}$), providing virtually unlimited address space. **NAT (Network Address Translation)** delayed exhaustion by letting an entire home or office LAN share a single public IPv4 address while using private internal IPv4 addresses. (b) For a 250 m link between buildings, **twisted-pair copper** is unsuitable because its maximum unrepeated segment length is ~100 m and it is susceptible to EMI. **Fibre-optic cabling** is ideal because it transmits light pulses over kilometres with minimal signal loss, is immune to EMI, and offers superior bandwidth and tapping resistance."
+    },
+    {
+      "number": 9,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A2.3.3, A2.3.4",
+      "question": "(a) Explain how packet switching transmits a large file across the internet, referencing packet header fields. [2] (b) Compare static routing and dynamic routing in terms of adaptability and router overhead. [2]",
+      "markscheme": [
+        "Award [1 mark] for segmentation & headers: file is split into ~1500-byte packets, each carrying a header with source/destination IP, sequence number, and checksum.",
+        "Award [1 mark] for independent routing & reassembly: routers forward packets independently along optimal paths; the receiver verifies checksums, reorders by sequence number, and requests retransmission of corrupted/missing packets.",
+        "Award [1 mark] for static routing: manually configured routes with zero CPU/bandwidth overhead, but cannot automatically adapt to link failures.",
+        "Award [1 mark] for dynamic routing: uses protocols (RIP, OSPF, BGP) to share topology updates and automatically reroute around failures, at the cost of extra CPU and bandwidth overhead."
+      ],
+      "modelAnswer": "(a) In **packet switching**, a large file is segmented into smaller packets (~1500 bytes), each prefixed with a header containing **source/destination IP addresses**, a **sequence number**, and an error-checking **checksum**. Routers inspect destination IPs and forward packets independently across different paths; at the destination, packets are checksum-verified, reordered using sequence numbers, and reassembled (with missing/corrupted packets requested again). (b) **Static routing** relies on manually entered routes, consuming zero CPU or bandwidth for route discovery, but fails to adapt automatically if a link breaks. **Dynamic routing** uses protocols such as OSPF or BGP so routers exchange network state and automatically reroute around failures, though this consumes additional router CPU and network bandwidth."
+    },
+    {
+      "number": 10,
+      "commandTerm": "Evaluate",
+      "marks": 6,
+      "syllabusRef": "A2.4.1, A2.4.2, A2.4.3, A2.4.4",
+      "question": "An e-commerce company wants to protect its web platform against Man-in-the-Middle (MitM) attacks and SQL injection. (a) Evaluate the effectiveness of a perimeter firewall alone in preventing these attacks. [2] (b) Distinguish between an IDS and an IPS as countermeasures. [2] (c) Explain how HTTPS combines asymmetric encryption, a digital certificate, and symmetric encryption to secure customer checkout data. [2]",
+      "markscheme": [
+        "Award [1 mark] for firewall strength: filters perimeter traffic by IP, port, and protocol (and Layer-7 content if next-gen) using whitelists/blacklists.",
+        "Award [1 mark] for firewall limitation: a traditional firewall allows HTTP/HTTPS traffic on ports 80/443, so it cannot stop SQL injection inside valid web requests or insider threats without additional app-layer controls (input validation/CSP).",
+        "Award [1 mark] for IDS: passively monitors traffic and raises alerts when suspicious activity is detected, without blocking.",
+        "Award [1 mark] for IPS: actively intervenes to block detected malicious traffic in real time.",
+        "Award [1 mark] for digital certificate & asymmetric handshake: a CA-signed certificate verifies the server's public key, which is used via asymmetric encryption to securely exchange a session key.",
+        "Award [1 mark] for symmetric bulk encryption: both client and server then use the shared symmetric session key for fast encryption of checkout data."
+      ],
+      "modelAnswer": "(a) A perimeter **firewall** effectively blocks unauthorized ports and blacklisted IPs, but it is insufficient alone because e-commerce servers must leave ports 80/443 open—meaning malicious **SQL injection** payloads inside legitimate-looking web requests can pass through unless paired with input validation and parameterized queries, and firewalls cannot stop internal threats. (b) An **IDS (Intrusion Detection System)** monitors traffic and alerts administrators to anomalies without stopping packets, whereas an **IPS (Intrusion Prevention System)** proactively blocks malicious traffic in real time. (c) During an **HTTPS (TLS)** checkout, the server presents a **digital certificate** signed by a trusted **Certificate Authority (CA)** to prove its **public key** is authentic. The browser uses **asymmetric encryption** with that public key to securely exchange a shared **symmetric session key** (only the server's secret private key can decrypt it), and both sides then use fast **symmetric encryption** for the bulk checkout data."
+    },
+    {
+      "number": 11,
+      "commandTerm": "Distinguish",
+      "marks": 4,
+      "syllabusRef": "A2.1.3",
+      "question": "Distinguish between a Layer-2 Switch and a Router in terms of network scope, addressing used, and how each decides where to forward incoming data.",
+      "markscheme": [
+        "[2] **Switch**: Connects devices within a single LAN (Link layer); reads **MAC addresses** on frames and uses a **MAC address table** to forward frames only to the specific destination port (avoiding unnecessary broadcasts).",
+        "[2] **Router**: Connects multiple distinct networks/subnets together (Internet/Network layer); reads **IP addresses** on packets and consults a **routing table** to select the optimal next-hop path across networks."
+      ],
+      "modelAnswer": "A **switch** operates within a single **Local Area Network (LAN)** at the Link layer. It inspects the destination **MAC (hardware) address** in each incoming Ethernet frame and looks up the corresponding physical port in its **MAC address table**, forwarding the frame only to the intended device rather than flooding all ports.\n\nA **router**, by contrast, interconnects **different networks** (such as a home/office LAN and an ISP's WAN) at the Network/Internet layer. It strips the Layer-2 frame, inspects the destination **IP address** inside the packet, and consults its **routing table** to determine the best next-hop link toward the destination network."
+    },
+    {
+      "number": 12,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A2.2.2",
+      "question": "Explain the purpose of the Domain Name System (DNS), and outline the steps taken when a browser resolves `www.ibo.org` for the first time (cache miss).",
+      "markscheme": [
+        "[1] **Purpose**: Translates human-readable domain names (e.g., `www.ibo.org`) into machine-routable IP addresses.",
+        "[3] **Resolution steps**: (1) Browser checks local/OS cache and queries the **recursive DNS resolver** (ISP/configured); (2) Resolver queries a **Root DNS server**, which directs it to the `.org` **TLD (Top-Level Domain) server**; (3) TLD server directs it to `ibo.org`'s **authoritative nameserver**, which returns the IP address to the resolver and browser (and caches it for future TTL)."
+      ],
+      "modelAnswer": "The **Domain Name System (DNS)** acts as the internet's directory, translating human-memorable domain names like `www.ibo.org` into numerical **IP addresses** required for packet routing.\n\nOn a **cache miss**, resolution proceeds hierarchically:\n1. The browser checks its local/OS cache, then sends a query to a **recursive DNS resolver** (typically operated by the ISP or a public DNS provider).\n2. The recursive resolver queries a **Root DNS server**, which responds with the address of the `.org` **Top-Level Domain (TLD) server**.\n3. The resolver queries the `.org` TLD server, which points to the **authoritative nameserver** for `ibo.org`.\n4. The authoritative server returns the exact IP address for `www.ibo.org` to the resolver, which caches it (respecting its TTL) and returns it to the browser."
+    },
+    {
+      "number": 13,
+      "commandTerm": "Compare",
+      "marks": 4,
+      "syllabusRef": "A2.2.3",
+      "question": "Compare client–server and peer-to-peer (P2P) network architectures in terms of scalability, fault tolerance, and security administration.",
+      "markscheme": [
+        "[1] **Architecture**: Client–server centralizes resources/services on dedicated servers; P2P distributes files/services directly among equal peer nodes.",
+        "[1] **Scalability**: Client–server can bottleneck at the central server under heavy load (requires costly server scaling), whereas P2P scales naturally as new peers contribute both demand and upload bandwidth.",
+        "[1] **Fault tolerance**: Client–server has a single point of failure if the central server goes down (unless replicated); P2P remains resilient as long as other peers hold chunks.",
+        "[1] **Security**: Client–server offers centralized authentication, backups, and patching; P2P lacks central oversight, making access control and malware prevention harder."
+      ],
+      "modelAnswer": "- **Scalability:** In a **client–server** model, adding thousands of clients increases load on central servers, requiring expensive hardware or cloud scaling. In a **peer-to-peer (P2P)** network, each new peer acts as both client and server, adding bandwidth and storage capacity as the network grows.\n- **Fault tolerance:** A single central server represents a **single point of failure** unless mirrored, whereas a P2P swarm continues operating even if individual peers disconnect.\n- **Security & administration:** Client–server networks are far easier to secure because administrators enforce centralized authentication, firewalls, backups, and software updates. P2P networks lack central governance, increasing risks of unverified files, malware, and inconsistent access control."
+    },
+    {
+      "number": 14,
+      "commandTerm": "Compare",
+      "marks": 4,
+      "syllabusRef": "A2.3.2",
+      "question": "Compare fiber-optic cable, copper twisted-pair (Cat 6 Ethernet), and Wi-Fi as transmission media for a multi-building school campus.",
+      "markscheme": [
+        "[2] **Fiber-optic**: Uses pulses of light; offers the highest bandwidth and longest range (kilometers) with immunity to electromagnetic interference (EMI), ideal for inter-building backbones, though termination/installation cost is higher.",
+        "[1] **Copper twisted-pair**: Uses electrical signals; cost-effective for short indoor runs (<100 m) with low latency, but suffers attenuation over long distances and EMI.",
+        "[1] **Wi-Fi (wireless)**: Uses radio waves; provides mobility without cabling, but has lower shared bandwidth, wall attenuation, and susceptibility to interference/eavesdropping without WPA3."
+      ],
+      "modelAnswer": "- **Fiber-optic cable** transmits data as pulses of light through glass fibers, providing the highest bandwidth, minimal signal attenuation over kilometers, and complete **immunity to electromagnetic interference (EMI)**. It is ideal for connecting separate campus buildings, despite higher installation and splicing costs.\n- **Copper twisted-pair (Cat 6)** transmits electrical signals and is inexpensive and reliable for short indoor runs (up to 100 m) to classroom desks/switches, but suffers from attenuation and EMI over long outdoor distances.\n- **Wi-Fi (802.11)** uses radio waves, offering essential mobility for student laptops and tablets, but shares bandwidth among nearby devices, weakens through concrete walls, and requires strong encryption (WPA3) to prevent interception."
+    },
+    {
+      "number": 15,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A2.3.4",
+      "question": "Explain the difference between static routing and dynamic routing, and explain why dynamic routing is essential for the global internet.",
+      "markscheme": [
+        "[2] **Static vs. dynamic**: Static routing uses manually configured, fixed paths in a router's table (low overhead, predictable, but cannot adapt automatically to link failures); dynamic routing uses routing protocols (e.g., OSPF, BGP) so routers exchange topology/cost updates and automatically recompute optimal paths.",
+        "[2] **Essential for internet**: The internet consists of millions of interconnected networks where links frequently fail, congest, or change; dynamic routing automatically routes around outages and balances traffic without human intervention."
+      ],
+      "modelAnswer": "**Static routing** relies on network administrators manually entering fixed next-hop routes into a router's routing table. It consumes minimal CPU and bandwidth, making it suitable for small, unchanging networks, but if a cable is cut, traffic stops until an administrator manually reconfigures the route.\n\n**Dynamic routing** uses protocols (such as OSPF within an organization or BGP between autonomous systems) to continuously exchange reachability and link-cost updates among routers. It is essential for the global internet because the internet's topology is vast and constantly changing: when a submarine cable fails or a link becomes congested, dynamic routing automatically recalculates alternative paths in seconds to maintain connectivity."
+    },
+    {
+      "number": 16,
+      "commandTerm": "Explain",
+      "marks": 4,
+      "syllabusRef": "A2.4.2, A2.4.3",
+      "question": "Explain why HTTPS uses both asymmetric encryption and symmetric encryption during a secure web session, and explain the role of a digital certificate.",
+      "markscheme": [
+        "[2] **Hybrid encryption (TLS)**: **Asymmetric encryption** (public/private key pair) is used during the initial TLS handshake to authenticate the server and safely exchange a shared **symmetric session key** without prior contact; **symmetric encryption** (e.g., AES) then encrypts the bulk session data because it is orders of magnitude faster.",
+        "[2] **Digital certificate**: Issued and digitally signed by a trusted **Certificate Authority (CA)**, it binds the website's domain name to its public key, preventing an attacker from impersonating the server in a Man-in-the-Middle attack."
+      ],
+      "modelAnswer": "HTTPS (HTTP over TLS) combines both encryption types to balance **security** and **performance**:\n1. **Asymmetric encryption (handshake):** Because the client and server have never met, they cannot safely send a plain symmetric key. During the TLS handshake, asymmetric cryptography (using the server's public/private key pair or Diffie–Hellman key exchange) securely establishes a shared **symmetric session key**.\n2. **Symmetric encryption (bulk data):** Once the session key is established, both sides switch to symmetric encryption (such as AES) for all web pages and form data because symmetric algorithms are dramatically faster and require far less CPU than asymmetric math.\n\nA **digital certificate**, signed by a trusted **Certificate Authority (CA)**, verifies that the public key genuinely belongs to the domain shown in the browser's address bar—protecting users against spoofed servers and Man-in-the-Middle attacks."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "compsci-sl-a2-2-networks",
+  "subject": "compsci-sl",
+  "unitId": "compsci-sl-unit-a2-networks",
+  "order": 2,
+  "syllabusCode": "A2.2",
+  "title": "Network Architecture",
+  "sourceFile": "extracted/compsci-sl__a2__a-2-network-fundamentals-a2-2.txt",
+  "summary": "Topic A2.2 covers the structural design of computer networks: physical vs. logical topologies (Star, Mesh, Hybrid), specialized server roles (DHCP with DORA, Forward and Reverse Proxies, DNS, File/RAID, Mail with SPF/DKIM, Web), Client–Server vs. Peer-to-Peer (P2P) networking models, and network segmentation via IP subnetting and VLANs.",
+  "sections": [
+    {
+      "heading": "A2.2.1 Network Topologies (Star, Mesh, Hybrid)",
+      "bullets": [
+        "**Physical topology** describes the actual layout of cables, switches, and hardware; **logical topology** describes how data actually flows across the network.",
+        "**Star Topology**: Every node connects to a central switch. Minimizes data collisions via dedicated links and is low-cost for small LANs, but creates a **single point of failure** (if the central switch fails, the whole network fails) and is limited by switch port capacity.",
+        "**Mesh Topology**: Nodes connect directly to many (**partial mesh**) or all (**full mesh**) other nodes. Extremely high **reliability** (automatic rerouting around broken links), low collisions via intelligent routing, and easy auto-configured expansion; transmission speed depends on **hop count** and traffic.",
+        "**Hybrid Topology**: Combines topologies (e.g., star-wired office floors linked in a mesh backbone) to balance centralized control, scalability, and fault tolerance."
+      ],
+      "table": {
+        "headers": ["Topology", "Reliability", "Scalability & Collisions", "Typical Use Case"],
+        "rows": [
+          ["Star", "Single point of failure at central switch", "Limited by switch ports; minimal collisions", "Home LANs, small offices, school labs"],
+          ["Mesh (Full/Partial)", "Very high; auto-reroutes around failed nodes", "Easy auto-config; intelligent routing avoids collisions", "Enterprise backbones, wireless mesh, IoT"],
+          ["Hybrid", "High; mitigates single-topology weaknesses", "Flexible expansion; requires intelligent routing", "University campuses, multi-site corporations"]
+        ]
+      }
+    },
+    {
+      "heading": "A2.2.2 Specialized Network Servers (HL)",
+      "bullets": [
+        "**DHCP Server**: Automatically assigns IP addresses and subnet masks via the 4-step **DORA** process (**Discover** broadcast $\\rightarrow$ **Offer** $\\rightarrow$ **Request** $\\rightarrow$ **Acknowledge** lease). Home routers integrate DHCP; schools/enterprises use centralized DHCP servers to prevent IP conflicts and enforce access control.",
+        "**Forward Proxy vs. Reverse Proxy**: A **forward proxy** (e.g., CyberHound) sits in front of clients to filter web content, enforce access control, and log outgoing traffic. A **reverse proxy** (e.g., Cloudflare) sits in front of web servers to balance load, cache responses, and shield servers from DDoS/direct exposure.",
+        "**DNS Server**: Resolves human-readable domain names (e.g., `www.google.com`) to IP addresses using a globally distributed, heavily cached, redundant hierarchy.",
+        "**File Server**: Centralizes shared files/directories (e.g., school report-card PDFs) using **RAID** (pooling drives for capacity or mirroring for fault tolerance) and granular read-only / read-write permissions.",
+        "**Mail Server**: Stores and exchanges emails via **SMTP** and **POP3**; uses queues for reliability and **SPF** (authorized sending servers) + **DKIM** (cryptographic email signatures) to prevent spoofing and phishing.",
+        "**Web Server**: Serves static HTML or dynamic app content (often behind a reverse proxy) over **HTTPS (TLS/SSL)** with DDoS mitigation."
+      ],
+      "table": {
+        "headers": ["Feature", "Forward Proxy", "Reverse Proxy"],
+        "rows": [
+          ["Represents", "Client devices", "Backend web servers"],
+          ["Main Purpose", "Controls & filters outgoing requests", "Distributes incoming requests & caches responses"],
+          ["Primary Protection", "Users / internal client networks", "Web servers & application infrastructure"],
+          ["Typical Users & Example", "Schools, offices (e.g., CyberHound)", "Website operators (e.g., Cloudflare)"]
+        ]
+      }
+    },
+    {
+      "heading": "A2.2.3 Client–Server vs. Peer-to-Peer (P2P) Models",
+      "bullets": [
+        "**Client–Server Model**: Centralized architecture where dedicated, high-reliability servers host resources and respond to client requests (request/response). Simplifies centralized security, backups, and access control, but introduces a central bottleneck/failure point.",
+        "**Peer-to-Peer (P2P) Model**: Decentralized architecture with no dedicated server; every participant (**peer**) has equal capabilities and acts simultaneously as client and server. Used in file-sharing (BitTorrent), blockchains, and decentralized messaging; offers high resilience, though security and consistency are harder to enforce."
+      ]
+    },
+    {
+      "heading": "A2.2.4 Network Segmentation (Subnetting and VLANs)",
+      "bullets": [
+        "**Network Segmentation** divides a large network into smaller, isolated subnetworks to reduce broadcast congestion, improve performance, and enforce tailored security policies.",
+        "**Subnetting**: Logically partitions a larger IP address space into smaller **subnets** by extending/manipulating the **subnet mask**.",
+        "**VLAN (Virtual LAN)**: Separates a single physical switch/network into multiple isolated logical **broadcast domains** without duplicating cabling or hardware. Traffic stays isolated within each VLAN unless explicitly routed between them."
+      ],
+      "codeBlocks": [
+        {
+          "label": "DHCP DORA Handshake Sequence",
+          "language": "text",
+          "code": "1. Client -> Broadcast (255.255.255.255): DHCPDISCOVER  (\"Is there a DHCP server?\")\n2. Server -> Client:                      DHCPOFFER     (\"Here is IP 192.168.1.42\")\n3. Client -> Server:                      DHCPREQUEST   (\"I accept 192.168.1.42\")\n4. Server -> Client:                      DHCPACK       (\"Confirmed for 24h lease\")"
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Physical vs. Logical Topology",
+      "definition": "Physical topology is the tangible layout of cables and hardware devices, whereas logical topology is the actual path data follows through the network."
+    },
+    {
+      "term": "DORA Process",
+      "definition": "The four-message DHCP handshake (Discover, Offer, Request, Acknowledge) by which a joining client automatically obtains an IP address lease."
+    },
+    {
+      "term": "Reverse Proxy",
+      "definition": "An intermediary server positioned in front of backend servers to handle incoming client requests, perform load balancing, cache frequent responses, and shield servers from direct attacks."
+    },
+    {
+      "term": "RAID (Redundant Array of Independent Disks)",
+      "definition": "A storage virtualization technology that combines multiple physical drives into one logical unit to increase capacity, performance, or fault-tolerant redundancy."
+    },
+    {
+      "term": "Virtual LAN (VLAN)",
+      "definition": "A logical segmentation of a physical network into isolated broadcast domains without requiring separate physical switches or cabling."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Star, Mesh, and Hybrid Network Topologies",
+      "caption": "Structural comparison of Star (central switch), Full Mesh (redundant peer links), and Client–Server vs. P2P models.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"140\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Star Topology</text><line x1=\"140\" y1=\"130\" x2=\"140\" y2=\"58\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"140\" y1=\"130\" x2=\"215\" y2=\"100\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"140\" y1=\"130\" x2=\"200\" y2=\"195\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"140\" y1=\"130\" x2=\"80\" y2=\"195\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"140\" y1=\"130\" x2=\"65\" y2=\"100\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"108\" y=\"114\" width=\"64\" height=\"32\" fill=\"#2563eb\" rx=\"5\"/><text x=\"140\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#ffffff\">Switch</text><circle cx=\"140\" cy=\"58\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"140\" y=\"62\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">PC1</text><circle cx=\"215\" cy=\"100\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"215\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">PC2</text><circle cx=\"200\" cy=\"195\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"200\" y=\"199\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">PC3</text><circle cx=\"80\" cy=\"195\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"80\" y=\"199\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">PC4</text><circle cx=\"65\" cy=\"100\" r=\"14\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"65\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">PC5</text><text x=\"140\" y=\"235\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">Central switch = single point of failure</text><line x1=\"280\" y1=\"20\" x2=\"280\" y2=\"255\" stroke=\"#cbd5e1\" stroke-dasharray=\"4,4\"/><text x=\"420\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0f172a\">Full Mesh Topology</text><line x1=\"420\" y1=\"60\" x2=\"495\" y2=\"110\" stroke=\"#059669\" stroke-width=\"1.8\"/><line x1=\"420\" y1=\"60\" x2=\"470\" y2=\"195\" stroke=\"#059669\" stroke-width=\"1.8\"/><line x1=\"420\" y1=\"60\" x2=\"370\" y2=\"195\" stroke=\"#059669\" stroke-width=\"1.8\"/><line x1=\"420\" y1=\"60\" x2=\"345\" y2=\"110\" stroke=\"#059669\" stroke-width=\"1.8\"/><line x1=\"495\" y1=\"110\" x2=\"470\" y2=\"195\" stroke=\"#059669\" stroke-width=\"1.8\"/><line x1=\"495\" y1=\"110\" x2=\"370\" y2=\"195\" stroke=\"#059669\" stroke-width=\"1.8\"/><line x1=\"495\" y1=\"110\" x2=\"345\" y2=\"110\" stroke=\"#059669\" stroke-width=\"1.8\"/><line x1=\"470\" y1=\"195\" x2=\"370\" y2=\"195\" stroke=\"#059669\" stroke-width=\"1.8\"/><line x1=\"470\" y1=\"195\" x2=\"345\" y2=\"110\" stroke=\"#059669\" stroke-width=\"1.8\"/><line x1=\"370\" y1=\"195\" x2=\"345\" y2=\"110\" stroke=\"#059669\" stroke-width=\"1.8\"/><circle cx=\"420\" cy=\"60\" r=\"14\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"1.5\"/><text x=\"420\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">N1</text><circle cx=\"495\" cy=\"110\" r=\"14\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"1.5\"/><text x=\"495\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">N2</text><circle cx=\"470\" cy=\"195\" r=\"14\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"1.5\"/><text x=\"470\" y=\"199\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">N3</text><circle cx=\"370\" cy=\"195\" r=\"14\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"1.5\"/><text x=\"370\" y=\"199\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">N4</text><circle cx=\"345\" cy=\"110\" r=\"14\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"1.5\"/><text x=\"345\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">N5</text><text x=\"420\" y=\"235\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">Redundant paths = high fault tolerance</text><rect x=\"30\" y=\"260\" width=\"500\" height=\"42\" fill=\"#fef3c7\" stroke=\"#d97706\" rx=\"6\"/><text x=\"280\" y=\"285\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400e\">VLANs &amp; Subnetting segment physical networks into isolated logical broadcast domains.</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Cloudflare Reverse Proxy & Load Balancing",
+      "meta": "Web Infrastructure | Reverse Proxy",
+      "context": "High-traffic websites place Cloudflare's reverse proxy in front of origin web servers to cache static assets, distribute incoming HTTP/HTTPS requests, and absorb DDoS floods.",
+      "impact": "Improves scalability, uptime, and origin server security without exposing backend IPs."
+    },
+    {
+      "title": "School Portal File Server & Forward Proxy (CyberHound)",
+      "meta": "Campus Networking | Access Control",
+      "context": "A school uses a forward proxy to filter student web requests and a dedicated file server with RAID redundancy to store student report-card PDFs with read-only permissions.",
+      "impact": "Separates policy enforcement from storage reliability across hundreds of concurrent student clients."
+    },
+    {
+      "title": "Enterprise Email Authentication with SPF and DKIM",
+      "meta": "Mail Security | Anti-Phishing",
+      "context": "Organizations publish SPF records listing authorized mail servers and sign outgoing messages with DKIM cryptographic signatures.",
+      "impact": "Receiving mail servers can verify sender authenticity and detect en-route tampering."
+    }
+  ],
+  "examTips": [
+    "Always separate **physical topology** (cabling/hardware layout) from **logical topology** (data flow path).",
+    "For **DHCP**, know the four **DORA** steps in order: **D**iscover $\\rightarrow$ **O**ffer $\\rightarrow$ **R**equest $\\rightarrow$ **A**cknowledge.",
+    "Distinguish **Forward Proxy** (acts for clients—filtering/monitoring outgoing traffic) from **Reverse Proxy** (acts for servers—load balancing, caching, DDoS protection).",
+    "Explain **VLANs** as creating separate logical **broadcast domains** on the same physical switch hardware, improving both security and congestion control."
+  ]
+}

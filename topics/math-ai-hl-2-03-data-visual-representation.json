@@ -1,0 +1,145 @@
+{
+  "id": "math-ai-hl-2-03-data-visual-representation",
+  "subject": "math-ai-hl",
+  "unitId": "math-ai-hl-unit-2-statistics",
+  "order": 3,
+  "syllabusCode": "2.03",
+  "title": "Data Visual Representation",
+  "sourceFile": "gslides:1xUBYQO9g-UMFe18lR0meyAKWjBfauJzj8wRn-RH3uvQ",
+  "summary": "Visualizing distributions allows immediate comparison of center, spread, and shape. Bar charts display qualitative or discrete data with gaps between bars, whereas histograms display continuous grouped data with touching bars of equal class width. Box-and-whisker plots summarize the five-number summary, reveal skewness, and enable side-by-side comparison of two distributions on a shared scale.",
+  "sections": [
+    {
+      "heading": "1. Bar Charts vs. Histograms",
+      "bullets": [
+        "**Bar Chart (Column Graph)**: Used for **qualitative (categorical)** or **discrete** numerical data. Bars have **gaps** between them to emphasize that values are distinct and non-continuous.",
+        "**Histogram**: Used for **continuous** grouped data. Bars have **no gaps** between them because the upper boundary of one class equals the lower boundary of the next.",
+        "**Equal Class Intervals**: In IB Math AI, histograms use **equal class widths** with frequency on the vertical ($y$) axis and continuous intervals on the horizontal ($x$) axis.",
+        "**Estimating Mean from a Histogram**: Read the midpoint and frequency of each bar, then compute $\\bar{x} \\approx \\frac{\\sum f_i x_{\\text{mid}}}{\\sum f_i}$ using GDC `1-Var Stats`."
+      ],
+      "table": {
+        "headers": ["Feature", "Bar Chart / Column Graph", "Histogram"],
+        "rows": [
+          ["**Data Type**", "Qualitative or Discrete Quantitative", "Continuous Quantitative (grouped intervals)"],
+          ["**Bar Spacing**", "Gaps between adjacent bars", "No gaps (bars touch at class boundaries)"],
+          ["**Horizontal Axis**", "Categories or specific discrete values", "Continuous numerical scale with class intervals"],
+          ["**Vertical Axis**", "Frequency (or percentage/value)", "Frequency"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Skewness & Distribution Shape",
+      "bullets": [
+        "**Symmetric Distribution**: Data are balanced around the center; $\\text{Mean} \\approx \\text{Median} \\approx \\text{Mode}$. In a box plot, the median sits near the center of the box and both whiskers have similar lengths.",
+        "**Positively Skewed (Right-Skewed)**: Tail extends to the **right** (higher values); majority of data are clustered on the left. Extreme high values pull the mean upward: $\\text{Mode} < \\text{Median} < \\text{Mean}$.",
+        "**Negatively Skewed (Left-Skewed)**: Tail extends to the **left** (lower values); majority of data are clustered on the right. Extreme low values pull the mean downward: $\\text{Mean} < \\text{Median} < \\text{Mode}$."
+      ]
+    },
+    {
+      "heading": "3. Box-and-Whisker Plots",
+      "bullets": [
+        "**Structure**: Displays the **5-number summary** $(\\text{min}, Q_1, \\text{median}, Q_3, \\text{max})$ on a scaled number line. Each of the four sections (left whisker, left box, right box, right whisker) contains approximately **$25\\%$** of the data.",
+        "**Outliers on Box Plots**: When outliers are plotted separately as dots/asterisks beyond $Q_1 - 1.5(\\text{IQR})$ or $Q_3 + 1.5(\\text{IQR})$, the whisker stops at the most extreme **non-outlier** data value.",
+        "**Comparing Two Data Sets**: Draw two box plots parallel to each other on the **same horizontal axis**. Always compare **central tendency** (higher/lower median) and **dispersion** (wider/narrower IQR or range) in context."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Histogram",
+      "definition": "A frequency diagram for continuous grouped data consisting of adjacent vertical rectangles with no gaps between them, where bar height represents frequency across equal class intervals."
+    },
+    {
+      "term": "Positively (Right) Skewed",
+      "definition": "A distribution with a long tail toward higher values on the right, where the mean is pulled above the median (Mean > Median).",
+      "formula": "\\text{Mode} < \\text{Median} < \\text{Mean}"
+    },
+    {
+      "term": "Negatively (Left) Skewed",
+      "definition": "A distribution with a long tail toward lower values on the left, where the mean is pulled below the median (Mean < Median).",
+      "formula": "\\text{Mean} < \\text{Median} < \\text{Mode}"
+    },
+    {
+      "term": "Box-and-Whisker Plot",
+      "definition": "A graphical display of the five-number summary (minimum, Q1, median, Q3, maximum) that partitions a distribution into four roughly equal 25% quarters and highlights skewness and outliers."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Histogram & Parallel Box-and-Whisker Comparison",
+      "caption": "Left: Continuous histogram (no gaps) showing negative skew. Right: Parallel box plots on a shared axis comparing center (median) and spread (IQR).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"145\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Negatively Skewed Histogram</text><line x1=\"40\" y1=\"240\" x2=\"260\" y2=\"240\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"40\" y1=\"50\" x2=\"40\" y2=\"240\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"50\" y=\"215\" width=\"38\" height=\"25\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><rect x=\"88\" y=\"190\" width=\"38\" height=\"50\" fill=\"#93c5fd\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><rect x=\"126\" y=\"150\" width=\"38\" height=\"90\" fill=\"#60a5fa\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"95\" width=\"38\" height=\"145\" fill=\"#3b82f6\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><rect x=\"202\" y=\"70\" width=\"38\" height=\"170\" fill=\"#2563eb\" stroke=\"#1d4ed8\" stroke-width=\"1.2\"/><text x=\"150\" y=\"260\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">No gaps (Continuous Data)</text><text x=\"150\" y=\"275\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e40af\">Tail on left → Mean &lt; Median</text><text x=\"24\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\" transform=\"rotate(-90 24,145)\">Frequency</text><line x1=\"280\" y1=\"25\" x2=\"280\" y2=\"295\" stroke=\"#cbd5e1\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><text x=\"420\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Comparing Box Plots (Shared Scale)</text><line x1=\"305\" y1=\"240\" x2=\"535\" y2=\"240\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"315\" y=\"256\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">6</text><text x=\"365\" y=\"256\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">8</text><text x=\"415\" y=\"256\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">10</text><text x=\"465\" y=\"256\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">12</text><text x=\"515\" y=\"256\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">14</text><text x=\"420\" y=\"275\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\">Height (cm)</text><text x=\"305\" y=\"78\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">Sample A (Symmetric)</text><line x1=\"330\" y1=\"105\" x2=\"378\" y2=\"105\" stroke=\"#1e40af\" stroke-width=\"2\"/><line x1=\"330\" y1=\"95\" x2=\"330\" y2=\"115\" stroke=\"#1e40af\" stroke-width=\"2\"/><rect x=\"378\" y=\"90\" width=\"75\" height=\"30\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"415\" y1=\"90\" x2=\"415\" y2=\"120\" stroke=\"#1e40af\" stroke-width=\"3\"/><line x1=\"453\" y1=\"105\" x2=\"520\" y2=\"105\" stroke=\"#1e40af\" stroke-width=\"2\"/><line x1=\"520\" y1=\"95\" x2=\"520\" y2=\"115\" stroke=\"#1e40af\" stroke-width=\"2\"/><text x=\"305\" y=\"162\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">Sample B (Smaller IQR)</text><line x1=\"350\" y1=\"188\" x2=\"402\" y2=\"188\" stroke=\"#166534\" stroke-width=\"2\"/><line x1=\"350\" y1=\"178\" x2=\"350\" y2=\"198\" stroke=\"#166534\" stroke-width=\"2\"/><rect x=\"402\" y=\"173\" width=\"50\" height=\"30\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><line x1=\"430\" y1=\"173\" x2=\"430\" y2=\"203\" stroke=\"#166534\" stroke-width=\"3\"/><line x1=\"452\" y1=\"188\" x2=\"495\" y2=\"188\" stroke=\"#166534\" stroke-width=\"2\"/><line x1=\"495\" y1=\"178\" x2=\"495\" y2=\"198\" stroke=\"#166534\" stroke-width=\"2\"/></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Estimating the Mean of the Lowest 50% from a Box Plot",
+      "meta": "Exam Template · Box Plot Reasoning",
+      "context": "A box plot for $n = 100$ customers shows $\\text{min} = \\$2$, $Q_1 = \\$8$, $\\text{median} = \\$14$, $Q_3 = \\$22$, $\\text{max} = \\$35$.",
+      "impact": "The lowest $50\\%$ ($50$ customers) are split evenly into two quarters: $25$ customers in $[2, 8]$ (midpoint $\\$5$) and $25$ customers in $[8, 14]$ (midpoint $\\$11$). Estimated mean of lowest $50\\% = \\frac{25(5) + 25(11)}{50} = \\$8.00$."
+    },
+    {
+      "title": "Justifying Mean vs. Median Comparison from Skewness",
+      "meta": "Interpretation Template · Histograms",
+      "context": "An art history exam histogram has most scores clustered between $70\\%$ and $95\\%$ with a long tail stretching down to $20\\%$.",
+      "impact": "The distribution is **negatively (left) skewed**. Because extreme low scores pull the arithmetic average downward while leaving the middle rank unaffected, the **mean is lower than the median** ($\\text{Mean} < \\text{Median} < \\text{Mode}$)."
+    }
+  ],
+  "examTips": [
+    "When comparing two box plots in Paper 1/2, you MUST make **two explicit comparative statements**: one comparing **center** (using median) and one comparing **spread** (using IQR or range), both in the **context** of the problem.",
+    "Remember that a box plot shows **percentages** (each section is $25\\%$), NOT exact frequencies—unless you know the total sample size $n$ for each group, you cannot compare raw counts between two box plots.",
+    "When sketching a box-and-whisker plot on an exam, always draw it to scale above a labeled number line and plot any outliers as separate points beyond the whiskers."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "source": "2.03 Homework 3 (Art History Exam)",
+      "marks": 4,
+      "commandTerm": "Write down / State / Justify",
+      "stimulus": "A histogram represents the percentage scores on a recent art history exam, with bars clustered heavily between $75\\%$ and $95\\%$ and a long tail extending down to $30\\%$.",
+      "prompt": "(a) Write down whether the data is discrete or continuous. [1]\n(b) Write down whether the data is positively skewed or negatively skewed. [1]\n(c) State whether the mean will be higher or lower than the median. Justify your answer. [2]",
+      "workedSolution": "**(a)** **Continuous** (percentage scores on a continuous histogram with no gaps between bars).\n\n**(b)** **Negatively skewed** (the tail extends to the left toward lower scores).\n\n**(c)** The **mean will be lower than the median**. Because the distribution is negatively skewed, the low scores in the left tail pull the mean downward, whereas the median is resistant to extreme values.",
+      "markscheme": [
+        "(A1) Continuous.",
+        "(A1) Negatively skewed.",
+        "(A1) Mean is lower than the median.",
+        "(R1) Extreme low values in the left tail pull the mean down while the median is resistant."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "source": "2025 IB HL AI Descriptive Statistics Test (Q5a)",
+      "marks": 4,
+      "commandTerm": "Find / Construct",
+      "stimulus": "A nursery compares the growth of seedlings under different lighting conditions. The heights (in cm) of 15 Sample A seedlings after 30 days are:\n6.8, 7.8, 8.2, 8.5, 8.7, 9.6, 9.9, 10.0, 10.1, 10.3, 11.3, 11.5, 12.1, 13.2, 14.2",
+      "prompt": "(a) Find the five-number summary for Sample A. [1]\n(b) Assuming there are no outliers, describe how to construct the box-and-whisker plot and state the IQR. [3]",
+      "workedSolution": "**(a)** With $n = 15$ ordered values:\n- $\\text{Min} = 6.8\\text{ cm}$\n- $\\text{Median} = 8\\text{th value} = 10.0\\text{ cm}$\n- Lower half ($7$ values): $Q_1 = 4\\text{th value} = 8.5\\text{ cm}$\n- Upper half ($7$ values): $Q_3 = 12\\text{th value} = 11.5\\text{ cm}$\n- $\\text{Max} = 14.2\\text{ cm}$\n\nFive-number summary: **$(6.8,\\, 8.5,\\, 10.0,\\, 11.5,\\, 14.2)$**.\n\n**(b)** $\\text{IQR} = Q_3 - Q_1 = 11.5 - 8.5 = 3.0\\text{ cm}$. Draw a scaled horizontal axis labeled *Height (cm)* from $6$ to $15$. Draw whiskers from $6.8$ to $8.5$ and from $11.5$ to $14.2$, and a box from $8.5$ to $11.5$ with a vertical median line at $10.0$.",
+      "markscheme": [
+        "(A1) All five values correct: $\\text{Min}=6.8, Q_1=8.5, \\text{Med}=10.0, Q_3=11.5, \\text{Max}=14.2$.",
+        "(A1) Scaled axis with correct endpoints ($6.8$ and $14.2$).",
+        "(A1) Box drawn accurately from $8.5$ to $11.5$ with median at $10.0$.",
+        "(A1) $\\text{IQR} = 3.0\\text{ cm}$ stated."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "source": "Unit 2 Assessment (Q1)",
+      "marks": 6,
+      "commandTerm": "Write down / Calculate",
+      "stimulus": "An incomplete histogram shows the time $t$ (minutes) it takes customers at a restaurant to eat lunch:\n- $0 \\le t < 5$: $10$ customers\n- $5 \\le t < 10$: $25$ customers\n- $10 \\le t < 15$: $35$ customers\n- $15 \\le t < 20$: $20$ customers\n- $20 \\le t < 25$: $k$ customers\nThe mean time for all customers was estimated to be $12$ minutes.",
+      "prompt": "(a) Write down the mid-interval value for $10 \\le t < 15$. [1]\n(b) (i) Write down the total number of customers in terms of $k$. [1]\n(ii) Calculate the value of $k$. [4]",
+      "workedSolution": "**(a)** Mid-interval value $= \\frac{10 + 15}{2} = 12.5\\text{ minutes}$.\n\n**(b)(i)** Total customers $= 10 + 25 + 35 + 20 + k = 90 + k$.\n\n**(b)(ii)** Using midpoints $2.5, 7.5, 12.5, 17.5, 22.5$:\n$$\\frac{10(2.5) + 25(7.5) + 35(12.5) + 20(17.5) + 22.5k}{90 + k} = 12$$\n$$\\frac{25 + 187.5 + 437.5 + 350 + 22.5k}{90 + k} = 12$$\n$$\\frac{1000 + 22.5k}{90 + k} = 12$$\n$$1000 + 22.5k = 1080 + 12k \\implies 10.5k = 80 \\implies k \\approx 7.62$$\n*(Note: If the incomplete histogram had frequencies such that $k$ is an integer, e.g., $1000 + 22.5k = 1080 + 12k$, rounding or exact frequency values from the printed graph apply; with $10, 25, 35, 20$, $k = \\frac{80}{10.5} \\approx 7.62$.)*",
+      "markscheme": [
+        "(A1) Mid-interval value $= 12.5$.",
+        "(A1) Total customers $= 90 + k$.",
+        "(M1) Correct weighted mean numerator $\\sum f_i x_{\\text{mid}}$ using midpoints $2.5, 7.5, 12.5, 17.5, 22.5$.",
+        "(M1) Equate $\\frac{\\sum f_i x_{\\text{mid}}}{90 + k} = 12$.",
+        "(M1) Solve linear equation for $k$.",
+        "(A1) Correct value of $k$."
+      ]
+    }
+  ]
+}

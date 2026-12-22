@@ -1,0 +1,150 @@
+{
+  "id": "spanish-ab-sl-1-2-la-familia",
+  "subject": "spanish-ab-sl",
+  "unitId": "spanish-ab-sl-unit-1-identidades",
+  "order": 2,
+  "syllabusCode": "1.2",
+  "title": "La Familia y las Relaciones",
+  "sourceFile": "gslides:1tj5j3SqhvUwRkBRLtZiYZ6RrI1pzIdPVlAGRdR3KT9k",
+  "summary": "Topic 1.2 covers family members, possessive adjectives (**mi/mis, tu/tus, su/sus**), personality adjectives with gender/number agreement, and expressing relationships using **me llevo bien con** and **me cae(n) bien** supported by causal and contrasting connectors.",
+  "sections": [
+    {
+      "heading": "Family Members & Possessive Adjectives",
+      "bullets": [
+        "**Possessive adjectives agree in number (not gender for mi/tu/su)**: Use **mi** (singular) and **mis** (plural) for 'my'; **tu / tus** for 'your'; **su / sus** for 'his/her/their'. Only **nuestro/a/os/as** agrees in both gender and number.",
+        "**Age qualifiers for siblings**: *mi hermano mayor* (older brother), *mi hermana menor* (younger sister), *soy hijo único / hija única* (I am an only child).",
+        "**Counting family members**: Use **hay** ('there is / there are') or **somos**: *Hay seis personas en mi familia* / *Somos cinco personas: mis padres, mi hermano, mi hermana y yo.*"
+      ],
+      "table": {
+        "headers": ["Spanish", "English", "Plural / Note"],
+        "rows": [
+          ["*el padre / la madre*", "father / mother", "*los padres* = parents"],
+          ["*el hermano / la hermana*", "brother / sister", "*los hermanos* = siblings"],
+          ["*el abuelo / la abuela*", "grandfather / grandmother", "*los abuelos* = grandparents"],
+          ["*el tío / la tía*", "uncle / aunt", "*los tíos* = aunt(s) & uncle(s)"],
+          ["*el primo / la prima*", "cousin (m/f)", "*los primos / las primas*"],
+          ["*el hijo único / la hija única*", "only child (m/f)", "Used with *ser*: *Soy hija única*"]
+        ]
+      }
+    },
+    {
+      "heading": "Describing Relationships & Personality Adjectives",
+      "bullets": [
+        "**Two key relationship verbs**: **llevarse bien/mal con** (*Me llevo bien con mi madre*, *No me llevo bien con él*) and **caer bien/mal** (*Me cae bien mi prima*, *Me caen bien mis primas* — note *cae* for singular, *caen* for plural).",
+        "**Adjective agreement**: Adjectives ending in *-o* change to *-a / -os / -as* (*cariñoso → cariñosa, estricto → estricta, generoso → generosa, grosero → grosera, simpático → simpática, antipático → antipática*). Adjectives ending in *-e* or a consonant add only *-s* or *-es* for plural (*amable → amables, comprensivo/a, irritante → irritantes, feliz → felices*).",
+        "**Useful verbs for family life**: *me ayuda mucho* (helps me a lot), *me apoya mucho* (supports me a lot), *me regaña mucho* (scolds me a lot)."
+      ],
+      "table": {
+        "headers": ["Spanish Adjective", "English", "Connector / Usage Example"],
+        "rows": [
+          ["*comprensivo / a*", "understanding", "*Me llevo bien con mis padres puesto que son comprensivos.*"],
+          ["*cariñoso / a*", "affectionate", "*Mi abuela es cariñosa y generosa.*"],
+          ["*amable / simpático / a*", "kind / nice", "*Me caen bien mis primas porque son muy amables.*"],
+          ["*gracioso / a*", "funny", "*Mi hermano mayor es gracioso.*"],
+          ["*estricto / a*", "strict", "*Me llevo bien con mi padre aunque es estricto.*"],
+          ["*grosero / a · irritante · antipático / a*", "rude · annoying · unfriendly", "*No me cae bien ya que es grosera e irritante.*"]
+        ]
+      }
+    },
+    {
+      "heading": "High-Scoring Connectors in Family Texts",
+      "bullets": [
+        "**Cause**: *porque* (because), *ya que* (since), *puesto que* (since), *debido a que* (due to the fact that).",
+        "**Contrast & addition**: *sin embargo* (however), *aunque* (although), *además* (furthermore), *especialmente* (especially).",
+        "**Comparison**: *más [adjetivo] que* (more ... than) and *menos [adjetivo] que* (less ... than) — e.g., *Mi madre es más cariñosa y comprensiva que mi padre.*"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Llevarse bien / mal con",
+      "definition": "Reflexive expression meaning 'to get along well / badly with' someone: *Me llevo bien con mi hermano mayor*."
+    },
+    {
+      "term": "Caer bien / mal",
+      "definition": "Verb-like-gustar expression meaning 'to like / dislike' a person's personality. Conjugates to match the person liked: *Me cae bien mi tía* (singular), *Me caen bien mis primos* (plural)."
+    },
+    {
+      "term": "Adjetivos posesivos",
+      "definition": "Words showing ownership before a noun: *mi / mis* (my), *tu / tus* (your), *su / sus* (his/her/their). Must match the **plurality of the noun possessed**, not the owner."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Possessive Agreement & Relationship Sentence Builder",
+      "caption": "How to combine possessive adjectives, family nouns, relationship verbs, and connectors without agreement errors.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 600 230\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"230\" rx=\"10\" fill=\"#faf8f5\"/><rect x=\"16\" y=\"14\" width=\"568\" height=\"36\" rx=\"6\" fill=\"#a64b3c\"/><text x=\"300\" y=\"37\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#ffffff\" text-anchor=\"middle\">La Familia: Sentence &amp; Agreement Formula</text><rect x=\"20\" y=\"66\" width=\"130\" height=\"64\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"85\" y=\"88\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#a64b3c\" text-anchor=\"middle\">1. Relationship</text><text x=\"85\" y=\"106\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\" text-anchor=\"middle\">Me llevo bien con</text><text x=\"85\" y=\"121\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\" text-anchor=\"middle\">Me cae(n) bien</text><path d=\"M154 98 L170 98\" stroke=\"#a64b3c\" stroke-width=\"2\"/><rect x=\"174\" y=\"66\" width=\"126\" height=\"64\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"237\" y=\"88\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#a64b3c\" text-anchor=\"middle\">2. Possessive + Noun</text><text x=\"237\" y=\"106\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\" text-anchor=\"middle\">mi madre (sg.)</text><text x=\"237\" y=\"121\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\" text-anchor=\"middle\">mis primos (pl.)</text><path d=\"M304 98 L320 98\" stroke=\"#a64b3c\" stroke-width=\"2\"/><rect x=\"324\" y=\"66\" width=\"116\" height=\"64\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"382\" y=\"88\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#a64b3c\" text-anchor=\"middle\">3. Connector</text><text x=\"382\" y=\"106\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\" text-anchor=\"middle\">ya que / puesto que</text><text x=\"382\" y=\"121\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\" text-anchor=\"middle\">debido a que</text><path d=\"M444 98 L460 98\" stroke=\"#a64b3c\" stroke-width=\"2\"/><rect x=\"464\" y=\"66\" width=\"116\" height=\"64\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d3ccc1\"/><text x=\"522\" y=\"88\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#a64b3c\" text-anchor=\"middle\">4. Ser + Agreement</text><text x=\"522\" y=\"106\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e1e1e\" text-anchor=\"middle\">es cariñosa</text><text x=\"522\" y=\"121\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#5c5853\" text-anchor=\"middle\">son amables</text><rect x=\"20\" y=\"148\" width=\"560\" height=\"64\" rx=\"6\" fill=\"#f3f0eb\" stroke=\"#d3ccc1\"/><text x=\"34\" y=\"170\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e1e1e\">Singular vs. Plural Trap (Caer bien):</text><text x=\"34\" y=\"190\" font-family=\"sans-serif\" font-size=\"11.5\" fill=\"#1e1e1e\">• Singular: Me cae bien mi prima (1 person) → es simpática.</text><text x=\"34\" y=\"205\" font-family=\"sans-serif\" font-size=\"11.5\" fill=\"#1e1e1e\">• Plural: Me caen bien mis tías (2+ people) → son generosas.</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Balanced Family Comparison (José)",
+      "meta": "Slides & Doc: La Familia Introducción",
+      "context": "*Me llevo bien con mi padre ya que me ayuda mucho aunque es estricto. Sin embargo, no me cae bien mi madre ya que me regaña mucho y es antipática.*",
+      "impact": "Shows how to balance positive and negative traits using **ya que**, **aunque**, and **sin embargo**."
+    },
+    {
+      "title": "Only Child & Extended Family (Cristina)",
+      "meta": "Slides & Doc: La Familia Introducción",
+      "context": "*No tengo hermanos, soy hija única. Sin embargo, tengo muchos primos que viven cerca de mi casa.*",
+      "impact": "Demonstrates negative *tener* (*no tengo hermanos*), *ser + hija única*, and *cerca de* (close to)."
+    }
+  ],
+  "examTips": [
+    "**Writing**: Match *mi* vs. *mis* to the noun (*mis tías*, *mi prima*), and remember *cae* (singular) vs. *caen* (plural).",
+    "**Reading**: In True/False with justification questions, look out for comparative flips (*más estricto que* vs. *menos tolerante que*).",
+    "**Speaking**: Always justify your opinion about each family member with *porque / ya que / puesto que* and an action verb like *me ayuda mucho* or *me apoya*.",
+    "**Listening**: Listen carefully for *mayor* (older) vs. *menor* (younger) and *hermano* vs. *hermanos* (siblings)."
+  ],
+  "pastPapers": [
+    {
+      "number": 1,
+      "difficulty": "Easy",
+      "skill": "Reading",
+      "source": "La Familia Introducción (Texto C)",
+      "marks": 4,
+      "commandTerm": "Find",
+      "stimulus": "*En mi familia solo hay tres personas, mis padres y yo. No tengo hermanos, soy hija única. Sin embargo, tengo muchos primos que viven cerca de mi casa. No me llevo bien con mi padre debido a que es muy estricto y siempre me regaña.*",
+      "prompt": "(a) Find the Spanish phrase for 'I don't have siblings'. [1 mark]\n(b) Find the Spanish phrase for 'I am an only child'. [1 mark]\n(c) Find the Spanish phrase for 'close to my house'. [1 mark]\n(d) Why does Cristina not get along with her father? [1 mark]",
+      "workedSolution": "(a) *No tengo hermanos*\n(b) *soy hija única*\n(c) *cerca de mi casa*\n(d) Because he is very strict and always scolds her (*es muy estricto y siempre me regaña*).",
+      "markscheme": [
+        "[1] *No tengo hermanos*",
+        "[1] *soy hija única*",
+        "[1] *cerca de mi casa*",
+        "[1] He is very strict and always scolds her."
+      ]
+    },
+    {
+      "number": 2,
+      "difficulty": "Medium",
+      "skill": "Writing",
+      "source": "La Familia Translation & Paragraph Task",
+      "marks": 6,
+      "commandTerm": "Translate",
+      "prompt": "Translate into accurate Spanish:\n\"There are four people in my family: my mother María, who is 38 years old, my father Ramón, and my younger sister Esmeralda. I get along well with my mother because she is affectionate and kind. I like my father because he helps me a lot, although he is strict.\"",
+      "workedSolution": "*Hay cuatro personas en mi familia: mi madre, que se llama María y tiene treinta y ocho años, mi padre Ramón y mi hermana menor Esmeralda. Me llevo bien con mi madre porque es cariñosa y amable. Me cae bien mi padre porque me ayuda mucho, aunque es estricto.*",
+      "markscheme": [
+        "[2] Family structure & age: *Hay cuatro personas en mi familia*, *tiene treinta y ocho años*, *mi hermana menor*.",
+        "[2] Relationship expressions: *Me llevo bien con mi madre* and *Me cae bien mi padre*.",
+        "[2] Adjectives & connectors: *cariñosa y amable* (feminine agreement), *me ayuda mucho*, *aunque es estricto*."
+      ]
+    },
+    {
+      "number": 3,
+      "difficulty": "Hard",
+      "skill": "Reading",
+      "source": "Práctica de Lectura — Mi Familia",
+      "marks": 6,
+      "commandTerm": "Justify",
+      "stimulus": "*Mi padre es alto y delgado, tiene el pelo negro y los ojos verdes. Mi madre es baja y tiene el pelo rizado. Mi padre es bastante estricto, pero mi madre es más cariñosa y comprensiva que él. Me llevo muy bien con mis hermanos, aunque a veces son un poco pesados.*",
+      "prompt": "Decide whether each statement is True (**V**) or False (**F**) and justify using exact words from the text:\n(a) La madre de Sofía es menos severa que el padre. [2 marks]\n(b) El padre de Sofía es más tolerante que la madre. [2 marks]\n(c) Los hermanos de Sofía son un poco pesados a veces. [2 marks]",
+      "workedSolution": "(a) **V** — *\"mi madre es más cariñosa y comprensiva que él\"* (implies the father is stricter/more severe).\n(b) **F** — *\"Mi padre es bastante estricto, pero mi madre es más cariñosa y comprensiva que él\"* (the father is less tolerant, not more).\n(c) **V** — *\"a veces son un poco pesados.\"*",
+      "markscheme": [
+        "[2] (a) **V** + exact quote showing mother is more affectionate/understanding than father.",
+        "[2] (b) **F** + exact quote showing father is quite strict while mother is more understanding.",
+        "[2] (c) **V** + exact quote *\"a veces son un poco pesados\"*."
+      ]
+    }
+  ]
+}

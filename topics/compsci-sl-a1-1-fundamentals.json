@@ -1,0 +1,201 @@
+{
+  "id": "compsci-sl-a1-1-fundamentals",
+  "subject": "compsci-sl",
+  "unitId": "compsci-sl-unit-a1-fundamentals",
+  "order": 1,
+  "syllabusCode": "A1.1",
+  "title": "Computer Hardware and Operation",
+  "sourceFile": "extracted/compsci-sl__a1__a-1-computer-fundamentals-a1-1.txt",
+  "summary": "Topic A1.1 examines the Von Neumann architecture that underpins modern computing systems: how the CPU's ALU, Control Unit, registers, and system buses coordinate the fetch–decode–execute cycle, how GPUs complement CPUs through massively parallel processing, how primary memory (RAM, ROM, L1/L2/L3 cache) and secondary storage (HDD, SSD, eMMC, optical, NAS) balance speed, volatility, and persistence, and how compression and cloud service models (SaaS, PaaS, IaaS) optimize storage, transmission, and infrastructure.",
+  "sections": [
+    {
+      "heading": "A1.1.1 Main CPU Components, Registers, and System Buses",
+      "bullets": [
+        "The **Central Processing Unit (CPU)** is the computational engine of a computer system. It follows strict, linear machine-code instructions at billions of operations per second and coordinates data movement across hardware components.",
+        "**Arithmetic Logic Unit (ALU)**: Performs arithmetic operations (addition, subtraction) and logical comparisons (`AND`, `OR`, `NOT`, equality/inequality checks).",
+        "**Control Unit (CU)**: Orchestrates the fetch–decode–execute cycle by parsing each instruction's **opcode**, decoding it, and generating control signals to activate the appropriate hardware units.",
+        "**Registers** are small-capacity, ultra-fast storage locations inside the CPU used to hold instructions, memory addresses, or intermediate data during execution.",
+        "**Multi-core processors** (dual-core, quad-core, hexa-core, octa-core) contain multiple independent processing units on one chip; however, speedup depends on whether software is written to parallelize tasks.",
+        "**Co-processors** (e.g., GPUs, audio processors, Digital Signal Processors) are specialized processors to which the CPU offloads specific tasks for parallel execution."
+      ],
+      "table": {
+        "headers": ["Component / Bus", "Full Name", "Primary Role & Directionality"],
+        "rows": [
+          ["PC", "Program Counter", "Holds the memory address of the next instruction to be fetched; increments after each fetch."],
+          ["MAR", "Memory Address Register", "Receives the address from the PC (or instruction) and places it onto the address bus for reading/writing."],
+          ["MDR", "Memory Data Register", "Holds the data or instruction just fetched from memory, or data waiting to be written to memory."],
+          ["IR", "Instruction Register", "Holds the current instruction being decoded and executed by the Control Unit."],
+          ["AC", "Accumulator", "Stores intermediate arithmetic and logic results produced by the ALU."],
+          ["Address Bus", "System Address Bus", "Unidirectional (CPU to memory); width determines maximum addressable memory ($2^n$ locations, e.g., 32-bit = $2^{32}$)."],
+          ["Data Bus", "System Data Bus", "Bidirectional; carries actual data/instructions between CPU, RAM, and peripherals (e.g., 32-bit or 64-bit wide)."],
+          ["Control Bus", "System Control Bus", "Bidirectional; transmits read/write commands, clock signals for synchronization, interrupt requests (IRQ), and status signals."]
+        ]
+      }
+    },
+    {
+      "heading": "A1.1.2 & A1.1.3 Role of a GPU and CPU vs. GPU Architecture",
+      "bullets": [
+        "A **Graphics Processing Unit (GPU)** is a specialized electronic circuit originally designed to accelerate 2D/3D image, video, and animation rendering using shaders, textures, and rapid mathematical calculations.",
+        "Modern CPUs typically have 8–24 powerful cores optimized for **sequential logic** (branch prediction, out-of-order execution), whereas modern GPUs contain thousands of smaller, simpler cores (often >16,000) optimized for **parallel math** on massive datasets.",
+        "GPUs excel at **matrix and vector multiplications**, making them essential for AI/machine learning training, scientific simulations, 4K+ video encoding/decoding, and proof-of-work cryptocurrency mining (computing cryptographic nonces).",
+        "In video games, the **CPU** processes player input, physics, AI behavior, and game state, then sends scene data to the **GPU**, which renders vertices, pixels, textures, lighting, and shadows into frames."
+      ],
+      "table": {
+        "headers": ["Aspect", "CPU (Central Processing Unit)", "GPU (Graphics Processing Unit)"],
+        "rows": [
+          ["Design Philosophy", "General-purpose; optimized for low-latency sequential tasks, OS management, and varied workloads.", "Specialized; optimized for high-throughput parallel processing of large, uniform datasets."],
+          ["Core Architecture", "Few powerful cores (8–24) with branch prediction and out-of-order execution.", "Thousands of smaller, simpler cores executing identical operations simultaneously."],
+          ["Memory Access", "Small, ultra-fast L1/L2/L3 caches for repeated access to small data.", "High-bandwidth VRAM (Video RAM) for moving large blocks of pixel/tensor data at once."],
+          ["Power Efficiency", "More power-efficient for varied tasks and rapid context switching.", "Higher power draw under sustained parallel rendering or AI compute workloads."]
+        ]
+      }
+    },
+    {
+      "heading": "A1.1.4 Primary Memory Hierarchy (RAM, ROM, and Cache)",
+      "bullets": [
+        "**RAM (Random Access Memory)**: Volatile primary memory that holds running programs and active data for fast CPU access; contents are lost when power is turned off.",
+        "**ROM (Read-Only Memory)**: Non-volatile primary memory that stores permanent startup instructions such as the **BIOS** (Basic Input/Output System) on the motherboard. At boot, the BIOS initializes hardware and loads the OS from secondary storage into RAM.",
+        "**Cache Memory**: Small, high-speed SRAM buffer between the CPU and slower RAM, storing frequently accessed instructions and data.",
+        "**Cache Hit vs. Cache Miss**: A **cache hit** occurs when requested data is found in cache (fast); a **cache miss** forces retrieval from slower RAM or secondary storage.",
+        "CPU retrieval order: **Registers → L1 Cache → L2 Cache → L3 Cache → RAM → Secondary Storage**."
+      ],
+      "table": {
+        "headers": ["Memory Level", "Location", "Typical Capacity", "Speed & Purpose"],
+        "rows": [
+          ["L1 Cache", "Directly on each CPU core", "32 KB – 128 KB", "Fastest cache; split into L1i (instructions) and L1d (data)."],
+          ["L2 Cache", "On-core or adjacent to core", "256 KB – 2 MB", "Slower than L1, faster than L3; buffers data between L1 and L3."],
+          ["L3 Cache", "Shared across all CPU cores", "2 MB – 64 MB", "Largest and slowest cache, but still much faster than main RAM; aids inter-core data sharing."],
+          ["RAM", "Motherboard DIMM slots", "8 GB – 128+ GB", "Volatile main memory for active OS, applications, and working datasets."],
+          ["ROM", "Motherboard firmware chip", "Few MB", "Non-volatile; stores BIOS/UEFI firmware for hardware POST and OS bootstrapping."]
+        ]
+      }
+    },
+    {
+      "heading": "A1.1.5 & A1.1.6 The Fetch–Decode–Execute Cycle and Pipelining",
+      "bullets": [
+        "The **Fetch–Decode–Execute (FDE) cycle** (instruction cycle) is the continuous three-stage loop by which a CPU runs programs:",
+        "**1. Fetch**: The PC copies the next instruction's address to the MAR; the address travels over the address bus to RAM; the Control Unit sends a read signal via the control bus; the instruction returns via the data bus into the MDR and is copied to the IR; the PC increments.",
+        "**2. Decode**: The Control Unit examines the opcode in the IR, identifies the operation and operands, and prepares internal control signals.",
+        "**3. Execute**: The ALU performs the calculation or logic operation (using registers/AC), or data is read/written/branched as required.",
+        "**Pipelining** (HL extension in syllabus, covered in slides): Overlaps stages of multiple instructions (like a car wash where Car B enters wash as Car A moves to rinse). Instead of $n \\times k$ cycles, $k$ stages finish an instruction every cycle once full, dramatically raising throughput. In multi-core CPUs, each core has its own pipeline and coordinates via shared L3 cache and RAM."
+      ],
+      "codeBlocks": [
+        {
+          "label": "Register-Transfer Trace of a Fetch–Decode–Execute Cycle",
+          "language": "text",
+          "code": "1. FETCH:   MAR <- PC\n            MDR <- Memory[MAR]       // via Data Bus after Control Bus READ\n            IR  <- MDR\n            PC  <- PC + 1\n2. DECODE:  CU decodes opcode & operand address in IR\n3. EXECUTE: (e.g., ADD 50) MAR <- operand(50); MDR <- Memory[MAR]; AC <- AC + MDR"
+        }
+      ]
+    },
+    {
+      "heading": "A1.1.7 Internal and External Secondary Memory Storage",
+      "bullets": [
+        "**Secondary Storage** (persistent/auxiliary storage) is **non-volatile**, retaining files and the OS when powered off.",
+        "**Internal HDD (Hard Disk Drive)**: Uses rigid magnetic platters spinning on a spindle and a moving read/write head. High capacity and low cost per GB, but slower due to mechanical seek/rotational latency.",
+        "**Internal SSD (Solid-State Drive)**: Uses **NAND flash memory** (floating-gate transistors storing electrical charges) with no moving parts. Much faster access times, lower latency, and lower power consumption than HDDs, though charges can degrade over very long unpowered periods.",
+        "**eMMC (Embedded MultiMediaCard)**: Integrates flash memory and controller onto the motherboard in budget laptops/tablets; cheaper and lower capacity/IOPS than NVMe SSDs.",
+        "**External Storage**: External HDDs/SSDs (backup and portability), **Optical Discs** (CD/DVD/Blu-ray using **pits and lands**; R discs burn dye permanently, RW discs switch crystalline/amorphous states), **USB Flash Drives & Memory Cards** (NAND flash), and **NAS (Network Attached Storage)** (centralized router-connected HDD/SSD arrays for shared network backups and media)."
+      ]
+    },
+    {
+      "heading": "A1.1.8 Data Compression (Lossless vs. Lossy)",
+      "bullets": [
+        "**Compression** reduces file size to lower storage costs and decrease network bandwidth/transmission time.",
+        "**Lossless Compression**: Eliminates redundant patterns without discarding any original data, allowing exact bit-for-bit reconstruction. Essential for text, source code, executables, and medical/legal archives. Example: **Run-Length Encoding (RLE)** stores repeated sequences as count + value (e.g., `AAAAAAABBBBBCCCCCCCCCDDDDDDDDDD` → `7A5B9C10D`).",
+        "**Lossy Compression**: Permanently discards less perceptible details (e.g., high-frequency audio or subtle color variations) to achieve much higher compression ratios. Ideal for streaming audio, video, and photographs.",
+        "**Downsampling** reduces resolution or sample rate (e.g., averaging a $2\\times 2$ block of black/white pixels into grey); **Transform Encoding** (e.g., JPEG/MP3) converts spatial/time data into frequency components and discards least noticeable frequencies."
+      ],
+      "codeBlocks": [
+        {
+          "label": "Run-Length Encoding (RLE) Lossless Compression in Python",
+          "language": "python",
+          "code": "def rle_encode(data: str) -> str:\n    if not data:\n        return \"\"\n    encoded = []\n    count = 1\n    for i in range(1, len(data)):\n        if data[i] == data[i - 1]:\n            count += 1\n        else:\n            encoded.append(f\"{count}{data[i - 1]}\")\n            count = 1\n    encoded.append(f\"{count}{data[-1]}\")\n    return \"\".join(encoded)\n\nprint(rle_encode(\"AAAAAABBBCC\"))  # Output: 6A3B2C"
+        }
+      ]
+    },
+    {
+      "heading": "A1.1.9 Cloud Computing Service Models (SaaS, PaaS, IaaS)",
+      "bullets": [
+        "**Cloud Computing** delivers on-demand computing resources (servers, storage, databases, software) over the internet from global data centers, allowing organizations to pay only for capacity used.",
+        "**SaaS (Software as a Service)**: Ready-to-use applications hosted by a third party and accessed via browser/app. Zero local installation or server maintenance, though users lose control over forced updates and vendor lock-in (e.g., Google Docs, Salesforce, Canva, Zoom, Microsoft 365).",
+        "**PaaS (Platform as a Service)**: Provides OS, runtime, database, and developer tools so programmers can focus solely on writing and deploying application code without managing servers (e.g., Heroku, Google App Engine, Firebase, Azure App Service).",
+        "**IaaS (Infrastructure as a Service)**: Provides virtualized hardware (VMs, storage, networking); IT teams manage the OS, runtime, and apps with maximum customization and control (e.g., AWS EC2, Azure VMs, Google Compute Engine)."
+      ],
+      "table": {
+        "headers": ["Model", "Provider Manages", "Customer Manages", "Best For & Examples"],
+        "rows": [
+          ["SaaS", "Everything (hardware, OS, runtime, app, data hosting)", "Only user settings & content", "End users needing ready-made tools (Google Docs, Canva, Zoom, Moodle)."],
+          ["PaaS", "Hardware, VMs, OS, middleware, runtime, DB setup", "Application code & data", "Developers building/deploying apps rapidly (Heroku, Firebase, App Engine)."],
+          ["IaaS", "Physical servers, virtualization, storage, networking", "OS, runtime, middleware, apps, data", "IT teams needing full environment control (AWS EC2, Azure VMs, GCP Compute)."]
+        ]
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Arithmetic Logic Unit (ALU)",
+      "definition": "The CPU component that performs arithmetic calculations (addition, subtraction) and logical operations (AND, OR, NOT, comparisons)."
+    },
+    {
+      "term": "Control Unit (CU)",
+      "definition": "The CPU component that orchestrates the fetch–decode–execute cycle by decoding instruction opcodes and issuing control signals to hardware."
+    },
+    {
+      "term": "Register",
+      "definition": "A small-capacity, ultra-fast memory location inside the CPU holding the current instruction (IR), next address (PC), memory address (MAR), fetched data (MDR), or ALU result (AC)."
+    },
+    {
+      "term": "Addressable Memory Capacity",
+      "definition": "The maximum number of unique memory locations a CPU can reference, determined by the bit width $w$ of the address bus.",
+      "formula": "$$\\text{Addressable Locations} = 2^w$$"
+    },
+    {
+      "term": "Cache Hit / Cache Miss",
+      "definition": "A cache hit occurs when requested data is found in high-speed CPU cache; a cache miss occurs when it is absent, forcing retrieval from slower RAM or secondary storage."
+    },
+    {
+      "term": "Lossless vs. Lossy Compression",
+      "definition": "Lossless compression removes redundancy so the original file can be reconstructed identically; lossy compression permanently discards less perceptible data to achieve smaller file sizes."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Von Neumann CPU Architecture & System Buses",
+      "caption": "Internal registers (PC, MAR, MDR, IR, AC), ALU, Control Unit, and the three system buses connecting CPU to Primary Memory (RAM).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#f8fafc\" rx=\"8\"/><rect x=\"20\" y=\"20\" width=\"300\" height=\"280\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2\" rx=\"8\"/><text x=\"170\" y=\"42\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">CPU (Central Processing Unit)</text><rect x=\"35\" y=\"56\" width=\"125\" height=\"52\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" rx=\"5\"/><text x=\"97\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Control Unit (CU)</text><text x=\"97\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#334155\">Decodes opcode &amp; signals</text><rect x=\"180\" y=\"56\" width=\"125\" height=\"52\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" rx=\"5\"/><text x=\"242\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">ALU</text><text x=\"242\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#334155\">Arithmetic &amp; Logic</text><rect x=\"35\" y=\"124\" width=\"82\" height=\"42\" fill=\"#ffffff\" stroke=\"#64748b\" rx=\"4\"/><text x=\"76\" y=\"143\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">PC</text><text x=\"76\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Next Addr</text><rect x=\"129\" y=\"124\" width=\"82\" height=\"42\" fill=\"#ffffff\" stroke=\"#64748b\" rx=\"4\"/><text x=\"170\" y=\"143\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">IR</text><text x=\"170\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Current Instr</text><rect x=\"223\" y=\"124\" width=\"82\" height=\"42\" fill=\"#ffffff\" stroke=\"#64748b\" rx=\"4\"/><text x=\"264\" y=\"143\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">AC</text><text x=\"264\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">ALU Result</text><rect x=\"55\" y=\"190\" width=\"105\" height=\"44\" fill=\"#fef3c7\" stroke=\"#d97706\" rx=\"4\"/><text x=\"107\" y=\"210\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">MAR</text><text x=\"107\" y=\"225\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Memory Address</text><rect x=\"180\" y=\"190\" width=\"105\" height=\"44\" fill=\"#fef3c7\" stroke=\"#d97706\" rx=\"4\"/><text x=\"232\" y=\"210\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">MDR</text><text x=\"232\" y=\"225\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"8.5\" fill=\"#475569\">Memory Data</text><rect x=\"420\" y=\"56\" width=\"120\" height=\"210\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"2\" rx=\"8\"/><text x=\"480\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Primary</text><text x=\"480\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Memory</text><text x=\"480\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#047857\">(RAM &amp; Cache)</text><rect x=\"436\" y=\"135\" width=\"88\" height=\"24\" fill=\"#d1fae5\" stroke=\"#10b981\" rx=\"3\"/><text x=\"480\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">Addr 00: LOAD 5</text><rect x=\"436\" y=\"165\" width=\"88\" height=\"24\" fill=\"#d1fae5\" stroke=\"#10b981\" rx=\"3\"/><text x=\"480\" y=\"181\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">Addr 01: ADD 6</text><rect x=\"436\" y=\"195\" width=\"88\" height=\"24\" fill=\"#d1fae5\" stroke=\"#10b981\" rx=\"3\"/><text x=\"480\" y=\"211\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" fill=\"#0f172a\">Addr 02: HLT</text><line x1=\"320\" y1=\"90\" x2=\"420\" y2=\"90\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><polygon points=\"420,90 412,85 412,95\" fill=\"#dc2626\"/><polygon points=\"320,90 328,85 328,95\" fill=\"#dc2626\"/><text x=\"370\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#dc2626\">Control Bus</text><line x1=\"320\" y1=\"160\" x2=\"420\" y2=\"160\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><polygon points=\"420,160 412,155 412,165\" fill=\"#2563eb\"/><polygon points=\"320,160 328,155 328,165\" fill=\"#2563eb\"/><text x=\"370\" y=\"152\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#2563eb\">Data Bus</text><line x1=\"320\" y1=\"230\" x2=\"415\" y2=\"230\" stroke=\"#d97706\" stroke-width=\"2.5\"/><polygon points=\"420,230 410,225 410,235\" fill=\"#d97706\"/><text x=\"370\" y=\"222\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#b45309\">Address Bus</text><text x=\"170\" y=\"282\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">Fetch–Decode–Execute Loop: PC → MAR → MDR → IR → CU/ALU</text></svg>"
+    },
+    {
+      "title": "Cloud Computing Service Responsibility Stack",
+      "caption": "Comparison of provider-managed vs. customer-managed layers across On-Premises, IaaS, PaaS, and SaaS.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#f8fafc\" rx=\"8\"/><text x=\"280\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Cloud Service Models: Control vs. Abstraction</text><rect x=\"30\" y=\"50\" width=\"110\" height=\"26\" fill=\"#e2e8f0\" rx=\"4\"/><text x=\"85\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Layer</text><rect x=\"155\" y=\"50\" width=\"120\" height=\"26\" fill=\"#dbeafe\" rx=\"4\"/><text x=\"215\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e40af\">IaaS (AWS EC2)</text><rect x=\"290\" y=\"50\" width=\"120\" height=\"26\" fill=\"#fef3c7\" rx=\"4\"/><text x=\"350\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400e\">PaaS (Heroku)</text><rect x=\"425\" y=\"50\" width=\"115\" height=\"26\" fill=\"#dcfce7\" rx=\"4\"/><text x=\"482\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#166534\">SaaS (Docs)</text><text x=\"85\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Applications &amp; Data</text><text x=\"85\" y=\"144\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Runtime &amp; Middleware</text><text x=\"85\" y=\"184\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Operating System</text><text x=\"85\" y=\"224\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Servers &amp; Storage</text><text x=\"85\" y=\"264\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"#0f172a\">Networking</text><rect x=\"155\" y=\"84\" width=\"120\" height=\"32\" fill=\"#bfdbfe\" stroke=\"#2563eb\" rx=\"4\"/><text x=\"215\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">You Manage</text><rect x=\"155\" y=\"124\" width=\"120\" height=\"32\" fill=\"#bfdbfe\" stroke=\"#2563eb\" rx=\"4\"/><text x=\"215\" y=\"144\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">You Manage</text><rect x=\"155\" y=\"164\" width=\"120\" height=\"32\" fill=\"#bfdbfe\" stroke=\"#2563eb\" rx=\"4\"/><text x=\"215\" y=\"184\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">You Manage</text><rect x=\"155\" y=\"204\" width=\"120\" height=\"72\" fill=\"#cbd5e1\" stroke=\"#64748b\" rx=\"4\"/><text x=\"215\" y=\"244\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\">Provider</text><rect x=\"290\" y=\"84\" width=\"120\" height=\"32\" fill=\"#fde68a\" stroke=\"#d97706\" rx=\"4\"/><text x=\"350\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\">You Manage</text><rect x=\"290\" y=\"124\" width=\"120\" height=\"152\" fill=\"#cbd5e1\" stroke=\"#64748b\" rx=\"4\"/><text x=\"350\" y=\"204\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\">Provider</text><rect x=\"425\" y=\"84\" width=\"115\" height=\"192\" fill=\"#cbd5e1\" stroke=\"#64748b\" rx=\"4\"/><text x=\"482\" y=\"184\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f172a\">Provider</text><text x=\"280\" y=\"302\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" fill=\"#475569\">Moving left → right increases abstraction and reduces infrastructure maintenance.</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "BAE Systems RAD750 Radiation-Hardened Spacecraft CPU",
+      "meta": "Space Hardware | 2001–Present (>$200,000 per unit)",
+      "context": "Unlike commercial workstation processors such as the AMD Threadripper PRO 9995WX (~$13,000) or server Intel Xeon 6980P (~$17,800), spacecraft like NASA's Mars rovers require processors that survive extreme cosmic radiation.",
+      "impact": "Illustrates how CPU design prioritizes reliability and deterministic sequential execution over raw core count in mission-critical environments."
+    },
+    {
+      "title": "GPU Shift from 3D Rendering to AI and Crypto Mining",
+      "meta": "Hardware Evolution | 2010–2021",
+      "context": "Starting around 2010, cryptocurrency miners and AI researchers discovered that GPUs' thousands of parallel cores vastly outperformed CPUs at proof-of-work nonce hashing and neural-network matrix multiplications.",
+      "impact": "Triggered massive GPU demand and global shortages (2017–2021) and cemented GPUs as essential co-processors for modern machine learning."
+    },
+    {
+      "title": "FitTrack Application Deployment via PaaS (Heroku / App Engine)",
+      "meta": "Cloud Architecture Case | Modern Web/Mobile Dev",
+      "context": "A student developer building a fitness app lacks server administration experience and chooses PaaS instead of IaaS.",
+      "impact": "By abstracting OS patching, database setup, and network configuration, PaaS lets developers focus purely on application code while retaining scalability."
+    }
+  ],
+  "examTips": [
+    "When describing the Fetch–Decode–Execute cycle, always name the exact registers in sequence: **PC → MAR → MDR → IR → CU/ALU**, and explicitly mention the **address bus**, **control bus (read signal)**, and **data bus**.",
+    "Distinguish **address bus** (unidirectional, determines max addressable memory $2^w$) from **data bus** (bidirectional, carries data/instructions) and **control bus** (bidirectional, carries read/write, clock, and interrupt signals).",
+    "For **RAM vs. ROM**, always link RAM to **volatile** storage of active programs/data and ROM to **non-volatile** storage of the **BIOS/bootloader**.",
+    "In **compression** questions, justify **lossless** (e.g., RLE) when exact data integrity is mandatory (text, code, medical records) and **lossy** (downsampling, transform encoding) when small file size matters more than imperceptible detail loss (streaming media)."
+  ]
+}

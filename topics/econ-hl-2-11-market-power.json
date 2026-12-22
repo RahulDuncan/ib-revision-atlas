@@ -1,0 +1,133 @@
+{
+  "id": "econ-hl-2-11-market-power",
+  "subject": "econ-hl",
+  "unitId": "econ-hl-unit-2-micro",
+  "order": 5,
+  "syllabusCode": "2.11–2.12",
+  "title": "Market Power: Costs, Revenues & Market Structures (HL)",
+  "sourceFile": "extracted/econ-hl__micro__market-power-2-11-2-12.txt",
+  "summary": "Market power (HL only) examines how production, costs, revenues, and profit-maximizing behavior ($MC = MR$) operate across four market structures: perfect competition, monopolistic competition, oligopoly, and monopoly. In the short run, diminishing marginal returns shape U-shaped $AVC$, $ATC$, and $MC$ curves; in the long run, economies and diseconomies of scale shape $LRAC$. While perfect competition achieves both productive ($MC = AC$) and allocative ($P = MC$) efficiency in the long run, imperfect competition generates market failure through deadweight welfare loss and higher prices, prompting antitrust, regulatory, or nationalization policies.",
+  "sections": [
+    {
+      "heading": "1. Production, Costs, Revenues & Profit Maximization (HL)",
+      "bullets": [
+        "**Short Run vs. Long Run**: In the **short run**, at least one factor of production (typically capital/land) is fixed; in the **long run**, all factors are variable (no fixed costs).",
+        "**Law of Diminishing Marginal Returns**: As successive units of a variable factor (labor) are added to a fixed factor (machines), **marginal product ($MP = \\Delta TP / \\Delta V$)** and **average product ($AP = TP / V$)** eventually fall.",
+        "**Economic Cost vs. Accounting Cost**: **Economic cost** $= \\text{Explicit costs}$ (direct monetary outlays) $+ \\text{Implicit costs}$ (opportunity cost of self-owned resources, e.g., foregone rent or salary). Earning **normal profit** ($TR = TC$) means zero economic profit, just covering all opportunity costs; **abnormal profit** means $TR > TC$; **losses** mean $TR < TC$.",
+        "**Short-Run Cost Curves**: $TC = TFC + TVC$; $ATC = AFC + AVC$; $MC = \\Delta TC / \\Delta q$. Because of diminishing returns, $MC$, $AVC$, and $ATC$ are U-shaped, and **$MC$ always intersects $AVC$ and $ATC$ at their minimum points**.",
+        "**Long-Run Average Cost ($LRAC$)**: **Economies of scale** (specialization, division of labor, bulk buying, financial, transport, large machinery, promotional economies) cause $LRAC$ to fall (**increasing returns to scale**). **Diseconomies of scale** (coordination/communication failure, worker alienation, bureaucracy) cause $LRAC$ to rise (**decreasing returns to scale**).",
+        "**Revenue & Profit-Maximization Rule**: $TR = P \\times q$, $AR = TR / q = P$, $MR = \\Delta TR / \\Delta q$. For a price-taking firm, $P = D = AR = MR$ (horizontal). For a price-making firm, $D = AR$ slopes downward and $MR$ lies below $AR$ with twice the slope. All profit-maximizing firms produce where **$MC = MR$** (with $MC$ cutting $MR$ from below)."
+      ]
+    },
+    {
+      "heading": "2. Perfect Competition vs. Monopolistic Competition (HL)",
+      "bullets": [
+        "**Perfect Competition**: Many small firms, homogeneous goods, no barriers to entry/exit, perfect knowledge, and price-taking behavior ($D = AR = MR$). In the **short run**, firms can earn abnormal profits ($P > AC$) or incur losses ($P < AC$). In the **long run**, free entry (if profitable) shifts industry supply right, lowering $P$ until **normal profit** ($P = AC$) is restored; free exit (if losses) shifts $S$ left until $P = AC$. Long-run equilibrium achieves **both productive efficiency ($MC = AC$)** and **allocative efficiency ($P = MC$)**.",
+        "**Monopolistic Competition**: Many firms, low barriers to entry/exit, and **product differentiation** (branding, quality, location), giving each firm slight market power and a downward-sloping, relatively **elastic** demand curve ($D = AR$).",
+        "**Monopolistic Competition Long Run**: Short-run abnormal profits attract new entrants, shifting each incumbent's $D$ curve left until $AC$ is **tangent** to $AR$ at the $MC = MR$ output (normal profit). Firms are **neither productively efficient** ($Q < Q_{\\text{min } AC}$, leaving excess capacity) **nor allocatively efficient** ($P > MC$), though consumers gain **product variety**."
+      ],
+      "table": {
+        "headers": ["Feature", "Perfect Competition", "Monopolistic Competition", "Oligopoly", "Monopoly"],
+        "rows": [
+          ["**Number of Firms**", "Very many small firms", "Many small/medium firms", "Few dominant firms (high $CR_x$)", "One firm (firm = industry)"],
+          ["**Product Type**", "Homogeneous", "Differentiated (branding)", "Homogeneous or differentiated", "Unique (no close substitutes)"],
+          ["**Barriers to Entry**", "None", "Low", "High (EoS, branding, R&D)", "Very high / insurmountable"],
+          ["**Long-Run Profit**", "Normal profit only", "Normal profit only", "Abnormal profit possible", "Abnormal profit possible"],
+          ["**Efficiency**", "Productively & allocatively efficient", "Neither (offset by variety)", "Neither (unless regulated)", "Neither (unless large EoS / natural)"]
+        ]
+      }
+    },
+    {
+      "heading": "3. Monopoly & Natural Monopoly (HL)",
+      "bullets": [
+        "**Barriers to Entry**: (1) **Economies of scale**; (2) **Natural monopoly** (extremely high fixed infrastructure costs mean one firm can supply the entire market at lower $AC$ than two or more firms, e.g., water pipes, electricity grids); (3) **Legal barriers** (patents, copyrights, state franchises); (4) **Brand loyalty**; (5) **Anti-competitive behavior** (predatory pricing, exclusive contracts).",
+        "**Equilibrium & Welfare Loss**: Producing where $MC = MR$, the monopolist restricts output to $Q_m$ and charges $P_m > MC$, earning persistent **long-run abnormal profit** $(P_m - AC) \\times Q_m$ and creating a **deadweight loss** triangle due to allocative inefficiency ($P_m > MC$) and productive inefficiency ($Q_m$ not at minimum $AC$).",
+        "**Evaluation**: Monopolies may deliver **lower prices and higher output** than perfect competition if massive **economies of scale** push $MC_{\\text{monopoly}}$ far below $MC_{\\text{PC}}$, and abnormal profits can fund **dynamic efficiency** (R&D and innovation, e.g., pharmaceuticals)."
+      ]
+    },
+    {
+      "heading": "4. Oligopoly, Game Theory & Government Intervention (HL)",
+      "bullets": [
+        "**Concentration Ratios ($CR_x$)**: Measure the combined market share of the largest $x$ firms (e.g., $CR_4 = 90\\%$ in US malt beverages indicates oligopoly; $CR_4 = 19\\%$ in frozen seafood indicates monopolistic competition).",
+        "**Interdependence & Non-Price Competition**: Because few firms dominate, each firm's pricing affects rivals. Firms tend toward **price rigidity** and compete via **non-price competition** (advertising, branding, loyalty programs, packaging).",
+        "**Collusive Oligopoly**: Firms coordinate output/prices via **formal collusion (cartels**, e.g., OPEC) or **tacit collusion** (price leadership), effectively behaving like a **monopoly** to earn joint abnormal profits.",
+        "**Non-Collusive Oligopoly & Game Theory**: Modeled by the **Prisoner's Dilemma**, where two rival firms each have a dominant strategy to undercut price (or increase advertising) to avoid being exploited, resulting in a **Nash equilibrium** with lower joint profits than collusion.",
+        "**Government Intervention Against Market Power**: (1) **Merger control** (blocking anti-competitive takeovers); (2) **Trust-busting** (breaking up monopolies); (3) **Antitrust legislation** (banning cartels/price-fixing, e.g., Sherman Antitrust Act); (4) **Independent regulators** (setting price caps, fines, and quality standards, e.g., UK Ofgem); (5) **Nationalization** (state ownership of natural monopolies)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Law of Diminishing Marginal Returns (HL)",
+      "definition": "In the short run, as increasing units of a variable factor are added to a fixed factor, the marginal product of the variable factor eventually decreases."
+    },
+    {
+      "term": "Normal vs. Abnormal Profit (HL)",
+      "definition": "Normal profit occurs when total revenue equals total economic cost (explicit + implicit costs), yielding zero economic profit. Abnormal (supernormal) profit occurs when TR > TC.",
+      "formula": "\\pi_{\\text{economic}} = TR - (\\text{Explicit Costs} + \\text{Implicit Costs})"
+    },
+    {
+      "term": "Productive Efficiency (HL)",
+      "definition": "Producing at the lowest possible average total cost per unit of output.",
+      "formula": "MC = AC_{\\text{min}}"
+    },
+    {
+      "term": "Allocative Efficiency (HL)",
+      "definition": "Producing the socially optimal mix of output where price (marginal social benefit) equals marginal cost.",
+      "formula": "P = AR = MC"
+    },
+    {
+      "term": "Natural Monopoly (HL)",
+      "definition": "An industry where economies of scale are so large relative to market demand that a single firm can supply the entire market at a lower average cost than two or more competing firms."
+    },
+    {
+      "term": "Concentration Ratio (CRx) (HL)",
+      "definition": "The percentage of total industry sales or output accounted for by the x largest firms in the market."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "HL: Perfect Competition Long-Run Equilibrium (Industry & Firm)",
+      "caption": "Free entry and exit force price to P*, where the firm produces at MC = MR = AR = ACmin, achieving normal profit alongside both productive and allocative efficiency.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"135\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Industry (Market)</text><line x1=\"45\" y1=\"45\" x2=\"45\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"45\" y1=\"275\" x2=\"245\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"25\" y=\"160\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 25,160)\" text-anchor=\"middle\">Price ($)</text><text x=\"145\" y=\"298\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Quantity (Q)</text><line x1=\"65\" y1=\"75\" x2=\"225\" y2=\"245\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"65\" y1=\"245\" x2=\"225\" y2=\"75\" stroke=\"#16a34a\" stroke-width=\"2.2\"/><line x1=\"45\" y1=\"160\" x2=\"245\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"145\" y1=\"160\" x2=\"145\" y2=\"275\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><text x=\"24\" y=\"164\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">P*</text><text x=\"145\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">Q*</text><text x=\"228\" y=\"248\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#2563eb\">D</text><text x=\"228\" y=\"78\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#16a34a\">S</text><line x1=\"268\" y1=\"35\" x2=\"268\" y2=\"305\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"415\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">Representative Firm (Long Run)</text><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"300\" y1=\"275\" x2=\"535\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"282\" y=\"160\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 282,160)\" text-anchor=\"middle\">Price / Cost ($)</text><text x=\"418\" y=\"298\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Output (q)</text><line x1=\"300\" y1=\"160\" x2=\"505\" y2=\"160\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><path d=\"M 335 75 Q 415 245 495 75\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.3\"/><path d=\"M 355 235 Q 405 180 465 65\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.3\"/><circle cx=\"415\" cy=\"160\" r=\"4.5\" fill=\"#0f172a\"/><line x1=\"415\" y1=\"160\" x2=\"415\" y2=\"275\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><text x=\"283\" y=\"164\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">P*</text><text x=\"415\" y=\"290\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">q*</text><text x=\"508\" y=\"164\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#2563eb\">D=AR=MR</text><text x=\"497\" y=\"78\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#7c3aed\">AC</text><text x=\"467\" y=\"63\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#dc2626\">MC</text><text x=\"415\" y=\"313\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#166534\">MC = AC = AR (Normal Profit &amp; Full Efficiency)</text></svg>"
+    },
+    {
+      "title": "HL: Monopoly / Collusive Oligopoly Profit Maximization & DWL",
+      "caption": "Producing where MC = MR yields output Qm and price Pm, generating abnormal profit (Pm - C) × Qm and deadweight welfare loss (shaded triangle) relative to P = MC.",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Monopoly: Abnormal Profit &amp; Deadweight Loss (HL)</text><rect x=\"80\" y=\"108\" width=\"160\" height=\"44\" fill=\"#bbf7d0\" opacity=\"0.8\"/><polygon points=\"240,108 240,192 292,135\" fill=\"#fca5a5\" opacity=\"0.85\"/><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"280\" x2=\"500\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"80,40 76,50 84,50\" fill=\"#0f172a\"/><polygon points=\"506,280 496,276 496,284\" fill=\"#0f172a\"/><text x=\"68\" y=\"294\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"35\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,160)\" text-anchor=\"middle\">Price / Cost ($)</text><text x=\"290\" y=\"306\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Quantity</text><line x1=\"110\" y1=\"55\" x2=\"440\" y2=\"230\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"110\" y1=\"55\" x2=\"320\" y2=\"280\" stroke=\"#0d9488\" stroke-width=\"2.2\"/><path d=\"M 150 230 Q 240 192 350 75\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><path d=\"M 150 110 Q 250 190 370 115\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.3\"/><line x1=\"240\" y1=\"108\" x2=\"240\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"80\" y1=\"108\" x2=\"240\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"80\" y1=\"152\" x2=\"240\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"292\" y1=\"135\" x2=\"292\" y2=\"280\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><circle cx=\"240\" cy=\"192\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"240\" cy=\"108\" r=\"4\" fill=\"#0f172a\"/><text x=\"50\" y=\"112\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Pm</text><text x=\"52\" y=\"156\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#7c3aed\">C</text><text x=\"240\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">Qm</text><text x=\"292\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">Q*</text><text x=\"160\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#14532d\">Abnormal Profit</text><text x=\"260\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#991b1b\">DWL</text><text x=\"445\" y=\"234\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#2563eb\">D = AR</text><text x=\"325\" y=\"275\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0d9488\">MR</text><text x=\"355\" y=\"75\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#dc2626\">MC</text><text x=\"375\" y=\"115\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#7c3aed\">AC</text></svg>"
+    },
+    {
+      "title": "HL: Monopolistic Competition Long-Run Normal Profit",
+      "caption": "In the long run, entry shifts demand left until AC is tangent to D = AR at output qmc (where MC = MR). The firm earns normal profit but has excess capacity (qmc < q_minAC).",
+      "type": "svg",
+      "content": "<svg viewBox=\"0 0 560 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"560\" height=\"320\" fill=\"#ffffff\"/><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Monopolistic Competition: Long-Run Equilibrium (HL)</text><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"280\" x2=\"500\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"2\"/><polygon points=\"80,40 76,50 84,50\" fill=\"#0f172a\"/><polygon points=\"506,280 496,276 496,284\" fill=\"#0f172a\"/><text x=\"68\" y=\"294\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"35\" y=\"160\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" transform=\"rotate(-90 35,160)\" text-anchor=\"middle\">Price / Cost ($)</text><text x=\"290\" y=\"306\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Quantity</text><line x1=\"105\" y1=\"80\" x2=\"445\" y2=\"220\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><line x1=\"105\" y1=\"80\" x2=\"305\" y2=\"270\" stroke=\"#0d9488\" stroke-width=\"2.2\"/><path d=\"M 145 75 Q 245 205 385 110\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.3\"/><path d=\"M 150 230 Q 225 190 320 65\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.3\"/><line x1=\"215\" y1=\"125\" x2=\"215\" y2=\"280\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><line x1=\"80\" y1=\"125\" x2=\"215\" y2=\"125\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"4,4\"/><circle cx=\"215\" cy=\"125\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"215\" cy=\"185\" r=\"4\" fill=\"#dc2626\"/><text x=\"42\" y=\"129\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">P=AC</text><text x=\"215\" y=\"295\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">qmc</text><text x=\"450\" y=\"224\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#2563eb\">D = AR</text><text x=\"310\" y=\"268\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0d9488\">MR</text><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#7c3aed\">AC</text><text x=\"325\" y=\"68\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#dc2626\">MC</text><text x=\"226\" y=\"117\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"bold\" fill=\"#7c3aed\">Tangency (Normal Profit)</text></svg>"
+    }
+  ],
+  "examples": [
+    {
+      "title": "DOJ Blocks JetBlue–Spirit Airlines Merger",
+      "meta": "United States · 2023–2024",
+      "context": "In 2023–2024, the U.S. Department of Justice successfully sued to block JetBlue's $3.8 billion acquisition of Spirit Airlines, arguing the merger would eliminate ultra-low-cost competition and increase oligopoly concentration.",
+      "impact": "Preserved competitive downward pressure on domestic airfares, illustrating antitrust merger control against excessive market power."
+    },
+    {
+      "title": "UK Ofgem Energy Price Cap Regulation",
+      "meta": "United Kingdom · 2019–2024",
+      "context": "The UK energy regulator Ofgem monitors regional gas and electricity distribution monopolies and sets default tariff price caps to protect households from price exploitation.",
+      "impact": "Curbed monopoly rent extraction during volatile energy markets, though regulators must balance consumer affordability against utility investment incentives."
+    },
+    {
+      "title": "OPEC+ Production Quotas & Collusive Oligopoly",
+      "meta": "Global · 2020–2024",
+      "context": "OPEC+ members formally coordinate crude oil output cuts (collusive oligopoly) to restrict supply and support global oil prices above competitive levels.",
+      "impact": "Maintained higher oil prices and abnormal producer revenues, though individual members face prisoner's-dilemma incentives to cheat on quotas."
+    }
+  ],
+  "examTips": [
+    "In **all** HL market structure diagrams, always locate profit-maximizing output **first** where **$MC = MR$** ($MC$ rising), then project vertically up to $D = AR$ for price $P$ and to $AC$ for unit cost $C$.",
+    "In **monopolistic competition long-run equilibrium**, ensure $AC$ is **tangent** to $D = AR$ at the exact $MC = MR$ quantity—and remember $MC$ must still cut $AC$ at $AC$'s minimum point (to the right of $q_{mc}$).",
+    "Note that **price discrimination** and the **kinked demand curve** were removed from the current IB Economics HL syllabus—focus your oligopoly analysis on concentration ratios, collusion vs. non-collusive game theory (Prisoner's Dilemma), and non-price competition."
+  ]
+}
